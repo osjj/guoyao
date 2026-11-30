@@ -6,8 +6,33 @@ import { useEffect, useRef } from "react";
 /*  Shared helpers                                                     */
 /* ------------------------------------------------------------------ */
 
+const COMPACT_OR_STILL_QUERY = "(max-width: 960px), (pointer: coarse), (prefers-reduced-motion: reduce)";
+
 function prefersReducedMotion() {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+function scheduleAfterPaint(task: () => void) {
+  if (typeof window.requestIdleCallback === "function") {
+    const idleId = window.requestIdleCallback(task, { timeout: 240 });
+    return () => window.cancelIdleCallback(idleId);
+  }
+  const timerId = window.setTimeout(task, 120);
+  return () => window.clearTimeout(timerId);
+}
+
+function createEmberSprite(color: string) {
+  const sprite = document.createElement("canvas");
+  sprite.width = 32;
+  sprite.height = 32;
+  const sctx = sprite.getContext("2d");
+  if (!sctx) return sprite;
+  const glow = sctx.createRadialGradient(16, 16, 0, 16, 16, 16);
+  glow.addColorStop(0, color);
+  glow.addColorStop(1, "rgba(0,0,0,0)");
+  sctx.fillStyle = glow;
+  sctx.fillRect(0, 0, 32, 32);
+  return sprite;
 }
 
 /** Runs `onChange(visible)` whenever the element enters/leaves the viewport or the tab visibility changes. */
@@ -394,163 +419,196 @@ function buildShape(shape: MorphShape, count: number) {
 
 export function ParticleMorph({ shape, className }: { shape: MorphShape; className?: string }) {
   const ref = useRef<HTMLCanvasElement>(null);
+  const shapeRef = useRef<MorphShape>(shape);
   const api = useRef<{ setShape: (next: MorphShape) => void } | null>(null);
 
   useEffect(() => {
     const canvas = ref.current;
-    const ctx = canvas?.getContext("2d");
-    if (!canvas || !ctx) return;
+    if (!canvas) return;
 
-    const reduce = prefersReducedMotion();
-    const count = window.innerWidth < 700 ? 1100 : 2000;
-    const cache = new Map<MorphShape, Float32Array>();
-    const getShape = (s: MorphShape) => {
-      let pts = cache.get(s);
-      if (!pts) {
-        pts = buildShape(s, count);
-        cache.set(s, pts);
-      }
-      return pts;
-    };
+    let teardown: (() => void) | undefined;
+    let cancelDeferred: (() => void) | undefined;
+    let disposed = false;
 
-    const pos = new Float32Array(getShape("cloud"));
-    const vel = new Float32Array(count * 3);
-    let target = getShape("cloud");
-    const pointer = { x: -9999, y: -9999, rot: 0, trot: 0 };
-    let width = 0;
-    let height = 0;
-    let dpr = 1;
-    let raf = 0;
-    let active = false;
-    const start = performance.now();
+    const mountParticles = () => {
+      if (disposed || teardown) return;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
 
-    const render = (now: number) => {
-      const time = (now - start) / 1000;
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      ctx.globalCompositeOperation = "lighter";
-
-      pointer.rot += (pointer.trot - pointer.rot) * 0.05;
-      const a = reduce ? 0.6 : time * 0.28 + pointer.rot;
-      const cosA = Math.cos(a);
-      const sinA = Math.sin(a);
-      const tilt = 0.22;
-      const cosB = Math.cos(tilt);
-      const sinB = Math.sin(tilt);
-      const S = Math.min(width, height) * 0.4;
-      const cx = width / 2;
-      const cy = height / 2;
-      const repel = Math.min(width, height) * 0.13;
-
-      for (let i = 0; i < count; i++) {
-        const ix = i * 3;
-        if (!reduce) {
-          const shimmer = Math.sin(time * 1.6 + i) * 0.004;
-          vel[ix] += (target[ix] + shimmer - pos[ix]) * 0.045;
-          vel[ix + 1] += (target[ix + 1] - pos[ix + 1]) * 0.045;
-          vel[ix + 2] += (target[ix + 2] - shimmer - pos[ix + 2]) * 0.045;
-          vel[ix] *= 0.84;
-          vel[ix + 1] *= 0.84;
-          vel[ix + 2] *= 0.84;
-          pos[ix] += vel[ix];
-          pos[ix + 1] += vel[ix + 1];
-          pos[ix + 2] += vel[ix + 2];
+      const reduce = prefersReducedMotion();
+      const compact = window.innerWidth < 700;
+      const count = compact ? 550 : 1600;
+      const cache = new Map<MorphShape, Float32Array>();
+      const getShape = (s: MorphShape) => {
+        let pts = cache.get(s);
+        if (!pts) {
+          pts = buildShape(s, count);
+          cache.set(s, pts);
         }
+        return pts;
+      };
 
-        const x = pos[ix];
-        const y = pos[ix + 1];
-        const z = pos[ix + 2];
-        const xr = x * cosA - z * sinA;
-        const zr = x * sinA + z * cosA;
-        const yr = y * cosB - zr * sinB;
-        const zt = y * sinB + zr * cosB;
-        const persp = 2.8 / (2.8 + zt);
-        const sx = cx + xr * S * persp;
-        const sy = cy - yr * S * persp;
+      const initialShape = shapeRef.current;
+      const pos = new Float32Array(getShape(reduce ? initialShape : "cloud"));
+      const vel = new Float32Array(count * 3);
+      let target = getShape(initialShape);
+      const pointer = { x: -9999, y: -9999, rot: 0, trot: 0 };
+      let width = 0;
+      let height = 0;
+      let dpr = 1;
+      let raf = 0;
+      let active = false;
+      const start = performance.now();
 
-        if (!reduce) {
-          const dx = sx - pointer.x;
-          const dy = sy - pointer.y;
-          const d2 = dx * dx + dy * dy;
-          if (d2 < repel * repel && d2 > 1) {
-            const d = Math.sqrt(d2);
-            const f = ((1 - d / repel) * 0.03) / d;
-            const px = dx * f;
-            vel[ix] += px * cosA;
-            vel[ix + 2] -= px * sinA;
-            vel[ix + 1] -= dy * f;
+      const render = (now: number) => {
+        const time = (now - start) / 1000;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.globalCompositeOperation = "lighter";
+
+        pointer.rot += (pointer.trot - pointer.rot) * 0.05;
+        const a = reduce ? 0.6 : time * 0.28 + pointer.rot;
+        const cosA = Math.cos(a);
+        const sinA = Math.sin(a);
+        const tilt = 0.22;
+        const cosB = Math.cos(tilt);
+        const sinB = Math.sin(tilt);
+        const S = Math.min(width, height) * 0.4;
+        const cx = width / 2;
+        const cy = height / 2;
+        const repel = Math.min(width, height) * 0.13;
+
+        for (let i = 0; i < count; i++) {
+          const ix = i * 3;
+          if (!reduce) {
+            const shimmer = Math.sin(time * 1.6 + i) * 0.004;
+            vel[ix] += (target[ix] + shimmer - pos[ix]) * 0.045;
+            vel[ix + 1] += (target[ix + 1] - pos[ix + 1]) * 0.045;
+            vel[ix + 2] += (target[ix + 2] - shimmer - pos[ix + 2]) * 0.045;
+            vel[ix] *= 0.84;
+            vel[ix + 1] *= 0.84;
+            vel[ix + 2] *= 0.84;
+            pos[ix] += vel[ix];
+            pos[ix + 1] += vel[ix + 1];
+            pos[ix + 2] += vel[ix + 2];
           }
+
+          const x = pos[ix];
+          const y = pos[ix + 1];
+          const z = pos[ix + 2];
+          const xr = x * cosA - z * sinA;
+          const zr = x * sinA + z * cosA;
+          const yr = y * cosB - zr * sinB;
+          const zt = y * sinB + zr * cosB;
+          const persp = 2.8 / (2.8 + zt);
+          const sx = cx + xr * S * persp;
+          const sy = cy - yr * S * persp;
+
+          if (!reduce) {
+            const dx = sx - pointer.x;
+            const dy = sy - pointer.y;
+            const d2 = dx * dx + dy * dy;
+            if (d2 < repel * repel && d2 > 1) {
+              const d = Math.sqrt(d2);
+              const f = ((1 - d / repel) * 0.03) / d;
+              const px = dx * f;
+              vel[ix] += px * cosA;
+              vel[ix + 2] -= px * sinA;
+              vel[ix + 1] -= dy * f;
+            }
+          }
+
+          const depth = (1 - zt) * 0.5;
+          const size = (0.7 + depth * 1.3) * dpr;
+          ctx.globalAlpha = 0.25 + depth * 0.65;
+          ctx.fillStyle = i % 9 === 0 ? "#f2c27a" : i % 4 === 0 ? "#9fb6d4" : "#e9edf2";
+          ctx.fillRect(sx * dpr - size / 2, sy * dpr - size / 2, size, size);
         }
+        ctx.globalAlpha = 1;
+        ctx.globalCompositeOperation = "source-over";
+      };
 
-        const depth = (1 - zt) * 0.5;
-        const size = (0.7 + depth * 1.3) * dpr;
-        ctx.globalAlpha = 0.25 + depth * 0.65;
-        ctx.fillStyle = i % 9 === 0 ? "#f2c27a" : i % 4 === 0 ? "#9fb6d4" : "#e9edf2";
-        ctx.fillRect(sx * dpr - size / 2, sy * dpr - size / 2, size, size);
-      }
-      ctx.globalAlpha = 1;
-      ctx.globalCompositeOperation = "source-over";
+      const loop = (now: number) => {
+        render(now);
+        raf = active ? requestAnimationFrame(loop) : 0;
+      };
+
+      const resize = () => {
+        dpr = Math.min(window.devicePixelRatio || 1, compact ? 1.25 : 1.75);
+        width = canvas.clientWidth;
+        height = canvas.clientHeight;
+        canvas.width = Math.round(width * dpr);
+        canvas.height = Math.round(height * dpr);
+        if (!active || reduce) render(performance.now());
+      };
+
+      api.current = {
+        setShape(next) {
+          target = getShape(next);
+          if (reduce) {
+            pos.set(target);
+            render(performance.now());
+            return;
+          }
+          for (let i = 0; i < vel.length; i++) vel[i] += (Math.random() - 0.5) * 0.09;
+        },
+      };
+
+      const onMove = (event: globalThis.PointerEvent) => {
+        const rect = canvas.getBoundingClientRect();
+        pointer.x = event.clientX - rect.left;
+        pointer.y = event.clientY - rect.top;
+        pointer.trot = ((pointer.x / Math.max(width, 1)) - 0.5) * 1.2;
+      };
+      const onLeave = () => {
+        pointer.x = -9999;
+        pointer.y = -9999;
+        pointer.trot = 0;
+      };
+
+      const ro = new ResizeObserver(resize);
+      ro.observe(canvas);
+      resize();
+      canvas.addEventListener("pointermove", onMove, { passive: true });
+      canvas.addEventListener("pointerleave", onLeave);
+      const stopObserving = observeActivity(canvas, (next) => {
+        active = next && !reduce;
+        if (active && !raf) raf = requestAnimationFrame(loop);
+      });
+
+      teardown = () => {
+        active = false;
+        api.current = null;
+        cancelAnimationFrame(raf);
+        ro.disconnect();
+        stopObserving();
+        canvas.removeEventListener("pointermove", onMove);
+        canvas.removeEventListener("pointerleave", onLeave);
+      };
     };
 
-    const loop = (now: number) => {
-      render(now);
-      raf = active ? requestAnimationFrame(loop) : 0;
-    };
-
-    const resize = () => {
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
-      width = canvas.clientWidth;
-      height = canvas.clientHeight;
-      canvas.width = Math.round(width * dpr);
-      canvas.height = Math.round(height * dpr);
-      if (!active || reduce) render(performance.now());
-    };
-
-    api.current = {
-      setShape(next) {
-        target = getShape(next);
-        if (reduce) {
-          pos.set(target);
-          render(performance.now());
-          return;
-        }
-        for (let i = 0; i < vel.length; i++) vel[i] += (Math.random() - 0.5) * 0.09;
+    const bootObserver = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry?.isIntersecting) return;
+        bootObserver.disconnect();
+        cancelDeferred = scheduleAfterPaint(() => {
+          cancelDeferred = undefined;
+          mountParticles();
+        });
       },
-    };
-
-    const onMove = (event: globalThis.PointerEvent) => {
-      const rect = canvas.getBoundingClientRect();
-      pointer.x = event.clientX - rect.left;
-      pointer.y = event.clientY - rect.top;
-      pointer.trot = ((pointer.x / Math.max(width, 1)) - 0.5) * 1.2;
-    };
-    const onLeave = () => {
-      pointer.x = -9999;
-      pointer.y = -9999;
-      pointer.trot = 0;
-    };
-
-    const ro = new ResizeObserver(resize);
-    ro.observe(canvas);
-    resize();
-    canvas.addEventListener("pointermove", onMove, { passive: true });
-    canvas.addEventListener("pointerleave", onLeave);
-    const stopObserving = observeActivity(canvas, (next) => {
-      active = next && !reduce;
-      if (active && !raf) raf = requestAnimationFrame(loop);
-    });
+      { rootMargin: "240px" },
+    );
+    bootObserver.observe(canvas);
 
     return () => {
-      active = false;
-      api.current = null;
-      cancelAnimationFrame(raf);
-      ro.disconnect();
-      stopObserving();
-      canvas.removeEventListener("pointermove", onMove);
-      canvas.removeEventListener("pointerleave", onLeave);
+      disposed = true;
+      bootObserver.disconnect();
+      cancelDeferred?.();
+      teardown?.();
     };
   }, []);
 
   useEffect(() => {
+    shapeRef.current = shape;
     api.current?.setShape(shape);
   }, [shape]);
 
@@ -566,68 +624,101 @@ export function EmberField({ className, density = 70 }: { className?: string; de
 
   useEffect(() => {
     const canvas = ref.current;
-    const ctx = canvas?.getContext("2d");
-    if (!canvas || !ctx || prefersReducedMotion()) return;
+    if (!canvas) return;
 
-    const rand = Math.random;
-    let width = 0;
-    let height = 0;
-    let dpr = 1;
-    let raf = 0;
-    let active = false;
-    const embers = Array.from({ length: density }, () => ({
-      x: rand(),
-      y: rand(),
-      r: 0.6 + rand() * 1.8,
-      speed: 0.0006 + rand() * 0.0016,
-      drift: rand() * Math.PI * 2,
-      gold: rand() < 0.6,
-    }));
+    const compactMedia = window.matchMedia(COMPACT_OR_STILL_QUERY);
+    if (compactMedia.matches) return;
 
-    const loop = (now: number) => {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      ctx.globalCompositeOperation = "lighter";
-      for (const e of embers) {
-        e.y -= e.speed;
-        if (e.y < -0.05) {
-          e.y = 1.05;
-          e.x = rand();
+    let teardown: (() => void) | undefined;
+    let cancelDeferred: (() => void) | undefined;
+    let disposed = false;
+
+    const mountEmbers = () => {
+      if (disposed || teardown || compactMedia.matches) return;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+
+      const goldSprite = createEmberSprite("rgba(255,196,120,0.92)");
+      const silverSprite = createEmberSprite("rgba(220,230,245,0.82)");
+      const rand = Math.random;
+      let width = 0;
+      let height = 0;
+      let dpr = 1;
+      let raf = 0;
+      let active = false;
+      const embers = Array.from({ length: density }, () => ({
+        x: rand(),
+        y: rand(),
+        r: 0.6 + rand() * 1.8,
+        speed: 0.0006 + rand() * 0.0016,
+        drift: rand() * Math.PI * 2,
+        gold: rand() < 0.6,
+      }));
+
+      const loop = (now: number) => {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.globalCompositeOperation = "lighter";
+        for (const e of embers) {
+          e.y -= e.speed;
+          if (e.y < -0.05) {
+            e.y = 1.05;
+            e.x = rand();
+          }
+          const x = (e.x + Math.sin(now / 1800 + e.drift) * 0.015) * width * dpr;
+          const y = e.y * height * dpr;
+          const fade = Math.min(1, e.y * 2.2) * Math.min(1, (1 - e.y) * 6);
+          const radius = e.r * dpr * 3;
+          ctx.globalAlpha = fade;
+          ctx.drawImage(e.gold ? goldSprite : silverSprite, x - radius, y - radius, radius * 2, radius * 2);
         }
-        const x = (e.x + Math.sin(now / 1800 + e.drift) * 0.015) * width * dpr;
-        const y = e.y * height * dpr;
-        const fade = Math.min(1, e.y * 2.2) * Math.min(1, (1 - e.y) * 6);
-        const radius = e.r * dpr * 3;
-        const glow = ctx.createRadialGradient(x, y, 0, x, y, radius);
-        glow.addColorStop(0, e.gold ? `rgba(255,196,120,${0.9 * fade})` : `rgba(220,230,245,${0.8 * fade})`);
-        glow.addColorStop(1, "rgba(0,0,0,0)");
-        ctx.fillStyle = glow;
-        ctx.fillRect(x - radius, y - radius, radius * 2, radius * 2);
-      }
-      ctx.globalCompositeOperation = "source-over";
-      raf = active ? requestAnimationFrame(loop) : 0;
+        ctx.globalAlpha = 1;
+        ctx.globalCompositeOperation = "source-over";
+        raf = active ? requestAnimationFrame(loop) : 0;
+      };
+
+      const resize = () => {
+        dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+        width = canvas.clientWidth;
+        height = canvas.clientHeight;
+        canvas.width = Math.round(width * dpr);
+        canvas.height = Math.round(height * dpr);
+      };
+
+      const ro = new ResizeObserver(resize);
+      ro.observe(canvas);
+      resize();
+      const stopObserving = observeActivity(canvas, (next) => {
+        active = next && !compactMedia.matches;
+        if (active && !raf) raf = requestAnimationFrame(loop);
+      });
+
+      teardown = () => {
+        active = false;
+        cancelAnimationFrame(raf);
+        ro.disconnect();
+        stopObserving();
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      };
     };
 
-    const resize = () => {
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
-      width = canvas.clientWidth;
-      height = canvas.clientHeight;
-      canvas.width = Math.round(width * dpr);
-      canvas.height = Math.round(height * dpr);
-    };
-
-    const ro = new ResizeObserver(resize);
-    ro.observe(canvas);
-    resize();
-    const stopObserving = observeActivity(canvas, (next) => {
-      active = next;
-      if (active && !raf) raf = requestAnimationFrame(loop);
-    });
+    const bootObserver = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry?.isIntersecting) return;
+        bootObserver.disconnect();
+        cancelDeferred = scheduleAfterPaint(() => {
+          cancelDeferred = undefined;
+          mountEmbers();
+        });
+      },
+      { rootMargin: "160px" },
+    );
+    bootObserver.observe(canvas);
 
     return () => {
-      active = false;
-      cancelAnimationFrame(raf);
-      ro.disconnect();
-      stopObserving();
+      disposed = true;
+      bootObserver.disconnect();
+      cancelDeferred?.();
+      teardown?.();
     };
   }, [density]);
 

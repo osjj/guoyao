@@ -128,3 +128,14 @@ alongside the normal quality checks when changing this feature.
 
 - `docs/GLARIVO_MVP_BUILD_AND_DEPLOY_GUIDE.md`
 - `docs/GLARIVO_SERVER_ENVIRONMENT_INSTALLATION_INSTRUCTIONS.md`
+
+## Admin mailbox
+
+Open **Admin → Mailbox** at `/admin/email`. The inbox, sent folder and inquiry reply form share one conversation history. **Connections** verifies and saves incoming and outgoing logins separately.
+
+- For mail forwarded to QQ, choose **Incoming (IMAP) → QQ Mail**, enter the destination QQ email address and its IMAP authorization code. Use **Tencent Business Mail** for an enterprise QQ mailbox. The initial sync covers the last 90 days. A shared destination imports messages that identify the configured business address as a recipient and sent mail from that address. A dedicated login matching the business address imports its inbox. Sync reads the provider mailbox in read-only mode.
+- For **Outgoing (SMTP)**, connect a service authorized to send from `MAILBOX_ADDRESS`, which defaults to `sales@guoyaometal.com`. SMTP2GO accepts SMTP credentials here. A successful connection check verifies the login. The sending service must also authorize the From address. Saved connections use authenticated encryption with `MAILBOX_ENCRYPTION_KEY` or the existing session secret. Keep the key stable across restarts and replicas.
+- The site can also use the protected environment variables in `.env.example`. A saved login overrides the environment for that channel. Removing it restores the environment configuration when available. For custom hosts, configure the host and port on the server. SMTP and IMAP require TLS.
+- The mailbox checks for incoming mail while the page is open. **Sync mail** also imports in batches and resumes from the last saved position. The **Sent** folder includes provider-accepted messages and flags rejected or uncertain attempts. SMTP acceptance is the last status available from this interface. An explicitly uncertain attempt should be reconciled with the mail provider before another send.
+
+For a release, install the lockfile dependencies, run `npm run db:generate`, apply the additive `20261130090000_admin_mailbox` migration with `npm run db:deploy` against the intended database, then build and restart the application. Back up mailbox data together with the encryption secret. Private message attachments are stored in PostgreSQL.

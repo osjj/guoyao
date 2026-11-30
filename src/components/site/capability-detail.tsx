@@ -41,6 +41,7 @@ export function CapabilityDetail({
             height={heroImage.height}
             sizes="(max-width: 800px) 92vw, 52vw"
             preload
+            fetchPriority="high"
           />
           <figcaption>{heroImage.caption}</figcaption>
         </figure>

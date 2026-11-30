@@ -320,6 +320,17 @@ function startAlloy(canvas: HTMLCanvasElement, placement: AlloyPlacement) {
   };
 }
 
+const COMPACT_OR_STILL_QUERY = "(max-width: 960px), (pointer: coarse), (prefers-reduced-motion: reduce)";
+
+function scheduleAfterPaint(task: () => void) {
+  if (typeof window.requestIdleCallback === "function") {
+    const idleId = window.requestIdleCallback(task, { timeout: 240 });
+    return () => window.cancelIdleCallback(idleId);
+  }
+  const timerId = window.setTimeout(task, 120);
+  return () => window.clearTimeout(timerId);
+}
+
 export function FoldedAlloyCanvas({ className, placement = "hero" }: { className: string; placement?: AlloyPlacement }) {
   const ref = useRef<HTMLCanvasElement>(null);
 
@@ -327,19 +338,65 @@ export function FoldedAlloyCanvas({ className, placement = "hero" }: { className
     const canvas = ref.current;
     if (!canvas) return;
 
-    let stop = startAlloy(canvas, placement);
-    const onLost = (event: Event) => {
-      event.preventDefault();
+    const compactMedia = window.matchMedia(COMPACT_OR_STILL_QUERY);
+    let stop: (() => void) | undefined;
+    let cancelDeferred: (() => void) | undefined;
+    let isNearViewport = false;
+    let disposed = false;
+
+    const teardown = () => {
+      cancelDeferred?.();
+      cancelDeferred = undefined;
       stop?.();
       stop = undefined;
     };
-    const onRestored = () => { stop = startAlloy(canvas, placement); };
+
+    const ensureStarted = () => {
+      if (disposed || stop || compactMedia.matches || !isNearViewport) return;
+      if (cancelDeferred) return;
+      cancelDeferred = scheduleAfterPaint(() => {
+        cancelDeferred = undefined;
+        if (disposed || stop || compactMedia.matches || !isNearViewport) return;
+        stop = startAlloy(canvas, placement);
+      });
+    };
+
+    const onMediaChange = () => {
+      if (compactMedia.matches) {
+        teardown();
+        return;
+      }
+      ensureStarted();
+    };
+
+    const onLost = (event: Event) => {
+      event.preventDefault();
+      teardown();
+    };
+    const onRestored = () => {
+      ensureStarted();
+    };
+
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        isNearViewport = Boolean(entry?.isIntersecting);
+        if (isNearViewport) ensureStarted();
+      },
+      { rootMargin: "200px" },
+    );
+
+    io.observe(canvas);
+    compactMedia.addEventListener("change", onMediaChange);
     canvas.addEventListener("webglcontextlost", onLost);
     canvas.addEventListener("webglcontextrestored", onRestored);
+
     return () => {
-      stop?.();
+      disposed = true;
+      io.disconnect();
+      compactMedia.removeEventListener("change", onMediaChange);
       canvas.removeEventListener("webglcontextlost", onLost);
       canvas.removeEventListener("webglcontextrestored", onRestored);
+      teardown();
     };
   }, [placement]);
 

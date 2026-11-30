@@ -252,22 +252,35 @@ function trackCardSheen(event: PointerEvent<HTMLElement>) {
 
 export function AboutFoldedAlloy() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [scrollProgress, setScrollProgress] = useState(0);
   const [stageIndex, setStageIndex] = useState(0);
   const [region, setRegion] = useState<RegionFilter>("All");
   const [showAllRecords, setShowAllRecords] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
+  const progressRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const onScroll = () => {
+    let frame = 0;
+    const update = () => {
+      frame = 0;
       const doc = document.documentElement;
       const total = Math.max(1, doc.scrollHeight - window.innerHeight);
-      setScrollProgress(Math.min(1, Math.max(0, window.scrollY / total)));
+      const progress = Math.min(1, Math.max(0, window.scrollY / total));
+      if (progressRef.current) {
+        progressRef.current.style.transform = `scaleX(${progress})`;
+      }
     };
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    const schedule = () => {
+      if (!frame) frame = window.requestAnimationFrame(update);
+    };
+    schedule();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+    };
   }, []);
 
   useEffect(() => {
@@ -320,8 +333,9 @@ export function AboutFoldedAlloy() {
       data-alloy-shell="about"
     >
       <div
+        ref={progressRef}
         className={mirror.scrollTrack}
-        style={{ transform: `scaleX(${scrollProgress})` }}
+        style={{ transform: "scaleX(0)" }}
         aria-hidden="true"
       />
 

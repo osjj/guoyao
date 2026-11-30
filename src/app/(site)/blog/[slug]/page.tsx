@@ -154,7 +154,8 @@ export default async function BlogPostPage({ params }: Props) {
               src={article.coverImage}
               alt={article.coverImageAlt}
               fill
-              priority
+              preload
+              fetchPriority="high"
               unoptimized={!canOptimizeImage(article.coverImage)}
               sizes="(min-width: 1440px) 1320px, 92vw"
             />

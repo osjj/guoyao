@@ -46,6 +46,78 @@ enum AdminRole {
   ADMIN
 }
 
+enum MailDirection {
+  INBOUND
+  OUTBOUND
+}
+
+enum MailStatus {
+  RECEIVED
+  SENDING
+  SENT
+  FAILED
+  UNKNOWN
+}
+
+model MailMessage {
+  id                String        @id @default(cuid())
+  account           String
+  messageId         String
+  threadKey         String
+  inReplyTo         String?
+  references        String[]      @default([])
+  direction         MailDirection
+  status            MailStatus
+  requestId         String?       @unique
+  requestHash       String?
+  fromAddress       String
+  fromName          String        @default("")
+  replyTo           String?
+  toAddresses       String[]      @default([])
+  ccAddresses       String[]      @default([])
+  rejectedAddresses String[]      @default([])
+  subject           String
+  body              String
+  occurredAt        DateTime
+  isRead            Boolean       @default(false)
+  attachments       MailAttachment[]
+
+  @@unique([account, messageId])
+  @@index([account, threadKey, occurredAt, id])
+  @@index([account, direction, isRead, occurredAt])
+}
+
+model MailAttachment {
+  id        String      @id @default(cuid())
+  messageId String
+  filename  String
+  mimeType  String
+  size      Int
+  content   Bytes
+  message   MailMessage @relation(fields: [messageId], references: [id], onDelete: Cascade)
+
+  @@index([messageId])
+}
+
+model MailSyncCursor {
+  account     String
+  folder      String
+  uidValidity String
+  lastUid     BigInt
+  updatedAt   DateTime @updatedAt
+
+  @@id([account, folder])
+}
+
+model MailConnection {
+  account   String
+  channel   String
+  encrypted String
+  updatedAt DateTime @updatedAt
+
+  @@id([account, channel])
+}
+
 enum PricingMode {
   REQUEST_QUOTE
   FIXED

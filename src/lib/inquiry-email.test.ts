@@ -39,7 +39,7 @@ test("partial or invalid SMTP configuration fails without exposing secrets", () 
 
 test("notifications preserve contacts, product snapshots, multiline message and source/admin links", () => {
   const mail = buildInquiryEmail(record, "https://www.glarivoglass.com");
-  assert.equal(mail.subject, "[Glarivo] New inquiry - GL-100 - Buyer Ltd");
+  assert.equal(mail.subject, "[GUOYAO METAL] New inquiry - GL-100 - Buyer Ltd");
   assert.deepEqual(mail.replyTo, { name: "Buyer", address: "buyer@example.test" });
   for (const value of [
     record.email, record.name, record.companyName, record.productName!, record.productSku!,

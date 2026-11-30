@@ -1,6 +1,7 @@
 import { z } from "zod";
 import { SALES_EMAIL } from "./inquiries";
 import { getSiteUrl } from "./site-url";
+import { SITE_NAME } from "./site-identity";
 
 export type InquiryEmailRecord = {
   id: string;
@@ -69,10 +70,10 @@ export function buildInquiryEmail(record: InquiryEmailRecord, siteUrl = getSiteU
     ["Item No.", record.productSku || "Not provided"],
   ];
   return {
-    subject: "[Glarivo] New inquiry" + (record.productSku ? " - " + headerText(record.productSku) : "") + " - " + headerText(record.companyName || record.name),
+    subject: `[${SITE_NAME}] New inquiry` + (record.productSku ? " - " + headerText(record.productSku) : "") + " - " + headerText(record.companyName || record.name),
     replyTo: { name: headerText(record.name), address: record.email },
     text: [
-      "A new customer inquiry has been saved in the Glarivo admin.",
+      `A new customer inquiry has been saved in the ${SITE_NAME} admin.`,
       ...fields.map(([label, value]) => label + ": " + value),
       "", "Message:", record.message, "",
       "Source page: " + sourceUrl,
@@ -81,7 +82,7 @@ export function buildInquiryEmail(record: InquiryEmailRecord, siteUrl = getSiteU
     html: [
       '<div style="font-family:Arial,sans-serif;color:#202b35;line-height:1.6;max-width:680px">',
       "<h1>New customer inquiry</h1>",
-      "<p>This inquiry has been saved in the Glarivo admin.</p>",
+      `<p>This inquiry has been saved in the ${SITE_NAME} admin.</p>`,
       '<table style="border-collapse:collapse;width:100%">',
       ...fields.map(([label, value]) => '<tr><th style="text-align:left;vertical-align:top;padding:6px 16px 6px 0">' + escapeHtml(label) + '</th><td style="padding:6px 0;overflow-wrap:anywhere">' + escapeHtml(value) + "</td></tr>"),
       "</table><h2>Message</h2>",

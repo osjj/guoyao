@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookOpenText, Boxes, ClipboardCheck, FolderTree, LayoutDashboard, LibraryBig, LogOut, MoveUpRight, ShieldCheck, MessageSquareText } from "lucide-react";
+import { BookOpenText, Boxes, ClipboardCheck, FolderTree, LayoutDashboard, LibraryBig, LogOut, Mail, MoveUpRight, ShieldCheck, MessageSquareText } from "lucide-react";
 import { logoutAdmin } from "@/actions/admin-auth";
 import { Logo } from "@/components/site/logo";
+import { AdminSidebar } from "@/components/admin/admin-sidebar";
 import { getCurrentAdmin } from "@/lib/admin-auth";
 
 export const metadata: Metadata = {
@@ -14,6 +15,7 @@ const adminNavigation = [
   { href: "/admin", label: "Dashboard", icon: LayoutDashboard },
   { href: "/admin/products", label: "Products", icon: Boxes },
   { href: "/admin/inquiries", label: "Inquiries", icon: MessageSquareText },
+  { href: "/admin/email", label: "Mailbox", icon: Mail },
   { href: "/admin/categories", label: "Categories", icon: FolderTree },
   { href: "/admin/imports", label: "Product Import", icon: ClipboardCheck },
   { href: "/admin/imports/garbo-categories", label: "Garbo Categories", icon: LibraryBig },
@@ -30,11 +32,8 @@ export default async function AdminLayout({ children }: { children: React.ReactN
 
   return (
     <div className="min-h-screen bg-[#eef0ed] text-[var(--ink)] lg:grid lg:grid-cols-[17rem_1fr]">
-      <aside className="border-b border-[var(--line)] bg-[var(--ink)] p-5 text-white lg:sticky lg:top-0 lg:flex lg:h-dvh lg:flex-col lg:border-b-0 lg:border-r lg:border-white/10 lg:p-6">
-        <div className="rounded-2xl bg-[var(--paper)] px-4 py-3 lg:shrink-0">
-          <Logo />
-        </div>
-        <div className="mt-6 flex gap-2 overflow-x-auto lg:min-h-0 lg:flex-1 lg:flex-col lg:overflow-x-hidden lg:overflow-y-auto lg:overscroll-contain">
+      <AdminSidebar logo={<Logo />}>
+        <nav aria-label="Administration" className="mt-4 grid grid-cols-2 gap-1 lg:mt-6 lg:flex lg:min-h-0 lg:flex-1 lg:flex-col lg:gap-2 lg:overflow-x-hidden lg:overflow-y-auto lg:overscroll-contain">
           {adminNavigation.map(({ href, label, icon: Icon }) => (
             <Link
               key={href}
@@ -45,7 +44,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
               {label}
             </Link>
           ))}
-        </div>
+        </nav>
         <div className="mt-6 space-y-3 border-t border-white/15 pt-6 lg:shrink-0">
           <div className="flex items-center gap-3 rounded-2xl bg-white/10 px-4 py-3">
             <ShieldCheck className="size-4 shrink-0 text-[var(--acid)]" aria-hidden="true" />
@@ -65,7 +64,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
             </button>
           </form>
         </div>
-      </aside>
+      </AdminSidebar>
       <main className="min-w-0 p-4 sm:p-7 lg:p-10">{children}</main>
     </div>
   );

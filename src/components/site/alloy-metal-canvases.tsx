@@ -451,6 +451,17 @@ function startMetalShader(canvas: HTMLCanvasElement, fragmentSource: string, tag
   };
 }
 
+const COMPACT_OR_STILL_QUERY = "(max-width: 960px), (pointer: coarse), (prefers-reduced-motion: reduce)";
+
+function scheduleAfterPaint(task: () => void) {
+  if (typeof window.requestIdleCallback === "function") {
+    const idleId = window.requestIdleCallback(task, { timeout: 240 });
+    return () => window.cancelIdleCallback(idleId);
+  }
+  const timerId = window.setTimeout(task, 120);
+  return () => window.clearTimeout(timerId);
+}
+
 function MetalShaderCanvas({
   className,
   fragmentSource,
@@ -466,21 +477,75 @@ function MetalShaderCanvas({
     const canvas = ref.current;
     if (!canvas) return;
 
-    let stop = startMetalShader(canvas, fragmentSource, alloyId);
-    const onLost = (event: Event) => {
-      event.preventDefault();
+    const compactMedia = window.matchMedia(COMPACT_OR_STILL_QUERY);
+    let stop: (() => void) | undefined;
+    let cancelDeferred: (() => void) | undefined;
+    let isNearViewport = false;
+    let disposed = false;
+
+    const teardown = () => {
+      cancelDeferred?.();
+      cancelDeferred = undefined;
       stop?.();
       stop = undefined;
     };
-    const onRestored = () => {
-      stop = startMetalShader(canvas, fragmentSource, alloyId);
+
+    const ensureStarted = () => {
+      if (disposed || stop) return;
+      if (compactMedia.matches) {
+        canvas.setAttribute("data-fallback", "true");
+        return;
+      }
+      if (!isNearViewport || cancelDeferred) return;
+      canvas.removeAttribute("data-fallback");
+      cancelDeferred = scheduleAfterPaint(() => {
+        cancelDeferred = undefined;
+        if (disposed || stop || compactMedia.matches || !isNearViewport) return;
+        stop = startMetalShader(canvas, fragmentSource, alloyId);
+      });
     };
+
+    const onMediaChange = () => {
+      if (compactMedia.matches) {
+        teardown();
+        canvas.setAttribute("data-fallback", "true");
+        return;
+      }
+      ensureStarted();
+    };
+
+    const onLost = (event: Event) => {
+      event.preventDefault();
+      teardown();
+    };
+    const onRestored = () => {
+      ensureStarted();
+    };
+
+    if (compactMedia.matches) {
+      canvas.setAttribute("data-fallback", "true");
+    }
+
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        isNearViewport = Boolean(entry?.isIntersecting);
+        if (isNearViewport) ensureStarted();
+      },
+      { rootMargin: "160px" },
+    );
+
+    io.observe(canvas);
+    compactMedia.addEventListener("change", onMediaChange);
     canvas.addEventListener("webglcontextlost", onLost);
     canvas.addEventListener("webglcontextrestored", onRestored);
+
     return () => {
-      stop?.();
+      disposed = true;
+      io.disconnect();
+      compactMedia.removeEventListener("change", onMediaChange);
       canvas.removeEventListener("webglcontextlost", onLost);
       canvas.removeEventListener("webglcontextrestored", onRestored);
+      teardown();
     };
   }, [fragmentSource, alloyId]);
 

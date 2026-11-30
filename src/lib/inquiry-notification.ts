@@ -1,5 +1,6 @@
 import "server-only";
 import nodemailer from "nodemailer";
+import { SITE_NAME } from "./site-identity";
 import { buildInquiryEmail, getInquirySmtpConfig, type InquiryEmailRecord } from "./inquiry-email";
 
 export async function notifyInquiryByEmail(record: InquiryEmailRecord) {
@@ -23,7 +24,7 @@ export async function notifyInquiryByEmail(record: InquiryEmailRecord) {
       disableUrlAccess: true,
     });
     const result = await transporter.sendMail({
-      from: { name: "Glarivo website", address: config.from },
+      from: { name: `${SITE_NAME} website`, address: config.from },
       to: config.to,
       ...buildInquiryEmail(record),
     });

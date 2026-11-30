@@ -114,7 +114,8 @@ export function MetalCaseStudyArticle({
                 src={study.coverImage}
                 alt={study.coverImageAlt || study.title}
                 fill
-                priority
+                preload
+                fetchPriority="high"
                 unoptimized={!canOptimizeImage(study.coverImage)}
                 sizes="(min-width: 1440px) 1320px, 92vw"
               />
