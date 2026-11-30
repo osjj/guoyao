@@ -67,7 +67,7 @@ export async function listMailbox(config: MailboxConfig, params: URLSearchParams
     ORDER BY matches.latest DESC, matches."threadKey"`;
   return {
     items: rows.map((row) => ({ ...row, status: displayStatus(row), occurredAt: row.occurredAt.toISOString() })),
-    total, pages, page, unread: unread[0].count, account: config.account,
+    total, pages, page, unread: unread[0].count, account: config.account, senderAddress: config.smtp?.from ?? null,
     canSend: Boolean(config.smtp), canSync: Boolean(config.imap), lastSync: synced?.updatedAt.toISOString() || null,
   };
 }

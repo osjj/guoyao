@@ -57,12 +57,12 @@ function persistDraft(key: string, draft: Draft, files: Record<string, File>, ca
 }
 
 export function ComposeDialog({
-  seed, storageKey, canSend, account, cache, onClose, onResult,
+  seed, storageKey, canSend, senderAddress, cache, onClose, onResult,
 }: {
   seed: ComposeSeed;
   storageKey: string;
   canSend: boolean;
-  account: string;
+  senderAddress: string | null;
   cache: DraftCache;
   onClose: () => void;
   onResult: (result: SendResult) => void;
@@ -160,7 +160,7 @@ export function ComposeDialog({
 
   async function send(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (activeRequest.current || !canSend || missing.length) return;
+    if (activeRequest.current || !canSend || !senderAddress || missing.length) return;
     if (!draft.body.trim() || !draft.subject.trim()) {
       setError("Add a subject and a message before sending.");
       return;
@@ -177,6 +177,7 @@ export function ComposeDialog({
     save(pending);
     try {
       const form = new FormData();
+      form.set("expectedSender", senderAddress);
       for (const field of ["to", "cc", "subject", "body", "requestId"] as const) form.set(field, pending[field]);
       if (pending.replyToId) form.set("replyToId", pending.replyToId);
       for (const part of pending.attachments) form.append("attachments", files[part.id]);
@@ -209,7 +210,7 @@ export function ComposeDialog({
           <button type="button" className={styles.icon} aria-label="Close compose" disabled={busy} onClick={onClose}><X size={19} /></button>
         </div>
         <div className={styles.dialogBody}>
-          {account && <p className={styles.recipients} style={{ marginBottom: ".85rem" }}>From {account}</p>}
+          {senderAddress && <p className={styles.recipients} style={{ marginBottom: ".85rem" }}>From <strong>{senderAddress}</strong></p>}
           <div className={styles.field}><label htmlFor="mail-to">To</label>
             <input ref={toInput} id="mail-to" type="email" multiple required autoComplete="off" placeholder="buyer@company.com"
               value={draft.to} readOnly={draft.attempted} onChange={(event) => updateText("to", event.target.value)} /></div>

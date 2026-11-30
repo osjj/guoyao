@@ -4,8 +4,10 @@ import { z } from "zod";
 import { prisma } from "@/lib/prisma";
 import { SALES_EMAIL } from "@/lib/site-identity";
 import { incomingProviders, outgoingProviders, type MailChannel } from "./providers";
+import { senderPolicyForConnection, smtpSenderAddress, type SenderPolicy } from "./sender-identity";
 
 export type MailEndpoint = { host: string; port: number; secure: boolean; user: string; pass: string };
+type StoredEndpoint = MailEndpoint & SenderPolicy;
 export type MailboxConfig = {
   account: string;
   imap: (MailEndpoint & { sentFolder?: string }) | null;
@@ -33,7 +35,7 @@ function encryptionKey() {
   return Buffer.from(hkdfSync("sha256", Buffer.from(secret), "guoyao-mailbox-v1", "connection credential", 32));
 }
 
-function seal(endpoint: MailEndpoint, binding: string) {
+function seal(endpoint: StoredEndpoint, binding: string) {
   const iv = randomBytes(12);
   const cipher = createCipheriv("aes-256-gcm", encryptionKey(), iv);
   cipher.setAAD(Buffer.from(binding));
@@ -41,7 +43,7 @@ function seal(endpoint: MailEndpoint, binding: string) {
   return Buffer.concat([iv, cipher.getAuthTag(), ciphertext]).toString("base64");
 }
 
-function unseal(value: string, binding: string): MailEndpoint {
+function unseal(value: string, binding: string): StoredEndpoint {
   const data = Buffer.from(value, "base64");
   const decipher = createDecipheriv("aes-256-gcm", encryptionKey(), data.subarray(0, 12));
   decipher.setAuthTag(data.subarray(12, 28));
@@ -52,7 +54,7 @@ function unseal(value: string, binding: string): MailEndpoint {
 export async function resolveMailboxConfig(): Promise<MailboxConfig> {
   const account = mailboxAddress();
   const rows = await prisma.mailConnection.findMany({ where: { account } });
-  function connection(channel: MailChannel) {
+  function connection(channel: MailChannel): StoredEndpoint | null {
     const row = rows.find((entry) => entry.channel === channel);
     if (row) {
       try { return unseal(row.encrypted, account + "/" + channel); }
@@ -65,11 +67,16 @@ export async function resolveMailboxConfig(): Promise<MailboxConfig> {
     return server && user && pass ? { ...server, user, pass } : null;
   }
   const imap = connection("imap");
-  const smtp = connection("smtp");
+  let smtp: MailboxConfig["smtp"] = null;
+  const outgoing = connection("smtp");
+  if (outgoing) {
+    try { smtp = { ...outgoing, from: smtpSenderAddress(account, outgoing) }; }
+    catch { /* A saved sender that no longer validates needs a new connection. */ }
+  }
   return {
     account,
     imap: imap && { ...imap, sentFolder: process.env.IMAP_SENT_FOLDER?.trim() || undefined },
-    smtp: smtp && { ...smtp, from: account },
+    smtp,
   };
 }
 
@@ -79,7 +86,7 @@ export async function saveConnection(channel: MailChannel, provider: string, use
   const host = provider === "server" ? environmentServer(channel)
     : Object.hasOwn(providers, provider) ? providers[provider as keyof typeof providers] : null;
   if (!host) return false;
-  const endpoint = { host: host.host, port: host.port, secure: host.secure, user, pass };
+  const endpoint = { host: host.host, port: host.port, secure: host.secure, user, pass, ...senderPolicyForConnection(channel, provider, user) };
   const encrypted = seal(endpoint, account + "/" + channel);
   // Verify credentials before replacing a working connection. Neither check sends a message.
   if (channel === "smtp") {

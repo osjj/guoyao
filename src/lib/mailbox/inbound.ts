@@ -5,9 +5,20 @@ import type { Prisma } from "@/generated/prisma/client";
 import type { MailboxConfig } from "./config";
 import { belongsToMailbox, MAX_MIME_BYTES, readInboundHeaders, readInboundMessage, SYNC_HEADERS, type InboundMessage } from "./inbound-mime";
 import { scanInboundUids } from "./inbound-scan";
+import { isReplyToAdminMail } from "./inbound-replies";
 
 export class InboundSyncError extends Error {}
 const activeSyncs = new Set<string>();
+
+async function confirmAdminSentCopy(db: Pick<Prisma.TransactionClient, "mailMessage">, account: string, messageId: string, from: string) {
+  await db.mailMessage.updateMany({
+    where: {
+      account, messageId, fromAddress: { equals: from, mode: "insensitive" }, direction: "OUTBOUND",
+      requestId: { not: null }, status: { in: ["SENDING", "UNKNOWN"] },
+    },
+    data: { status: "SENT" },
+  });
+}
 
 async function storeMessage(tx: Prisma.TransactionClient, account: string, message: InboundMessage) {
   const { attachments, ...fields } = message;
@@ -23,10 +34,7 @@ async function storeMessage(tx: Prisma.TransactionClient, account: string, messa
     skipDuplicates: true,
   });
   if (!inserted.count) {
-    if (message.direction === "OUTBOUND") await tx.mailMessage.updateMany({
-      where: { account, messageId: message.messageId, direction: "OUTBOUND", status: { in: ["SENDING", "UNKNOWN"] } },
-      data: { status: "SENT" },
-    });
+    if (message.direction === "OUTBOUND") await confirmAdminSentCopy(tx, account, message.messageId, message.fromAddress);
     return false;
   }
   if (attachments.length) await tx.mailAttachment.createMany({
@@ -87,7 +95,23 @@ async function syncFolder(client: ImapFlow, account: string, imap: ReceiveConfig
         throw new InboundSyncError("Incomplete message headers. Sync again to resume.");
       }
       const metadata = await readInboundHeaders(header.headers);
-      if (!belongsToMailbox(metadata, account, imap.user, folder.direction)) return { message: null, bytes: 0 };
+      if (!belongsToMailbox(metadata, account, imap.user, folder.direction)) {
+        if (folder.direction === "OUTBOUND") {
+          // A shared provider's Sent folder may contain personal mail. Confirm only an existing
+          // admin send by its own identity; never download or create a message on this path.
+          if (metadata.messageId && metadata.fromAddress) await confirmAdminSentCopy(prisma, account, metadata.messageId, metadata.fromAddress);
+          return { message: null, bytes: 0 };
+        }
+        const isBusinessReply = await isReplyToAdminMail(metadata.fromAddress, metadata.references, metadata.inReplyTo, (ids) =>
+          prisma.mailMessage.findMany({
+            where: { account, messageId: { in: ids } }, select: {
+              messageId: true, direction: true, status: true, requestId: true, toAddresses: true,
+              ccAddresses: true, rejectedAddresses: true, inReplyTo: true, references: true,
+            },
+          }),
+        );
+        if (!isBusinessReply) return { message: null, bytes: 0 };
+      }
       let raw: Buffer | null = null;
       if (header.size <= MAX_MIME_BYTES) {
         // ImapFlow uses BODY.PEEK for source and headers, never setting the provider's Seen flag.

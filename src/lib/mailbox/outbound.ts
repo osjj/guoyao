@@ -31,6 +31,10 @@ export async function sendMailboxMessage(formData: FormData, config: MailboxConf
   if (previous) return previous;
   const smtp = config.smtp;
   if (!smtp) throw new OutboundError(422, "Configure the Guoyao SMTP sender before sending.");
+  const expectedSender = formData.get("expectedSender");
+  if (expectedSender !== null && (typeof expectedSender !== "string" || expectedSender.toLowerCase() !== smtp.from.toLowerCase())) {
+    throw new OutboundError(422, "The sending address has changed. Refresh the mailbox and review the From address before sending.");
+  }
   const parent = input.replyToId ? await prisma.mailMessage.findFirst({
     where: { id: input.replyToId, account: config.account },
     select: { messageId: true, threadKey: true, references: true },

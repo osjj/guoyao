@@ -2,6 +2,7 @@ import { z } from "zod";
 import { prisma } from "@/lib/prisma";
 import { environmentServer, mailboxAddress, resolveMailboxConfig, saveConnection } from "@/lib/mailbox/config";
 import { json, jsonBody, mailboxRequest } from "@/lib/mailbox/http";
+import { InvalidMailboxSender } from "@/lib/mailbox/sender-identity";
 
 const channel = z.enum(["imap", "smtp"]);
 
@@ -13,7 +14,7 @@ export function GET(request: Request) {
       const endpoint = config[key];
       return { host: endpoint?.host || null, customHost: environmentServer(key)?.host || null, saved: saved.some(row => row.channel === key) };
     }
-    return json({ account: config.account, imap: describe("imap"), smtp: describe("smtp") });
+    return json({ account: config.account, senderAddress: config.smtp?.from ?? null, imap: describe("imap"), smtp: describe("smtp") });
   });
 }
 
@@ -27,7 +28,8 @@ export function POST(request: Request) {
     const { channel: key, provider, user, pass } = input.data;
     try {
       if (!await saveConnection(key, provider, user, pass)) return json({ error: "Choose one of the available providers." }, 400);
-    } catch {
+    } catch (error) {
+      if (error instanceof InvalidMailboxSender) return json({ error: error.message }, 400);
       return json({ error: "Could not verify and save this connection. Check the provider, app password and server configuration." }, 422);
     }
     return json({ ok: true });

@@ -20,6 +20,7 @@ export type MailboxList = {
   total: number;
   unread: number;
   account: string;
+  senderAddress: string | null;
   canSend: boolean;
   canSync: boolean;
   lastSync: string | null;

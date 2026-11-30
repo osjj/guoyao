@@ -5,15 +5,10 @@ import { ArrowLeft, ChevronDown, Download, Inbox, LoaderCircle, Mail, MailOpen, 
 import type { MailboxItem } from "@/lib/mailbox/types";
 import { fileSize, mailDate, mailboxRequest, messageFor } from "./client";
 import type { ComposeSeed } from "./compose";
+import { replyRecipients } from "./reply-recipients";
 import styles from "./mailbox.module.css";
 
 type Thread = { messages: MailboxItem[]; nextBefore: string | null };
-
-function replySeed(message: MailboxItem): ComposeSeed {
-  const to = message.direction === "INBOUND" ? message.replyTo || message.fromAddress : message.toAddresses.join(", ");
-  const subject = /^re:/i.test(message.subject) ? message.subject : `Re: ${message.subject}`;
-  return { to, subject: subject.slice(0, 300), replyToId: message.id };
-}
 
 function messageText(body: string) {
   const nodes: ReactNode[] = [];
@@ -29,15 +24,10 @@ function messageText(body: string) {
   return nodes;
 }
 
-function Message({ item, account, onReply }: { item: MailboxItem; account: string; onReply: (seed: ComposeSeed) => void }) {
-  const seed = replySeed(item);
-  const excluded = new Set([account, item.fromAddress, ...seed.to.split(",")].map((address) => address.trim().toLowerCase()));
-  const cc = [...item.toAddresses, ...item.ccAddresses].filter((address) => {
-    const key = address.toLowerCase();
-    if (!key || excluded.has(key)) return false;
-    excluded.add(key);
-    return true;
-  }).join(", ");
+function Message({ item, ownAddresses, onReply }: { item: MailboxItem; ownAddresses: readonly string[]; onReply: (seed: ComposeSeed) => void }) {
+  const { to, cc } = replyRecipients(item, ownAddresses);
+  const subject = /^re:/i.test(item.subject) ? item.subject : `Re: ${item.subject}`;
+  const seed: ComposeSeed = { to, subject: subject.slice(0, 300), replyToId: item.id };
   return (
     <>
       <div className={styles.messageHeader}>
@@ -69,9 +59,9 @@ function Message({ item, account, onReply }: { item: MailboxItem; account: strin
   );
 }
 
-export function Conversation({ threadKey, account, unread, marking, onMark, onBack, onReply }: {
+export function Conversation({ threadKey, ownAddresses, unread, marking, onMark, onBack, onReply }: {
   threadKey: string;
-  account: string;
+  ownAddresses: readonly string[];
   unread: boolean;
   marking: boolean;
   onMark: () => void;
@@ -138,11 +128,11 @@ export function Conversation({ threadKey, account, unread, marking, onMark, onBa
           {loadingEarlier ? <LoaderCircle size={15} className={styles.spin} /> : <ChevronDown size={15} />} Load earlier messages
         </button>}
         {messages.map((item) => item.id === latest.id
-          ? <article key={item.id} className={styles.message}><Message item={item} account={account} onReply={onReply} /></article>
+          ? <article key={item.id} className={styles.message}><Message item={item} ownAddresses={ownAddresses} onReply={onReply} /></article>
           : <details key={item.id} className={styles.history}>
               <summary><span>{item.fromName || item.fromAddress || "Unknown sender"}</span>
                 <time dateTime={item.occurredAt}>{mailDate(item.occurredAt)}</time></summary>
-              <article className={styles.message}><Message item={item} account={account} onReply={onReply} /></article>
+              <article className={styles.message}><Message item={item} ownAddresses={ownAddresses} onReply={onReply} /></article>
             </details>)}
       </div>}
     </section>

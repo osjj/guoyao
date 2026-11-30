@@ -281,7 +281,7 @@ export function MailboxWorkspace({
               </div>
             </nav>}
           </section>
-          {selection ? <Conversation key={`${selection.threadKey}:${readerVersion}`} threadKey={selection.threadKey} account={config?.account || ""} unread={selection.unread}
+          {selection ? <Conversation key={`${selection.threadKey}:${readerVersion}`} threadKey={selection.threadKey} ownAddresses={[config?.account || "", config?.senderAddress || ""]} unread={selection.unread}
             marking={marking.has(selection.threadKey)} onMark={() => void mark(selection.threadKey, selection.unread)}
             onBack={back} onReply={setCompose} />
             : <section className={styles.reader} aria-label="Conversation reader">
@@ -291,7 +291,7 @@ export function MailboxWorkspace({
         </div>
       </div>
       {compose && config && <ComposeDialog key={draftKey} seed={compose} storageKey={draftKey} cache={draftCache}
-        canSend={config.canSend} account={config.account} onClose={() => setCompose(null)} onResult={afterSend} />}
+        canSend={config.canSend} senderAddress={config.senderAddress} onClose={() => setCompose(null)} onResult={afterSend} />}
     </div>
   );
 }

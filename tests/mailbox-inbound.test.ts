@@ -2,12 +2,13 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { belongsToMailbox, inboundMessageIds, readInboundHeaders, readInboundMessage, type InboundMessage } from "../src/lib/mailbox/inbound-mime";
 import { scanInboundUids } from "../src/lib/mailbox/inbound-scan";
+import { isReplyToAdminMail, type ReplyAncestor } from "../src/lib/mailbox/inbound-replies";
 
 const account = "sales@example.test";
 const forwardingInbox = "shared@example.test";
 const header = (...lines: string[]) => Buffer.from([...lines, "", ""].join("\r\n"));
 
-test("forwarded mail must be addressed to the exact business identity, even for known conversations", async () => {
+test("a shared inbox matches the exact business address before considering reply ancestry", async () => {
   const unrelated = await readInboundHeaders(header(
     "From: Buyer <buyer@example.test>",
     'To: "sales@example.test" <other@example.test>',
@@ -24,6 +25,45 @@ test("forwarded mail must be addressed to the exact business identity, even for 
   const ownSent = await readInboundHeaders(header("From: Sales <SALES@example.test>", "To: buyer@example.test"));
   assert.equal(belongsToMailbox(unrelatedSent, account, forwardingInbox, "OUTBOUND"), false);
   assert.equal(belongsToMailbox(ownSent, account, forwardingInbox, "OUTBOUND"), true);
+});
+
+test("a reply into a shared mailbox must reference admin mail actually addressed to that sender", async () => {
+  const outbound: ReplyAncestor = {
+    messageId: "<admin@example.test>", direction: "OUTBOUND", status: "SENT", requestId: "app-request",
+    toAddresses: ["Buyer@example.test", "bounced@example.test"], ccAddresses: ["Design@example.test"],
+    rejectedAddresses: ["Bounced@example.test"], references: [], inReplyTo: null,
+  };
+  const reply = async (sender: string, links: string[], attempt = outbound) =>
+    isReplyToAdminMail(sender, links, null, async (ids) => ids.includes(attempt.messageId) ? [attempt] : []);
+  assert.equal(await reply("buyer@example.test", [outbound.messageId]), true);
+  assert.equal(await reply("design@example.test", [outbound.messageId]), true);
+  for (const status of ["SENDING", "UNKNOWN"] as const) assert.equal(await reply("buyer@example.test", [outbound.messageId], { ...outbound, status }), true);
+  assert.equal(await reply("buyer@example.test", [outbound.messageId], { ...outbound, status: "FAILED" }), false);
+  assert.equal(await reply("buyer@example.test", [outbound.messageId], { ...outbound, requestId: null }), false);
+  assert.equal(await reply("bounced@example.test", [outbound.messageId]), false);
+  assert.equal(await reply("someone-else@example.test", [outbound.messageId]), false);
+  assert.equal(await reply("buyer@example.test", []), false);
+  assert.equal(await reply("buyer@example.test", ["<private@example.test>"]), false);
+});
+
+test("parent-only follow-ups trace saved message IDs back to the original admin send", async () => {
+  const send: ReplyAncestor = {
+    messageId: "<send@example.test>", direction: "OUTBOUND", status: "SENT", requestId: "request",
+    toAddresses: ["buyer@example.test"], ccAddresses: [], rejectedAddresses: [], references: [], inReplyTo: null,
+  };
+  const first: ReplyAncestor = {
+    ...send, messageId: "<r1@example.test>", direction: "INBOUND", status: "RECEIVED",
+    requestId: null, references: [send.messageId], inReplyTo: send.messageId,
+  };
+  const second: ReplyAncestor = { ...first, messageId: "<r2@example.test>", references: [], inReplyTo: first.messageId };
+  const rows = [send, first, second];
+  const find = async (ids: string[]) => rows.filter((row) => ids.includes(row.messageId));
+  assert.equal(await isReplyToAdminMail("buyer@example.test", [], second.messageId, find), true);
+  assert.equal(await isReplyToAdminMail("someone-else@example.test", [], second.messageId, find), false);
+  // A cycle in stored incoming headers cannot manufacture evidence of a sent message.
+  first.references = [];
+  first.inReplyTo = second.messageId;
+  assert.equal(await isReplyToAdminMail("buyer@example.test", [], second.messageId, find), false);
 });
 
 test("plain-text MIME rendering keeps decoded private attachments and stable header identity", async () => {
