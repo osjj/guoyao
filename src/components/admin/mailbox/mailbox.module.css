@@ -142,7 +142,8 @@ a.attachment:hover { background: #e7eff8; }
 .empty strong { color: #283e58; font-size: 1rem; letter-spacing: -.02em; }
 .empty p { color: #576776; font-size: .82rem; max-width: 19rem; line-height: 1.55; }
 .dialog {
-  width: min(44rem, calc(100vw - 1.5rem)); max-height: min(54rem, calc(100dvh - 1.5rem));
+  width: min(64rem, calc(100% - 2rem)); max-width: none;
+  max-height: min(66rem, calc(100dvh - 1.5rem));
   padding: 0; margin: auto; overflow-y: auto; overscroll-behavior: contain;
   background: white; color: var(--ink); border: 1px solid #c6d0da; border-radius: .95rem;
   box-shadow: 0 1.5rem 5rem #0e203343;
@@ -193,6 +194,7 @@ a.attachment:hover { background: #e7eff8; }
   .readerHead, .message { padding-inline: .9rem; }
 }
 @media (max-width: 32rem) {
+  .dialog { width: calc(100% - 1rem); max-height: calc(100dvh - 1rem); }
   .headerActions { gap: .45rem; }
   .headerActions > button { gap: .35rem; padding-inline: .6rem; font-size: .8rem; }
   .dialogHeader, .dialogFooter, .dialogBody { padding-inline: .85rem; }

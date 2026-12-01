@@ -24,7 +24,7 @@
 .panel .dismiss { margin-left: auto; }
 .editor {
   position: relative;
-  min-height: 9.7rem; max-height: min(30rem, 46dvh); overflow-y: auto; overscroll-behavior: contain;
+  min-height: clamp(13rem, 36dvh, 30rem); max-height: min(42rem, 60dvh); overflow-y: auto; overscroll-behavior: contain;
   padding: .7rem .8rem; font-size: .92rem; line-height: 1.6; overflow-wrap: anywhere;
   white-space: pre-wrap; cursor: text;
 }
@@ -45,5 +45,5 @@
 @media (max-width: 36rem) {
   .toolbar button, .panel button { min-height: 2.55rem; min-width: 2.4rem; }
   .spacer { display: none; }
-  .editor { font-size: 1rem; min-height: 8.5rem; }
+  .editor { font-size: 1rem; min-height: clamp(10rem, 28dvh, 16rem); }
 }
