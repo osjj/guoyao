@@ -4,6 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { MailboxHttpError } from "./http";
 import type { MailboxConfig } from "./config";
 import type { MailboxList, MailboxRow, MailStatus } from "./types";
+import { renderMailboxHtml } from "./rich-content";
 
 const pageSize = 20;
 const detailPageSize = 50;
@@ -12,9 +13,9 @@ function displayStatus(message: { status: MailStatus; occurredAt: Date }): MailS
   return message.status === "SENDING" && Date.now() - message.occurredAt.getTime() > 600_000 ? "UNKNOWN" : message.status;
 }
 const mailFields = {
-  id: true, subject: true, body: true, fromAddress: true, fromName: true, toAddresses: true,
+  id: true, subject: true, body: true, bodyHtml: true, fromAddress: true, fromName: true, toAddresses: true,
   ccAddresses: true, rejectedAddresses: true, replyTo: true, direction: true, status: true, occurredAt: true,
-  attachments: { select: { id: true, filename: true, mimeType: true, size: true } },
+  attachments: { select: { id: true, filename: true, mimeType: true, size: true, contentId: true } },
 } satisfies Prisma.MailMessageSelect;
 
 function table(name: "MailMessage" | "MailAttachment") {
@@ -87,5 +88,14 @@ export async function readThread(account: string, key: string, before: string | 
   });
   if (!page.length && !before) throw new MailboxHttpError(404, "Conversation not found.");
   const retained = page.slice(0, detailPageSize).reverse();
-  return { messages: retained.map(message => ({ ...message, status: displayStatus(message) })), nextBefore: page.length > detailPageSize ? retained[0].id : null };
+  return {
+    messages: retained.map(({ bodyHtml, attachments, ...message }) => ({
+      ...message,
+      status: displayStatus(message),
+      // Only attachment IDs from this message may replace its original MIME cid: links.
+      previewHtml: message.direction === "OUTBOUND" && bodyHtml ? renderMailboxHtml(bodyHtml, attachments) || null : null,
+      attachments: attachments.map(({ id, filename, mimeType, size }) => ({ id, filename, mimeType, size })),
+    })),
+    nextBefore: page.length > detailPageSize ? retained[0].id : null,
+  };
 }

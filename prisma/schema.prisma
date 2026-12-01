@@ -78,6 +78,7 @@ model MailMessage {
   rejectedAddresses String[]      @default([])
   subject           String
   body              String
+  bodyHtml          String?
   occurredAt        DateTime
   isRead            Boolean       @default(false)
   attachments       MailAttachment[]
@@ -92,6 +93,7 @@ model MailAttachment {
   messageId String
   filename  String
   mimeType  String
+  contentId String?
   size      Int
   content   Bytes
   message   MailMessage @relation(fields: [messageId], references: [id], onDelete: Cascade)

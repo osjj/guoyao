@@ -3,7 +3,7 @@ import { randomUUID } from "node:crypto";
 import nodemailer from "nodemailer";
 import { prisma } from "@/lib/prisma";
 import type { MailboxConfig } from "./config";
-import { OutboundError, parseOutboundForm, replyHeaders, smtpFailureStatus } from "./outbound-input";
+import { mailboxMimeContent, OutboundError, parseOutboundForm, replyHeaders, smtpFailureStatus } from "./outbound-input";
 
 export { OutboundError } from "./outbound-input";
 
@@ -52,7 +52,7 @@ export async function sendMailboxMessage(formData: FormData, config: MailboxConf
         account: config.account, messageId, threadKey, ...headers,
         requestId: input.requestId, requestHash: input.requestHash, direction: "OUTBOUND", status: "SENDING",
         fromName: "Guoyao Metal", fromAddress: smtp.from, toAddresses: input.to, ccAddresses: input.cc,
-        subject: input.subject, body: input.body, occurredAt: new Date(), isRead: true,
+        subject: input.subject, body: input.body, bodyHtml: input.bodyHtml, occurredAt: new Date(), isRead: true,
         attachments: { create: input.attachments },
       }, select: { id: true },
     });
@@ -76,11 +76,8 @@ export async function sendMailboxMessage(formData: FormData, config: MailboxConf
     });
     const result = await transport.sendMail({
       messageId, from: { name: "Guoyao Metal", address: smtp.from },
-      to: input.to, cc: input.cc, subject: input.subject, text: input.body,
+      to: input.to, cc: input.cc, subject: input.subject, ...mailboxMimeContent(input),
       inReplyTo: headers.inReplyTo ?? undefined, references: headers.references,
-      attachments: input.attachments.map((file) => ({
-        filename: file.filename, contentType: file.mimeType, content: Buffer.from(file.content),
-      })),
     });
     status = result.accepted.length ? "SENT" : "FAILED";
     rejectedAddresses = result.rejected;

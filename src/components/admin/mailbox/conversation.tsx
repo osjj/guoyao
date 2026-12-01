@@ -44,7 +44,9 @@ function Message({ item, ownAddresses, onReply }: { item: MailboxItem; ownAddres
       {item.status === "SENDING" && <p className={styles.delivery}>Send in progress</p>}
       {item.status === "FAILED" && <p className={styles.delivery}>Send failed</p>}
       {item.rejectedAddresses?.length > 0 && <p className={styles.delivery}>Rejected recipients: {item.rejectedAddresses.join(", ")}</p>}
-      <div className={styles.body}>{item.body ? messageText(item.body) : item.attachments.length ? "See attached files." : "No message text."}</div>
+      {item.previewHtml
+        ? <div className={styles.formattedBody} dangerouslySetInnerHTML={{ __html: item.previewHtml }} />
+        : <div className={styles.body}>{item.body ? messageText(item.body) : item.attachments.length ? "See attached files." : "No message text."}</div>}
       {item.attachments.length > 0 && <div className={styles.attachments}>
         {item.attachments.map((file) => <a key={file.id} className={styles.attachment}
           href={`/api/admin/mailbox/attachments/${encodeURIComponent(file.id)}`} download>

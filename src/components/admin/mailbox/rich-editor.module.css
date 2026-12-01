@@ -1,0 +1,49 @@
+.shell {
+  overflow: clip;
+  border: 1px solid #c9d2dc;
+  border-radius: .55rem;
+  background: #fff;
+  color: #16263c;
+}
+.shell:focus-within { border-color: #4674a8; box-shadow: 0 0 0 1px #4674a8; }
+.toolbar, .panel { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem; padding: .28rem .35rem; border-bottom: 1px solid #dce3ea; }
+.toolbar { background: #f6f8fa; }
+.toolbar button, .panel button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 2rem;
+  min-width: 2rem; border-radius: .35rem; color: #334b65; cursor: pointer;
+}
+.toolbar button:hover:enabled, .panel button:hover:enabled { background: #e1eaf3; }
+.toolbar button[aria-pressed="true"], .toolbar button[aria-expanded="true"] { color: #143f72; background: #dce8f5; }
+.toolbar button:disabled { opacity: .4; cursor: default; }
+.toolbar button:focus-visible, .panel button:focus-visible { outline: 2px solid #2d6ba9; outline-offset: -2px; }
+.spacer { flex: 1; }
+.panel { gap: .25rem; background: #fff; }
+.panel input { flex: 1 1 10rem; min-width: 0; }
+.panel .apply { padding-inline: .55rem; font-size: .79rem; font-weight: 650; }
+.panel .emoji { font-size: 1.12rem; }
+.panel .dismiss { margin-left: auto; }
+.editor {
+  position: relative;
+  min-height: 9.7rem; max-height: min(30rem, 46dvh); overflow-y: auto; overscroll-behavior: contain;
+  padding: .7rem .8rem; font-size: .92rem; line-height: 1.6; overflow-wrap: anywhere;
+  white-space: pre-wrap; cursor: text;
+}
+.editor[data-empty="true"][contenteditable="true"]::before {
+  content: attr(aria-placeholder); position: absolute; inset: .7rem .8rem auto;
+  color: #617184; pointer-events: none; user-select: none;
+}
+.editor:focus-visible { outline: none !important; }
+.shell[data-readonly="true"] .editor { background: #f8fafb; }
+.editor ul, .editor ol { padding-inline-start: 1.5rem; }
+.editor ul { list-style: disc; }
+.editor ol { list-style: decimal; }
+.editor blockquote { margin-block: .4rem; padding-inline-start: .8rem; border-left: 3px solid #bccddd; }
+.editor p { margin-block: .35em; }
+.editor a { color: #245b98; text-decoration: underline; }
+.editor img { display: inline-block; max-width: 100%; max-height: 18rem; height: auto; vertical-align: middle; object-fit: contain; }
+.editor img:not([src]) { padding: .35rem .55rem; border: 1px dashed #b1bfcf; border-radius: .3rem; color: #65532c; font-size: .81rem; }
+@media (max-width: 36rem) {
+  .toolbar button, .panel button { min-height: 2.55rem; min-width: 2.4rem; }
+  .spacer { display: none; }
+  .editor { font-size: 1rem; min-height: 8.5rem; }
+}

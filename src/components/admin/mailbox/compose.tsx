@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { LoaderCircle, Paperclip, Send, Trash2, X } from "lucide-react";
 import type { MailStatus } from "@/lib/mailbox/types";
 import { fileSize, MailboxError, mailboxRequest, messageFor } from "./client";
+import { RichEditor, type RichEditorHandle, type RichEditorValue } from "./rich-editor";
 import styles from "./mailbox.module.css";
 
 export type ComposeSeed = { to: string; cc?: string; subject: string; replyToId?: string; inquiryId?: string };
@@ -12,8 +13,9 @@ export type SendResult = { id: string; threadKey: string; status: MailStatus; re
 type Draft = ComposeSeed & {
   cc: string;
   body: string;
+  bodyHtml?: string;
   requestId: string;
-  attachments: { id: string; name: string; size: number; type: string }[];
+  attachments: { id: string; name: string; size: number; type: string; inline?: true }[];
   attempted: boolean;
 };
 export type DraftCache = Map<string, { draft: Draft; files: Record<string, File>; savedAt: number }>;
@@ -30,15 +32,17 @@ function restoreDraft(key: string, seed: ComposeSeed, cache: DraftCache): Draft 
   const cached = cache.get(key);
   if (cached && Date.now() - cached.savedAt < LIFETIME) return cached.draft;
   cache.delete(key);
-  const blank = { ...seed, cc: seed.cc || "", body: "", requestId: crypto.randomUUID(), attachments: [], attempted: false };
+  const blank: Draft = { ...seed, cc: seed.cc || "", body: "", requestId: crypto.randomUUID(), attachments: [], attempted: false };
   try {
     const raw = sessionStorage.getItem(key);
     if (!raw) return blank;
     const { draft, savedAt } = JSON.parse(raw);
     if (Date.now() - savedAt < LIFETIME && draft.replyToId === seed.replyToId &&
         ["to", "cc", "body", "subject", "requestId"].every((k) => typeof draft[k] === "string") &&
+        (draft.bodyHtml === undefined || (typeof draft.bodyHtml === "string" && draft.bodyHtml.length <= 512 * 1024)) &&
         typeof draft.attempted === "boolean" && Array.isArray(draft.attachments) && draft.attachments.length <= 10 &&
         draft.attachments.every((file: Draft["attachments"][number]) => file && typeof file.id === "string" &&
+          (file.inline === undefined || file.inline === true) &&
           typeof file.name === "string" && typeof file.type === "string" && Number.isFinite(file.size))) {
       return draft;
     }
@@ -68,7 +72,9 @@ export function ComposeDialog({
   onResult: (result: SendResult) => void;
 }) {
   // The workspace mounts this dialog after hydration, when tab storage is available.
-  const [draft, setDraft] = useState(() => restoreDraft(storageKey, seed, cache));
+  const [initialDraft] = useState(() => restoreDraft(storageKey, seed, cache));
+  const [draft, setDraft] = useState(initialDraft);
+  const [showCc, setShowCc] = useState(Boolean(initialDraft.cc));
   const [files, setFiles] = useState<Record<string, File>>(() => cache.get(storageKey)?.files ?? {});
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -76,15 +82,14 @@ export function ComposeDialog({
   const activeRequest = useRef(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const fileInput = useRef<HTMLInputElement>(null);
-  const bodyInput = useRef<HTMLTextAreaElement>(null);
-  const bodyWasFocused = useRef(false);
+  const editor = useRef<RichEditorHandle>(null);
   const toInput = useRef<HTMLInputElement>(null);
   const missing = draft.attachments.filter((attachment) => !files[attachment.id]);
 
   useEffect(() => {
     const node = dialog.current;
     node?.showModal();
-    (seed.to ? bodyInput.current : toInput.current)?.focus();
+    (seed.to ? editor.current : toInput.current)?.focus();
     return () => node?.close();
   }, [seed.to]);
 
@@ -93,30 +98,43 @@ export function ComposeDialog({
     setStorageAvailable(persistDraft(storageKey, next, nextFiles, cache));
   }
 
-  function updateText(key: "to" | "cc" | "subject" | "body", value: string) {
+  function updateText(key: "to" | "cc" | "subject", value: string) {
     save({ ...draft, [key]: value });
     setError("");
   }
 
   function insertTemplate(title: string) {
     const text = templates.find((template) => template.title === title)?.text;
-    const field = bodyInput.current;
-    if (!text || !field || draft.attempted || activeRequest.current) return;
-    // Use the end of an active selection so inserting a template never erases selected text.
-    const at = bodyWasFocused.current ? field.selectionEnd : draft.body.length;
-    const before = draft.body.slice(0, at);
-    const after = draft.body.slice(at);
-    const paragraph = before && !before.endsWith("\n") ? "\n\n" + text : text;
-    const value = before + paragraph + (after && !after.startsWith("\n") ? "\n\n" : "") + after;
-    if (value.length > field.maxLength) {
-      setError("The template would exceed the message length limit. Shorten your draft and try again.");
-      return;
+    if (text && !draft.attempted && !activeRequest.current) editor.current?.insertTemplate(text);
+  }
+
+  function withinFileLimit(parts: { size: number }[]) {
+    if (parts.length <= 10 && parts.reduce((sum, file) => sum + file.size, 0) <= MAX_BYTES) return true;
+    setError("Use up to 10 files and 10 MB total, including images in the message.");
+    return false;
+  }
+
+  function updateBody(value: RichEditorValue, added: { id: string; file: File }[] = []) {
+    if (draft.attempted || activeRequest.current) return;
+    const attachments = draft.attachments.filter(part => !part.inline || value.inlineIds.includes(part.id));
+    let nextFiles = files;
+    if (added.length || attachments.length !== draft.attachments.length) {
+      nextFiles = { ...files };
+      for (const part of draft.attachments) {
+        if (part.inline && !value.inlineIds.includes(part.id)) delete nextFiles[part.id];
+      }
+      for (const { id, file } of added) {
+        if (!value.inlineIds.includes(id)) continue;
+        nextFiles[id] = file;
+        if (!attachments.some(part => part.id === id)) {
+          attachments.push({ id, name: file.name, type: file.type, size: file.size, inline: true });
+        }
+      }
+      if (!withinFileLimit(attachments)) return;
+      setFiles(nextFiles);
     }
-    updateText("body", value);
-    requestAnimationFrame(() => {
-      field.focus();
-      field.setSelectionRange(at + paragraph.length, at + paragraph.length);
-    });
+    save({ ...draft, body: value.text, bodyHtml: value.html, attachments }, nextFiles);
+    setError("");
   }
 
   function addFiles(added: File[]) {
@@ -137,10 +155,7 @@ export function ComposeDialog({
         nextFiles[id] = file;
       }
     }
-    if (attachments.length > 10 || attachments.reduce((sum, file) => sum + file.size, 0) > MAX_BYTES) {
-      setError("Choose up to 10 attachments with a combined size of 10 MB.");
-      return;
-    }
+    if (!withinFileLimit(attachments)) return;
     setFiles(nextFiles);
     save({ ...draft, attachments }, nextFiles);
     setError("");
@@ -161,7 +176,7 @@ export function ComposeDialog({
   async function send(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (activeRequest.current || !canSend || !senderAddress || missing.length) return;
-    if (!draft.body.trim() || !draft.subject.trim()) {
+    if ((!draft.body.trim() && !draft.attachments.some(part => part.inline)) || !draft.subject.trim()) {
       setError("Add a subject and a message before sending.");
       return;
     }
@@ -179,8 +194,9 @@ export function ComposeDialog({
       const form = new FormData();
       form.set("expectedSender", senderAddress);
       for (const field of ["to", "cc", "subject", "body", "requestId"] as const) form.set(field, pending[field]);
+      if (pending.bodyHtml) form.set("bodyHtml", pending.bodyHtml);
       if (pending.replyToId) form.set("replyToId", pending.replyToId);
-      for (const part of pending.attachments) form.append("attachments", files[part.id]);
+      for (const part of pending.attachments) form.append(part.inline ? `inline:${part.id}` : "attachments", files[part.id]);
       const result = await mailboxRequest<SendResult>("/send", { method: "POST", body: form });
       if (result.status === "FAILED") {
         // SMTP definitively rejected this attempt. Only a deliberate subsequent send gets a fresh key.
@@ -211,12 +227,14 @@ export function ComposeDialog({
         </div>
         <div className={styles.dialogBody}>
           {senderAddress && <p className={styles.recipients} style={{ marginBottom: ".85rem" }}>From <strong>{senderAddress}</strong></p>}
-          <div className={styles.field}><label htmlFor="mail-to">To</label>
+          <div className={styles.field}><div className={styles.addressLabel}><label htmlFor="mail-to">To</label>
+            {!showCc && <button type="button" onClick={() => setShowCc(true)} aria-expanded={false} aria-label="Add Cc recipients">Cc</button>}
+          </div>
             <input ref={toInput} id="mail-to" type="email" multiple required autoComplete="off" placeholder="buyer@company.com"
               value={draft.to} readOnly={draft.attempted} onChange={(event) => updateText("to", event.target.value)} /></div>
-          <div className={styles.field}><label htmlFor="mail-cc">Cc</label>
+          {showCc && <div className={styles.field}><label htmlFor="mail-cc">Cc</label>
             <input id="mail-cc" type="email" multiple autoComplete="off" value={draft.cc} readOnly={draft.attempted}
-              onChange={(event) => updateText("cc", event.target.value)} /></div>
+              onChange={(event) => updateText("cc", event.target.value)} /></div>}
           <div className={styles.field}><label htmlFor="mail-subject">Subject</label>
             <input id="mail-subject" maxLength={300} required value={draft.subject} readOnly={draft.attempted}
               onChange={(event) => updateText("subject", event.target.value)} /></div>
@@ -228,24 +246,28 @@ export function ComposeDialog({
                 {templates.map(({ title }) => <option key={title} value={title}>{title}</option>)}
               </select>
             </div>
-            <textarea ref={bodyInput} id="mail-body" maxLength={100000} rows={6} required value={draft.body} readOnly={draft.attempted}
-              onFocus={() => { bodyWasFocused.current = true; }}
-              onChange={(event) => updateText("body", event.target.value)} /></div>
+            <RichEditor ref={editor} initialHtml={initialDraft.bodyHtml ?? ""} initialText={initialDraft.body}
+              readOnly={busy || draft.attempted} files={files} onChange={updateBody} onError={setError}
+              canInsertImages={(added, retainedInlineIds) => withinFileLimit([
+                ...draft.attachments.filter(part => !part.inline || retainedInlineIds.includes(part.id)), ...added,
+              ])} /></div>
           <div className={styles.fileTools}>
             <button type="button" className={styles.button} disabled={busy || (draft.attempted && !missing.length)} onClick={() => fileInput.current?.click()}>
               <Paperclip size={15} /> Attach files
             </button>
-            <span>10 files · 10 MB total</span>
+            <span>10 files · 10 MB total, including inline images</span>
             <input ref={fileInput} type="file" hidden multiple onChange={(event) => {
               addFiles(Array.from(event.currentTarget.files ?? [])); event.currentTarget.value = "";
             }} />
           </div>
-          {draft.attachments.length > 0 && <div className={styles.attachments}>{draft.attachments.map((part) =>
+          {draft.attachments.some(part => !part.inline) && <div className={styles.attachments}>{draft.attachments.filter(part => !part.inline).map((part) =>
             <span key={part.id} className={styles.chip}><span>{part.name} · {files[part.id] ? fileSize(part.size) : "Reselect file"}</span>
               <button type="button" aria-label={`Remove ${part.name}`} className={styles.icon} disabled={draft.attempted}
                 onClick={() => removeAttachment(part.id)}><X size={13} /></button></span>
           )}</div>}
-          {missing.length > 0 && <p className={styles.draftStatus}>Reselect the files from this draft or remove them before sending.</p>}
+          {missing.length > 0 && <p className={styles.draftStatus} role="status">
+            Reselect the original files to send this draft: {missing.map(part => part.name).join(", ")}.
+            {!draft.attempted && missing.some(part => part.inline) && " You can also delete a missing image in the editor and paste it again."}</p>}
           <p className={styles.draftStatus}>{storageAvailable ? "Edited drafts can be reopened in this tab for 24 hours." : "Tab storage is unavailable. Your draft is kept until you leave or reload this page."}</p>
           {!canSend && <p className={styles.alert}>Open Connections and set up outgoing mail to send this draft.</p>}
           {draft.attempted && !busy && <p className={styles.alert}>The last send result is unconfirmed. Check Sent or retry the same request with its original send ID.</p>}

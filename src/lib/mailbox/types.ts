@@ -30,6 +30,7 @@ export type MailboxItem = {
   id: string;
   subject: string;
   body: string;
+  previewHtml: string | null;
   fromAddress: string;
   fromName: string;
   occurredAt: string;

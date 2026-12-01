@@ -1,5 +1,7 @@
 import { createHash } from "node:crypto";
 import { z } from "zod";
+import { verifiedInlineImageMime } from "./inline-image";
+import { inlineContentId, maxMailboxHtmlLength, renderDeliveryHtml, sanitizeOutboundHtml } from "./rich-content";
 
 export class OutboundError extends Error {
   constructor(public readonly status: number, message: string) {
@@ -33,6 +35,47 @@ function addresses(value: string) {
   }))];
 }
 
+async function readAttachments(form: FormData, referenced: ReadonlySet<string>) {
+  const files: { file: File; contentId: string | null }[] = [];
+  const supplied = new Set<string>();
+  let bytes = 0;
+  for (const [name, file] of form.entries()) {
+    const inline = name.startsWith("inline:");
+    if (!inline && name !== "attachments") continue;
+    if (typeof file === "string") throw new OutboundError(400, "Choose files to attach.");
+    if (!inline && !file.name && !file.size) continue;
+    const contentId = inline ? inlineContentId(name.slice(7)) : null;
+    if (inline) {
+      if (!contentId || supplied.has(contentId) || !referenced.has(contentId)) {
+        throw new OutboundError(400, "An inline image does not match the message. Remove it and insert it again.");
+      }
+      supplied.add(contentId);
+    }
+    files.push({ file, contentId });
+    bytes += file.size;
+  }
+  if (files.length > maxFiles) throw new OutboundError(400, "Choose at most 10 attachments and inline images in total.");
+  if (bytes > maxAttachmentBytes) throw new OutboundError(413, "Attachments and inline images must total 10 MiB or less.");
+  if (supplied.size !== referenced.size) throw new OutboundError(400, "An inline image is missing. Insert it again before sending.");
+
+  const attachments = [];
+  for (const { file, contentId } of files) {
+    const filename = (file.name.split(/[\\/]/).pop() || "attachment").slice(0, 200);
+    if (controlCharacter.test(filename)) throw new OutboundError(400, "Rename the attachment before sending.");
+    const content = new Uint8Array(await file.arrayBuffer());
+    let mimeType = /^[a-z\d.+-]+\/[a-z\d.+-]+$/i.test(file.type) && file.type.length <= 127 ? file.type : "application/octet-stream";
+    if (contentId) {
+      const verified = await verifiedInlineImageMime(content);
+      if (!verified || (mimeType !== "application/octet-stream" && mimeType.toLowerCase() !== verified)) {
+        throw new OutboundError(400, "Insert a valid PNG, JPEG, GIF or WebP image (up to 64 megapixels across its frames).");
+      }
+      mimeType = verified;
+    }
+    attachments.push({ filename, mimeType, size: content.length, content, contentId });
+  }
+  return attachments;
+}
+
 export async function parseOutboundForm(form: FormData) {
   const requestId = textField(form, "requestId", 36);
   if (!z.uuid().safeParse(requestId).success) throw new OutboundError(400, "Reopen the composer and try again.");
@@ -40,31 +83,40 @@ export async function parseOutboundForm(form: FormData) {
   const cc = addresses(textField(form, "cc", 16000)).filter((address) => !to.includes(address));
   if (!to.length || to.length + cc.length > 50) throw new OutboundError(400, "Enter at least one To address and at most 50 recipients in total.");
   const subject = textField(form, "subject", 300);
-  const body = textField(form, "body", 100000).replace(/\r\n?/g, "\n");
+  const rawHtml = textField(form, "bodyHtml", maxMailboxHtmlLength);
+  if (rawHtml.includes("\u0000")) throw new OutboundError(400, "The formatted body contains an invalid character.");
+  const rich = rawHtml ? sanitizeOutboundHtml(rawHtml) : null;
+  if (rich?.invalidCid) throw new OutboundError(400, "An inline image reference is invalid. Insert the image again.");
+  if (rich && rich.html.length > maxMailboxHtmlLength) throw new OutboundError(400, "Shorten the formatted message before sending.");
+  const plain = textField(form, "body", 100000).replace(/\r\n?/g, "\n");
+  const body = rich ? rich.text : plain;
   if (!subject || controlCharacter.test(subject)) throw new OutboundError(400, "Enter a single-line subject.");
   if (!body || body.includes("\u0000")) throw new OutboundError(400, "Enter a message before sending.");
+  if (body.length > 100000) throw new OutboundError(400, "The message body can contain up to 100,000 characters.");
   const replyToId = textField(form, "replyToId", 128) || null;
-
-  const files = form.getAll("attachments").filter((file) => typeof file === "string" || file.name || file.size);
-  if (files.length > maxFiles) throw new OutboundError(400, "Choose at most 10 attachments.");
-  let totalBytes = 0;
-  for (const file of files) {
-    if (typeof file === "string") throw new OutboundError(400, "Choose files to attach.");
-    totalBytes += file.size;
-  }
-  if (totalBytes > maxAttachmentBytes) throw new OutboundError(413, "Attachments must total 10 MiB or less.");
-  const attachments = await Promise.all(files.map(async (entry) => {
-    const file = entry as File;
-    const filename = (file.name.split(/[\\/]/).pop() || "attachment").slice(0, 200);
-    if (controlCharacter.test(filename)) throw new OutboundError(400, "Rename the attachment before sending.");
-    const mimeType = /^[a-z\d.+-]+\/[a-z\d.+-]+$/i.test(file.type) && file.type.length <= 127 ? file.type : "application/octet-stream";
-    return { filename, mimeType, size: file.size, content: new Uint8Array(await file.arrayBuffer()) };
-  }));
+  const attachments = await readAttachments(form, rich?.contentIds ?? new Set());
+  // Keep the shape and field order of legacy plain-text request hashes on retries after an upgrade.
   const digest = createHash("sha256").update(JSON.stringify({
     to, cc, subject, body, replyToId,
-    files: attachments.map(({ filename, mimeType, content }) => [filename, mimeType, createHash("sha256").update(content).digest("hex")]),
+    ...(rich && { bodyHtml: rich.html }),
+    files: attachments.map(({ filename, mimeType, content, contentId }) => {
+      const entry = [filename, mimeType, createHash("sha256").update(content).digest("hex")];
+      if (contentId) entry.push(contentId);
+      return entry;
+    }),
   })).digest("hex");
-  return { requestId, requestHash: digest, to, cc, subject, body, attachments, replyToId };
+  return { requestId, requestHash: digest, to, cc, subject, body, bodyHtml: rich?.html ?? null, attachments, replyToId };
+}
+
+export function mailboxMimeContent(input: Awaited<ReturnType<typeof parseOutboundForm>>) {
+  return {
+    text: input.body,
+    html: input.bodyHtml ? renderDeliveryHtml(input.bodyHtml) : undefined,
+    attachments: input.attachments.map((file) => ({
+      filename: file.filename, contentType: file.mimeType, content: Buffer.from(file.content),
+      ...(file.contentId && { cid: file.contentId, contentDisposition: "inline" as const }),
+    })),
+  };
 }
 
 export function replyHeaders(parent: { messageId: string; references: string[] } | null) {

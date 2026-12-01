@@ -39,7 +39,7 @@
 .button:hover:enabled, .quiet:hover:enabled, .icon:hover:enabled { background: #eef3f8; }
 .workspace button:disabled, .dialog button:disabled { opacity: .48; cursor: not-allowed; }
 .workspace :is(button, input, textarea, summary, a):focus-visible,
-.dialog :is(button, input, textarea):focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.dialog :is(button, input, select):focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 .notice, .alert, .setup {
   margin-bottom: .85rem;
   border: 1px solid #cbd8e9;
@@ -120,6 +120,18 @@
 .recipients { margin-top: .2rem; line-height: 1.6; }
 .body { margin-top: .95rem; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .9rem; }
 .body a { color: #245b98; text-decoration: underline; text-underline-offset: .14em; }
+.formattedBody { min-width: 0; margin-top: .95rem; line-height: 1.65; overflow-wrap: anywhere; font-size: .9rem; }
+.formattedBody a { color: #245b98; text-decoration: underline; text-underline-offset: .14em; }
+.formattedBody p { margin: 0 0 .65em; }
+.formattedBody strong, .formattedBody b { font-weight: 700; }
+.formattedBody em, .formattedBody i { font-style: italic; }
+.formattedBody u { text-decoration: underline; }
+.formattedBody ul, .formattedBody ol { padding-inline-start: 1.6em; margin-block: .55em; }
+.formattedBody ul { list-style-type: disc; }
+.formattedBody ol { list-style-type: decimal; }
+.formattedBody blockquote { border-inline-start: 3px solid #b4c3d0; margin: .6em 0; padding-inline-start: .85em; }
+.formattedBody img { display: inline-block; max-width: 100%; height: auto; vertical-align: middle; }
+.formattedBody > :last-child { margin-bottom: 0; }
 .replyActions { display: flex; flex-wrap: wrap; gap: .25rem; margin-top: .65rem; }
 .delivery { margin-top: .45rem; font-size: .77rem; font-weight: 600; color: #785021; }
 .attachments { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .85rem; }
@@ -130,25 +142,29 @@ a.attachment:hover { background: #e7eff8; }
 .empty strong { color: #283e58; font-size: 1rem; letter-spacing: -.02em; }
 .empty p { color: #576776; font-size: .82rem; max-width: 19rem; line-height: 1.55; }
 .dialog {
-  width: min(38rem, calc(100vw - 1.8rem)); max-height: min(54rem, calc(100dvh - 2rem));
+  width: min(44rem, calc(100vw - 1.5rem)); max-height: min(54rem, calc(100dvh - 1.5rem));
   padding: 0; margin: auto; overflow-y: auto; overscroll-behavior: contain;
   background: white; color: var(--ink); border: 1px solid #c6d0da; border-radius: .95rem;
   box-shadow: 0 1.5rem 5rem #0e203343;
 }
 .dialog::backdrop { background: #111d32a3; }
+.dialog > form { display: flex; flex-direction: column; max-height: inherit; }
 .dialogHeader, .dialogFooter { justify-content: space-between; padding: .85rem 1.2rem; }
+.dialog > form > :is(.dialogHeader, .dialogFooter) { flex-shrink: 0; }
+.dialog > form > .dialogBody { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 .dialogHeader { border-bottom: 1px solid var(--line); }
 .dialogHeader h2 { font-size: 1.23rem; font-weight: 750; letter-spacing: -.035em; }
 .dialogBody { padding: 1rem 1.2rem; }
 .dialogBody label, .fieldLabel { display: block; margin-bottom: .28rem; font-size: .79rem; font-weight: 700; }
-.dialogBody input:not([type="file"]), .dialogBody textarea {
+.dialogBody input:not([type="file"]) {
   width: 100%; min-width: 0; border: 1px solid #c9d2dc; border-radius: .5rem; padding: .58rem .68rem;
   font-size: .9rem; background: white;
 }
 .dialogBody input:read-only { background: #f5f7f9; color: #4b5e70; }
-.dialogBody textarea { min-height: 8rem; line-height: 1.6; resize: vertical; }
 .bodyTools { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: .4rem; margin-bottom: .3rem; }
 .bodyTools label { margin: 0; }
+.addressLabel { display: flex; align-items: baseline; justify-content: space-between; }
+.addressLabel button { padding: .12rem .3rem; color: #284a6c; font-size: .79rem; text-decoration: underline; text-underline-offset: .15em; }
 .bodyTools select { max-width: 12rem; min-height: 2rem; padding: .15rem .4rem; border: 1px solid #ccd4dc; border-radius: .4rem; background: white; color: #284a6c; font-size: .77rem; }
 .bodyTools select:disabled { opacity: .5; }
 .field + .field { margin-top: .78rem; }
@@ -180,5 +196,5 @@ a.attachment:hover { background: #e7eff8; }
   .headerActions { gap: .45rem; }
   .headerActions > button { gap: .35rem; padding-inline: .6rem; font-size: .8rem; }
   .dialogHeader, .dialogFooter, .dialogBody { padding-inline: .85rem; }
-  .dialogBody input:not([type="file"]), .dialogBody textarea, .search input { font-size: 1rem; }
+  .dialogBody input:not([type="file"]), .search input { font-size: 1rem; }
 }
