@@ -51,6 +51,18 @@ function unseal(value: string, binding: string): StoredEndpoint {
   return JSON.parse(Buffer.concat([decipher.update(data.subarray(28)), decipher.final()]).toString("utf8"));
 }
 
+function smtpEndpoint(account: string, endpoint: StoredEndpoint) {
+  return { ...endpoint, from: smtpSenderAddress(account, endpoint) };
+}
+
+export async function getSavedMailboxSmtp() {
+  const account = mailboxAddress();
+  const row = await prisma.mailConnection.findUnique({
+    where: { account_channel: { account, channel: "smtp" } }, select: { encrypted: true },
+  });
+  return row ? smtpEndpoint(account, unseal(row.encrypted, account + "/smtp")) : null;
+}
+
 export async function resolveMailboxConfig(): Promise<MailboxConfig> {
   const account = mailboxAddress();
   const rows = await prisma.mailConnection.findMany({ where: { account } });
@@ -70,7 +82,7 @@ export async function resolveMailboxConfig(): Promise<MailboxConfig> {
   let smtp: MailboxConfig["smtp"] = null;
   const outgoing = connection("smtp");
   if (outgoing) {
-    try { smtp = { ...outgoing, from: smtpSenderAddress(account, outgoing) }; }
+    try { smtp = smtpEndpoint(account, outgoing); }
     catch { /* A saved sender that no longer validates needs a new connection. */ }
   }
   return {

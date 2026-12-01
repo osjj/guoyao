@@ -2,10 +2,24 @@ import "server-only";
 import nodemailer from "nodemailer";
 import { SITE_NAME } from "./site-identity";
 import { buildInquiryEmail, getInquirySmtpConfig, type InquiryEmailRecord } from "./inquiry-email";
+import { getSavedMailboxSmtp } from "./mailbox/config";
+
+async function notificationConfig() {
+  let saved;
+  try {
+    saved = await getSavedMailboxSmtp();
+  } catch (error) {
+    // An environment-only installation can still send if the mailbox table or key is unavailable.
+    const fallback = getInquirySmtpConfig(process.env);
+    if (fallback) return fallback;
+    throw error;
+  }
+  return getInquirySmtpConfig(process.env, saved);
+}
 
 export async function notifyInquiryByEmail(record: InquiryEmailRecord) {
   try {
-    const config = getInquirySmtpConfig(process.env);
+    const config = await notificationConfig();
     if (!config) {
       console.warn("Inquiry email notification skipped: SMTP is not configured.");
       return;

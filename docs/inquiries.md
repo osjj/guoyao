@@ -51,7 +51,9 @@ This is a best-effort notification, not a durable mail queue: there is no automa
 
 ### Configuration
 
-Add these server-only variables to the environment used by the Next.js process (`.env.local` locally, the deployment's protected environment file in production):
+New inquiries use the outgoing connection saved in **Admin → Mailbox → Connections → Outgoing (SMTP)**. The notification uses the verified sender address. Set `INQUIRY_NOTIFICATION_EMAIL` to override the default sales recipient.
+
+For an installation that manages SMTP through server environment variables, configure the Next.js process as follows.
 
 ```dotenv
 SMTP_HOST="smtp.your-provider.com"
@@ -65,9 +67,9 @@ INQUIRY_NOTIFICATION_EMAIL="sales@guoyaometal.com"
 
 Use the provider's actual host, account and sender address. Port 465 uses `SMTP_SECURE="true"` (TLS on connect); port 587 uses `"false"` and requires STARTTLS. Leaving `SMTP_SECURE` empty selects TLS on connect for port 465, and STARTTLS for other ports. Certificate verification remains enabled. [Nodemailer SMTP configuration](https://nodemailer.com/smtp).
 
-All four of `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS` and `SMTP_FROM` are required to enable sending. If all are empty, notifications are skipped with a server warning. Partial or invalid configuration and delivery failures are logged without credentials, raw SMTP errors or customer contact details. A failed delivery log includes only the inquiry ID for admin lookup.
+Environment-managed sending requires `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS` and `SMTP_FROM`. If neither source supplies a sender, the server logs a warning. A failed delivery log includes the inquiry ID for admin lookup and omits customer contact details and credentials.
 
-Restart the application after changing its mail configuration. `npm run mail:verify` checks SMTP connection, TLS and authentication without sending an email. It does not verify the authorized From address or inbox delivery. Complete release verification with one approved inquiry, then check the sales inbox (including spam), its Reply-To and admin link. Retry the same submission and confirm that there is no duplicate mail. Cloudflare inbound Email Routing alone does not provide outbound SMTP credentials.
+Connections saved in the admin take effect on the next inquiry. Restart the application after changing environment variables. `npm run mail:verify` checks the environment-managed SMTP connection. To verify a release, submit one approved inquiry, check the sales inbox, Reply-To and admin link, then retry the same submission and confirm only one notification arrived.
 
 ## Data and controls
 

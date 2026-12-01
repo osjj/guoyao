@@ -22,6 +22,16 @@ test("SMTP configuration defaults to the sales inbox and selects TLS for port 46
   assert.equal(getInquirySmtpConfig({ ...smtp, SMTP_PASS: "  exact password  " })!.pass, "  exact password  ");
 });
 
+test("inquiry notifications use the saved mailbox sender and the configured sales recipient", () => {
+  const saved = { host: "smtp.qq.com", port: 465, secure: true, user: "sales-team@qq.com", pass: "test-only", from: "sales-team@qq.com" };
+  assert.deepEqual(getInquirySmtpConfig({}, saved), { ...saved, to: "sales@guoyaometal.com" });
+  assert.deepEqual(getInquirySmtpConfig({ ...smtp, INQUIRY_NOTIFICATION_EMAIL: "alerts@example.test" }, saved), {
+    ...saved, to: "alerts@example.test",
+  });
+  assert.throws(() => getInquirySmtpConfig({ INQUIRY_NOTIFICATION_EMAIL: "a@example.test,b@example.test" }, saved),
+    /Invalid or incomplete inquiry SMTP configuration/);
+});
+
 test("partial or invalid SMTP configuration fails without exposing secrets", () => {
   for (const changes of [
     { SMTP_HOST: "" }, { SMTP_USER: "" }, { SMTP_PASS: "" }, { SMTP_FROM: "" },

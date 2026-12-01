@@ -2,6 +2,7 @@ import { z } from "zod";
 import { SALES_EMAIL } from "./inquiries";
 import { getSiteUrl } from "./site-url";
 import { SITE_NAME } from "./site-identity";
+import type { MailboxConfig } from "./mailbox/config";
 
 export type InquiryEmailRecord = {
   id: string;
@@ -27,15 +28,18 @@ const smtpConfigSchema = z.object({
   to: z.email(),
 });
 
-export function getInquirySmtpConfig(env: Record<string, string | undefined>) {
-  if (![env.SMTP_HOST, env.SMTP_USER, env.SMTP_PASS, env.SMTP_FROM].some((value) => value?.trim())) return null;
-  const parsed = smtpConfigSchema.safeParse({
+export function getInquirySmtpConfig(env: Record<string, string | undefined>, saved?: MailboxConfig["smtp"]) {
+  if (!saved && ![env.SMTP_HOST, env.SMTP_USER, env.SMTP_PASS, env.SMTP_FROM].some((value) => value?.trim())) return null;
+  const connection = saved ? { ...saved, secure: String(saved.secure) } : {
     host: env.SMTP_HOST,
     port: env.SMTP_PORT?.trim() || "587",
     secure: env.SMTP_SECURE?.trim() || undefined,
     user: env.SMTP_USER,
     pass: env.SMTP_PASS,
     from: env.SMTP_FROM?.trim(),
+  };
+  const parsed = smtpConfigSchema.safeParse({
+    ...connection,
     to: env.INQUIRY_NOTIFICATION_EMAIL?.trim() || SALES_EMAIL,
   });
   // Never include credentials or addresses in configuration errors.
