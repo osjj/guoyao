@@ -1,7 +1,10 @@
 import { createHash } from "node:crypto";
+import { readFile } from "node:fs/promises";
+import { basename, join } from "node:path";
 import { z } from "zod";
 import { verifiedInlineImageMime } from "./inline-image";
 import { inlineContentId, maxMailboxHtmlLength, renderDeliveryHtml, sanitizeOutboundHtml } from "./rich-content";
+import { mailSignatureLogoCid, mailSignatureLogoPath } from "./signature";
 
 export class OutboundError extends Error {
   constructor(public readonly status: number, message: string) {
@@ -95,6 +98,8 @@ export async function parseOutboundForm(form: FormData) {
   if (body.length > 100000) throw new OutboundError(400, "The message body can contain up to 100,000 characters.");
   const replyToId = textField(form, "replyToId", 128) || null;
   const attachments = await readAttachments(form, rich?.contentIds ?? new Set());
+  // Keep the trusted runtime asset statically traceable by Next.js output tracing.
+  const signatureLogo = rich?.hasSignatureLogo ? await readFile(join(process.cwd(), "public/brand/guoyao-signature-v1.png")) : null;
   // Keep the shape and field order of legacy plain-text request hashes on retries after an upgrade.
   const digest = createHash("sha256").update(JSON.stringify({
     to, cc, subject, body, replyToId,
@@ -105,17 +110,24 @@ export async function parseOutboundForm(form: FormData) {
       return entry;
     }),
   })).digest("hex");
-  return { requestId, requestHash: digest, to, cc, subject, body, bodyHtml: rich?.html ?? null, attachments, replyToId };
+  return { requestId, requestHash: digest, to, cc, subject, body, bodyHtml: rich?.html ?? null, attachments, signatureLogo, replyToId };
 }
 
 export function mailboxMimeContent(input: Awaited<ReturnType<typeof parseOutboundForm>>) {
+  const attachments = input.attachments.map((file) => ({
+    filename: file.filename, contentType: file.mimeType, content: Buffer.from(file.content),
+    ...(file.contentId && { cid: file.contentId, contentDisposition: "inline" as const }),
+  }));
+  if (input.signatureLogo) {
+    attachments.push({
+      filename: basename(mailSignatureLogoPath), contentType: "image/png", content: Buffer.from(input.signatureLogo),
+      cid: mailSignatureLogoCid, contentDisposition: "inline",
+    });
+  }
   return {
     text: input.body,
     html: input.bodyHtml ? renderDeliveryHtml(input.bodyHtml) : undefined,
-    attachments: input.attachments.map((file) => ({
-      filename: file.filename, contentType: file.mimeType, content: Buffer.from(file.content),
-      ...(file.contentId && { cid: file.contentId, contentDisposition: "inline" as const }),
-    })),
+    attachments,
   };
 }
 

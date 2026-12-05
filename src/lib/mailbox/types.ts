@@ -1,4 +1,6 @@
 export type MailStatus = "RECEIVED" | "SENDING" | "SENT" | "FAILED" | "UNKNOWN";
+export type MailDirection = "INBOUND" | "OUTBOUND";
+export type MailSendSource = "manual" | "reply" | "synced";
 
 export type MailboxRow = {
   id: string;
@@ -11,6 +13,12 @@ export type MailboxRow = {
   count: number;
   hasAttachments: boolean;
   status: MailStatus;
+  hasInbound: boolean;
+  activityDirection: MailDirection | null;
+  siteInquiry: boolean;
+  sendSource: MailSendSource | null;
+  deliveryStatus: Exclude<MailStatus, "RECEIVED"> | null;
+  partialAcceptance: boolean;
 };
 
 export type MailboxList = {
@@ -38,7 +46,9 @@ export type MailboxItem = {
   ccAddresses: string[];
   rejectedAddresses: string[];
   replyTo: string | null;
-  direction: "INBOUND" | "OUTBOUND";
+  direction: MailDirection;
   status: MailStatus;
+  siteInquiry: boolean;
+  sendSource?: MailSendSource | null;
   attachments: { id: string; filename: string; mimeType: string; size: number }[];
 };

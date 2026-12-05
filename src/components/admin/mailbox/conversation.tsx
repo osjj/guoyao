@@ -2,17 +2,18 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
-  ArrowDownLeft, ArrowLeft, ArrowUpRight, ChevronDown, Download, FileText, Inbox,
+  ArrowDownLeft, ArrowLeft, ArrowUpRight, ChevronDown, Download, FileText, Globe2, Inbox,
   LoaderCircle, Mail, MailOpen, MessagesSquare, Paperclip, Reply, ReplyAll,
 } from "lucide-react";
 import type { MailboxItem } from "@/lib/mailbox/types";
 import { fileSize, mailDate, mailboxRequest, messageFor } from "./client";
-import type { ComposeSeed } from "./compose";
+import type { ComposeSeed, MailboxDraftEntry } from "./compose";
 import { replyRecipients } from "./reply-recipients";
+import { deliveryLabel, sendSourceLabel } from "./status-labels";
 import shared from "./mailbox.module.css";
 import styles from "./conversation.module.css";
 
-type Thread = { messages: MailboxItem[]; nextBefore: string | null };
+type Thread = { messages: MailboxItem[]; nextBefore: string | null; targetMessage?: MailboxItem };
 const recentMessageCount = 3;
 
 function messageText(body: string) {
@@ -48,8 +49,10 @@ function Message({ item, ownAddresses, expanded, onReply }: {
   const { to, cc } = replyRecipients(item, ownAddresses);
   const seed = replySeed(item, to);
   const incoming = item.direction === "INBOUND";
-  const Direction = incoming ? ArrowDownLeft : ArrowUpRight;
-  const directionLabel = incoming ? "收到" : item.status === "SENT" ? "已发" : "发件";
+  const Direction = item.siteInquiry ? Globe2 : incoming ? ArrowDownLeft : ArrowUpRight;
+  const outgoingStatus = !incoming && item.status !== "RECEIVED" ? item.status : null;
+  const partialAcceptance = outgoingStatus === "SENT" && item.rejectedAddresses.length > 0;
+  const directionLabel = item.siteInquiry ? "网站询盘" : incoming ? "收到" : "已发";
   const sender = item.fromName || item.fromAddress || "未知发件人";
 
   return (
@@ -62,7 +65,10 @@ function Message({ item, ownAddresses, expanded, onReply }: {
               <time dateTime={item.occurredAt}>{mailDate(item.occurredAt, true)}</time>
             </span>
             <span className={styles.messageMeta}>
-              <span className={styles.direction}>{directionLabel}</span>
+              {(!outgoingStatus || outgoingStatus === "SENT") && <span className={styles.direction}>{directionLabel}</span>}
+              {item.sendSource && !item.siteInquiry && <span className={shared.sourceBadge} data-source={item.sendSource}>{sendSourceLabel[item.sendSource]}</span>}
+              {outgoingStatus && (outgoingStatus !== "SENT" || partialAcceptance) && <span className={shared.deliveryBadge}
+                data-status={partialAcceptance ? "partial" : outgoingStatus}>{deliveryLabel(outgoingStatus, partialAcceptance)}</span>}
               {item.attachments.length > 0 && <span className={styles.fileCount} role="img" aria-label={`${item.attachments.length} 个附件`}>
                 <Paperclip size={12} aria-hidden="true" />{item.attachments.length}
               </span>}
@@ -89,12 +95,10 @@ function Message({ item, ownAddresses, expanded, onReply }: {
               <button type="button" aria-pressed={plain} onClick={() => setPlain(true)}>纯文本</button>
             </div>}
           </div>
-          {item.status === "UNKNOWN" && <p className={styles.delivery}>投递状态未确认。再次发送前请检查发件邮箱。</p>}
-          {item.status === "SENDING" && <p className={styles.delivery}>正在发送</p>}
-          {item.status === "FAILED" && <p className={styles.delivery}>发送失败</p>}
-          {item.rejectedAddresses?.length > 0 && <p className={styles.delivery}>邮件服务器拒绝了这些收件人 {item.rejectedAddresses.join(", ")}</p>}
+          {item.status === "UNKNOWN" && <p className={styles.delivery}>请先核对发件邮箱或查询发送状态，再决定是否重发。</p>}
+          {item.rejectedAddresses.length > 0 && <p className={styles.delivery}>发信服务器拒绝的收件人：{item.rejectedAddresses.join("、")}</p>}
           {item.previewHtml && !plain
-            ? <div dir="auto" className={styles.formattedBody} dangerouslySetInnerHTML={{ __html: item.previewHtml }} />
+            ? <div dir="auto" className={`${styles.formattedBody} ${shared.signatureContent}`} dangerouslySetInnerHTML={{ __html: item.previewHtml }} />
             : <div dir="auto" className={styles.body}>{item.body ? messageText(item.body) : item.attachments.length ? "正文为空，附件见下方。" : "这封邮件没有可显示的正文。"}</div>}
           {item.attachments.length > 0 && <ul className={styles.attachments} aria-label="邮件附件">
             {item.attachments.map((file) => <li key={file.id}>
@@ -115,16 +119,21 @@ function Message({ item, ownAddresses, expanded, onReply }: {
   );
 }
 
-export function Conversation({ threadKey, ownAddresses, unread, marking, knownIncoming, focusOnOpen = true, onMark, onBack, onReply }: {
+export function Conversation({ threadKey, targetId, ownAddresses, unread, marking, knownIncoming, focusOnOpen = true, draft, legacyDrafts, onMark, onBack, onReply, onResume, onLoaded }: {
   threadKey: string;
+  targetId?: string;
   ownAddresses: readonly string[];
   unread: boolean;
   marking: boolean;
   knownIncoming?: boolean;
   focusOnOpen?: boolean;
+  draft?: MailboxDraftEntry;
+  legacyDrafts?: ReadonlyMap<string, MailboxDraftEntry>;
   onMark: () => void;
   onBack: () => void;
   onReply: (seed: ComposeSeed) => void;
+  onResume: (draft: MailboxDraftEntry) => void;
+  onLoaded: (key: string) => void;
 }) {
   const [thread, setThread] = useState<Thread | null>(null);
   const [error, setError] = useState("");
@@ -137,13 +146,15 @@ export function Conversation({ threadKey, ownAddresses, unread, marking, knownIn
 
   useEffect(() => {
     const abort = new AbortController();
-    mailboxRequest<Thread>(`/thread?key=${encodeURIComponent(threadKey)}`, { signal: abort.signal })
+    const params = new URLSearchParams({ key: threadKey });
+    if (targetId) params.set("target", targetId);
+    mailboxRequest<Thread>(`/thread?${params}`, { signal: abort.signal })
       .then((result) => {
-        if (!abort.signal.aborted) { setThread(result); setError(""); }
+        if (!abort.signal.aborted) { setThread(result); setError(""); onLoaded(threadKey); }
       })
       .catch((cause) => { if (!abort.signal.aborted) setError(messageFor(cause)); });
     return () => abort.abort();
-  }, [threadKey, version]);
+  }, [threadKey, targetId, version, onLoaded]);
 
   const ready = Boolean(thread);
   useEffect(() => {
@@ -163,7 +174,7 @@ export function Conversation({ threadKey, ownAddresses, unread, marking, knownIn
     try {
       const params = new URLSearchParams({ key: threadKey, before: thread.nextBefore });
       const older = await mailboxRequest<Thread>(`/thread?${params}`);
-      setThread({ messages: [...older.messages, ...thread.messages], nextBefore: older.nextBefore });
+      setThread({ ...thread, messages: [...older.messages, ...thread.messages], nextBefore: older.nextBefore });
       setShowEarlier(true);
       setError("");
     } catch (cause) { setError(messageFor(cause)); }
@@ -172,13 +183,30 @@ export function Conversation({ threadKey, ownAddresses, unread, marking, knownIn
 
   const messages = thread?.messages ?? [];
   const earlierCount = messages.length - recentMessageCount;
-  const visibleMessages = showEarlier ? messages : messages.slice(-recentMessageCount);
+  const visibleWindow = showEarlier ? messages : messages.slice(-recentMessageCount);
   const latest = messages[messages.length - 1];
+  const target = targetId ? messages.find((item) => item.id === targetId) ?? thread?.targetMessage : undefined;
+  const expandedMessage = target ?? latest;
+  const prependTarget = target && !visibleWindow.some((item) => item.id === target.id);
+  const visibleMessages = prependTarget ? [target, ...visibleWindow] : visibleWindow;
+  const hasSeparateTarget = target && !messages.includes(target);
+  const countPrefix = hasSeparateTarget ? "所选邮件和最近 " : thread?.nextBefore ? "最近 " : "";
   const hasIncoming = ready && (knownIncoming || messages.some((item) => item.direction === "INBOUND"));
   const quickParent = messages.findLast((item) => item.direction === "INBOUND" && canReply(item) && replyRecipients(item, ownAddresses).to)
     ?? messages.findLast((item) => canReply(item) && replyRecipients(item, ownAddresses).to);
   const quickReply = quickParent && replySeed(quickParent, replyRecipients(quickParent, ownAddresses).to);
-  const title = latest ? latest.subject || "（无主题）" : "邮件会话";
+  const legacyPending = legacyDrafts && messages.findLast((item) => legacyDrafts.get(item.id)?.state === "pending");
+  const legacyParent = legacyDrafts && messages.findLast((item) => legacyDrafts.has(item.id));
+  const pendingDraft = draft?.state === "pending" ? draft : legacyPending && legacyDrafts?.get(legacyPending.id);
+  const legacyDraft = legacyParent && legacyDrafts?.get(legacyParent.id);
+  const savedReply = ready ? pendingDraft ?? draft ?? legacyDraft : undefined;
+  const quickLabel = savedReply?.state === "pending" ? "查看发送状态" : savedReply ? "继续回复" : "快速回复";
+  const title = expandedMessage ? expandedMessage.subject || "（无主题）" : "邮件会话";
+
+  function reply(seed: ComposeSeed) {
+    if (savedReply?.state === "pending") onResume({ ...savedReply, seed: { ...savedReply.seed, threadKey } });
+    else onReply(seed);
+  }
 
   return (
     <section className={styles.reader} aria-label="当前邮件会话">
@@ -190,7 +218,7 @@ export function Conversation({ threadKey, ownAddresses, unread, marking, knownIn
           <div className={styles.readerHeading}>
             <h2 ref={heading} tabIndex={-1} title={title}>{title}</h2>
             {messages.length > 0 && <p><MessagesSquare size={14} aria-hidden="true" />
-              {thread?.nextBefore ? "最近 " : ""}{messages.length} 封邮件
+              {countPrefix}{messages.length} 封邮件
             </p>}
           </div>
         </div>
@@ -199,8 +227,11 @@ export function Conversation({ threadKey, ownAddresses, unread, marking, knownIn
             title={unread ? "标为已读" : "标为未读"} disabled={marking} onClick={onMark}>
             {unread ? <MailOpen size={17} aria-hidden="true" /> : <Mail size={17} aria-hidden="true" />}
           </button>}
-          {quickReply && <button type="button" className={styles.replyButton} aria-label="快速回复" title="快速回复" onClick={() => onReply(quickReply)}>
-            <Reply size={17} aria-hidden="true" /><span>回复</span>
+          {(savedReply || quickReply) && <button type="button" className={styles.replyButton} aria-label={quickLabel} title={quickLabel} onClick={() => {
+            if (savedReply) onResume({ ...savedReply, seed: { ...savedReply.seed, threadKey } });
+            else if (quickReply) onReply(quickReply);
+          }}>
+            <Reply size={17} aria-hidden="true" /><span>{savedReply ? quickLabel : "回复"}</span>
           </button>}
         </div>
       </header>
@@ -219,7 +250,7 @@ export function Conversation({ threadKey, ownAddresses, unread, marking, knownIn
           </button>}
         </div>}
         {visibleMessages.map((item) => <Message key={item.id} item={item} ownAddresses={ownAddresses}
-          expanded={item.id === latest.id} onReply={onReply} />)}
+          expanded={item.id === expandedMessage?.id} onReply={reply} />)}
       </div>
     </section>
   );

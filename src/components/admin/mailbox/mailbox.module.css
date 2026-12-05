@@ -105,6 +105,9 @@
   position: absolute; inset: auto .45rem 0; height: 3px; border-radius: 3px 3px 0 0; background: currentColor; content: "";
 }
 .unreadCount { border-radius: 1rem; min-width: 1.05rem; padding: 0 .3rem; background: #dbeafe; color: #1e40af; text-align: center; font-size: .69rem; font-variant-numeric: tabular-nums; }
+.folderBar .bulkRead { margin-left: auto; gap: .35rem; min-height: 2.35rem; border-radius: .45rem; padding-inline: .55rem; font-size: .75rem; }
+.folderBar .bulkRead:hover:enabled { background: #edf3ff; color: var(--mail-blue); }
+.bulkRead + .syncTime { margin-left: .3rem; }
 .syncTime { display: flex; align-items: center; gap: .35rem; margin-left: auto; color: #526174; font-size: .75rem; white-space: nowrap; }
 .split {
   display: grid;
@@ -144,9 +147,18 @@
 .itemSnippet { margin-top: .15rem; color: #526174; font-size: .75rem; line-height: 1.5; }
 .itemMeta { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem .52rem; margin-top: .38rem; color: #526174; font-size: .7rem; }
 .listItem:has(.rowToggle) .itemMeta { padding-right: 1.65rem; }
-.messageStatus { display: inline-flex; align-items: center; gap: .2rem; font-weight: 600; }
-.messageStatus[data-status="RECEIVED"] { color: var(--mail-blue); }
-.messageStatus:is([data-status="FAILED"], [data-status="UNKNOWN"]) { color: #92400e; }
+.messageStatus { display: inline-flex; align-items: center; gap: .2rem; font-weight: 650; }
+.messageStatus:is([data-status="waiting"], [data-status="inquiry"]) { color: var(--mail-blue); }
+.sourceBadge, .draftBadge, .deliveryBadge {
+  display: inline-block; flex-shrink: 0; border-radius: .28rem; padding: .07rem .35rem;
+  font-size: .7rem; font-weight: 650; line-height: 1.4;
+}
+.sourceBadge, .deliveryBadge[data-status="SENT"] { background: #eef2f6; color: #425a73; }
+.sourceBadge[data-source="manual"] { background: #e7efff; color: #1e4d9a; }
+.sourceBadge[data-source="reply"] { background: #e6f4f1; color: #126455; }
+.deliveryBadge[data-status="SENDING"] { background: #e7efff; color: #1e4d9a; }
+.draftBadge, .deliveryBadge:is([data-status="UNKNOWN"], [data-status="partial"]) { background: #fff1d6; color: #854b13; }
+.deliveryBadge[data-status="FAILED"] { background: #fce8e6; color: #9a3329; }
 .rowToggle { position: absolute; right: .45rem; bottom: .28rem; }
 @media (pointer: fine) {
   .rowToggle { opacity: 0; }
@@ -171,6 +183,13 @@
   box-shadow: 0 1.5rem 5rem #0e203343;
 }
 .dialog::backdrop { background: #111d32a3; }
+.confirmDialog { width: min(26rem, calc(100% - 2rem)); padding: 1.15rem; }
+.confirmDialog h2 { color: var(--mail-navy); font-size: 1.03rem; font-weight: 700; }
+.confirmDialog > p { margin-top: .5rem; font-size: .85rem; color: #526174; }
+.confirmDialog > .alert { color: #634912; }
+.confirmActions { display: flex; justify-content: flex-end; gap: .4rem; margin-top: .85rem; }
+.confirmActions .button { background: var(--mail-blue); border-color: var(--mail-blue); color: white; }
+.confirmActions .button:hover:enabled { background: #1d4eae; color: white; }
 .dialog > form { display: flex; flex-direction: column; max-height: inherit; }
 .dialog > form > .dialogBody { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 .dialogBody { padding: 1rem 1.2rem; }
@@ -182,6 +201,23 @@
 .dialogBody input:read-only { background: #f5f7f9; color: #4b5e70; }
 .addressLabel { display: flex; align-items: baseline; justify-content: space-between; }
 .addressLabel button { padding: .12rem .3rem; color: var(--mail-blue); font-size: .79rem; text-decoration: underline; text-underline-offset: .15em; }
+.editorHeading { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .25rem; }
+.editorHeading label { margin-bottom: 0; }
+.signatureButton {
+  display: inline-flex; align-items: center; gap: .35rem; min-height: 2rem; padding: .25rem .45rem;
+  border-radius: .4rem; color: var(--mail-blue); font-size: .8rem; font-weight: 600; cursor: pointer;
+}
+.signatureButton:hover:enabled { background: #edf3ff; }
+.signatureContent [data-mail-signature="guoyao-signature-v1"] {
+  max-width: 27rem; margin-block: .8rem .3rem; padding: .55rem .75rem;
+  border-top: 2px solid #a88a55; background: #fff; color: #19364d;
+  font-size: .85rem; line-height: 1.55; white-space: normal;
+}
+.signatureContent [data-mail-signature="guoyao-signature-v1"] > p { margin-block: .3rem .55rem; }
+.signatureContent [data-mail-signature="guoyao-signature-v1"] img {
+  display: inline-block; width: 48px; height: 60px; margin-inline-end: .5rem; vertical-align: middle; object-fit: contain;
+}
+.signatureContent [data-mail-signature="guoyao-signature-v1"] strong { font-size: 1rem; color: #122c49; }
 .field + .field { margin-top: .78rem; }
 .fileTools { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin-top: .65rem; }
 .fileTools span { font-size: .74rem; color: #5c6a7a; }
@@ -207,6 +243,9 @@
   .header::before { display: none; }
   .headerActions { gap: .375rem; }
   .headerActions > :is(.headerButton, .headerCompose) { gap: .3rem; padding-inline: .48rem; font-size: .76rem; }
+  .folderBar { gap: .18rem; }
+  .folderBar button { padding-inline: .48rem; }
+  .folderBar .bulkRead span { display: none; }
   .listTools { padding-inline: .6rem; }
 }
 @container (max-width: 19.5rem) {

@@ -1,27 +1,20 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { ChevronDown, FileText, LoaderCircle, Paperclip, Reply, Send, SquarePen, Trash2, X } from "lucide-react";
+import { ChevronDown, FileText, LoaderCircle, Paperclip, Reply, Send, Signature, SquarePen, Trash2, X } from "lucide-react";
+import { mailSignatureMarker } from "@/lib/mailbox/signature";
 import type { MailStatus } from "@/lib/mailbox/types";
 import { fileSize, MailboxError, mailboxRequest, messageFor } from "./client";
+import { activeDraft, mailboxDraftState, readSavedDraft, type ComposeSeed, type Draft, type DraftCache } from "./draft-summary";
 import { RichEditor, type RichEditorHandle, type RichEditorValue } from "./rich-editor";
 import styles from "./mailbox.module.css";
 
-export type ComposeSeed = { to: string; cc?: string; subject: string; replyToId?: string; inquiryId?: string };
+export { mailboxDraftSummary } from "./draft-summary";
+export type { ComposeSeed, DraftCache, MailboxDraftEntry, MailboxDraftState, MailboxDraftSummary } from "./draft-summary";
 export type SendResult = { id: string; threadKey: string; status: MailStatus; rejectedAddresses?: string[] };
-
-type Draft = ComposeSeed & {
-  cc: string;
-  body: string;
-  bodyHtml?: string;
-  requestId: string;
-  attachments: { id: string; name: string; size: number; type: string; inline?: true }[];
-  attempted: boolean;
-};
-export type DraftCache = Map<string, { draft: Draft; files: Record<string, File>; savedAt: number }>;
+type LookupResult = SendResult | { status: "NOT_FOUND" };
 
 const MAX_BYTES = 10 * 1024 * 1024;
-const LIFETIME = 24 * 60 * 60 * 1000;
 const templates = [
   { title: "图纸和表面处理", text: "Could you share the latest drawings for the metalwork, including dimensions and material grades? A finish code, sample photo or reference panel would help us match the required appearance." },
   { title: "数量与收货地", text: "Could you confirm the quantity for each item and the delivery city, country and postal code? Please also let us know if the order will need to ship in separate batches." },
@@ -30,21 +23,15 @@ const templates = [
 
 function restoreDraft(key: string, seed: ComposeSeed, cache: DraftCache): Draft {
   const cached = cache.get(key);
-  if (cached && Date.now() - cached.savedAt < LIFETIME) return cached.draft;
+  if (cached && activeDraft(cached.savedAt)) {
+    return { ...cached.draft, threadKey: seed.threadKey || cached.draft.threadKey };
+  }
   cache.delete(key);
   const blank: Draft = { ...seed, cc: seed.cc || "", body: "", requestId: crypto.randomUUID(), attachments: [], attempted: false };
   try {
-    const raw = sessionStorage.getItem(key);
-    if (!raw) return blank;
-    const { draft, savedAt } = JSON.parse(raw);
-    if (Date.now() - savedAt < LIFETIME && draft.replyToId === seed.replyToId &&
-        ["to", "cc", "body", "subject", "requestId"].every((k) => typeof draft[k] === "string") &&
-        (draft.bodyHtml === undefined || (typeof draft.bodyHtml === "string" && draft.bodyHtml.length <= 512 * 1024)) &&
-        typeof draft.attempted === "boolean" && Array.isArray(draft.attachments) && draft.attachments.length <= 10 &&
-        draft.attachments.every((file: Draft["attachments"][number]) => file && typeof file.id === "string" &&
-          (file.inline === undefined || file.inline === true) &&
-          typeof file.name === "string" && typeof file.type === "string" && Number.isFinite(file.size))) {
-      return draft;
+    const saved = readSavedDraft(key);
+    if (saved && saved.draft.replyToId === seed.replyToId) {
+      return { ...saved.draft, threadKey: seed.threadKey || saved.draft.threadKey };
     }
     sessionStorage.removeItem(key);
   } catch { /* Storage may be disabled. The current editor stays usable. */ }
@@ -61,7 +48,7 @@ function persistDraft(key: string, draft: Draft, files: Record<string, File>, ca
 }
 
 export function ComposeDialog({
-  seed, storageKey, canSend, senderAddress, cache, onClose, onResult,
+  seed, storageKey, canSend, senderAddress, cache, onClose, onResult, onAttemptChange, onDraftChange,
 }: {
   seed: ComposeSeed;
   storageKey: string;
@@ -70,6 +57,8 @@ export function ComposeDialog({
   cache: DraftCache;
   onClose: () => void;
   onResult: (result: SendResult) => void;
+  onAttemptChange?: (result: SendResult) => void;
+  onDraftChange?: () => void;
 }) {
   // The workspace mounts this dialog after hydration, when tab storage is available.
   const [initialDraft] = useState(() => restoreDraft(storageKey, seed, cache));
@@ -77,6 +66,8 @@ export function ComposeDialog({
   const [showCc, setShowCc] = useState(Boolean(initialDraft.cc));
   const [files, setFiles] = useState<Record<string, File>>(() => cache.get(storageKey)?.files ?? {});
   const [busy, setBusy] = useState(false);
+  const [checking, setChecking] = useState(false);
+  const [retryAllowed, setRetryAllowed] = useState(false);
   const [error, setError] = useState("");
   const [storageAvailable, setStorageAvailable] = useState(true);
   const activeRequest = useRef(false);
@@ -85,6 +76,10 @@ export function ComposeDialog({
   const editor = useRef<RichEditorHandle>(null);
   const toInput = useRef<HTMLInputElement>(null);
   const missing = draft.attachments.filter((attachment) => !files[attachment.id]);
+  const hasSignature = draft.bodyHtml?.includes(`data-mail-signature="${mailSignatureMarker}"`);
+  const pendingNotice = retryAllowed ? "未找到本次发送记录。可以使用同一发送编号重试原请求。"
+    : draft.sendState === "SENDING" ? "邮件仍在处理中。请稍后查询发送状态。"
+    : "发送结果尚未确认。为避免重复发送，草稿已锁定。请查询发送状态。";
 
   useEffect(() => {
     const node = dialog.current;
@@ -94,8 +89,13 @@ export function ComposeDialog({
   }, [seed.to]);
 
   function save(next: Draft, nextFiles = files) {
+    const previous = cache.get(storageKey)?.draft;
     setDraft(next);
     setStorageAvailable(persistDraft(storageKey, next, nextFiles, cache));
+    if (mailboxDraftState(next) !== (previous ? mailboxDraftState(previous) : null) ||
+        next.threadKey !== previous?.threadKey || next.sendState !== previous?.sendState) {
+      onDraftChange?.();
+    }
   }
 
   function updateText(key: "to" | "cc" | "subject", value: string) {
@@ -171,11 +171,52 @@ export function ComposeDialog({
   function forget() {
     try { sessionStorage.removeItem(storageKey); } catch { /* Current editor is still cleared. */ }
     cache.delete(storageKey);
+    onDraftChange?.();
+  }
+
+  function close() {
+    if (activeRequest.current) return;
+    onDraftChange?.();
+    onClose();
+  }
+
+  function finishAttempt(result: SendResult, original: Draft) {
+    if (result.status === "FAILED") {
+      // A definitive failure permits a fresh key on the next explicit send.
+      save({ ...original, attempted: false, sendState: undefined, requestId: crypto.randomUUID() });
+      setError("邮件服务器拒绝了这封邮件。请核对收件人和发信设置后重试。");
+    } else if (result.status === "SENT") {
+      forget();
+      onResult(result);
+      return;
+    } else {
+      save({ ...original, threadKey: result.threadKey, attempted: true, sendState: result.status === "SENDING" ? "SENDING" : "UNKNOWN" });
+    }
+    onAttemptChange?.(result);
+  }
+
+  async function checkStatus() {
+    if (activeRequest.current || !draft.attempted) return;
+    activeRequest.current = true;
+    setChecking(true);
+    setRetryAllowed(false);
+    setError("");
+    try {
+      const params = new URLSearchParams({ requestId: draft.requestId });
+      const result = await mailboxRequest<LookupResult>(`/send?${params}`);
+      if (result.status === "NOT_FOUND") setRetryAllowed(true);
+      else finishAttempt(result, draft);
+    } catch (cause) {
+      setError(messageFor(cause));
+    } finally {
+      activeRequest.current = false;
+      setChecking(false);
+    }
   }
 
   async function send(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (activeRequest.current || !canSend || !senderAddress || missing.length) return;
+    if (activeRequest.current || (draft.attempted && !retryAllowed) || !canSend || !senderAddress || missing.length) return;
     if ((!draft.body.trim() && !draft.attachments.some(part => part.inline)) || !draft.subject.trim()) {
       setError("请填写邮件主题和正文后再发送。");
       return;
@@ -185,9 +226,10 @@ export function ComposeDialog({
       setError("收件人和抄送人合计最多 50 个。");
       return;
     }
-    const pending = { ...draft, attempted: true };
+    const pending: Draft = { ...draft, attempted: true, sendState: "SENDING" };
     activeRequest.current = true;
     setBusy(true);
+    setRetryAllowed(false);
     setError("");
     save(pending);
     try {
@@ -198,17 +240,12 @@ export function ComposeDialog({
       if (pending.replyToId) form.set("replyToId", pending.replyToId);
       for (const part of pending.attachments) form.append(part.inline ? `inline:${part.id}` : "attachments", files[part.id]);
       const result = await mailboxRequest<SendResult>("/send", { method: "POST", body: form });
-      if (result.status === "FAILED") {
-        // SMTP definitively rejected this attempt. Only a deliberate subsequent send gets a fresh key.
-        save({ ...draft, attempted: false, requestId: crypto.randomUUID() });
-        setError("邮件服务器拒绝了这封邮件。请核对收件人和发信设置后重试。");
-        return;
-      }
-      forget();
-      onResult(result);
+      finishAttempt(result, pending);
     } catch (cause) {
       if (cause instanceof MailboxError && cause.status >= 400 && cause.status < 500 && cause.status !== 409) {
-        save({ ...draft, attempted: false });
+        save({ ...draft, attempted: false, sendState: undefined });
+      } else {
+        save({ ...pending, sendState: "UNKNOWN" });
       }
       setError(messageFor(cause));
     } finally {
@@ -219,7 +256,7 @@ export function ComposeDialog({
 
   return (
     <dialog ref={dialog} className={styles.dialog} aria-labelledby="mail-compose-title"
-      onCancel={(event) => { event.preventDefault(); if (!busy) onClose(); }}>
+      onCancel={(event) => { event.preventDefault(); close(); }}>
       <form onSubmit={send}>
         <header className="flex shrink-0 items-center justify-between gap-2 bg-[#122c49] px-3.5 py-3 text-white sm:px-5">
           <h2 id="mail-compose-title" className="flex items-center gap-2 text-base font-semibold">
@@ -227,7 +264,7 @@ export function ComposeDialog({
             {seed.replyToId ? "回复邮件" : "写邮件"}
           </h2>
           <button type="button" className="grid size-9 shrink-0 place-items-center rounded-md text-blue-100 hover:bg-white/10 hover:text-white"
-            aria-label="关闭写信" title="关闭写信" disabled={busy} onClick={onClose}><X size={19} aria-hidden="true" /></button>
+            aria-label="关闭写信" title="关闭写信" disabled={busy || checking} onClick={close}><X size={19} aria-hidden="true" /></button>
         </header>
         <div className={styles.dialogBody}>
           {senderAddress && <p className="mb-3 flex flex-wrap items-baseline gap-x-2 text-xs text-slate-600">
@@ -256,14 +293,20 @@ export function ComposeDialog({
             </div>
           </details>
           <div className={styles.field}>
-            <label htmlFor="mail-body">邮件正文</label>
+            <div className={styles.editorHeading}>
+              <label htmlFor="mail-body">邮件正文</label>
+              <button type="button" className={styles.signatureButton} disabled={busy || draft.attempted || hasSignature}
+                onClick={() => editor.current?.insertSignature()}>
+                <Signature size={16} aria-hidden="true" /> {hasSignature ? "已插入签名" : "插入签名"}
+              </button>
+            </div>
             <RichEditor ref={editor} initialHtml={initialDraft.bodyHtml ?? ""} initialText={initialDraft.body}
               readOnly={busy || draft.attempted} files={files} onChange={updateBody} onError={setError}
               canInsertImages={(added, retainedInlineIds) => withinFileLimit([
                 ...draft.attachments.filter(part => !part.inline || retainedInlineIds.includes(part.id)), ...added,
               ])} /></div>
           <div className={styles.fileTools}>
-            <button type="button" className={styles.button} disabled={busy || (draft.attempted && !missing.length)} onClick={() => fileInput.current?.click()}>
+            <button type="button" className={styles.button} disabled={busy || checking || (draft.attempted && !missing.length)} onClick={() => fileInput.current?.click()}>
               <Paperclip size={15} aria-hidden="true" /> 添加附件
             </button>
             <span>含正文图片，最多 10 个文件，合计 10 MB。</span>
@@ -288,21 +331,24 @@ export function ComposeDialog({
             发送前请重新选择原文件（{missing.map(part => part.name).join("、")}）。
             {!draft.attempted && missing.some(part => part.inline) && "正文中缺失的图片也可以删除后重新粘贴。"}</p>}
           {!canSend && <p className={styles.alert}>请在「邮箱连接」配置发信后发送。</p>}
-          {draft.attempted && !busy && <p className={styles.alert}>上次发送结果尚未确认。请查看「发送记录」或使用原请求重试。</p>}
+          {draft.attempted && !busy && <p className={styles.alert} role="status">{pendingNotice}</p>}
           {error && <p className={styles.alert} role="alert">{error}</p>}
         </div>
         <footer className="flex shrink-0 flex-wrap items-center gap-x-3 gap-y-2 border-t border-blue-100 bg-slate-50/75 px-3.5 py-3 sm:px-5">
-          <button className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-[#245cca] px-3.5 py-2 text-sm font-semibold text-white hover:enabled:bg-[#1d4eae]"
-            type="submit" disabled={busy || !canSend || missing.length > 0}>
+          {(!draft.attempted || busy || retryAllowed) && <button className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-[#245cca] px-3.5 py-2 text-sm font-semibold text-white hover:enabled:bg-[#1d4eae]"
+            type="submit" disabled={busy || checking || !canSend || missing.length > 0}>
             {busy ? <LoaderCircle size={16} className={styles.spin} aria-hidden="true" /> : <Send size={16} aria-hidden="true" />}
             {busy ? "正在发送…" : draft.attempted ? "重试原请求" : seed.replyToId ? "发送回复" : "发送邮件"}
-          </button>
+          </button>}
+          {draft.attempted && !busy && <button type="button" className={styles.button} disabled={checking} onClick={() => void checkStatus()}>
+            {checking && <LoaderCircle size={16} className={styles.spin} aria-hidden="true" />} {checking ? "查询中…" : "查询发送状态"}
+          </button>}
           <p className="order-last w-full text-xs leading-5 text-slate-600 sm:order-none sm:w-auto sm:flex-1">
             {storageAvailable ? "草稿在当前标签页保留 24 小时，可关闭后继续编辑。" : "浏览器暂无法保存草稿。请保持此页面打开，避免刷新。"}
           </p>
-          <button type="button" className={`${styles.quiet} ml-auto`} disabled={busy} onClick={() => {
+          {!draft.attempted && <button type="button" className={`${styles.quiet} ml-auto`} disabled={busy || checking} onClick={() => {
             forget(); onClose();
-          }}><Trash2 size={15} aria-hidden="true" /> 丢弃草稿</button>
+          }}><Trash2 size={15} aria-hidden="true" /> 丢弃草稿</button>}
         </footer>
       </form>
     </dialog>

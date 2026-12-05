@@ -8,6 +8,7 @@ import styles from "./mailbox/mailbox.module.css";
 
 type Connection = { host: string | null; customHost: string | null; saved: boolean };
 type Settings = { imap: Connection; smtp: Connection; account: string; senderAddress: string | null };
+type SettingsNotice = { text: string; error?: boolean };
 const providerLabels: Record<string, string> = { qq: "QQ 邮箱", exmail: "腾讯企业邮箱", netease: "网易 163 邮箱" };
 
 export function MailboxSettings() {
@@ -16,18 +17,27 @@ export function MailboxSettings() {
   const [channel, setChannel] = useState<MailChannel>("imap");
   const [pickedProvider, setPickedProvider] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
-  const [notice, setNotice] = useState("");
+  const [notice, setNotice] = useState<SettingsNotice | null>(null);
+  const [loadError, setLoadError] = useState("");
   const [formVersion, setFormVersion] = useState(0);
   const [removing, setRemoving] = useState(false);
+  const loadVersion = useRef(0);
 
   async function load() {
-    setState(await mailboxRequest<Settings>("/settings"));
+    const version = ++loadVersion.current;
+    setLoadError("");
+    try {
+      const result = await mailboxRequest<Settings>("/settings");
+      if (version === loadVersion.current) setState(result);
+    } catch (error) {
+      if (version === loadVersion.current) setLoadError(messageFor(error));
+    }
   }
 
-  async function open() {
-    setNotice(""); setState(null); setPickedProvider(null); setRemoving(false); setFormVersion(n => n + 1);
+  function open() {
+    setNotice(null); setState(null); setPickedProvider(null); setRemoving(false); setFormVersion(n => n + 1);
     dialog.current?.showModal();
-    try { await load(); } catch (error) { setNotice(messageFor(error)); }
+    void load();
   }
 
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -35,17 +45,17 @@ export function MailboxSettings() {
     if (busy) return;
     const form = event.currentTarget;
     const data = Object.fromEntries(new FormData(form));
-    setBusy(true); setNotice("");
+    setBusy(true); setNotice(null);
     try {
       await mailboxRequest("/settings", {
         method: removing ? "DELETE" : "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify(removing ? { channel } : { channel, ...data }),
       });
       form.reset(); setRemoving(false); setPickedProvider(null);
-      setNotice(removing ? "已移除保存的登录信息。" : "邮箱连接已验证并保存。");
+      setNotice({ text: removing ? "已移除保存的登录信息。" : "邮箱连接已验证并保存。" });
       window.dispatchEvent(new Event("mailbox-settings-changed"));
       await load();
-    } catch (error) { setNotice(messageFor(error)); }
+    } catch (error) { setNotice({ text: messageFor(error), error: true }); }
     finally { setBusy(false); }
   }
 
@@ -60,7 +70,7 @@ export function MailboxSettings() {
       <Cable size={16} aria-hidden="true" /> 邮箱连接
     </button>
     <dialog ref={dialog} aria-labelledby="mailbox-settings-title" onCancel={event => { if (busy) event.preventDefault(); }}
-      onClose={() => setFormVersion(n => n + 1)}
+      onClose={() => { loadVersion.current++; setFormVersion(n => n + 1); }}
       className="fixed inset-0 m-auto max-h-[90dvh] w-[min(28rem,calc(100vw-1rem))] overflow-auto overscroll-contain rounded-xl border border-slate-200 bg-white p-4 text-slate-900 shadow-2xl backdrop:bg-[#111d32a3] sm:p-6">
       <header className="mb-4 flex items-start justify-between gap-3">
         <div className="min-w-0">
@@ -73,10 +83,19 @@ export function MailboxSettings() {
           onClick={() => dialog.current?.close()} className="grid size-8 shrink-0 place-items-center rounded-md text-slate-500 hover:bg-blue-50 hover:text-[#245cca]"><X size={18} aria-hidden="true" /></button>
       </header>
       <div className="grid grid-cols-2 gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1" role="group" aria-label="连接类型">
-        {(["imap", "smtp"] as const).map(key => <button type="button" key={key} disabled={busy} aria-pressed={channel === key}
-          onClick={() => { setChannel(key); setPickedProvider(null); setNotice(""); setRemoving(false); }}
-          className="rounded-md px-2 py-2 text-sm font-medium text-slate-600 hover:text-[#245cca] aria-pressed:bg-white aria-pressed:font-semibold aria-pressed:text-[#245cca] aria-pressed:shadow-sm">
-          {key === "imap" ? "收信（IMAP）" : "发信（SMTP）"}</button>)}
+        {(["imap", "smtp"] as const).map((key) => {
+          const label = key === "imap" ? "收信（IMAP）" : "发信（SMTP）";
+          const ready = key === "imap" ? Boolean(state?.imap.host) : Boolean(state?.senderAddress);
+          return <button type="button" key={key} disabled={busy} aria-pressed={channel === key} aria-label={label}
+            aria-describedby={state ? `mailbox-${key}-status` : undefined}
+            onClick={() => { setChannel(key); setPickedProvider(null); setNotice(null); setRemoving(false); }}
+            className="rounded-md px-2 py-2 text-sm font-medium text-slate-600 hover:text-[#245cca] aria-pressed:bg-white aria-pressed:font-semibold aria-pressed:text-[#245cca] aria-pressed:shadow-sm">
+            {label}
+            {state && <span id={`mailbox-${key}-status`} className={`block text-xs font-medium ${ready ? "text-teal-700" : "text-amber-800"}`}>
+              {ready ? "已配置" : "尚未配置"}
+            </span>}
+          </button>;
+        })}
       </div>
       {state && <form key={channel + formVersion} onSubmit={submit} className="mt-4 space-y-4">
         <dl className="divide-y divide-slate-200 rounded-lg border border-slate-200 bg-slate-50 px-3.5 text-sm [overflow-wrap:anywhere]">
@@ -108,13 +127,16 @@ export function MailboxSettings() {
           </details>
         </>}
         <div className="flex flex-wrap items-center justify-end gap-3 border-t border-slate-200 pt-3.5">
-          {state[channel].saved && <button type="button" disabled={busy} className="rounded-md px-2 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-[#122c49]" onClick={() => { setRemoving(!removing); setNotice(""); }}>{removing ? "取消" : "移除保存的登录信息"}</button>}
+          {state[channel].saved && <button type="button" disabled={busy} className="rounded-md px-2 py-2 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-[#122c49]" onClick={() => { setRemoving(!removing); setNotice(null); }}>{removing ? "取消" : "移除保存的登录信息"}</button>}
           <button type="submit" disabled={busy} className={`rounded-lg px-4 py-2.5 text-sm font-semibold text-white ${removing ? "bg-red-700 hover:enabled:bg-red-800" : "bg-[#245cca] hover:enabled:bg-[#1d4eae]"}`}>{busy ? "处理中…" : removing ? "确认移除" : "验证并保存"}</button>
         </div>
       </form>}
-      <p role="status" className={notice || !state ? "mt-3 rounded-lg border border-blue-100 bg-blue-50 px-3 py-2 text-sm text-[#122c49]" : undefined}>
-        {notice || (!state ? "正在加载邮箱连接…" : "")}
-      </p>
+      {loadError && <div role="alert" className="mt-3 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-900">
+        <p>{loadError}</p><button type="button" className="mt-1.5 font-semibold underline" disabled={busy} onClick={() => void load()}>重新加载连接</button>
+      </div>}
+      {notice && <p role={notice.error ? "alert" : "status"}
+        className={`mt-3 rounded-lg border px-3 py-2 text-sm ${notice.error ? "border-amber-200 bg-amber-50 text-amber-900" : "border-blue-100 bg-blue-50 text-[#122c49]"}`}>{notice.text}</p>}
+      {!state && !loadError && <p role="status" className="mt-3 rounded-lg border border-blue-100 bg-blue-50 px-3 py-2 text-sm text-[#122c49]">正在加载邮箱连接…</p>}
     </dialog>
   </>;
 }

@@ -4,6 +4,7 @@ import nodemailer from "nodemailer";
 import { prisma } from "@/lib/prisma";
 import type { MailboxConfig } from "./config";
 import { mailboxMimeContent, OutboundError, parseOutboundForm, replyHeaders, smtpFailureStatus } from "./outbound-input";
+import { displayStatus } from "./status";
 
 export { OutboundError } from "./outbound-input";
 
@@ -16,7 +17,7 @@ async function existingReceipt(requestId: string, requestHash: string, account: 
   if (attempt.requestHash !== requestHash || attempt.account !== account) {
     throw new OutboundError(409, "This send request already belongs to a different message. Reopen the composer before sending.");
   }
-  if (attempt.status === "SENDING" && Date.now() - attempt.occurredAt.getTime() > 10 * 60 * 1000) {
+  if (attempt.status === "SENDING" && displayStatus(attempt) === "UNKNOWN") {
     // A worker can stop after SMTP acceptance. A later request may inspect, but must not deliver again.
     await prisma.mailMessage.updateMany({ where: { id: attempt.id, status: "SENDING" }, data: { status: "UNKNOWN" } });
     return prisma.mailMessage.findUniqueOrThrow({ where: { id: attempt.id }, select: receiptSelect });

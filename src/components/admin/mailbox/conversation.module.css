@@ -107,11 +107,11 @@
 .senderLine { display: flex; align-items: baseline; justify-content: space-between; gap: .12rem .7rem; flex-wrap: wrap; }
 .senderLine strong { overflow-wrap: anywhere; color: var(--mail-navy); font-size: .88rem; font-weight: 650; }
 .senderLine time { color: #5b6b80; font-size: .71rem; font-variant-numeric: tabular-nums; }
-.messageMeta { display: flex; align-items: center; gap: .45rem; margin-top: .18rem; font-size: .74rem; color: #5b6b80; }
+.messageMeta { display: flex; flex-wrap: wrap; align-items: center; gap: .18rem .45rem; margin-top: .18rem; font-size: .74rem; color: #5b6b80; }
 .direction { flex-shrink: 0; color: var(--mail-blue); font-weight: 650; }
 .message[data-direction="OUTBOUND"] .direction { color: #425c78; }
 .fileCount { display: inline-flex; flex-shrink: 0; align-items: center; gap: .18rem; }
-.senderAddress, .snippet { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.senderAddress, .snippet { flex: 1 1 7rem; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .messageDisclosure:not([open]) .senderAddress, .messageDisclosure[open] .snippet { display: none; }
 .chevron { flex-shrink: 0; margin-top: .2rem; color: #667a92; }
 .messageDisclosure[open] > .messageHeader .chevron { rotate: 180deg; }

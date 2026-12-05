@@ -139,6 +139,44 @@ test("image-only and legacy text-only drafts have usable plain MIME bodies and c
   assert.equal(imageOnly.parsed.attachments[0].cid, cid);
 });
 
+test("the built-in signature logo uses a dedicated MIME part alongside ten uploaded files", async () => {
+  const signatureCid = "guoyao-signature-v1@guoyaometal.com";
+  const form = compose();
+  form.set("bodyHtml", `<p>Attached quotation.</p>${quoteTag}
+    <div data-mail-signature="guoyao-signature-v1" style="position:fixed" onclick="alert(1)">
+      <img src="cid:${signatureCid}" alt="untrusted alt" width="9999" style="background:red" srcset="https://example.test/track">
+      <p>Guoyao Metal</p>
+    </div><div data-mail-signature="wrong-version" style="color:red">Thank you</div>`);
+  form.append("inline:" + imageUuid, new Blob([await sampleImage()], { type: "image/png" }), "quote.png");
+  for (let i = 0; i < 9; i++) form.append("attachments", new Blob(["quote"]), `quote-${i}.txt`);
+
+  const { draft, parsed } = await serializeAndRead(form);
+  const html = String(parsed.html);
+  const bodyHtml = draft.bodyHtml!;
+  assert.equal(draft.attachments.length, 10);
+  assert.equal(parsed.attachments.length, 11);
+  assert.match(bodyHtml, /<div data-mail-signature="guoyao-signature-v1">/);
+  assert.doesNotMatch(bodyHtml, /style=|onclick|srcset|wrong-version|untrusted alt|9999/);
+  assert.match(html, /<div data-mail-signature="guoyao-signature-v1" style="[^"]+">/);
+  assert.doesNotMatch(html, /position:fixed|onclick|background:red|color:red|srcset|example\.test\/track|9999/);
+  const logo = parsed.attachments.find((part) => part.cid === signatureCid)!;
+  assert.equal(logo.contentDisposition, "inline");
+  assert.equal(logo.contentType, "image/png");
+  assert.equal(await verifiedInlineImageMime(logo.content), "image/png");
+  assert.ok(html.includes(`src="cid:${signatureCid}" alt="Guoyao Metal" width="48" height="60"`));
+  assert.equal((parsed.text?.match(/\[Image\]/g) ?? []).length, 1);
+  assert.match(parsed.text ?? "", /Guoyao Metal/);
+
+  const preview = renderMailboxHtml(bodyHtml, [{ id: "quote-file", contentId: cid }]);
+  assert.ok(preview.includes('src="/brand/guoyao-signature-v1.png" alt="Guoyao Metal" width="48" height="60"'));
+  assert.ok(preview.includes('src="/api/admin/mailbox/attachments/quote-file?inline=1"'));
+  assert.doesNotMatch(preview, /style=|cid:/);
+  assert.equal((await parseOutboundForm(form)).requestHash, draft.requestHash);
+
+  form.append("inline:" + signatureCid, new Blob([await sampleImage()]), "fake-logo.png");
+  await assert.rejects(() => parseOutboundForm(form), /does not match/);
+});
+
 test("sanitization permits formatting and explicit links; preview maps only this message's CID files", () => {
   const source = [
     "<style>bad-style</style><script>bad-script</script><svg><a>hidden-svg</a></svg>",

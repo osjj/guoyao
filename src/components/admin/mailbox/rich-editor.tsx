@@ -4,12 +4,13 @@ import { useCallback, useEffect, useId, useImperativeHandle, useLayoutEffect, us
 import { Bold, ImagePlus, Italic, Link2, List, ListOrdered, Redo2, Smile, Underline, Undo2, X } from "lucide-react";
 import {
   editorImage, inlineImageTypes, linkUrl, plainContent, readContent, richHtmlLimit, richTextLimit,
-  safeContent, type RichEditorValue,
+  safeContent, signatureContent, signatureSelector, type RichEditorValue,
 } from "./rich-document";
+import mailboxStyles from "./mailbox.module.css";
 import styles from "./rich-editor.module.css";
 
 export type { RichEditorValue } from "./rich-document";
-export type RichEditorHandle = { focus(): void; insertTemplate(text: string): void };
+export type RichEditorHandle = { focus(): void; insertTemplate(text: string): void; insertSignature(): void };
 export type RichEditorProps = {
   ref?: Ref<RichEditorHandle>;
   initialHtml: string;
@@ -206,6 +207,43 @@ export function RichEditor({ ref, initialHtml, initialText, readOnly, files, onC
       const fragment = plainContent(hasBody ? "\n\n" + text + "\n\n" : text);
       command("insertHTML", toMarkup(fragment));
     },
+    insertSignature() {
+      const host = editor.current;
+      if (!host || readOnly || host.querySelector(signatureSelector)) return;
+      focusEditor();
+      const selection = window.getSelection();
+      if (!selection) return;
+      const previous = selectedRange(host);
+      const hasBody = Boolean(last.current.text.trim() || last.current.inlineIds.length);
+      const end = document.createRange();
+      end.selectNodeContents(host);
+      end.collapse(false);
+      selection.removeAllRanges();
+      selection.addRange(end);
+
+      const content = document.createDocumentFragment();
+      const bodyLine = document.createElement("p");
+      // The browser can merge the first inserted block into the current line.
+      // Reserve that block so the greeting stays inside the signature.
+      bodyLine.append(document.createElement("br"));
+      content.append(bodyLine, signatureContent());
+      command("insertHTML", toMarkup(content));
+
+      const signature = host.querySelector(signatureSelector);
+      if (!signature) return;
+      const restorePrevious = hasBody && previous && host.contains(previous.commonAncestorContainer)
+        && !signature.contains(previous.startContainer) && !signature.contains(previous.endContainer);
+      const caret = restorePrevious ? previous : document.createRange();
+      if (!restorePrevious) {
+        const bodyLine = !hasBody && signature.previousElementSibling;
+        if (bodyLine) caret.selectNodeContents(bodyLine);
+        else caret.setStartBefore(signature);
+        caret.collapse(true);
+      }
+      selection.removeAllRanges();
+      selection.addRange(caret);
+      remember();
+    },
   }));
 
   function insertImages(images: File[]) {
@@ -321,7 +359,7 @@ export function RichEditor({ ref, initialHtml, initialText, readOnly, files, onC
     </div>}
     <div id="mail-body" ref={editor} role="textbox" aria-label="邮件正文" aria-multiline="true" aria-readonly={readOnly}
       aria-placeholder="输入邮件正文，可粘贴截图…"
-      tabIndex={0} contentEditable={!readOnly} suppressContentEditableWarning className={styles.editor} spellCheck
+      tabIndex={0} contentEditable={!readOnly} suppressContentEditableWarning className={`${styles.editor} ${mailboxStyles.signatureContent}`} spellCheck
       onInput={(event) => {
         const type = (event.nativeEvent as InputEvent).inputType;
         publish(type === "historyUndo" ? "undo" : type === "historyRedo" ? "redo" : undefined);

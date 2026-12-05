@@ -1,8 +1,25 @@
-import { resolveMailboxConfig } from "@/lib/mailbox/config";
+import { z } from "zod";
+import { prisma } from "@/lib/prisma";
+import { mailboxAddress, resolveMailboxConfig } from "@/lib/mailbox/config";
 import { boundedBody, json, mailboxRequest } from "@/lib/mailbox/http";
 import { OutboundError, sendMailboxMessage } from "@/lib/mailbox/outbound";
+import { displayStatus } from "@/lib/mailbox/status";
 
 export const maxDuration = 60;
+
+export function GET(request: Request) {
+  return mailboxRequest(request, async () => {
+    const id = z.uuid().safeParse(new URL(request.url).searchParams.get("requestId"));
+    if (!id.success) return json({ error: "无效的发送编号。" }, 400);
+    const attempt = await prisma.mailMessage.findFirst({
+      where: { account: mailboxAddress(), direction: "OUTBOUND", requestId: id.data },
+      select: { id: true, threadKey: true, status: true, rejectedAddresses: true, occurredAt: true },
+    });
+    if (!attempt) return json({ status: "NOT_FOUND" });
+    const { id: messageId, threadKey, rejectedAddresses } = attempt;
+    return json({ id: messageId, threadKey, rejectedAddresses, status: displayStatus(attempt) });
+  });
+}
 
 export function POST(request: Request) {
   return mailboxRequest(request, async () => {
