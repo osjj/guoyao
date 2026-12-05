@@ -1,14 +1,19 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { ArrowLeft, ChevronDown, Download, Inbox, LoaderCircle, Mail, MailOpen, Reply, ReplyAll } from "lucide-react";
+import {
+  ArrowDownLeft, ArrowLeft, ArrowUpRight, ChevronDown, Download, FileText, Inbox,
+  LoaderCircle, Mail, MailOpen, MessagesSquare, Paperclip, Reply, ReplyAll,
+} from "lucide-react";
 import type { MailboxItem } from "@/lib/mailbox/types";
 import { fileSize, mailDate, mailboxRequest, messageFor } from "./client";
 import type { ComposeSeed } from "./compose";
 import { replyRecipients } from "./reply-recipients";
-import styles from "./mailbox.module.css";
+import shared from "./mailbox.module.css";
+import styles from "./conversation.module.css";
 
 type Thread = { messages: MailboxItem[]; nextBefore: string | null };
+const recentMessageCount = 3;
 
 function messageText(body: string) {
   const nodes: ReactNode[] = [];
@@ -24,48 +29,99 @@ function messageText(body: string) {
   return nodes;
 }
 
-function Message({ item, ownAddresses, onReply }: { item: MailboxItem; ownAddresses: readonly string[]; onReply: (seed: ComposeSeed) => void }) {
-  const { to, cc } = replyRecipients(item, ownAddresses);
+function replySeed(item: MailboxItem, to: string): ComposeSeed {
   const subject = /^re:/i.test(item.subject) ? item.subject : `Re: ${item.subject}`;
-  const seed: ComposeSeed = { to, subject: subject.slice(0, 300), replyToId: item.id };
+  return { to, subject: subject.slice(0, 300), replyToId: item.id };
+}
+
+function canReply(item: MailboxItem) {
+  return item.status === "RECEIVED" || item.status === "SENT";
+}
+
+function Message({ item, ownAddresses, expanded, onReply }: {
+  item: MailboxItem;
+  ownAddresses: readonly string[];
+  expanded: boolean;
+  onReply: (seed: ComposeSeed) => void;
+}) {
+  const [plain, setPlain] = useState(false);
+  const { to, cc } = replyRecipients(item, ownAddresses);
+  const seed = replySeed(item, to);
+  const incoming = item.direction === "INBOUND";
+  const Direction = incoming ? ArrowDownLeft : ArrowUpRight;
+  const directionLabel = incoming ? "收到" : item.status === "SENT" ? "已发" : "发件";
+  const sender = item.fromName || item.fromAddress || "未知发件人";
+
   return (
-    <>
-      <div className={styles.messageHeader}>
-        <div className={styles.sender}>{item.fromName || item.fromAddress || "Unknown sender"}
-          {item.fromName && <small>&lt;{item.fromAddress}&gt;</small>}
+    <article className={styles.message} data-direction={item.direction}>
+      <details className={styles.messageDisclosure} open={expanded}>
+        <summary className={styles.messageHeader}>
+          <span className={styles.directionIcon}><Direction size={18} aria-hidden="true" /></span>
+          <span className={styles.senderInfo}>
+            <span className={styles.senderLine}><strong>{sender}</strong>
+              <time dateTime={item.occurredAt}>{mailDate(item.occurredAt, true)}</time>
+            </span>
+            <span className={styles.messageMeta}>
+              <span className={styles.direction}>{directionLabel}</span>
+              {item.attachments.length > 0 && <span className={styles.fileCount} role="img" aria-label={`${item.attachments.length} 个附件`}>
+                <Paperclip size={12} aria-hidden="true" />{item.attachments.length}
+              </span>}
+              <span className={styles.senderAddress}>{item.fromName && item.fromAddress}</span>
+              <span className={styles.snippet}>{item.body.trim() || item.subject}</span>
+            </span>
+          </span>
+          <ChevronDown className={styles.chevron} size={16} aria-hidden="true" />
+        </summary>
+        <div className={styles.messageContent}>
+          <div className={styles.messageTools}>
+            <details className={styles.addressDetails}>
+              <summary>收发详情</summary>
+              <dl>
+                <div><dt>主题 </dt><dd>{item.subject || "（无主题）"}</dd></div>
+                <div><dt>发件人 </dt><dd>{item.fromName ? `${sender} <${item.fromAddress}>` : sender}</dd></div>
+                <div><dt>收件人 </dt><dd>{item.toAddresses.join(", ") || "未提供收件人"}</dd></div>
+                {item.ccAddresses.length > 0 && <div><dt>抄送 </dt><dd>{item.ccAddresses.join(", ")}</dd></div>}
+                {item.replyTo && item.replyTo !== item.fromAddress && <div><dt>回复地址 </dt><dd>{item.replyTo}</dd></div>}
+              </dl>
+            </details>
+            {item.previewHtml && <div className={styles.bodyModes} role="group" aria-label="正文显示方式">
+              <button type="button" aria-pressed={!plain} onClick={() => setPlain(false)}>原样式</button>
+              <button type="button" aria-pressed={plain} onClick={() => setPlain(true)}>纯文本</button>
+            </div>}
+          </div>
+          {item.status === "UNKNOWN" && <p className={styles.delivery}>投递状态未确认。再次发送前请检查发件邮箱。</p>}
+          {item.status === "SENDING" && <p className={styles.delivery}>正在发送</p>}
+          {item.status === "FAILED" && <p className={styles.delivery}>发送失败</p>}
+          {item.rejectedAddresses?.length > 0 && <p className={styles.delivery}>邮件服务器拒绝了这些收件人 {item.rejectedAddresses.join(", ")}</p>}
+          {item.previewHtml && !plain
+            ? <div dir="auto" className={styles.formattedBody} dangerouslySetInnerHTML={{ __html: item.previewHtml }} />
+            : <div dir="auto" className={styles.body}>{item.body ? messageText(item.body) : item.attachments.length ? "正文为空，附件见下方。" : "这封邮件没有可显示的正文。"}</div>}
+          {item.attachments.length > 0 && <ul className={styles.attachments} aria-label="邮件附件">
+            {item.attachments.map((file) => <li key={file.id}>
+              <a className={styles.attachment} href={`/api/admin/mailbox/attachments/${encodeURIComponent(file.id)}`} download>
+                <span className={styles.fileIcon}><FileText size={16} aria-hidden="true" /></span>
+                <span className={styles.fileInfo}><strong title={file.filename}>{file.filename}</strong><small>{fileSize(file.size)}</small></span>
+                <Download size={14} aria-hidden="true" />
+              </a>
+            </li>)}
+          </ul>}
+          {seed.to && canReply(item) && <div className={styles.replyActions}>
+            <button type="button" className={styles.replyButton} onClick={() => onReply(seed)}><Reply size={15} aria-hidden="true" /> 回复此邮件</button>
+            {cc && <button type="button" className={shared.quiet} onClick={() => onReply({ ...seed, cc })}><ReplyAll size={16} aria-hidden="true" /> 回复全部</button>}
+          </div>}
         </div>
-        <time dateTime={item.occurredAt}>{mailDate(item.occurredAt, true)}</time>
-      </div>
-      <p className={styles.recipients}>To {item.toAddresses.join(", ") || "undisclosed recipients"}
-        {item.ccAddresses.length > 0 && <><br />Cc {item.ccAddresses.join(", ")}</>}
-        {item.replyTo && item.replyTo !== item.fromAddress && <><br />Reply to {item.replyTo}</>}
-      </p>
-      {item.status === "UNKNOWN" && <p className={styles.delivery}>Delivery unconfirmed. Check the sending mailbox before sending again.</p>}
-      {item.status === "SENDING" && <p className={styles.delivery}>Send in progress</p>}
-      {item.status === "FAILED" && <p className={styles.delivery}>Send failed</p>}
-      {item.rejectedAddresses?.length > 0 && <p className={styles.delivery}>Rejected recipients: {item.rejectedAddresses.join(", ")}</p>}
-      {item.previewHtml
-        ? <div className={styles.formattedBody} dangerouslySetInnerHTML={{ __html: item.previewHtml }} />
-        : <div className={styles.body}>{item.body ? messageText(item.body) : item.attachments.length ? "See attached files." : "No message text."}</div>}
-      {item.attachments.length > 0 && <div className={styles.attachments}>
-        {item.attachments.map((file) => <a key={file.id} className={styles.attachment}
-          href={`/api/admin/mailbox/attachments/${encodeURIComponent(file.id)}`} download>
-          <Download size={14} /><span>{file.filename} · {fileSize(file.size)}</span>
-        </a>)}
-      </div>}
-      {seed.to && (item.status === "RECEIVED" || item.status === "SENT") && <div className={styles.replyActions}>
-        <button type="button" className={styles.quiet} onClick={() => onReply(seed)}><Reply size={15} /> Reply</button>
-        {cc && <button type="button" className={styles.quiet} onClick={() => onReply({ ...seed, cc })}><ReplyAll size={16} /> Reply all</button>}
-      </div>}
-    </>
+      </details>
+    </article>
   );
 }
 
-export function Conversation({ threadKey, ownAddresses, unread, marking, onMark, onBack, onReply }: {
+export function Conversation({ threadKey, ownAddresses, unread, marking, knownIncoming, focusOnOpen = true, onMark, onBack, onReply }: {
   threadKey: string;
   ownAddresses: readonly string[];
   unread: boolean;
   marking: boolean;
+  knownIncoming?: boolean;
+  focusOnOpen?: boolean;
   onMark: () => void;
   onBack: () => void;
   onReply: (seed: ComposeSeed) => void;
@@ -74,8 +130,10 @@ export function Conversation({ threadKey, ownAddresses, unread, marking, onMark,
   const [error, setError] = useState("");
   const [version, setVersion] = useState(0);
   const [loadingEarlier, setLoadingEarlier] = useState(false);
+  const [showEarlier, setShowEarlier] = useState(false);
   const earlierGuard = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
+  const backButton = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     const abort = new AbortController();
@@ -89,8 +147,14 @@ export function Conversation({ threadKey, ownAddresses, unread, marking, onMark,
 
   const ready = Boolean(thread);
   useEffect(() => {
-    if (ready) heading.current?.focus();
-  }, [ready]);
+    const title = heading.current;
+    if (!ready || !focusOnOpen || !title) return;
+    title.focus({ preventScroll: true });
+    if (backButton.current?.offsetWidth) {
+      const { top, bottom } = title.getBoundingClientRect();
+      if (top < 0 || bottom > window.innerHeight) title.scrollIntoView({ block: "nearest" });
+    }
+  }, [ready, focusOnOpen]);
 
   async function loadEarlier() {
     if (!thread?.nextBefore || earlierGuard.current) return;
@@ -100,43 +164,63 @@ export function Conversation({ threadKey, ownAddresses, unread, marking, onMark,
       const params = new URLSearchParams({ key: threadKey, before: thread.nextBefore });
       const older = await mailboxRequest<Thread>(`/thread?${params}`);
       setThread({ messages: [...older.messages, ...thread.messages], nextBefore: older.nextBefore });
+      setShowEarlier(true);
       setError("");
     } catch (cause) { setError(messageFor(cause)); }
     finally { earlierGuard.current = false; setLoadingEarlier(false); }
   }
 
   const messages = thread?.messages ?? [];
+  const earlierCount = messages.length - recentMessageCount;
+  const visibleMessages = showEarlier ? messages : messages.slice(-recentMessageCount);
   const latest = messages[messages.length - 1];
-  const hasIncoming = messages.some((item) => item.direction === "INBOUND");
+  const hasIncoming = ready && (knownIncoming || messages.some((item) => item.direction === "INBOUND"));
+  const quickParent = messages.findLast((item) => item.direction === "INBOUND" && canReply(item) && replyRecipients(item, ownAddresses).to)
+    ?? messages.findLast((item) => canReply(item) && replyRecipients(item, ownAddresses).to);
+  const quickReply = quickParent && replySeed(quickParent, replyRecipients(quickParent, ownAddresses).to);
+  const title = latest ? latest.subject || "（无主题）" : "邮件会话";
+
   return (
-    <section className={styles.reader} aria-label="Conversation">
-      <div className={styles.readerHead}>
-        <button className={`${styles.quiet} ${styles.mobileBack}`} onClick={onBack}><ArrowLeft size={16} /> Message list</button>
-        <div className={styles.readerHeading}>
-          <h2 ref={heading} tabIndex={-1}>{latest ? latest.subject || "(No subject)" : "Conversation"}</h2>
-          {hasIncoming && <button className={styles.icon} aria-label={unread ? "Mark conversation as read" : "Mark conversation as unread"}
-            title={unread ? "Mark as read" : "Mark as unread"} disabled={marking} onClick={onMark}>
-            {unread ? <MailOpen size={18} /> : <Mail size={18} />}
+    <section className={styles.reader} aria-label="当前邮件会话">
+      <header className={styles.readerHead}>
+        <div className={styles.readerTitle}>
+          <button ref={backButton} type="button" className={`${shared.icon} ${styles.mobileBack}`} onClick={onBack} aria-label="返回会话列表" title="返回会话列表">
+            <ArrowLeft size={16} aria-hidden="true" />
+          </button>
+          <div className={styles.readerHeading}>
+            <h2 ref={heading} tabIndex={-1} title={title}>{title}</h2>
+            {messages.length > 0 && <p><MessagesSquare size={14} aria-hidden="true" />
+              {thread?.nextBefore ? "最近 " : ""}{messages.length} 封邮件
+            </p>}
+          </div>
+        </div>
+        <div className={styles.readerActions}>
+          {hasIncoming && <button type="button" className={shared.icon} aria-label={unread ? "将会话标为已读" : "将会话标为未读"}
+            title={unread ? "标为已读" : "标为未读"} disabled={marking} onClick={onMark}>
+            {unread ? <MailOpen size={17} aria-hidden="true" /> : <Mail size={17} aria-hidden="true" />}
+          </button>}
+          {quickReply && <button type="button" className={styles.replyButton} aria-label="快速回复" title="快速回复" onClick={() => onReply(quickReply)}>
+            <Reply size={17} aria-hidden="true" /><span>回复</span>
           </button>}
         </div>
+      </header>
+      <div className={styles.messages} aria-busy={(!thread && !error) || loadingEarlier}>
+        {error && <div className={shared.alert} role="alert">{error}{" "}
+          <button type="button" className={shared.quiet} onClick={() => thread ? void loadEarlier() : setVersion((v) => v + 1)}>重试</button>
+        </div>}
+        {!thread && !error && <div className={shared.empty} role="status"><LoaderCircle className={shared.spin} size={22} aria-hidden="true" /> 正在加载邮件往来…</div>}
+        {thread && !messages.length && <div className={shared.empty}><Inbox size={28} aria-hidden="true" /><strong>此会话暂无邮件</strong></div>}
+        {(earlierCount > 0 || thread?.nextBefore) && <div className={styles.historyActions}>
+          {earlierCount > 0 && <button type="button" className={shared.quiet} aria-expanded={showEarlier} onClick={() => setShowEarlier((current) => !current)}>
+            <MessagesSquare size={15} aria-hidden="true" /> {showEarlier ? "收起" : "查看"}较早的 {earlierCount} 封邮件
+          </button>}
+          {thread?.nextBefore && <button type="button" className={shared.quiet} disabled={loadingEarlier} onClick={loadEarlier}>
+            {loadingEarlier ? <LoaderCircle size={15} className={shared.spin} aria-hidden="true" /> : <ChevronDown size={15} aria-hidden="true" />} 加载更早的邮件
+          </button>}
+        </div>}
+        {visibleMessages.map((item) => <Message key={item.id} item={item} ownAddresses={ownAddresses}
+          expanded={item.id === latest.id} onReply={onReply} />)}
       </div>
-      {error && <div className={styles.alert} role="alert">{error}{" "}
-        <button className={styles.quiet} onClick={() => thread ? void loadEarlier() : setVersion((v) => v + 1)}>Try again</button>
-      </div>}
-      {!thread && !error && <div className={styles.empty} role="status"><LoaderCircle className={styles.spin} size={22} /> Loading conversation…</div>}
-      {thread && !messages.length && <div className={styles.empty}><Inbox size={28} /><strong>No messages in this conversation</strong></div>}
-      {messages.length > 0 && <div className={styles.messages}>
-        {thread?.nextBefore && <button className={styles.quiet} disabled={loadingEarlier} onClick={loadEarlier}>
-          {loadingEarlier ? <LoaderCircle size={15} className={styles.spin} /> : <ChevronDown size={15} />} Load earlier messages
-        </button>}
-        {messages.map((item) => item.id === latest.id
-          ? <article key={item.id} className={styles.message}><Message item={item} ownAddresses={ownAddresses} onReply={onReply} /></article>
-          : <details key={item.id} className={styles.history}>
-              <summary><span>{item.fromName || item.fromAddress || "Unknown sender"}</span>
-                <time dateTime={item.occurredAt}>{mailDate(item.occurredAt)}</time></summary>
-              <article className={styles.message}><Message item={item} ownAddresses={ownAddresses} onReply={onReply} /></article>
-            </details>)}
-      </div>}
     </section>
   );
 }

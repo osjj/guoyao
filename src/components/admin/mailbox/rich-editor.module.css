@@ -1,21 +1,21 @@
 .shell {
   overflow: clip;
-  border: 1px solid #c9d2dc;
-  border-radius: .55rem;
+  border: 1px solid #dce3ec;
+  border-radius: .65rem;
   background: #fff;
   color: #16263c;
 }
-.shell:focus-within { border-color: #4674a8; box-shadow: 0 0 0 1px #4674a8; }
+.shell:focus-within { border-color: #769be8; box-shadow: 0 0 0 2px #245cca24; }
 .toolbar, .panel { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem; padding: .28rem .35rem; border-bottom: 1px solid #dce3ea; }
-.toolbar { background: #f6f8fa; }
+.toolbar { background: #f5f8ff; border-bottom-color: #e0eaff; }
 .toolbar button, .panel button {
   display: inline-flex; align-items: center; justify-content: center; min-height: 2rem;
   min-width: 2rem; border-radius: .35rem; color: #334b65; cursor: pointer;
 }
-.toolbar button:hover:enabled, .panel button:hover:enabled { background: #e1eaf3; }
-.toolbar button[aria-pressed="true"], .toolbar button[aria-expanded="true"] { color: #143f72; background: #dce8f5; }
+.toolbar button:hover:enabled, .panel button:hover:enabled { color: #245cca; background: #e8f0ff; }
+.toolbar button[aria-pressed="true"], .toolbar button[aria-expanded="true"] { color: #1d4eae; background: #e1ecff; }
 .toolbar button:disabled { opacity: .4; cursor: default; }
-.toolbar button:focus-visible, .panel button:focus-visible { outline: 2px solid #2d6ba9; outline-offset: -2px; }
+.toolbar button:focus-visible, .panel button:focus-visible { outline: 2px solid #245cca; outline-offset: -2px; }
 .spacer { flex: 1; }
 .panel { gap: .25rem; background: #fff; }
 .panel input { flex: 1 1 10rem; min-width: 0; }

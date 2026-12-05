@@ -5,7 +5,7 @@ import { prisma } from "@/lib/prisma";
 import { MailboxWorkspace } from "@/components/admin/mailbox/mailbox-workspace";
 import { MailboxSettings } from "@/components/admin/mailbox-settings";
 
-export const metadata: Metadata = { title: "Mailbox" };
+export const metadata: Metadata = { title: "企业邮箱" };
 
 export default async function AdminMailbox({ searchParams }: { searchParams: Promise<{ inquiry?: string }> }) {
   const admin = await requireAdmin();

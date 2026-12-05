@@ -22,15 +22,15 @@ export type RichEditorProps = {
 };
 
 const formatting = [
-  { command: "bold", label: "Bold", icon: Bold },
-  { command: "italic", label: "Italic", icon: Italic },
-  { command: "underline", label: "Underline", icon: Underline },
-  { command: "insertUnorderedList", label: "Bulleted list", icon: List },
-  { command: "insertOrderedList", label: "Numbered list", icon: ListOrdered },
+  { command: "bold", label: "加粗", icon: Bold },
+  { command: "italic", label: "斜体", icon: Italic },
+  { command: "underline", label: "下划线", icon: Underline },
+  { command: "insertUnorderedList", label: "项目符号列表", icon: List },
+  { command: "insertOrderedList", label: "编号列表", icon: ListOrdered },
 ] as const;
 const emoji = [
-  ["✅", "Check mark"], ["📎", "Paperclip"], ["📅", "Calendar"], ["📐", "Set square"],
-  ["📦", "Package"], ["👍", "Thumbs up"], ["🙂", "Smile"], ["🙏", "Thank you"],
+  ["✅", "勾选"], ["📎", "回形针"], ["📅", "日历"], ["📐", "三角尺"],
+  ["📦", "包裹"], ["👍", "点赞"], ["🙂", "微笑"], ["🙏", "感谢"],
 ] as const;
 type ImageCache = Map<string, { file: File; url: string }>;
 
@@ -53,7 +53,7 @@ function showImages(editor: HTMLElement, files: Record<string, File>, cache: Ima
       img.removeAttribute("title");
     } else {
       img.removeAttribute("src");
-      img.title = `Reselect the original file: ${img.alt}`;
+      img.title = `请重新选择原文件（${img.alt}）`;
     }
   }
 }
@@ -172,8 +172,8 @@ export function RichEditor({ ref, initialHtml, initialText, readOnly, files, onC
       showImages(host, files, cache);
       range.current = null;
       focusEditor();
-      if (tooLong) onError("The change exceeds the message length limit. Shorten the text or formatting and try again.");
-      if (missingImage) onError("The original image is unavailable. Use Insert inline image to add it again.");
+      if (tooLong) onError("修改后超出正文长度限制。请缩短正文或减少格式后重试。");
+      if (missingImage) onError("原图片不可用。请通过「插入图片」重新添加。");
       return;
     }
     last.current = value;
@@ -211,7 +211,7 @@ export function RichEditor({ ref, initialHtml, initialText, readOnly, files, onC
   function insertImages(images: File[]) {
     if (!images.length || readOnly) return;
     if (images.some((file) => !inlineImageTypes.includes(file.type.toLowerCase()))) {
-      onError("Choose a PNG, JPEG, GIF or WebP image. Other files can be added with Attach files.");
+      onError("正文图片支持 PNG、JPEG、GIF 和 WebP。其他文件请通过「添加附件」上传。");
       return;
     }
     focusEditor();
@@ -240,7 +240,7 @@ export function RichEditor({ ref, initialHtml, initialText, readOnly, files, onC
     const plain = transfer.getData("text/plain");
     const html = transfer.getData("text/html");
     if (plain.length > richTextLimit || html.length > richHtmlLimit) {
-      onError("This selection is too large. Paste a shorter section.");
+      onError("粘贴内容过长，请缩短后重试。");
       return;
     }
     const clean = html ? safeContent(html, "paste") : null;
@@ -259,7 +259,7 @@ export function RichEditor({ ref, initialHtml, initialText, readOnly, files, onC
 
   function applyLink() {
     const href = linkUrl(link.trim());
-    if (!href) { onError("Enter an http, https or mailto link."); linkInput.current?.focus(); return; }
+    if (!href) { onError("请输入 http、https 或 mailto 链接。"); linkInput.current?.focus(); return; }
     focusEditor();
     if (!window.getSelection()?.isCollapsed) {
       command("createLink", href);
@@ -289,38 +289,38 @@ export function RichEditor({ ref, initialHtml, initialText, readOnly, files, onC
       event.preventDefault(); event.stopPropagation(); setPanel(null); focusEditor();
     }
   }}>
-    <div className={styles.toolbar} role="group" aria-label="Message formatting">
+    <div className={styles.toolbar} role="group" aria-label="邮件正文格式">
       {formatting.map(({ command: action, icon: Icon, label }) => <button key={action} type="button" aria-label={label} title={label}
         aria-pressed={active.includes(action)} disabled={readOnly} onMouseDown={(event) => event.preventDefault()}
         onClick={() => { setPanel(null); command(action); }}><Icon size={16} /></button>)}
-      <button type="button" aria-label="Insert link" title="Insert link (Ctrl+K)" aria-expanded={panel === "link" && !readOnly} aria-controls={panelId}
+      <button type="button" aria-label="插入链接" title="插入链接（Ctrl / ⌘ + K）" aria-expanded={panel === "link" && !readOnly} aria-controls={panelId}
         disabled={readOnly} onMouseDown={(event) => event.preventDefault()} onClick={toggleLink}><Link2 size={16} /></button>
-      <button type="button" aria-label="Insert inline image" title="Insert inline image" disabled={readOnly}
+      <button type="button" aria-label="插入图片" title="插入图片" disabled={readOnly}
         onMouseDown={(event) => event.preventDefault()} onClick={() => { remember(); setPanel(null); imageInput.current?.click(); }}><ImagePlus size={17} /></button>
-      <button type="button" aria-label="Insert emoji" title="Insert emoji" aria-expanded={panel === "emoji" && !readOnly} aria-controls={panelId}
+      <button type="button" aria-label="插入表情" title="插入表情" aria-expanded={panel === "emoji" && !readOnly} aria-controls={panelId}
         disabled={readOnly} onMouseDown={(event) => event.preventDefault()} onClick={() => { remember(); setPanel(panel === "emoji" ? null : "emoji"); }}><Smile size={16} /></button>
       <span className={styles.spacer} />
-      <button type="button" aria-label="Undo" title="Undo" disabled={readOnly}
+      <button type="button" aria-label="撤销" title="撤销" disabled={readOnly}
         onMouseDown={(event) => event.preventDefault()} onClick={() => command("undo")}><Undo2 size={16} /></button>
-      <button type="button" aria-label="Redo" title="Redo" disabled={readOnly}
+      <button type="button" aria-label="重做" title="重做" disabled={readOnly}
         onMouseDown={(event) => event.preventDefault()} onClick={() => command("redo")}><Redo2 size={16} /></button>
       <input ref={imageInput} type="file" multiple accept={inlineImageTypes.join(",")} hidden disabled={readOnly} onChange={(event) => {
         insertImages(Array.from(event.currentTarget.files ?? [])); event.currentTarget.value = "";
       }} />
     </div>
-    {panel && !readOnly && <div className={styles.panel} id={panelId} role="group" aria-label={panel === "link" ? "Link settings" : "Emoji"}>
+    {panel && !readOnly && <div className={styles.panel} id={panelId} role="group" aria-label={panel === "link" ? "链接设置" : "表情"}>
       {panel === "link" ? <>
-        <input ref={linkInput} aria-label="Link URL" placeholder="https://example.com" type="text" inputMode="url" value={link}
+        <input ref={linkInput} aria-label="链接地址" placeholder="https://example.com" type="text" inputMode="url" value={link}
           onChange={(event) => setLink(event.target.value)} onKeyDown={(event) => {
             if (event.key === "Enter") { event.preventDefault(); applyLink(); }
           }} />
-        <button type="button" className={styles.apply} onClick={applyLink}>Apply link</button>
+        <button type="button" className={styles.apply} onClick={applyLink}>应用链接</button>
       </> : emoji.map(([symbol, name]) => <button type="button" key={name} aria-label={name} title={name} className={styles.emoji}
         onMouseDown={(event) => event.preventDefault()} onClick={() => { command("insertText", symbol); setPanel(null); }}>{symbol}</button>)}
-      <button type="button" className={styles.dismiss} aria-label="Close formatting panel" onClick={() => { setPanel(null); focusEditor(); }}><X size={15} /></button>
+      <button type="button" className={styles.dismiss} aria-label="关闭格式选项" onClick={() => { setPanel(null); focusEditor(); }}><X size={15} /></button>
     </div>}
-    <div id="mail-body" ref={editor} role="textbox" aria-label="Message" aria-multiline="true" aria-readonly={readOnly}
-      aria-placeholder="Write a message or paste a screenshot…"
+    <div id="mail-body" ref={editor} role="textbox" aria-label="邮件正文" aria-multiline="true" aria-readonly={readOnly}
+      aria-placeholder="输入邮件正文，可粘贴截图…"
       tabIndex={0} contentEditable={!readOnly} suppressContentEditableWarning className={styles.editor} spellCheck
       onInput={(event) => {
         const type = (event.nativeEvent as InputEvent).inputType;

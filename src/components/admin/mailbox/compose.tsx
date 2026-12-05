@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { LoaderCircle, Paperclip, Send, Trash2, X } from "lucide-react";
+import { ChevronDown, FileText, LoaderCircle, Paperclip, Reply, Send, SquarePen, Trash2, X } from "lucide-react";
 import type { MailStatus } from "@/lib/mailbox/types";
 import { fileSize, MailboxError, mailboxRequest, messageFor } from "./client";
 import { RichEditor, type RichEditorHandle, type RichEditorValue } from "./rich-editor";
@@ -23,9 +23,9 @@ export type DraftCache = Map<string, { draft: Draft; files: Record<string, File>
 const MAX_BYTES = 10 * 1024 * 1024;
 const LIFETIME = 24 * 60 * 60 * 1000;
 const templates = [
-  { title: "Drawings and finish", text: "Could you share the latest drawings for the metalwork, including dimensions and material grades? A finish code, sample photo or reference panel would help us match the required appearance." },
-  { title: "Quantities and destination", text: "Could you confirm the quantity for each item and the delivery city, country and postal code? Please also let us know if the order will need to ship in separate batches." },
-  { title: "Quotation follow-up", text: "Have you had a chance to review our quotation? Please let us know if the quantities, finish or delivery requirements have changed, or if you have any questions about the quoted items." },
+  { title: "图纸和表面处理", text: "Could you share the latest drawings for the metalwork, including dimensions and material grades? A finish code, sample photo or reference panel would help us match the required appearance." },
+  { title: "数量与收货地", text: "Could you confirm the quantity for each item and the delivery city, country and postal code? Please also let us know if the order will need to ship in separate batches." },
+  { title: "报价跟进", text: "Have you had a chance to review our quotation? Please let us know if the quantities, finish or delivery requirements have changed, or if you have any questions about the quoted items." },
 ] as const;
 
 function restoreDraft(key: string, seed: ComposeSeed, cache: DraftCache): Draft {
@@ -110,7 +110,7 @@ export function ComposeDialog({
 
   function withinFileLimit(parts: { size: number }[]) {
     if (parts.length <= 10 && parts.reduce((sum, file) => sum + file.size, 0) <= MAX_BYTES) return true;
-    setError("Use up to 10 files and 10 MB total, including images in the message.");
+    setError("附件和正文图片合计最多 10 个文件，总大小不超过 10 MB。");
     return false;
   }
 
@@ -147,7 +147,7 @@ export function ComposeDialog({
       if (original) {
         nextFiles[original.id] = file;
       } else if (draft.attempted) {
-        setError("Reselect the original attachments for this send attempt.");
+        setError("请重新选择本次发送使用的原附件。");
         return;
       } else {
         const id = crypto.randomUUID();
@@ -177,12 +177,12 @@ export function ComposeDialog({
     event.preventDefault();
     if (activeRequest.current || !canSend || !senderAddress || missing.length) return;
     if ((!draft.body.trim() && !draft.attachments.some(part => part.inline)) || !draft.subject.trim()) {
-      setError("Add a subject and a message before sending.");
+      setError("请填写邮件主题和正文后再发送。");
       return;
     }
     const recipients = [draft.to, draft.cc].flatMap((value) => value.split(",")).filter((value) => value.trim());
     if (recipients.length > 50) {
-      setError("Use up to 50 recipients across To and Cc.");
+      setError("收件人和抄送人合计最多 50 个。");
       return;
     }
     const pending = { ...draft, attempted: true };
@@ -201,7 +201,7 @@ export function ComposeDialog({
       if (result.status === "FAILED") {
         // SMTP definitively rejected this attempt. Only a deliberate subsequent send gets a fresh key.
         save({ ...draft, attempted: false, requestId: crypto.randomUUID() });
-        setError("The mail server rejected this message. Review the recipients and settings before trying again.");
+        setError("邮件服务器拒绝了这封邮件。请核对收件人和发信设置后重试。");
         return;
       }
       forget();
@@ -221,31 +221,42 @@ export function ComposeDialog({
     <dialog ref={dialog} className={styles.dialog} aria-labelledby="mail-compose-title"
       onCancel={(event) => { event.preventDefault(); if (!busy) onClose(); }}>
       <form onSubmit={send}>
-        <div className={styles.dialogHeader}>
-          <h2 id="mail-compose-title">{seed.replyToId ? "Reply to conversation" : "New message"}</h2>
-          <button type="button" className={styles.icon} aria-label="Close compose" disabled={busy} onClick={onClose}><X size={19} /></button>
-        </div>
+        <header className="flex shrink-0 items-center justify-between gap-2 bg-[#122c49] px-3.5 py-3 text-white sm:px-5">
+          <h2 id="mail-compose-title" className="flex items-center gap-2 text-base font-semibold">
+            {seed.replyToId ? <Reply size={17} className="text-blue-200" aria-hidden="true" /> : <SquarePen size={17} className="text-blue-200" aria-hidden="true" />}
+            {seed.replyToId ? "回复邮件" : "写邮件"}
+          </h2>
+          <button type="button" className="grid size-9 shrink-0 place-items-center rounded-md text-blue-100 hover:bg-white/10 hover:text-white"
+            aria-label="关闭写信" title="关闭写信" disabled={busy} onClick={onClose}><X size={19} aria-hidden="true" /></button>
+        </header>
         <div className={styles.dialogBody}>
-          {senderAddress && <p className={styles.recipients} style={{ marginBottom: ".85rem" }}>From <strong>{senderAddress}</strong></p>}
-          <div className={styles.field}><div className={styles.addressLabel}><label htmlFor="mail-to">To</label>
-            {!showCc && <button type="button" onClick={() => setShowCc(true)} aria-expanded={false} aria-label="Add Cc recipients">Cc</button>}
+          {senderAddress && <p className="mb-3 flex flex-wrap items-baseline gap-x-2 text-xs text-slate-600">
+            发件人 <strong className="min-w-0 font-medium text-[#122c49] [overflow-wrap:anywhere]">{senderAddress}</strong>
+          </p>}
+          <div className={styles.field}><div className={styles.addressLabel}><label htmlFor="mail-to">收件人</label>
+            {!showCc && <button type="button" onClick={() => setShowCc(true)} aria-expanded={false} aria-label="添加抄送">抄送</button>}
           </div>
             <input ref={toInput} id="mail-to" type="email" multiple required autoComplete="off" placeholder="buyer@company.com"
               value={draft.to} readOnly={draft.attempted} onChange={(event) => updateText("to", event.target.value)} /></div>
-          {showCc && <div className={styles.field}><label htmlFor="mail-cc">Cc</label>
+          {showCc && <div className={styles.field}><label htmlFor="mail-cc">抄送</label>
             <input id="mail-cc" type="email" multiple autoComplete="off" value={draft.cc} readOnly={draft.attempted}
               onChange={(event) => updateText("cc", event.target.value)} /></div>}
-          <div className={styles.field}><label htmlFor="mail-subject">Subject</label>
+          <div className={styles.field}><label htmlFor="mail-subject">主题</label>
             <input id="mail-subject" maxLength={300} required value={draft.subject} readOnly={draft.attempted}
               onChange={(event) => updateText("subject", event.target.value)} /></div>
-          <div className={styles.field}>
-            <div className={styles.bodyTools}><label htmlFor="mail-body">Message</label>
-              <select value="" aria-label="Insert template" disabled={busy || draft.attempted}
-                onChange={(event) => insertTemplate(event.target.value)}>
-                <option value="" disabled>Insert template…</option>
-                {templates.map(({ title }) => <option key={title} value={title}>{title}</option>)}
-              </select>
+          <details className="group my-3 rounded-lg border border-blue-100 bg-blue-50/60">
+            <summary className="flex cursor-pointer list-none items-center gap-2 rounded-lg px-3 py-2.5 text-sm font-medium text-[#122c49] [&::-webkit-details-marker]:hidden">
+              <FileText size={16} className="text-[#245cca]" aria-hidden="true" />
+              邮件模板
+              <ChevronDown size={16} className="ml-auto text-slate-500 motion-safe:transition-transform group-open:rotate-180" aria-hidden="true" />
+            </summary>
+            <div className="flex flex-wrap gap-2 border-t border-blue-100 p-3">
+              {templates.map(({ title }) => <button key={title} type="button" className={styles.button}
+                disabled={busy || draft.attempted} onClick={() => insertTemplate(title)}>{title}</button>)}
             </div>
+          </details>
+          <div className={styles.field}>
+            <label htmlFor="mail-body">邮件正文</label>
             <RichEditor ref={editor} initialHtml={initialDraft.bodyHtml ?? ""} initialText={initialDraft.body}
               readOnly={busy || draft.attempted} files={files} onChange={updateBody} onError={setError}
               canInsertImages={(added, retainedInlineIds) => withinFileLimit([
@@ -253,35 +264,46 @@ export function ComposeDialog({
               ])} /></div>
           <div className={styles.fileTools}>
             <button type="button" className={styles.button} disabled={busy || (draft.attempted && !missing.length)} onClick={() => fileInput.current?.click()}>
-              <Paperclip size={15} /> Attach files
+              <Paperclip size={15} aria-hidden="true" /> 添加附件
             </button>
-            <span>10 files · 10 MB total, including inline images</span>
+            <span>含正文图片，最多 10 个文件，合计 10 MB。</span>
             <input ref={fileInput} type="file" hidden multiple onChange={(event) => {
               addFiles(Array.from(event.currentTarget.files ?? [])); event.currentTarget.value = "";
             }} />
           </div>
-          {draft.attachments.some(part => !part.inline) && <div className={styles.attachments}>{draft.attachments.filter(part => !part.inline).map((part) =>
-            <span key={part.id} className={styles.chip}><span>{part.name} · {files[part.id] ? fileSize(part.size) : "Reselect file"}</span>
-              <button type="button" aria-label={`Remove ${part.name}`} className={styles.icon} disabled={draft.attempted}
-                onClick={() => removeAttachment(part.id)}><X size={13} /></button></span>
-          )}</div>}
+          {draft.attachments.some(part => !part.inline) && <ul aria-label="草稿附件"
+            className="mt-2.5 space-y-1.5 rounded-lg border border-slate-200 bg-slate-50/75 p-2">
+            {draft.attachments.filter(part => !part.inline).map((part) => <li key={part.id}
+              className="flex min-w-0 items-center gap-2.5 rounded-md bg-white px-2.5 py-1.5">
+              <FileText size={16} className="shrink-0 text-[#245cca]" aria-hidden="true" />
+              <span className="min-w-0 flex-1">
+                <span className="block truncate text-sm font-medium text-[#122c49]" title={part.name}>{part.name}</span>
+                <span className="block text-xs text-slate-600">{files[part.id] ? fileSize(part.size) : "请重新选择文件"}</span>
+              </span>
+              <button type="button" aria-label={`移除附件 ${part.name}`} className="grid size-8 shrink-0 place-items-center rounded-md text-slate-500 hover:bg-blue-50 hover:text-[#245cca]"
+                disabled={draft.attempted} onClick={() => removeAttachment(part.id)}><X size={15} aria-hidden="true" /></button>
+            </li>)}
+          </ul>}
           {missing.length > 0 && <p className={styles.draftStatus} role="status">
-            Reselect the original files to send this draft: {missing.map(part => part.name).join(", ")}.
-            {!draft.attempted && missing.some(part => part.inline) && " You can also delete a missing image in the editor and paste it again."}</p>}
-          <p className={styles.draftStatus}>{storageAvailable ? "Edited drafts can be reopened in this tab for 24 hours." : "Tab storage is unavailable. Your draft is kept until you leave or reload this page."}</p>
-          {!canSend && <p className={styles.alert}>Open Connections and set up outgoing mail to send this draft.</p>}
-          {draft.attempted && !busy && <p className={styles.alert}>The last send result is unconfirmed. Check Sent or retry the same request with its original send ID.</p>}
+            发送前请重新选择原文件（{missing.map(part => part.name).join("、")}）。
+            {!draft.attempted && missing.some(part => part.inline) && "正文中缺失的图片也可以删除后重新粘贴。"}</p>}
+          {!canSend && <p className={styles.alert}>请在「邮箱连接」配置发信后发送。</p>}
+          {draft.attempted && !busy && <p className={styles.alert}>上次发送结果尚未确认。请查看「发送记录」或使用原请求重试。</p>}
           {error && <p className={styles.alert} role="alert">{error}</p>}
         </div>
-        <div className={styles.dialogFooter}>
-          <button type="button" className={styles.quiet} disabled={busy} onClick={() => {
-            forget(); onClose();
-          }}><Trash2 size={15} /> Discard draft</button>
-          <button className={styles.primary} type="submit" disabled={busy || !canSend || missing.length > 0}>
-            {busy ? <LoaderCircle size={16} className={styles.spin} /> : <Send size={16} />}
-            {busy ? "Sending…" : draft.attempted ? "Retry same request" : "Send message"}
+        <footer className="flex shrink-0 flex-wrap items-center gap-x-3 gap-y-2 border-t border-blue-100 bg-slate-50/75 px-3.5 py-3 sm:px-5">
+          <button className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-[#245cca] px-3.5 py-2 text-sm font-semibold text-white hover:enabled:bg-[#1d4eae]"
+            type="submit" disabled={busy || !canSend || missing.length > 0}>
+            {busy ? <LoaderCircle size={16} className={styles.spin} aria-hidden="true" /> : <Send size={16} aria-hidden="true" />}
+            {busy ? "正在发送…" : draft.attempted ? "重试原请求" : seed.replyToId ? "发送回复" : "发送邮件"}
           </button>
-        </div>
+          <p className="order-last w-full text-xs leading-5 text-slate-600 sm:order-none sm:w-auto sm:flex-1">
+            {storageAvailable ? "草稿在当前标签页保留 24 小时，可关闭后继续编辑。" : "浏览器暂无法保存草稿。请保持此页面打开，避免刷新。"}
+          </p>
+          <button type="button" className={`${styles.quiet} ml-auto`} disabled={busy} onClick={() => {
+            forget(); onClose();
+          }}><Trash2 size={15} aria-hidden="true" /> 丢弃草稿</button>
+        </footer>
       </form>
     </dialog>
   );
