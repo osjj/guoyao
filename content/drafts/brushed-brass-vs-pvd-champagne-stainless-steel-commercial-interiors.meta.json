@@ -1,0 +1,37 @@
+{
+  "slug": "brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors",
+  "title": "Brushed Brass vs. PVD Champagne Stainless Steel for Commercial Interiors",
+  "excerpt": "Choose solid brass or champagne PVD stainless steel for vitrines, counters, cladding and handrails. Compare welded corners, finish batches, repair options and cleaning trials.",
+  "category": "Materials & Finishes",
+  "status": "DRAFT",
+  "featured": false,
+  "coverImageAlt": "Fluted brass counter front curving beneath a dark worktop in the workshop",
+  "sourceDir": "output/seo-gsc-batch1/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors",
+  "keyPrefix": "blog/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors",
+  "cover": {
+    "file": "fluted-brass-counter.webp",
+    "keyTemplate": "blog/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors/hero-{sha16}.webp"
+  },
+  "images": [
+    {
+      "placeholder": "1",
+      "file": "hammered-brass-mitre.webp",
+      "key": "blog/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors/01-hammered-brass-mitre-907ee999438f.webp"
+    },
+    {
+      "placeholder": "2",
+      "file": "illuminated-brass-vitrine.webp",
+      "key": "blog/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors/02-illuminated-brass-vitrine-6c029e960c2d.webp"
+    },
+    {
+      "placeholder": "3",
+      "file": "bronze-finish-display-case.webp",
+      "key": "blog/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors/03-bronze-finish-display-case-22a6da462072.webp"
+    },
+    {
+      "placeholder": "4",
+      "file": "satin-stainless-column-joint.webp",
+      "key": "blog/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors/04-satin-stainless-column-joint-016fd45a504c.webp"
+    }
+  ]
+}

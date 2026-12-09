@@ -16,6 +16,21 @@ export type ArticleListItem = string | {
 };
 
 export const ARTICLE_EDITOR_VERSION = "2.31.1";
+
+// Editor.js keeps a Markdown table in a single editable paragraph with line breaks.
+export function readArticleTable(text: unknown) {
+  if (typeof text !== "string" || !text.trimStart().startsWith("|")) return null;
+  const lines = text.trim().split(/<br\s*\/?\s*>|\r?\n/i);
+  if (lines.length < 3 || !lines.every(line => /^\s*\|.*\|\s*$/.test(line))) return null;
+  const [headings, separator, ...rows] = lines.map(line =>
+    line.trim().slice(1, -1).split("|").map(cell => cell.trim()),
+  );
+  if (headings.length < 2 || separator.length !== headings.length ||
+      !separator.every(cell => /^:?-{3,}:?$/.test(cell)) ||
+      !rows.every(row => row.length === headings.length)) return null;
+  return { headings, rows };
+}
+
 export const ARTICLE_BLOCK_TYPES = new Set([
   "paragraph",
   "header",

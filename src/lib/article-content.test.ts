@@ -1,10 +1,20 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { markdownToArticleEditorData } from "./article-content";
+import { markdownToArticleEditorData, readArticleTable } from "./article-content";
 
 function paragraph(markdown: string) {
   return markdownToArticleEditorData(markdown).blocks[0].data.text;
 }
+
+test("reads a complete Markdown comparison table from an editable paragraph", () => {
+  const source = "| Location | Finish |\n| --- | --- |\n| Counter | Brushed brass |";
+  assert.deepEqual(readArticleTable(paragraph(source)), {
+    headings: ["Location", "Finish"],
+    rows: [["Counter", "Brushed brass"]],
+  });
+  assert.equal(readArticleTable(paragraph("| A reference | in prose |")), null);
+  assert.equal(readArticleTable(paragraph(source + "\n| Incomplete |")), null);
+});
 
 test("preserves real reference URLs and query strings through inline formatting", () => {
   const ista = "https://www.ista.org/getting_started_with_design.php";

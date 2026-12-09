@@ -7,6 +7,18 @@ import staircase from "../content/case-drafts/helical-metal-feature-staircase.me
 import hotelLobby from "../content/case-drafts/luxury-hotel-lobby-brass-vitrines-ffe.meta.json";
 import columnCladding from "../content/case-drafts/murray-road-column-cladding.meta.json";
 import { getEditorialSeo } from "../src/lib/editorial-seo";
+import soffit from "../content/drafts/escalator-cladding-soffit-metal-panels-design-fabrication-guide.meta.json";
+import finishes from "../content/drafts/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors.meta.json";
+import grooving from "../content/drafts/v-grooving-sharp-edge-bending-stainless-steel-architectural-panels.meta.json";
+
+test("reviewed selection guides keep their agreed SERP titles without the layout suffix", () => {
+  for (const draft of [soffit, finishes, grooving]) {
+    const seo = getEditorialSeo("blog", draft);
+    assert.equal(seo.absoluteTitle, true);
+    assert.ok(seo.title.length <= 60 && seo.description.length <= 155);
+    assert.equal(getEditorialSeo("blog", { ...draft, title: "Revised guide" }).absoluteTitle, undefined);
+  }
+});
 
 const reviewedCases = [
   [backlitFacade, "Backlit Fluted Metal Boutique Storefront Facade"],

@@ -120,6 +120,7 @@ export const CAPABILITIES: readonly CapabilityPageData[] = [
       }
     ],
     relatedBlogSlugs: [
+      "v-grooving-sharp-edge-bending-stainless-steel-architectural-panels",
       "luxury-metalwork-requirements-designers-owners",
       "metalwork-assembly-fit-out-process-and-quality-control",
       "architectural-metal-finishes-brushed-mirror-hammered-pvd-guide",
@@ -263,6 +264,7 @@ export const CAPABILITIES: readonly CapabilityPageData[] = [
       }
     ],
     relatedBlogSlugs: [
+      "escalator-cladding-soffit-metal-panels-design-fabrication-guide",
       "why-1-to-1-factory-trial-assembly-matters-curved-metalwork",
       "metalwork-welding-process-and-quality-control",
       "stainless-steel-304-vs-316l-brass-bronze-commercial-projects",
@@ -604,6 +606,7 @@ export const CAPABILITIES: readonly CapabilityPageData[] = [
       }
     ],
     relatedBlogSlugs: [
+      "brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors",
       "architectural-metal-finishes-brushed-mirror-hammered-pvd-guide",
       "luxury-metalwork-requirements-designers-owners",
       "architectural-metalwork-packing-crating-guide",

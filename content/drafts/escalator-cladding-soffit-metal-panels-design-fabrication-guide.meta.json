@@ -1,0 +1,42 @@
+{
+  "slug": "escalator-cladding-soffit-metal-panels-design-fabrication-guide",
+  "title": "Escalator Cladding and Soffit Metal Panels: Curved Geometry, Subframes and Site Access",
+  "excerpt": "Set out the joints of an escalator soffit, coordinate truss clearances and access panels, and specify a full-size trial of the incline and curved end pod before crating.",
+  "category": "Engineering & QC",
+  "status": "DRAFT",
+  "featured": false,
+  "coverImageAlt": "Illuminated fluted metal casing beside the handrail and steps at an escalator landing",
+  "sourceDir": "output/seo-gsc-batch1/escalator-cladding-soffit-metal-panels-design-fabrication-guide",
+  "keyPrefix": "blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide",
+  "cover": {
+    "file": "hero-fluted-escalator-casing.webp",
+    "keyTemplate": "blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide/hero-{sha16}.webp"
+  },
+  "images": [
+    {
+      "placeholder": "1",
+      "file": "01-installed-soffit.webp",
+      "key": "blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide/01-installed-soffit-1d312d4f9dab.webp"
+    },
+    {
+      "placeholder": "2",
+      "file": "02-bare-fluted-panel.webp",
+      "key": "blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide/02-bare-fluted-panel-e438c8122b33.webp"
+    },
+    {
+      "placeholder": "3",
+      "file": "03-curved-panel-return.webp",
+      "key": "blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide/03-curved-panel-return-44eb5241eeca.webp"
+    },
+    {
+      "placeholder": "4",
+      "file": "04-suspended-run.webp",
+      "key": "blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide/04-suspended-run-563d55166302.webp"
+    },
+    {
+      "placeholder": "5",
+      "file": "05-end-pod.webp",
+      "key": "blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide/05-end-pod-f1d32c887fff.webp"
+    }
+  ]
+}

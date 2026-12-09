@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!article) notFound();
   const seo = getEditorialSeo("blog", article);
   return {
-    title: seo.title,
+    title: seo.absoluteTitle ? { absolute: seo.title } : seo.title,
     description: seo.description,
     alternates: { canonical: `/blog/${article.slug}` },
     authors: [{ name: SITE_NAME, url: `${getSiteUrl()}/` }],

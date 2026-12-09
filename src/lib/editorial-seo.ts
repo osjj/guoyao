@@ -1,6 +1,6 @@
 export type EditorialKind = "blog" | "case-studies";
 export type EditorialSeoInput = { slug: string; title: string; excerpt: string };
-export type EditorialSeo = { title: string; description: string };
+export type EditorialSeo = { title: string; description: string; absoluteTitle?: true };
 
 type CuratedEditorialSeo = EditorialSeo & { sourceTitle: string; sourceExcerpt: string };
 
@@ -85,6 +85,27 @@ const curatedEditorialSeo: Record<string, CuratedEditorialSeo> = {
     "title": "RFQ Checklist for Custom Architectural Metalwork",
     "description": "Prepare an architectural metalwork RFQ with coordinated drawings, finish samples, site dimensions and packing requirements. Compare bids on the same scope."
   },
+  "blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide": {
+    "absoluteTitle": true,
+    "sourceTitle": "Escalator Cladding and Soffit Metal Panels: Curved Geometry, Subframes and Site Access",
+    "sourceExcerpt": "Set out the joints of an escalator soffit, coordinate truss clearances and access panels, and specify a full-size trial of the incline and curved end pod before crating.",
+    "title": "Escalator Cladding & Soffit Metal Panels Guide",
+    "description": "Specify curved metal escalator cladding and soffit panels: panelization, subframe clearance, maintenance access, fluted finishes and 1:1 workshop trials."
+  },
+  "blog/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors": {
+    "absoluteTitle": true,
+    "sourceTitle": "Brushed Brass vs. PVD Champagne Stainless Steel for Commercial Interiors",
+    "sourceExcerpt": "Choose solid brass or champagne PVD stainless steel for vitrines, counters, cladding and handrails. Compare welded corners, finish batches, repair options and cleaning trials.",
+    "title": "Brushed Brass vs. PVD Champagne Stainless Steel",
+    "description": "Compare solid brushed brass and PVD champagne stainless steel for counters, display vitrines and hotel lobbies: colour stability, patina, cost and care."
+  },
+  "blog/v-grooving-sharp-edge-bending-stainless-steel-architectural-panels": {
+    "absoluteTitle": true,
+    "sourceTitle": "V-Grooving and Sharp-Edge Bending for Stainless Steel Storefront, Elevator and Column Panels",
+    "sourceExcerpt": "Specify a crisp stainless steel corner from survey to sample approval. Compare fold profiles, check residual thickness and bend allowance, and inspect seams under grazing light.",
+    "title": "V-Grooving & Bending Stainless Steel Panels",
+    "description": "V-grooving produces crisp corners on stainless steel storefront, elevator and hotel column panels, with bend allowance, distortion and inspection checks."
+  },
   "blog/architectural-metal-finishes-brushed-mirror-hammered-pvd-guide": {
     "sourceTitle": "How to Specify Brushed, Mirror, Hammered and PVD Architectural Metal Finishes",
     "sourceExcerpt": "A buyer's guide to comparing brushed and mirror stainless steel, hammered brass and PVD colour on full-size samples, joints and curves before releasing a metalwork package.",
@@ -108,5 +129,6 @@ export function getEditorialSeo(kind: EditorialKind, source: EditorialSeoInput):
   return {
     title: curated.title,
     description: curated.sourceExcerpt === source.excerpt ? curated.description : source.excerpt,
+    ...(curated.absoluteTitle && { absoluteTitle: true }),
   };
 }

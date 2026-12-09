@@ -1,0 +1,37 @@
+{
+  "slug": "v-grooving-sharp-edge-bending-stainless-steel-architectural-panels",
+  "title": "V-Grooving and Sharp-Edge Bending for Stainless Steel Storefront, Elevator and Column Panels",
+  "excerpt": "Specify a crisp stainless steel corner from survey to sample approval. Compare fold profiles, check residual thickness and bend allowance, and inspect seams under grazing light.",
+  "category": "Fabrication Process",
+  "status": "DRAFT",
+  "featured": false,
+  "coverImageAlt": "Open metal storefront subframes arranged side by side on supports during a workshop trial",
+  "sourceDir": "output/seo-gsc-batch1/v-grooving-sharp-edge-bending-stainless-steel-architectural-panels",
+  "keyPrefix": "blog/v-grooving-sharp-edge-bending-stainless-steel-architectural-panels",
+  "cover": {
+    "file": "storefront-subframe-trial.webp",
+    "keyTemplate": "blog/v-grooving-sharp-edge-bending-stainless-steel-architectural-panels/hero-{sha16}.webp"
+  },
+  "images": [
+    {
+      "placeholder": "1",
+      "file": "storefront-subframe-detail.webp",
+      "key": "blog/v-grooving-sharp-edge-bending-stainless-steel-architectural-panels/01-storefront-subframe-detail-121185b5befb.webp"
+    },
+    {
+      "placeholder": "2",
+      "file": "hammered-brass-mitre.webp",
+      "key": "blog/v-grooving-sharp-edge-bending-stainless-steel-architectural-panels/02-hammered-brass-mitre-7e2ade8a2a81.webp"
+    },
+    {
+      "placeholder": "3",
+      "file": "curved-silver-display.webp",
+      "key": "blog/v-grooving-sharp-edge-bending-stainless-steel-architectural-panels/03-curved-silver-display-d12278ca1666.webp"
+    },
+    {
+      "placeholder": "4",
+      "file": "rail-bracket-junction.webp",
+      "key": "blog/v-grooving-sharp-edge-bending-stainless-steel-architectural-panels/04-rail-bracket-junction-8ef272d82f28.webp"
+    }
+  ]
+}

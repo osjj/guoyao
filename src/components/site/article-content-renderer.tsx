@@ -5,9 +5,10 @@ import {
   readStoredArticleContent,
   sanitizeArticleInlineHtml,
 } from "@/lib/article-content-server";
-import { isSafeArticleImageUrl, type ArticleListItem } from "@/lib/article-content";
+import { isSafeArticleImageUrl, readArticleTable, type ArticleListItem } from "@/lib/article-content";
 import { canOptimizeImage } from "@/lib/image-optimization";
 import tableStyles from "./article-tables.module.css";
+import editorialStyles from "./metal-editorial.module.css";
 
 export function headingId(value: string, index: number) {
   const base = plainTextFromEditorHtml(value)
@@ -50,6 +51,25 @@ export function RichContentRenderer({
     const key = block.id || `${block.type}-${index}`;
 
     if (block.type === "paragraph") {
+      const table = readArticleTable(block.data.text);
+      if (table) {
+        return (
+          <div key={key} className={editorialStyles.tableWrap}>
+            <table>
+              <thead><tr>{table.headings.map((cell, column) => (
+                <th key={column} scope="col" dangerouslySetInnerHTML={{ __html: sanitizeArticleInlineHtml(cell) }} />
+              ))}</tr></thead>
+              <tbody>{table.rows.map((row, rowIndex) => (
+                <tr key={rowIndex}>{row.map((cell, column) => {
+                  const Cell = column === 0 ? "th" : "td";
+                  return <Cell key={column} scope={column === 0 ? "row" : undefined}
+                    dangerouslySetInnerHTML={{ __html: sanitizeArticleInlineHtml(cell) }} />;
+                })}</tr>
+              ))}</tbody>
+            </table>
+          </div>
+        );
+      }
       return (
         <p
           key={key}
