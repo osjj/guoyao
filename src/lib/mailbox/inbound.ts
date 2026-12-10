@@ -6,8 +6,9 @@ import type { MailboxConfig } from "./config";
 import { belongsToMailbox, MAX_MIME_BYTES, readInboundHeaders, readInboundMessage, SYNC_HEADERS, type InboundMessage } from "./inbound-mime";
 import { scanInboundUids } from "./inbound-scan";
 import { isReplyToAdminMail } from "./inbound-replies";
+import { fetchInboundSource, InboundSyncError } from "./inbound-source";
 
-export class InboundSyncError extends Error {}
+export { InboundSyncError };
 const activeSyncs = new Set<string>();
 
 async function confirmAdminSentCopy(db: Pick<Prisma.TransactionClient, "mailMessage">, account: string, messageId: string, from: string) {
@@ -112,23 +113,14 @@ async function syncFolder(client: ImapFlow, account: string, imap: ReceiveConfig
         );
         if (!isBusinessReply) return { message: null, bytes: 0 };
       }
-      let raw: Buffer | null = null;
-      if (header.size <= MAX_MIME_BYTES) {
-        // ImapFlow uses BODY.PEEK for source and headers, never setting the provider's Seen flag.
-        const item = await client.fetchOne(uid, { source: { start: 0, maxLength: MAX_MIME_BYTES + 1 } }, { uid: true });
-        if (!client.usable) throw new InboundSyncError("The mailbox connection closed during download. Sync again to resume.");
-        if (!item) return { message: null, bytes: 0 };
-        if (item.uid !== uid || !item.source || item.source.length !== header.size) {
-          throw new InboundSyncError("A message download was incomplete. Sync again to resume.");
-        }
-        raw = item.source;
-      }
+      const source = await fetchInboundSource(client, uid, header.size);
+      if (!source) return { message: null, bytes: 0 };
       const internal = new Date(header.internalDate || Date.now());
       const date = Number.isFinite(internal.getTime()) ? internal : new Date();
       // Oversized messages without a Message-ID still deduplicate after UIDVALIDITY changes.
       const headerKey = createHash("sha256").update(header.headers).update(String(header.size)).digest("hex");
-      const message = await readInboundMessage(metadata, raw, headerKey, folder.direction, date, header.flags?.has("\\Seen") ?? false);
-      return { message, bytes: header.size };
+      const message = await readInboundMessage(metadata, source.raw, headerKey, folder.direction, date, header.flags?.has("\\Seen") ?? false);
+      return { message, bytes: source.bytes };
     }, (previous, next, message) => prisma.$transaction(async (tx) => {
       const moved = await tx.mailSyncCursor.updateMany({
         where: { account, folder: folderKey, uidValidity: validity, lastUid: previous }, data: { lastUid: next },
