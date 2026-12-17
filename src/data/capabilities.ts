@@ -34,7 +34,12 @@ export type CapabilityPageData = {
   engineeringTitle: string;
   engineeringHighlights: ReadonlyArray<{ title: string; detail: string }>;
   proofTitle: string;
-  workshopProofGallery: ReadonlyArray<{ title: string; description: string; photos: readonly CapabilityPhoto[] }>;
+  workshopProofGallery: ReadonlyArray<{
+    title: string;
+    description: string;
+    photos: readonly CapabilityPhoto[];
+    inquiry?: { title: string; detail: string; label: string; productName: string };
+  }>;
   buyerFaqs: ReadonlyArray<{ question: string; answer: string }>;
   relatedBlogSlugs: readonly string[];
   inquiryProductName: string;
@@ -120,6 +125,8 @@ export const CAPABILITIES: readonly CapabilityPageData[] = [
       }
     ],
     relatedBlogSlugs: [
+      "backlit-metal-storefront-facades-diffuser-depth-led-uniformity-access",
+      "architectural-storefront-subframes-datums-glazing-tolerances",
       "v-grooving-sharp-edge-bending-stainless-steel-architectural-panels",
       "luxury-metalwork-requirements-designers-owners",
       "metalwork-assembly-fit-out-process-and-quality-control",
@@ -265,6 +272,7 @@ export const CAPABILITIES: readonly CapabilityPageData[] = [
     ],
     relatedBlogSlugs: [
       "escalator-cladding-soffit-metal-panels-design-fabrication-guide",
+      "stainless-steel-column-covers-panel-splits-reveal-joints-site-measurements",
       "why-1-to-1-factory-trial-assembly-matters-curved-metalwork",
       "metalwork-welding-process-and-quality-control",
       "stainless-steel-304-vs-316l-brass-bronze-commercial-projects",
@@ -310,6 +318,12 @@ export const CAPABILITIES: readonly CapabilityPageData[] = [
       {
         title: "Formed flutes, fit-up and atrium installation",
         description: "The escalator sequence shows a bare formed panel, the curved end pod, the suspended workshop fit-up and the installed casing in an atrium.",
+        inquiry: {
+          title: "Pricing an escalator soffit?",
+          detail: "Tell us how many escalators need cladding and which faces will be visible. You can email the elevation, a landing section and your finish reference when they’re ready.",
+          label: "Request a cladding quote",
+          productName: "Escalator Soffit & Side Cladding",
+        },
         photos: [
           {
             src: "/images/capabilities/curved-architectural-cladding/bare-fluted-escalator-panel.webp",

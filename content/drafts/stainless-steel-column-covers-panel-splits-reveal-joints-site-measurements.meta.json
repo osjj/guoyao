@@ -1,0 +1,43 @@
+{
+  "slug": "stainless-steel-column-covers-panel-splits-reveal-joints-site-measurements",
+  "title": "Stainless Steel Column Covers: Panel Splits, Reveal Joints and Site Measurements",
+  "excerpt": "Use a full-height workshop trial to plan panel splits, check a recessed joint and decide which site dimensions a fabricator needs before quoting column cladding.",
+  "category": "Engineering & QC",
+  "status": "DRAFT",
+  "featured": false,
+  "coverImageAlt": "Two curved stainless steel column mock-ups beside vertical inspection lights in the workshop",
+  "sourceDir": "output/stage2-media/murray-road-column-cladding",
+  "keyPrefix": "case-studies/murray-road-column-cladding",
+  "reuseExistingMedia": true,
+  "cover": {
+    "file": "cover-4a80de0d.webp",
+    "keyTemplate": "case-studies/murray-road-column-cladding/cover-4a80de0d.webp"
+  },
+  "images": [
+    {
+      "placeholder": "1",
+      "file": "05-internal-ring-framework.webp",
+      "key": "case-studies/murray-road-column-cladding/05-internal-ring-framework.webp"
+    },
+    {
+      "placeholder": "2",
+      "file": "01-formed-skin-segments.webp",
+      "key": "case-studies/murray-road-column-cladding/01-formed-skin-segments.webp"
+    },
+    {
+      "placeholder": "3",
+      "file": "11-open-base-trial-fit.webp",
+      "key": "case-studies/murray-road-column-cladding/11-open-base-trial-fit.webp"
+    },
+    {
+      "placeholder": "4",
+      "file": "14-intersecting-hairline-seams.webp",
+      "key": "case-studies/murray-road-column-cladding/14-intersecting-hairline-seams.webp"
+    },
+    {
+      "placeholder": "5",
+      "file": "08-upright-panel-light-check.webp",
+      "key": "case-studies/murray-road-column-cladding/08-upright-panel-light-check.webp"
+    }
+  ]
+}

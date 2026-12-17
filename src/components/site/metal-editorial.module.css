@@ -399,6 +399,52 @@
   border: 1px solid var(--line);
 }
 
+.annotatedPhoto {
+  position: relative;
+  container-type: inline-size;
+}
+
+.annotatedPhoto img {
+  display: block;
+}
+
+.photoLabel {
+  position: absolute;
+  transform: translateY(-50%);
+  margin-left: 6cqw;
+  padding: .4em .65em;
+  border-radius: 5px;
+  background: #11151cef;
+  color: #fff;
+  font-size: clamp(.68rem, 2.2cqw, .94rem);
+  font-weight: 650;
+  line-height: 1.3;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.photoLabel::before, .photoLabel::after {
+  content: "";
+  position: absolute;
+  left: -6cqw;
+  top: 50%;
+  background: white;
+  box-shadow: 0 1px 3px #0009;
+}
+
+.photoLabel::before { width: 6cqw; height: 1px; }
+.photoLabel::after {
+  width: .65em;
+  height: .65em;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  outline: 2px solid #181818a6;
+}
+
+.photoLabel[data-left="true"] { transform: translate(calc(-100% - 12cqw), -50%); }
+.photoLabel[data-left="true"]::before { left: 100%; }
+.photoLabel[data-left="true"]::after { left: calc(100% + 6cqw); }
+
 .prose figcaption {
   margin-top: 12px;
   font-size: 0.82rem;

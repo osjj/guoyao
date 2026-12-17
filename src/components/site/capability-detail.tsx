@@ -79,7 +79,7 @@ export function CapabilityDetail({
 
       <section className={`${styles.wrap} ${styles.section}`} aria-labelledby="workshop-evidence">
         <h2 id="workshop-evidence">{capability.proofTitle}</h2>
-        {capability.workshopProofGallery.map(({ title, description, photos }) => (
+        {capability.workshopProofGallery.map(({ title, description, photos, inquiry: galleryInquiry }) => (
           <div className={styles.proofGroup} key={title}>
             <div className={styles.groupHead}><h3>{title}</h3><p>{description}</p></div>
             <div className={styles.gallery}>
@@ -91,6 +91,15 @@ export function CapabilityDetail({
                   <figcaption>{caption}</figcaption>
                 </figure>
               ))}
+              {galleryInquiry && (
+                <div className={styles.galleryInquiry}>
+                  <h4>{galleryInquiry.title}</h4>
+                  <p>{galleryInquiry.detail}</p>
+                  <InquiryButton className={styles.action} product={{ name: galleryInquiry.productName }}>
+                    {galleryInquiry.label} <ArrowUpRight size={17} aria-hidden="true" />
+                  </InquiryButton>
+                </div>
+              )}
             </div>
           </div>
         ))}

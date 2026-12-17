@@ -56,6 +56,7 @@ type DraftMeta = {
   coverImageAlt: string;
   sourceDir: string;
   keyPrefix: string;
+  reuseExistingMedia?: boolean;
   cover: { file: string; keyTemplate: string };
   images: ImageManifestEntry[];
 };
@@ -251,7 +252,16 @@ async function uploadImages(meta: DraftMeta) {
       exists = false;
     }
 
-    const unchanged = exists && previous.get(item.key) === hash;
+    const publicUrl = `${(process.env.R2_PUBLIC_URL ?? "").replace(/\/+$/, "")}/${item.key}`;
+    // A guide can reference existing project photography. Never replace a case study's media.
+    if (meta.reuseExistingMedia) {
+      if (!exists) throw new Error(`Missing shared image: ${item.key}`);
+      const response = await fetch(publicUrl, { signal: AbortSignal.timeout(15_000) });
+      if (!response.ok || sha256(Buffer.from(await response.arrayBuffer())) !== hash) {
+        throw new Error(`Shared image does not match the reviewed file: ${item.key}`);
+      }
+    }
+    const unchanged = exists && (meta.reuseExistingMedia === true || previous.get(item.key) === hash);
     if (!unchanged) {
       await withRetry(`upload ${item.file}`, () =>
         uploadImageToR2({ data: buffer, key: item.key, outputFormat: "webp" }),
@@ -261,7 +271,6 @@ async function uploadImages(meta: DraftMeta) {
       objectContentType = head.contentType ?? "image/webp";
     }
 
-    const publicUrl = `${(process.env.R2_PUBLIC_URL ?? "").replace(/\/+$/, "")}/${item.key}`;
     records.push({
       name: item.name,
       file: item.file,

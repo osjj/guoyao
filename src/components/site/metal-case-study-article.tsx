@@ -11,6 +11,44 @@ import { CaseStudyVideoPlayer } from "./case-study-video";
 import { InquiryButton } from "./inquiry-contact";
 import styles from "./metal-editorial.module.css";
 
+function CaseReadingNote({ slug, sectionId }: { slug: string; sectionId: string }) {
+  if (slug === "curved-fluted-escalator-atrium-cladding" && sectionId === "workshop-trial-assembly") {
+    return (
+      <p>
+        Follow one flute from the inclined underside into the rounded nose. Our{" "}
+        <Link href="/blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide#set-out-the-side-soffit-and-end-pod-as-adjoining-surfaces">
+          escalator cladding guide
+        </Link>{" "}
+        shows where the soffit, side fascia and end pod meet and which drawings to compare before fixing the panel splits.
+      </p>
+    );
+  }
+  if (slug !== "backlit-fluted-metal-boutique-facade") return null;
+  if (sectionId === "forming-and-substructure") {
+    return (
+      <p>
+        Look at the bolted corner where the head meets the jamb. Before releasing the frame, mark the glass line and the
+        finished metal edge on the same section. See{" "}
+        <Link href="/blog/architectural-storefront-subframes-datums-glazing-tolerances">
+          how to coordinate storefront datums and glazing interfaces
+        </Link>.
+      </p>
+    );
+  }
+  if (sectionId === "workshop-trial-assembly") {
+    return (
+      <p>
+        Compare the same fold in the white and warm light trials. Follow the bright edge from top to bottom, then check
+        the shadow beside it. The photographs show the pattern. For a measured comparison, see{" "}
+        <Link href="/blog/backlit-metal-storefront-facades-diffuser-depth-led-uniformity-access">
+          how to review diffuser depth and light uniformity on a lit facade mock-up
+        </Link>.
+      </p>
+    );
+  }
+  return null;
+}
+
 export function MetalCaseStudyArticle({
   study,
   preview = false,
@@ -216,6 +254,7 @@ export function MetalCaseStudyArticle({
                 <p key={paragraphIndex}>{paragraph}</p>
               ))}
               <CaseStudyImageGallery images={getCaseSectionImages(section)} label={section.title} />
+              <CaseReadingNote slug={study.slug} sectionId={section.id} />
               {section.video && <CaseStudyVideoPlayer video={section.video} />}
               {section.points && (
                 <ul className={styles.points}>

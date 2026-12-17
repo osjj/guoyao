@@ -12,6 +12,9 @@
     "file": "display-vitrines-hospitality-ffe/hammered-brass-mitre.webp",
     "keyTemplate": "blog/architectural-metal-finishes-brushed-mirror-hammered-pvd-guide/hero-{sha16}.webp"
   },
+  "siteImages": [
+    "/images/capabilities/custom-staircases-balustrades/brushed-handrail-scroll.webp"
+  ],
   "images": [
     {
       "placeholder": "1",

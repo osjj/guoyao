@@ -12,6 +12,9 @@
     "file": "hero-fluted-escalator-casing.webp",
     "keyTemplate": "blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide/hero-{sha16}.webp"
   },
+  "siteImages": [
+    "/images/capabilities/curved-architectural-cladding/atrium-escalator-cladding.webp"
+  ],
   "images": [
     {
       "placeholder": "1",

@@ -7,6 +7,13 @@ type CuratedEditorialSeo = EditorialSeo & { sourceTitle: string; sourceExcerpt: 
 // Curated summaries for case studies and reviewed blog posts.
 // Source checks preserve later CMS edits.
 const curatedEditorialSeo: Record<string, CuratedEditorialSeo> = {
+  "blog/stainless-steel-column-covers-panel-splits-reveal-joints-site-measurements": {
+    "absoluteTitle": true,
+    "sourceTitle": "Stainless Steel Column Covers: Panel Splits, Reveal Joints and Site Measurements",
+    "sourceExcerpt": "Use a full-height workshop trial to plan panel splits, check a recessed joint and decide which site dimensions a fabricator needs before quoting column cladding.",
+    "title": "Stainless Steel Column Covers: Panel Splits & Reveal Joints",
+    "description": "Plan site measurements, panel splits and reveal joints for stainless steel column covers. See a full-height workshop trial and copy the RFQ checklist."
+  },
   "case-studies/curved-fluted-escalator-atrium-cladding": {
     "sourceTitle": "Double-Curved Fluted Metal Escalator Cladding for a Multi-Level Atrium",
     "sourceExcerpt": "Champagne-bronze fluted metal cladding wraps the escalator undersides and rounded end pods of a multi-level retail atrium. Workshop and site photographs show the bare panels, the full-scale fit-up and the installed casings.",

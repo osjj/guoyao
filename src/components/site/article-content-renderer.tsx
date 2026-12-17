@@ -7,6 +7,7 @@ import {
 } from "@/lib/article-content-server";
 import { isSafeArticleImageUrl, readArticleTable, type ArticleListItem } from "@/lib/article-content";
 import { canOptimizeImage } from "@/lib/image-optimization";
+import { articlePhotoLabels } from "@/data/article-photo-labels";
 import tableStyles from "./article-tables.module.css";
 import editorialStyles from "./metal-editorial.module.css";
 
@@ -139,21 +140,36 @@ export function RichContentRenderer({
       if (!url || !isSafeArticleImageUrl(url)) return null;
       const captionHtml = sanitizeArticleInlineHtml(block.data.caption);
       const captionText = plainTextFromEditorHtml(block.data.caption);
+      const annotation = articlePhotoLabels.get(url);
       return (
         <figure
           key={key}
           className={block.data.withBackground ? "article-image-with-background" : undefined}
         >
-          <div className={block.data.withBorder ? "article-image-with-border" : undefined}>
+          <div className={[
+            annotation && editorialStyles.annotatedPhoto,
+            block.data.withBorder && "article-image-with-border",
+          ].filter(Boolean).join(" ") || undefined}>
             <Image
               src={url}
               alt={captionText || fallbackImageAlt}
-              width={1200}
-              height={800}
+              width={annotation?.width ?? 1200}
+              height={annotation?.height ?? 800}
               unoptimized={!canOptimizeImage(url)}
               sizes="(max-width: 768px) 100vw, 768px"
               className="h-auto w-full rounded-xl object-cover"
             />
+            {annotation?.labels.map(({ text, x, y, alignLeft }) => (
+              <span
+                key={text}
+                aria-hidden="true"
+                className={editorialStyles.photoLabel}
+                data-left={alignLeft}
+                style={{ left: `${x}%`, top: `${y}%` }}
+              >
+                {text}
+              </span>
+            ))}
           </div>
           {captionHtml ? (
             <figcaption dangerouslySetInnerHTML={{ __html: captionHtml }} />

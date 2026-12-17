@@ -97,6 +97,31 @@ test("capability inquiry uses the actual page path and distinct prefill text", (
   }
 });
 
+test("the storefront and curved cladding reading lists lead with the matching design guides", () => {
+  assert.deepEqual(getCapabilityBySlug("storefront-facades")?.relatedBlogSlugs.slice(0, 2), [
+    "backlit-metal-storefront-facades-diffuser-depth-led-uniformity-access",
+    "architectural-storefront-subframes-datums-glazing-tolerances",
+  ]);
+  assert.deepEqual(getCapabilityBySlug("curved-architectural-cladding")?.relatedBlogSlugs.slice(0, 2), [
+    "escalator-cladding-soffit-metal-panels-design-fabrication-guide",
+    "stainless-steel-column-covers-panel-splits-reveal-joints-site-measurements",
+  ]);
+});
+
+test("only the escalator gallery prompts for an escalator quote, attributed to curved cladding", () => {
+  const galleries = CAPABILITIES.flatMap((page) => page.workshopProofGallery
+    .filter((group) => group.inquiry)
+    .map((group) => ({ page, group })));
+  assert.equal(galleries.length, 1);
+  const { page, group } = galleries[0];
+  assert.equal(page.slug, "curved-architectural-cladding");
+  assert.ok(group.photos.some(({ src }) => src.endsWith("/atrium-escalator-cladding.webp")));
+  assert.ok(group.inquiry);
+  const product = { name: group.inquiry.productName };
+  assert.match(inquiryMessage(product), /escalator/i);
+  assert.equal(inquiryAttribution(capabilityPath(page.slug), "", product).sourcePath, "/capabilities/curved-architectural-cladding");
+});
+
 test("the four blog drafts have import manifests and curated metadata with the same source copy", () => {
   for (const slug of blogSlugs) {
     const name = path.join("content", "drafts", slug);
@@ -114,7 +139,12 @@ test("the four blog drafts have import manifests and curated metadata with the s
     assert.ok(seo.title.length <= 60 && seo.description.length <= 155, slug);
     const content = parseArticleEditorJson(draft.content);
     assert.ok(content && content.blocks.some(({ type }) => type === "list"), slug);
-    assert.equal(content.blocks.filter(({ type }) => type === "image").length, meta.images.length);
+    const images = content.blocks.filter(({ type }) => type === "image").map(({ data }) => (data.file as { url: string }).url);
+    assert.equal(images.length, meta.images.length + (meta.siteImages?.length ?? 0));
+    for (const src of meta.siteImages ?? []) {
+      assert.match(src, /^\/images\/capabilities\//);
+      assert.ok(images.includes(src) && statSync(path.join("public", src)).isFile(), src);
+    }
     for (const { file } of [meta.cover, ...meta.images]) assert.ok(statSync(path.join(meta.sourceDir, file)).isFile(), slug);
     assert.doesNotMatch(draft.content, /href=\\"?[^"]*\/(?:products|guides)(?:\/|\\"|["?#])/i);
   }

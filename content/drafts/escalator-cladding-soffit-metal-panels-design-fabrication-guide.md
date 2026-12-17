@@ -4,6 +4,17 @@ Stand on the atrium floor and look up the incline. A seam that disappears in the
 
 The side fascia follows the incline below the balustrade. The soffit is the face visible from underneath. The end pod is the rounded enclosure where the incline turns towards the landing. Give each its own panel references and show where all three meet on a section through the transition. For paired escalators, label each run and define left and right as viewed from the lower landing. A pair of sections drawn looking in opposite directions can otherwise produce two orders for the same handed part.
 
+![The upper run shows the fluted soffit and smooth side fascia. On the lower run, a joint line follows the curve towards the rounded end pod.](/images/capabilities/curved-architectural-cladding/atrium-escalator-cladding.webp)
+
+| Part in the photograph | Drawing to review | Decision to confirm |
+| --- | --- | --- |
+| Soffit | Underside plan and cross section | Where do the flutes stop at the edge? |
+| Side fascia | Side elevation beside the glass | Which line governs the top return? |
+| Joint line | Enlarged section at the panel edge | How will the recess continue around the bend? |
+| End pod | Sections through the change of slope | Where does the curved piece meet the straight run? |
+
+Ask the architect to mark the visible lines, the equipment supplier to confirm its clearance requirements and the fabricator to return a panel layout on the same drawing revision.
+
 Start the joint layout with fixed points. These include the landing edge, the point where the slope changes and the perimeter of any opening that the equipment supplier needs. Place the proposed module breaks between them. Follow one flute on the drawings from the straight incline around the nose and into the smooth fascia. If it disappears inside a joint and reappears half a pitch away, the fabricator needs a revised split or an agreed termination before developing the blanks.
 
 ![Installed champagne-toned end pod with flutes sweeping under the glass guard above the escalator](img:1)

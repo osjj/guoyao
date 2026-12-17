@@ -24,7 +24,7 @@
   min-width: 0;
 }
 
-.hero h1, .section h2, .cardTitle h3, .groupHead h3 {
+.hero h1, .section h2, .cardTitle h3, .groupHead h3, .galleryInquiry h4 {
   font-family: var(--cap-heading);
   color: var(--text);
   font-weight: 400;
@@ -197,12 +197,19 @@
 
 .proofGroup + .proofGroup { margin-top: 36px; }
 .groupHead { display: grid; grid-template-columns: 1fr 1.6fr; gap: 16px; align-items: baseline; margin-bottom: 13px; }
-.groupHead h3 { font-size: clamp(1.3rem, 2.5vw, 2rem); margin: 0; }
+.groupHead h3, .galleryInquiry h4 { font-size: clamp(1.3rem, 2.5vw, 2rem); margin: 0; }
 .groupHead p { margin: 0; }
 .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 2vw, 22px); }
 .gallery figure { margin: 0; min-width: 0; }
 .gallery a { display: block; }
 .gallery img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: var(--surface); }
+.galleryInquiry {
+  grid-column: span 2;
+  align-self: center;
+  padding: clamp(20px, 3vw, 42px);
+  border-left: 1px solid var(--line-strong);
+}
+.galleryInquiry p { margin: 10px 0 20px; max-width: 60ch; }
 
 .faq > div { border-top: 1px solid var(--line); padding-block: 16px; }
 .articleLinks { padding: 0; list-style: none; max-width: 850px; }
@@ -215,6 +222,7 @@
 
 @media (max-width: 950px) {
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .galleryInquiry { grid-column: 1 / -1; padding: 22px 0 0; border-left: 0; border-top: 1px solid var(--line-strong); }
 }
 
 @media (max-width: 800px) {

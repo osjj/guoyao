@@ -10,9 +10,10 @@ import { getEditorialSeo } from "../src/lib/editorial-seo";
 import soffit from "../content/drafts/escalator-cladding-soffit-metal-panels-design-fabrication-guide.meta.json";
 import finishes from "../content/drafts/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors.meta.json";
 import grooving from "../content/drafts/v-grooving-sharp-edge-bending-stainless-steel-architectural-panels.meta.json";
+import columnCovers from "../content/drafts/stainless-steel-column-covers-panel-splits-reveal-joints-site-measurements.meta.json";
 
 test("reviewed selection guides keep their agreed SERP titles without the layout suffix", () => {
-  for (const draft of [soffit, finishes, grooving]) {
+  for (const draft of [soffit, finishes, grooving, columnCovers]) {
     const seo = getEditorialSeo("blog", draft);
     assert.equal(seo.absoluteTitle, true);
     assert.ok(seo.title.length <= 60 && seo.description.length <= 155);
