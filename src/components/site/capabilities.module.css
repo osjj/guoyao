@@ -188,7 +188,7 @@
 
 .tableRegion { max-width: 100%; overflow-x: auto; border: 1px solid var(--line); }
 .tableRegion:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
-.tableRegion table { border-collapse: collapse; width: 100%; min-width: 680px; text-align: left; }
+.tableRegion table { border-collapse: collapse; width: 100%; min-width: 680px; text-align: start; }
 .tableRegion :is(th, td) { padding: 14px 16px; vertical-align: top; border-bottom: 1px solid var(--line); }
 .tableRegion td { color: var(--muted); line-height: 1.55; }
 .tableRegion thead th { background: var(--surface); color: var(--gold-bright); }
@@ -207,7 +207,7 @@
   grid-column: span 2;
   align-self: center;
   padding: clamp(20px, 3vw, 42px);
-  border-left: 1px solid var(--line-strong);
+  border-inline-start: 1px solid var(--line-strong);
 }
 .galleryInquiry p { margin: 10px 0 20px; max-width: 60ch; }
 
@@ -220,9 +220,13 @@
 .closing h2 { margin-bottom: 10px; }
 .closing p { margin: 0; max-width: 60ch; }
 
+.page:lang(ar) .galleryInquiry h4 { line-height: 1.35; }
+.page:not(:lang(en)) .hero h1 { max-width: 100%; font-size: clamp(2.05rem, 4.4vw, 4.5rem); hyphens: auto; }
+.page:not(:lang(en)) .section { overflow-wrap: anywhere; }
+
 @media (max-width: 950px) {
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .galleryInquiry { grid-column: 1 / -1; padding: 22px 0 0; border-left: 0; border-top: 1px solid var(--line-strong); }
+  .galleryInquiry { grid-column: 1 / -1; padding: 22px 0 0; border-inline-start: 0; border-top: 1px solid var(--line-strong); }
 }
 
 @media (max-width: 800px) {

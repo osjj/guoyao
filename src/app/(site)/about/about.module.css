@@ -82,6 +82,7 @@
 
 .heroPlateMedia {
   position: relative;
+  width: 100%;
   aspect-ratio: 16 / 11;
   min-height: clamp(320px, 34vw, 520px);
   overflow: hidden;
@@ -111,7 +112,7 @@
 .plateBadges {
   position: absolute;
   top: 14px;
-  left: 14px;
+  inset-inline-start: 14px;
   z-index: 2;
   display: flex;
   flex-wrap: wrap;
@@ -132,7 +133,7 @@
 
 .plateHoverCue {
   position: absolute;
-  right: 14px;
+  inset-inline-end: 14px;
   bottom: 14px;
   z-index: 2;
   color: var(--gold-bright);
@@ -212,7 +213,7 @@
 .protocolGlow {
   position: absolute;
   top: -24%;
-  right: -12%;
+  inset-inline-end: -12%;
   width: 56%;
   height: 148%;
   background: radial-gradient(circle, var(--protocol-tone, #c7d1de) 0%, transparent 66%);
@@ -241,7 +242,7 @@
   background: rgba(255, 255, 255, 0.025);
   color: var(--text);
   font: inherit;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
   transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
 }
@@ -281,6 +282,7 @@
 .stageTabText {
   flex: 1;
   min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .stageTabText strong {
@@ -334,7 +336,7 @@
 .stagePill {
   position: absolute;
   top: 14px;
-  left: 14px;
+  inset-inline-start: 14px;
   padding: 5px 12px;
   border-radius: 999px;
   background: rgba(5, 6, 8, 0.8);
@@ -531,7 +533,7 @@
 .teamBadge {
   position: absolute;
   top: 14px;
-  left: 14px;
+  inset-inline-start: 14px;
   padding: 5px 11px;
   border-radius: 999px;
   background: rgba(5, 6, 8, 0.78);
@@ -613,8 +615,8 @@
 }
 
 .manifestoPillar {
-  padding-left: 16px;
-  border-left: 1px solid var(--line-strong);
+  padding-inline-start: 16px;
+  border-inline-start: 1px solid var(--line-strong);
 }
 
 .manifestoPillar strong {
@@ -686,7 +688,7 @@
 
 .scopeHoverCue {
   position: absolute;
-  right: 16px;
+  inset-inline-end: 16px;
   bottom: 16px;
   z-index: 2;
   padding: 5px 11px;
@@ -756,7 +758,7 @@
   .heroGrid,
   .protocolShell,
   .manifesto {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero {
@@ -770,7 +772,7 @@
 
   .dispatchGrid,
   .teamGrid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .manifestoPillars {
@@ -781,7 +783,7 @@
 @media (max-width: 820px) {
   .scopeGrid,
   .manifestoPillars {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .heroScrim {
@@ -791,9 +793,9 @@
   }
 
   .manifestoPillar {
-    padding-left: 0;
+    padding-inline-start: 0;
     padding-top: 14px;
-    border-left: 0;
+    border-inline-start: 0;
     border-top: 1px solid var(--line);
   }
 }
@@ -807,6 +809,7 @@
     padding: 13px 14px;
   }
 
+  .heroPlateMedia { min-height: 220px; }
   .heroPlateCaption {
     flex-direction: column;
     align-items: flex-start;

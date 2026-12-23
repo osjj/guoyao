@@ -1,3 +1,4 @@
+import { unlocalizedPath } from "../i18n/routing";
 import { CAPABILITIES_PATH, CAPABILITY_LINKS } from "@/data/capabilities";
 import { DEFAULT_SITE_URL, SALES_EMAIL, SALES_WHATSAPP_CONTACTS } from "./site-identity";
 
@@ -21,7 +22,7 @@ function pageType(path: string): string {
 }
 
 function pageAttribution(sourcePath: string): InquiryAnalyticsParameters {
-  const path = sourcePath.split(/[?#]/, 1)[0].replace(/\/$/, "") || "/";
+  const path = unlocalizedPath(sourcePath.split(/[?#]/, 1)[0].replace(/\/$/, "") || "/");
   const capability = CAPABILITY_LINKS.find(({ href }) => href === path);
   return capability
     ? { page_type: "capability", capability_slug: capability.slug }

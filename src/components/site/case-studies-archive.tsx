@@ -1,7 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import { commonText } from "@/i18n/common";
+import { SiteLink as Link, useLocale } from "@/components/site/locale-provider";
+import { editorial, editorialCategory } from "@/i18n/editorial";
 import { ArrowDown, ArrowUpRight, Layers } from "lucide-react";
 import { useMemo, useState, type PointerEvent } from "react";
 import type { PublicCaseStudySummary } from "@/lib/public-case-studies";
@@ -22,6 +24,8 @@ function trackCardSheen(event: PointerEvent<HTMLElement>) {
 }
 
 export function CaseStudiesArchive({ studies }: { studies: PublicCaseStudySummary[] }) {
+  const locale = useLocale();
+  const t = editorial(locale);
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
 
   const lead = studies[0];
@@ -58,51 +62,46 @@ export function CaseStudiesArchive({ studies }: { studies: PublicCaseStudySummar
           <div className={mirror.heroTopRow}>
             <span className={mirror.statusChip}>
               <span className={mirror.liveDot} aria-hidden="true" />
-              Fluted Champagne Brass · Selected Works Archive
+              {t("casesStrip")}
             </span>
             <span className={mirror.interactPrompt}>
-              Move cursor to bend studio light · Click to ripple brass
+              {t("brassInteraction")}
             </span>
           </div>
 
           <div className={styles.casesHeroSplit}>
             <div className={styles.casesHeroCopy}>
               <h1 id="projects-heading" className={styles.subHeroTitle}>
-                <span className={mirror.chromeText}>Material,</span>
-                <span className={mirror.heroItalic}>in context.</span>
+                <span className={mirror.chromeText}>{t("casesFirst")}</span>
+                <span className={mirror.heroItalic}>{t("casesSecond")}</span>
               </h1>
-              <p className={styles.subHeroLead}>
-                From the first shop drawing and finish coupon to full-scale workshop trial assembly
-                and site installation—a closer look at the geometry, seams, and alloy decisions
-                behind our architectural metalwork.
-              </p>
+              <p className={styles.subHeroLead}>{t("casesLead")}</p>
               <div className={mirror.heroActions}>
                 <InquiryButton className={mirror.moltenCtaLg}>
-                  Discuss Your Project <ArrowUpRight size={17} aria-hidden="true" />
+                  {commonText(locale, "Discuss Your Project")} <ArrowUpRight size={17} aria-hidden="true" />
                 </InquiryButton>
                 {restStudies.length > 0 && (
                   <a href="#project-archive" className={mirror.outlineCta}>
-                    Browse {String(studies.length).padStart(2, "0")} Stories{" "}
+                    {t("browse", String(studies.length).padStart(2, "0"))}{" "}
                     <ArrowDown size={16} aria-hidden="true" />
                   </a>
                 )}
               </div>
 
-              <dl className={styles.casesMetrics} aria-label="Project archive overview">
+              <dl className={styles.casesMetrics} aria-label={t("overview")}>
                 <div>
-                  <dt className={styles.telemetryTerm}>Archive Index</dt>
+                  <dt className={styles.telemetryTerm}>{t("archive")}</dt>
                   <dd className={styles.telemetryVal}>
-                    {String(studies.length).padStart(2, "0")} Published{" "}
-                    {studies.length === 1 ? "Project" : "Projects"}
+                    {t(studies.length === 1 ? "publishedProject" : "publishedProjects", String(studies.length).padStart(2, "0"))}
                   </dd>
                 </div>
                 <div>
-                  <dt className={styles.telemetryTerm}>Verification</dt>
-                  <dd className={styles.telemetryVal}>1:1 Guangzhou Pre-Assembly</dd>
+                  <dt className={styles.telemetryTerm}>{t("verification")}</dt>
+                  <dd className={styles.telemetryVal}>{t("preassembly")}</dd>
                 </div>
                 <div>
-                  <dt className={styles.telemetryTerm}>Scope</dt>
-                  <dd className={styles.telemetryVal}>Facades · Cladding · Stairs</dd>
+                  <dt className={styles.telemetryTerm}>{t("scope")}</dt>
+                  <dd className={styles.telemetryVal}>{t("scopeValue")}</dd>
                 </div>
               </dl>
             </div>
@@ -124,15 +123,15 @@ export function CaseStudiesArchive({ studies }: { studies: PublicCaseStudySummar
                       sizes="(max-width: 1020px) 94vw, 58vw"
                     />
                   ) : (
-                    <div className={styles.imagePlaceholder}>Guoyao Metal / Project 01</div>
+                    <div className={styles.imagePlaceholder}>Guoyao Metal / {t("project")} 01</div>
                   )}
                   <div className={mirror.caseBadges}>
                     <span>01</span>
-                    <span>Featured Case Study</span>
+                    <span>{t("featuredCase")}</span>
                   </div>
                 </div>
                 <div className={styles.casesLeadPlateBody}>
-                  <p className={mirror.caseCat}>{lead.category}</p>
+                  <p className={mirror.caseCat}>{editorialCategory(locale, lead.category)}</p>
                   <div className={styles.casesLeadPlateTitleRow}>
                     <h2>{lead.title}</h2>
                     <span
@@ -162,17 +161,17 @@ export function CaseStudiesArchive({ studies }: { studies: PublicCaseStudySummar
             <div className={styles.archiveBar}>
               <div>
                 <p className={mirror.eyebrow}>
-                  <Layers size={13} aria-hidden="true" /> More Project Stories
+                  <Layers size={13} aria-hidden="true" /> {t("moreStories")}
                 </p>
                 <h2 id="project-archive-heading" className={mirror.sectionTitle}>
-                  Engineered forms,{" "}
-                  <span className={mirror.displayItalic}>documented in detail.</span>
+                  {t("forms")}{" "}
+                  <span className={mirror.displayItalic}>{t("documented")}</span>
                 </h2>
                 <p className={styles.archiveCount}>
-                  Index 02 — {String(studies.length).padStart(2, "0")} ·{" "}
+                  {t("index")} 02 — {String(studies.length).padStart(2, "0")} ·{" "}
                   {selectedCategory === "All"
-                    ? `${restStudies.length} additional documented works`
-                    : `Showing ${filteredStudies.length} matching ${filteredStudies.length === 1 ? "work" : "works"}`}
+                    ? t("otherWorks", restStudies.length)
+                    : t(filteredStudies.length === 1 ? "match" : "matches", filteredStudies.length)}
                 </p>
               </div>
 
@@ -180,7 +179,7 @@ export function CaseStudiesArchive({ studies }: { studies: PublicCaseStudySummar
                 <div
                   className={mirror.filterGroup}
                   role="group"
-                  aria-label="Filter case studies by category"
+                  aria-label={t("filterCases")}
                 >
                   {categories.map((category) => (
                     <button
@@ -192,7 +191,7 @@ export function CaseStudiesArchive({ studies }: { studies: PublicCaseStudySummar
                       }`}
                       onClick={() => setSelectedCategory(category)}
                     >
-                      {category}
+                      {editorialCategory(locale, category)}
                     </button>
                   ))}
                 </div>
@@ -220,17 +219,17 @@ export function CaseStudiesArchive({ studies }: { studies: PublicCaseStudySummar
                         />
                       ) : (
                         <div className={styles.imagePlaceholder}>
-                          Guoyao Metal / Project {num}
+                          Guoyao Metal / {t("project")} {num}
                         </div>
                       )}
                       <div className={mirror.caseBadges}>
                         <span>{num}</span>
-                        <span>Project Story</span>
+                        <span>{t("story")}</span>
                       </div>
                     </div>
 
                     <div className={mirror.caseBody}>
-                      <p className={mirror.caseCat}>{study.category}</p>
+                      <p className={mirror.caseCat}>{editorialCategory(locale, study.category)}</p>
                       <div className={mirror.caseTitleRow}>
                         <h3>{study.title}</h3>
                         <span className={mirror.caseArrowBtn} aria-hidden="true">
@@ -239,7 +238,7 @@ export function CaseStudiesArchive({ studies }: { studies: PublicCaseStudySummar
                       </div>
                       <p className={mirror.caseSummary}>{study.excerpt}</p>
                       <div className={styles.cardCtaRow}>
-                        <span>Inside the project</span>
+                        <span>{t("inside")}</span>
                         <ArrowUpRight size={15} aria-hidden="true" />
                       </div>
                     </div>

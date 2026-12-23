@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { CAPABILITIES, CAPABILITIES_OVERVIEW, CAPABILITIES_PATH } from "@/data/capabilities";
 import { getPublishedBlogSitemapEntries } from "@/lib/public-blog";
+import { languageAlternates, locales, localizedPath } from "@/i18n/routing";
 import { getSiteUrl } from "@/lib/site-url";
 import { getPublishedCaseStudySitemapEntries } from "@/lib/public-case-studies";
 
@@ -24,21 +25,23 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     getPublishedCaseStudySitemapEntries(),
   ]);
 
-  return [
-    {
-      url: baseUrl,
-      images: [`${baseUrl}/images/home-projects/extra/cartier-night.webp`],
-    },
-    {
-      url: `${baseUrl}${CAPABILITIES_PATH}`,
-      images: sitemapImages(CAPABILITIES_OVERVIEW.heroImage.src, baseUrl),
-    },
+  // CMS article bodies remain English until a full translation is available.
+  const pages = [
+    { path: "/", image: "/images/home-projects/extra/cartier-night.webp" },
+    { path: "/about", image: "https://media.guoyaometal.com/about/hero-factory.webp" },
+    { path: CAPABILITIES_PATH, image: CAPABILITIES_OVERVIEW.heroImage.src },
     ...CAPABILITIES.map(({ slug, heroImage }) => ({
-      url: `${baseUrl}${CAPABILITIES_PATH}/${slug}`,
-      images: sitemapImages(heroImage.src, baseUrl),
+      path: `${CAPABILITIES_PATH}/${slug}`, image: heroImage.src,
     })),
-    { url: `${baseUrl}/blog` },
-    { url: `${baseUrl}/case-studies` },
+    { path: "/blog", image: null },
+    { path: "/case-studies", image: null },
+  ];
+  return [
+    ...pages.flatMap(({ path, image }) => locales.map((locale) => ({
+      url: baseUrl + localizedPath(locale, path),
+      alternates: { languages: languageAlternates(path, baseUrl) },
+      images: sitemapImages(image, baseUrl),
+    }))),
     ...caseStudies.map((study) => ({
       url: `${baseUrl}/case-studies/${study.slug}`,
       lastModified: study.updatedAt,
@@ -49,6 +52,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: article.updatedAt,
       images: sitemapImages(article.coverImage, baseUrl),
     })),
-    { url: `${baseUrl}/about`, images: ["https://media.guoyaometal.com/about/hero-factory.webp"] },
   ];
 }

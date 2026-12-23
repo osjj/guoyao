@@ -84,6 +84,10 @@
     linear-gradient(180deg, rgba(5, 6, 8, 0.48) 0%, rgba(5, 6, 8, 0.14) 40%, rgba(5, 6, 8, 0.88) 100%);
 }
 
+.page:dir(rtl) :is(.brassHeroScrim, .bronzeHeroScrim) {
+  transform: scaleX(-1);
+}
+
 .casesHeroInner {
   position: relative;
   z-index: 2;
@@ -130,6 +134,7 @@
 }
 
 .casesMetrics > div {
+  overflow-wrap: anywhere;
   display: flex;
   flex-direction: column-reverse;
   gap: 4px;
@@ -426,6 +431,8 @@
 
 .featuredVisual {
   position: relative;
+  width: 100%;
+  min-width: 0;
   min-height: 400px;
   overflow: hidden;
   background: #0d1016;
@@ -771,7 +778,7 @@
 }
 
 .destHint {
-  margin-left: auto;
+  margin-inline-start: auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -817,7 +824,7 @@
   .mastheadMain,
   .featuredArticle,
   .notFoundGrid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .featuredVisual {
@@ -863,7 +870,9 @@
     gap: 14px;
   }
 
+  .featuredVisual { min-height: 200px; }
   .archiveLeadVisual {
+    width: 100%;
     min-height: 240px;
     aspect-ratio: 16 / 10;
   }

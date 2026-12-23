@@ -1,7 +1,10 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import { SiteLink as Link, useLocale } from "@/components/site/locale-provider";
+import { LanguageSwitcher } from "@/components/site/language-switcher";
+import { commonText } from "@/i18n/common";
+import { homeTranslator, type HomeMessages } from "@/i18n/home-translator";
 import {
   ArrowDown,
   ArrowUpRight,
@@ -250,7 +253,9 @@ function trackCardSheen(event: PointerEvent<HTMLElement>) {
   el.style.setProperty("--my", `${((event.clientY - rect.top) / rect.height) * 100}%`);
 }
 
-export function AboutFoldedAlloy() {
+export function AboutFoldedAlloy({ messages }: { messages?: HomeMessages }) {
+  const locale = useLocale();
+  const t = homeTranslator(messages);
   const [menuOpen, setMenuOpen] = useState(false);
   const [stageIndex, setStageIndex] = useState(0);
   const [region, setRegion] = useState<RegionFilter>("All");
@@ -343,8 +348,8 @@ export function AboutFoldedAlloy() {
         <div className={mirror.headerInner}>
           <Link
             href="/"
-            className={mirror.brand}
-            aria-label="Guoyao Metal, home"
+            className={mirror.brand} dir="ltr"
+            aria-label={commonText(locale, "Guoyao Metal, home")}
             onClick={() => setMenuOpen(false)}
           >
             <span className={mirror.brandOrb} aria-hidden="true" />
@@ -352,30 +357,31 @@ export function AboutFoldedAlloy() {
             <span className={mirror.brandSub}>METAL</span>
           </Link>
 
-          <nav className={`${mirror.nav} ${alloyStyles.primaryNav}`} aria-label="Primary navigation">
+          <nav className={`${mirror.nav} ${alloyStyles.primaryNav}`} aria-label={commonText(locale, "Primary navigation")}>
             {PRIMARY_NAVIGATION.map(({ href, label }) => (
               <Link key={href} href={href} aria-current={href === "/about" ? "page" : undefined}>
-                {label}
+                {commonText(locale, label)}
               </Link>
             ))}
           </nav>
 
           <div className={mirror.headerRight}>
+            <LanguageSwitcher onOpen={() => setMenuOpen(false)} />
             <HeaderContactBar />
             <InquiryButton className={`${mirror.moltenCta} ${alloyStyles.desktopInquiry}`}>
-              Start a Project <ArrowUpRight size={15} aria-hidden="true" />
+              {commonText(locale, "Start a Project")} <ArrowUpRight size={15} aria-hidden="true" />
             </InquiryButton>
             <button
               type="button"
               ref={menuButtonRef}
               className={`${mirror.menuBtn} ${alloyStyles.menuToggle}`}
-              aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+              aria-label={commonText(locale, menuOpen ? "Close navigation menu" : "Open navigation menu")}
               aria-expanded={menuOpen}
               aria-controls="about-mobile-nav"
               onClick={() => setMenuOpen((v) => !v)}
             >
               {menuOpen ? <X size={18} aria-hidden="true" /> : <Menu size={18} aria-hidden="true" />}
-              Menu
+              {commonText(locale, "Menu")}
             </button>
           </div>
         </div>
@@ -384,7 +390,7 @@ export function AboutFoldedAlloy() {
           id="about-mobile-nav"
           className={`${mirror.mobileNav} ${alloyStyles.mobileMenu}`}
           hidden={!menuOpen}
-          aria-label="Mobile navigation"
+          aria-label={commonText(locale, "Mobile navigation")}
         >
           {PRIMARY_NAVIGATION.map(({ href, label }) => (
             <Link
@@ -396,11 +402,11 @@ export function AboutFoldedAlloy() {
                 setMenuOpen(false);
               }}
             >
-              {label}
+              {commonText(locale, label)}
             </Link>
           ))}
           <InquiryButton className={mirror.moltenCta}>
-            Start a Project <ArrowUpRight size={15} aria-hidden="true" />
+            {commonText(locale, "Start a Project")} <ArrowUpRight size={15} aria-hidden="true" />
           </InquiryButton>
         </nav>
       </header>
@@ -416,30 +422,28 @@ export function AboutFoldedAlloy() {
           <div className={mirror.heroTopRow}>
             <span className={mirror.statusChip}>
               <span className={mirror.liveDot} aria-hidden="true" />
-              About Guoyao Metal · Guangzhou Workshop
+              {t("About Guoyao Metal · Guangzhou Workshop")}
             </span>
             <span className={mirror.interactPrompt}>
-              1:1 Full-Scale Pre-Assembly · Custom Architectural Metalwork
+              {t("1:1 Full-Scale Pre-Assembly · Custom Architectural Metalwork")}
             </span>
           </div>
 
           <div className={styles.heroGrid}>
             <div className={styles.heroCopy}>
               <h1 id="about-title" className={styles.heroTitle}>
-                <span className={mirror.chromeText}>The workshop</span>
-                <span className={mirror.heroItalic}>behind every seam.</span>
+                <span className={mirror.chromeText}>{t("The workshop")}</span>
+                <span className={mirror.heroItalic}>{t("behind every seam.")}</span>
               </h1>
               <p className={styles.heroLead}>
-                We engineer, form, finish, and trial-assemble custom architectural metalwork in
-                Guangdong for luxury retail, hospitality, and residential destinations—verifying
-                curves, joints, and finishes at full scale before a single crate leaves our floor.
+                {t("We engineer, form, finish, and trial-assemble custom architectural metalwork in Guangdong for luxury retail, hospitality, and residential destinations—verifying curves, joints, and finishes at full scale before a single crate leaves our floor.")}
               </p>
               <div className={mirror.heroActions}>
                 <InquiryButton className={mirror.moltenCtaLg}>
-                  Discuss Your Project <ArrowUpRight size={17} aria-hidden="true" />
+                  {commonText(locale, "Discuss Your Project")} <ArrowUpRight size={17} aria-hidden="true" />
                 </InquiryButton>
                 <a href="#workshop" className={mirror.outlineCta}>
-                  Inside the Workshop <ArrowDown size={16} aria-hidden="true" />
+                  {t("Inside the Workshop")} <ArrowDown size={16} aria-hidden="true" />
                 </a>
               </div>
             </div>
@@ -463,33 +467,33 @@ export function AboutFoldedAlloy() {
                   sizes="(max-width: 960px) 92vw, (max-width: 1440px) 58vw, 820px"
                 />
                 <div className={styles.plateBadges}>
-                  <span>{REDESIGN_IMAGES.escalatorPodWorkshop.stage}</span>
-                  <span>Guangzhou Floor</span>
+                  <span>{t(REDESIGN_IMAGES.escalatorPodWorkshop.stage)}</span>
+                  <span>{t("Guangzhou Floor")}</span>
                 </div>
-                <span className={styles.plateHoverCue}>Hover for ribbed surface macro</span>
+                <span className={styles.plateHoverCue}>{t("Hover for ribbed surface macro")}</span>
               </div>
               <figcaption className={styles.heroPlateCaption}>
                 <div>
-                  <strong>Compound-Curved Escalator Cladding</strong>
-                  <span>Trial-fitted on steel workshop jigs prior to site dispatch</span>
+                  <strong>{t("Compound-Curved Escalator Cladding")}</strong>
+                  <span>{t("Trial-fitted on steel workshop jigs prior to site dispatch")}</span>
                 </div>
-                <span className={styles.plateIndex}>1:1 JIG</span>
+                <span className={styles.plateIndex}>{t("1:1 JIG")}</span>
               </figcaption>
             </figure>
           </div>
 
-          <dl className={mirror.heroTelemetry} aria-label="Workshop profile at a glance">
+          <dl className={mirror.heroTelemetry} aria-label={t("Workshop profile at a glance")}>
             <div className={mirror.telemetryCell}>
-              <dt className={styles.telemetryTerm}>Workshop Base</dt>
-              <dd className={styles.telemetryVal}>Guangzhou, Guangdong, China</dd>
+              <dt className={styles.telemetryTerm}>{t("Workshop Base")}</dt>
+              <dd className={styles.telemetryVal}>{t("Guangzhou, Guangdong, China")}</dd>
             </div>
             <div className={mirror.telemetryCell}>
-              <dt className={styles.telemetryTerm}>Core Alloys</dt>
-              <dd className={styles.telemetryVal}>Stainless Steel · Brass · Bronze · Glass</dd>
+              <dt className={styles.telemetryTerm}>{t("Core Alloys")}</dt>
+              <dd className={styles.telemetryVal}>{t("Stainless Steel · Brass · Bronze · Glass")}</dd>
             </div>
             <div className={mirror.telemetryCell}>
-              <dt className={styles.telemetryTerm}>Verification Protocol</dt>
-              <dd className={styles.telemetryVal}>1:1 Full-Scale Workshop Trial Assembly</dd>
+              <dt className={styles.telemetryTerm}>{t("Verification Protocol")}</dt>
+              <dd className={styles.telemetryVal}>{t("1:1 Full-Scale Workshop Trial Assembly")}</dd>
             </div>
           </dl>
         </div>
@@ -501,15 +505,14 @@ export function AboutFoldedAlloy() {
           <div className={mirror.sectionHeader}>
             <div>
               <p className={mirror.eyebrow}>
-                <Wrench size={13} aria-hidden="true" /> 01 · Workshop Protocol
+                <Wrench size={13} aria-hidden="true" /> {t("01 · Workshop Protocol")}
               </p>
               <h2 id="workshop-title" className={mirror.sectionTitle}>
-                Made to fit <span className={mirror.displayItalic}>before it leaves the floor.</span>
+                {t("Made to fit")} <span className={mirror.displayItalic}>{t("before it leaves the floor.")}</span>
               </h2>
             </div>
             <p className={mirror.sectionIntro}>
-              A full-scale trial assembly lets our engineers and clients inspect curves, shadow
-              gaps, and surface continuity while every joint is still accessible on the shop floor.
+              {t("A full-scale trial assembly lets our engineers and clients inspect curves, shadow gaps, and surface continuity while every joint is still accessible on the shop floor.")}
             </p>
           </div>
 
@@ -522,7 +525,7 @@ export function AboutFoldedAlloy() {
             <div
               className={styles.stageTabs}
               role="tablist"
-              aria-label="Workshop fabrication stages"
+              aria-label={t("Workshop fabrication stages")}
             >
               {WORKSHOP_STAGES.map((stage, idx) => {
                 const isActive = idx === stageIndex;
@@ -539,8 +542,8 @@ export function AboutFoldedAlloy() {
                   >
                     <span className={styles.stageNum}>{stage.num}</span>
                     <span className={styles.stageTabText}>
-                      <strong>{stage.title}</strong>
-                      <small>{stage.subtitle}</small>
+                      <strong>{t(stage.title)}</strong>
+                      <small>{t(stage.subtitle)}</small>
                     </span>
                     <ArrowUpRight size={15} className={styles.stageArrow} aria-hidden="true" />
                   </button>
@@ -558,23 +561,23 @@ export function AboutFoldedAlloy() {
                 <Image
                   key={activeStage.image.src}
                   src={activeStage.image.src}
-                  alt={activeStage.image.alt}
+                  alt={t(activeStage.image.alt)}
                   fill
                   sizes="(max-width: 960px) 92vw, 54vw"
                 />
                 <span className={styles.stagePill}>
-                  Stage {activeStage.num} · {activeStage.image.stage}
+                  {t("Stage")} {activeStage.num} · {t(activeStage.image.stage)}
                 </span>
               </div>
               <figcaption className={styles.stageReadout}>
                 <div className={styles.stageReadoutHead}>
-                  <strong>{activeStage.title}</strong>
-                  <span>{activeStage.caption}</span>
+                  <strong>{t(activeStage.title)}</strong>
+                  <span>{t(activeStage.caption)}</span>
                 </div>
-                <p>{activeStage.description}</p>
+                <p>{t(activeStage.description)}</p>
                 <div className={styles.stageCheck}>
                   <CheckCircle2 size={15} aria-hidden="true" />
-                  <span>{activeStage.checkpoint}</span>
+                  <span>{t(activeStage.checkpoint)}</span>
                 </div>
               </figcaption>
             </figure>
@@ -582,8 +585,8 @@ export function AboutFoldedAlloy() {
 
           <div id="why-guoyao" className={styles.dispatchWrap}>
             <div className={styles.dispatchHead}>
-              <span className={styles.dispatchKicker}>Pre-Dispatch Verification</span>
-              <h3>What we check before a single crate ships</h3>
+              <span className={styles.dispatchKicker}>{t("Pre-Dispatch Verification")}</span>
+              <h3>{t("What we check before a single crate ships")}</h3>
             </div>
             <div className={styles.dispatchGrid}>
               {DISPATCH_CHECKS.map((item) => {
@@ -600,8 +603,8 @@ export function AboutFoldedAlloy() {
                       </span>
                       <span className={styles.dispatchNum}>{item.num}</span>
                     </div>
-                    <h4>{item.title}</h4>
-                    <p>{item.text}</p>
+                    <h4>{t(item.title)}</h4>
+                    <p>{t(item.text)}</p>
                   </article>
                 );
               })}
@@ -616,15 +619,14 @@ export function AboutFoldedAlloy() {
           <div className={mirror.sectionHeader}>
             <div>
               <p className={mirror.eyebrow}>
-                <Sparkles size={13} aria-hidden="true" /> 02 · Studio &amp; Engineering Team
+                <Sparkles size={13} aria-hidden="true" /> {t("02 · Studio & Engineering Team")}
               </p>
               <h2 id="team-title" className={mirror.sectionTitle}>
-                From design intent <span className={mirror.displayItalic}>to fabrication detail.</span>
+                {t("From design intent")} <span className={mirror.displayItalic}>{t("to fabrication detail.")}</span>
               </h2>
             </div>
             <p className={mirror.sectionIntro}>
-              Project designers, fabrication engineers, and surface specialists work through every
-              brief together so geometry, concealed fixings, and finish never drift apart.
+              {t("Project designers, fabrication engineers, and surface specialists work through every brief together so geometry, concealed fixings, and finish never drift apart.")}
             </p>
           </div>
 
@@ -638,20 +640,20 @@ export function AboutFoldedAlloy() {
                 <div className={styles.teamMedia}>
                   <Image
                     src={discipline.image.src}
-                    alt={discipline.image.alt}
+                    alt={t(discipline.image.alt)}
                     fill
                     sizes="(max-width: 820px) 92vw, 31vw"
                   />
                   <span className={styles.teamBadge}>
-                    {discipline.num} · {discipline.kicker}
+                    {discipline.num} · {t(discipline.kicker)}
                   </span>
                 </div>
                 <div className={styles.teamBody}>
-                  <h3>{discipline.role}</h3>
-                  <p>{discipline.text}</p>
+                  <h3>{t(discipline.role)}</h3>
+                  <p>{t(discipline.text)}</p>
                   <ul className={styles.deliverableList}>
                     {discipline.deliverables.map((item) => (
-                      <li key={item}>{item}</li>
+                      <li key={item}>{t(item)}</li>
                     ))}
                   </ul>
                 </div>
@@ -659,18 +661,18 @@ export function AboutFoldedAlloy() {
             ))}
           </div>
 
-          <div className={styles.manifesto} aria-label="Workshop craft philosophy">
+          <div className={styles.manifesto} aria-label={t("Workshop craft philosophy")}>
             <div className={styles.manifestoLead}>
-              <p className={mirror.eyebrow}>Workshop Ethos</p>
+              <p className={mirror.eyebrow}>{t("Workshop Ethos")}</p>
               <p className={styles.manifestoQuote}>
-                Form. <span className={mirror.displayItalic}>Surface.</span> Connection.
+                {t("Form.")} <span className={mirror.displayItalic}>{t("Surface.")}</span> {t("Connection.")}
               </p>
             </div>
             <div className={styles.manifestoPillars}>
               {MANIFESTO_PILLARS.map((pillar) => (
                 <div key={pillar.label} className={styles.manifestoPillar}>
-                  <strong>{pillar.label}</strong>
-                  <p>{pillar.detail}</p>
+                  <strong>{t(pillar.label)}</strong>
+                  <p>{t(pillar.detail)}</p>
                 </div>
               ))}
             </div>
@@ -684,15 +686,14 @@ export function AboutFoldedAlloy() {
           <div className={mirror.sectionHeader}>
             <div>
               <p className={mirror.eyebrow}>
-                <Layers size={13} aria-hidden="true" /> 03 · Fabrication Scope
+                <Layers size={13} aria-hidden="true" /> {t("03 · Fabrication Scope")}
               </p>
               <h2 id="make-title" className={mirror.sectionTitle}>
-                Four disciplines, <span className={mirror.displayItalic}>one standard of fit.</span>
+                {t("Four disciplines,")} <span className={mirror.displayItalic}>{t("one standard of fit.")}</span>
               </h2>
             </div>
             <p className={mirror.sectionIntro}>
-              From illuminated boutique storefronts to compound-curved columns, sculptural stairs,
-              and hammered brass display vitrines.
+              {t("From illuminated boutique storefronts to compound-curved columns, sculptural stairs, and hammered brass display vitrines.")}
             </p>
           </div>
 
@@ -706,7 +707,7 @@ export function AboutFoldedAlloy() {
                 <div className={styles.scopeVisual}>
                   <Image
                     src={app.leadImage.src}
-                    alt={app.leadImage.alt}
+                    alt={t(app.leadImage.alt)}
                     fill
                     className={styles.scopeLeadImg}
                     sizes="(max-width: 820px) 92vw, 48vw"
@@ -720,25 +721,25 @@ export function AboutFoldedAlloy() {
                   />
                   <div className={mirror.caseBadges}>
                     <span>{app.num}</span>
-                    <span>{app.leadImage.stage}</span>
+                    <span>{t(app.leadImage.stage)}</span>
                   </div>
-                  <span className={styles.scopeHoverCue}>Hover for workshop view</span>
+                  <span className={styles.scopeHoverCue}>{t("Hover for workshop view")}</span>
                 </div>
                 <div className={styles.scopeBody}>
-                  <p className={mirror.caseCat}>{app.tag}</p>
-                  <h3>{app.title}</h3>
-                  <p className={styles.scopeText}>{app.text}</p>
+                  <p className={mirror.caseCat}>{t(app.tag)}</p>
+                  <h3>{t(app.title)}</h3>
+                  <p className={styles.scopeText}>{t(app.text)}</p>
                   <ul className={styles.scopeSpecs}>
                     {app.specs.map((spec) => (
-                      <li key={spec}>{spec}</li>
+                      <li key={spec}>{t(spec)}</li>
                     ))}
                   </ul>
                   <InquiryButton
                     className={`${mirror.glassCta} ${styles.scopeCta}`}
-                    product={{ name: app.inquiry }}
+                    product={{ name: t(app.inquiry) }}
                   >
-                    Discuss {app.tag.toLowerCase()}
-                    <span className="sr-only"> ({app.title})</span>
+                    {t("Discuss {type}").replace("{type}", t(app.tag).toLowerCase())}
+                    <span className="sr-only"> ({t(app.title)})</span>
                     <ArrowUpRight size={15} aria-hidden="true" />
                   </InquiryButton>
                 </div>
@@ -753,13 +754,13 @@ export function AboutFoldedAlloy() {
         <div className={mirror.container}>
           <div className={mirror.sectionHeader}>
             <div>
-              <p className={mirror.eyebrow}>04 · Documented Works</p>
+              <p className={mirror.eyebrow}>{t("04 · Documented Works")}</p>
               <h2 id="stories-title" className={mirror.sectionTitle}>
-                Selected project <span className={mirror.displayItalic}>case studies.</span>
+                {t("Selected project")} <span className={mirror.displayItalic}>{t("case studies.")}</span>
               </h2>
             </div>
             <Link href="/case-studies" className={mirror.inlineLink}>
-              Explore all case studies <ArrowUpRight size={16} aria-hidden="true" />
+              {t("Explore all case studies")} <ArrowUpRight size={16} aria-hidden="true" />
             </Link>
           </div>
 
@@ -774,7 +775,7 @@ export function AboutFoldedAlloy() {
                 <div className={mirror.caseVisual}>
                   <Image
                     src={work.leadImage.src}
-                    alt={work.leadImage.alt}
+                    alt={t(work.leadImage.alt)}
                     fill
                     className={mirror.caseLeadImg}
                     sizes={
@@ -796,22 +797,22 @@ export function AboutFoldedAlloy() {
                   />
                   <div className={mirror.caseBadges}>
                     <span>{work.index}</span>
-                    <span>{work.stage}</span>
+                    <span>{t(work.stage)}</span>
                   </div>
                   <span className={`${mirror.caseHoverCue} ${styles.hoverOnlyCue}`}>
-                    Hover for seam detail
+                    {t("Hover for seam detail")}
                   </span>
                 </div>
 
                 <div className={mirror.caseBody}>
-                  <p className={mirror.caseCat}>{work.category}</p>
+                  <p className={mirror.caseCat}>{t(work.category)}</p>
                   <div className={mirror.caseTitleRow}>
-                    <h3>{work.title}</h3>
+                    <h3>{t(work.title)}</h3>
                     <span className={mirror.caseArrowBtn} aria-hidden="true">
                       <ArrowUpRight size={18} />
                     </span>
                   </div>
-                  <p className={mirror.caseSummary}>{work.summary}</p>
+                  <p className={mirror.caseSummary}>{t(work.summary)}</p>
                 </div>
               </Link>
             ))}
@@ -824,15 +825,15 @@ export function AboutFoldedAlloy() {
         <div className={mirror.container}>
           <div className={mirror.registerTop}>
             <div>
-              <p className={mirror.eyebrow}>05 · Project Archive · 2016–2026</p>
+              <p className={mirror.eyebrow}>{t("05 · Project Archive · 2016–2026")}</p>
               <h2 id="archive-title" className={mirror.sectionTitle}>
-                Destinations built <span className={mirror.displayItalic}>across cities.</span>
+                {t("Destinations built")} <span className={mirror.displayItalic}>{t("across cities.")}</span>
               </h2>
             </div>
             <div
               className={mirror.filterGroup}
               role="group"
-              aria-label="Filter project archive by region"
+              aria-label={t("Filter project archive by region")}
             >
               {REGION_FILTERS.map((item) => (
                 <button
@@ -845,7 +846,7 @@ export function AboutFoldedAlloy() {
                     setShowAllRecords(false);
                   }}
                 >
-                  {item}
+                  {t(item)}
                 </button>
               ))}
             </div>
@@ -853,7 +854,7 @@ export function AboutFoldedAlloy() {
 
           <ul
             className={mirror.brandStrip}
-            aria-label="Luxury maisons represented in project archive"
+            aria-label={t("Luxury maisons represented in project archive")}
           >
             {projectBrands.map((brand) => (
               <li key={brand.name}>
@@ -871,13 +872,13 @@ export function AboutFoldedAlloy() {
           <div className={mirror.ledger}>
             {visibleRecords.map((rec) => (
               <div key={rec.id} className={mirror.ledgerRow}>
-                <span className={mirror.ledgerPeriod}>{rec.period}</span>
+                <span className={mirror.ledgerPeriod} dir="ltr">{rec.period}</span>
                 <strong className={mirror.ledgerBrand}>{rec.brand}</strong>
                 <span className={mirror.ledgerPlace}>
-                  {rec.place}
-                  {rec.scope ? ` · ${rec.scope}` : ""}
+                  {t(rec.place)}
+                  {rec.scope ? ` · ${t(rec.scope)}` : ""}
                 </span>
-                <span className={mirror.ledgerCity}>{rec.location}</span>
+                <span className={mirror.ledgerCity}>{t(rec.location)}</span>
               </div>
             ))}
           </div>
@@ -890,12 +891,11 @@ export function AboutFoldedAlloy() {
                 onClick={() => setShowAllRecords((v) => !v)}
               >
                 {showAllRecords
-                  ? "Show fewer records"
-                  : `View all ${filteredRecords.length} project records`}
+                  ? t("Show fewer records")
+                  : t("View all {count} project records").replace("{count}", String(filteredRecords.length))}
               </button>
               <span className={mirror.registerNote}>
-                Selected project experience from Guoyao Metal’s 2016–2026 archive. Brand names
-                record fabrication experience, not direct endorsement.
+                {t("Selected project experience from Guoyao Metal’s 2016–2026 archive. Brand names record fabrication experience, not direct endorsement.")}
               </span>
             </div>
           )}
@@ -920,32 +920,30 @@ export function AboutFoldedAlloy() {
         <div className={`${mirror.container} ${mirror.footerInner}`}>
           <div className={mirror.footerCard}>
             <div className={mirror.footerMain}>
-              <p className={mirror.eyebrow}>Start a Fabrication Brief</p>
+              <p className={mirror.eyebrow}>{commonText(locale, "Start a Fabrication Brief")}</p>
               <h2 id="brief-title">
-                Tell us what <span className={mirror.displayItalic}>you’re building.</span>
+                {t("Tell us what")} <span className={mirror.displayItalic}>{t("you’re building.")}</span>
               </h2>
               <p className={mirror.footerLead}>
-                Share architectural drawings, reference photography, approximate dimensions, and
-                finish expectations with our Guangzhou engineering team for feasibility review and
-                sample quoting.
+                {t("Share architectural drawings, reference photography, approximate dimensions, and finish expectations with our Guangzhou engineering team for feasibility review and sample quoting.")}
               </p>
               <div className={mirror.heroActions}>
                 <InquiryButton className={mirror.moltenCtaLg}>
-                  Discuss Your Project <ArrowUpRight size={17} aria-hidden="true" />
+                  {commonText(locale, "Discuss Your Project")} <ArrowUpRight size={17} aria-hidden="true" />
                 </InquiryButton>
-                <a href={`mailto:${SALES_EMAIL}`} className={mirror.outlineCta}>
+                <a href={`mailto:${SALES_EMAIL}`} dir="ltr" className={mirror.outlineCta}>
                   {SALES_EMAIL}
                 </a>
               </div>
             </div>
 
             <div className={mirror.checklistBox}>
-              <h3>Recommended Brief Package</h3>
+              <h3>{commonText(locale, "Recommended Brief Package")}</h3>
               <ul>
                 {BRIEF_CHECKLIST.map((item) => (
                   <li key={item.num}>
                     <span>{item.num}</span>
-                    <p>{item.label}</p>
+                    <p>{commonText(locale, item.label)}</p>
                   </li>
                 ))}
               </ul>
@@ -953,16 +951,16 @@ export function AboutFoldedAlloy() {
           </div>
 
           <div className={`${mirror.footerBottom} ${alloyStyles.footerBottom}`}>
-            <a href="#about-top" className={mirror.brand} aria-label="Guoyao Metal, back to top">
+            <a href="#about-top" className={mirror.brand} dir="ltr" aria-label={commonText(locale, "Guoyao Metal, back to top")}>
               <span className={mirror.brandOrb} aria-hidden="true" />
               <span>GUOYAO</span>
               <span className={mirror.brandSub}>METAL</span>
             </a>
             <div className={`${mirror.footerLinks} ${alloyStyles.footerLinks}`}>
-              <Link href="/">Home</Link>
-              <Link href="/case-studies">Case Studies</Link>
-              <Link href="/blog">Technical Journal</Link>
-              <Link href="/about">About Guoyao</Link>
+              <Link href="/">{commonText(locale, "Home")}</Link>
+              <Link href="/case-studies">{commonText(locale, "Case Studies")}</Link>
+              <Link href="/blog">{commonText(locale, "Technical Journal")}</Link>
+              <Link href="/about">{commonText(locale, "About Guoyao")}</Link>
             </div>
             <CapabilityFooterLinks className={`${mirror.footerLinks} ${alloyStyles.footerLinks} ${alloyStyles.footerCapabilities}`} />
           </div>

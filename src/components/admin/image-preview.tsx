@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import type { PreviewLabels } from "@/i18n/editorial-media";
 import { X, ZoomIn } from "lucide-react";
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
@@ -8,10 +9,12 @@ import { createPortal } from "react-dom";
 export function ImagePreviewDialog({
   src,
   alt,
+  labels,
   onClose,
 }: {
   src: string;
   alt: string;
+  labels?: PreviewLabels;
   onClose: () => void;
 }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -83,12 +86,12 @@ export function ImagePreviewDialog({
     >
       <div className="m-auto flex h-full max-h-[960px] w-full max-w-7xl flex-col overflow-hidden rounded-2xl bg-[#161916] shadow-2xl">
         <div className="flex shrink-0 items-center justify-between gap-4 border-b border-white/15 px-4 py-2">
-          <h2 id={titleId} className="text-sm font-bold">Image preview</h2>
+          <h2 id={titleId} className="text-sm font-bold">{labels?.title ?? "Image preview"}</h2>
           <button
             ref={closeButtonRef}
             type="button"
             onClick={onClose}
-            aria-label="Close image preview"
+            aria-label={labels?.close ?? "Close image preview"}
             className="grid size-11 shrink-0 place-items-center rounded-full hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
             <X className="size-5" aria-hidden="true" />
@@ -97,7 +100,7 @@ export function ImagePreviewDialog({
         <div className="relative min-h-0 flex-1">
           {failed ? (
             <p role="alert" className="grid h-full place-items-center p-6 text-center text-sm">
-              This image could not be loaded. Close the preview and check the image URL.
+              {labels?.failed ?? "This image could not be loaded. Close the preview and check the image URL."}
             </p>
           ) : (
             <Image
@@ -121,11 +124,13 @@ export function ImagePreviewDialog({
 export function ImagePreviewButton({
   src,
   alt,
+  labels,
   children,
   className = "",
 }: {
   src: string;
   alt: string;
+  labels?: PreviewLabels;
   children: ReactNode;
   className?: string;
 }) {
@@ -136,16 +141,16 @@ export function ImagePreviewButton({
       <button
         type="button"
         aria-haspopup="dialog"
-        aria-label={`Enlarge image: ${alt || "Image preview"}`}
+        aria-label={`${labels?.enlargeLabel ?? "Enlarge image:"} ${alt || labels?.title || "Image preview"}`}
         className={`relative block w-full cursor-zoom-in overflow-hidden text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] ${className}`}
         onClick={() => setOpen(true)}
       >
         {children}
         <span aria-hidden="true" className="pointer-events-none absolute bottom-3 right-3 flex items-center gap-1.5 rounded-full bg-black/70 px-3 py-1.5 text-xs font-bold text-white">
-          <ZoomIn className="size-4" /> Enlarge
+          <ZoomIn className="size-4" /> {labels?.enlarge ?? "Enlarge"}
         </span>
       </button>
-      {open && <ImagePreviewDialog key={src} src={src} alt={alt} onClose={() => setOpen(false)} />}
+      {open && <ImagePreviewDialog key={src} src={src} alt={alt} labels={labels} onClose={() => setOpen(false)} />}
     </>
   );
 }

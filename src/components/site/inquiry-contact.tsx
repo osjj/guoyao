@@ -4,7 +4,10 @@ import { createContext, useContext, useEffect, useId, useRef, useState, type For
 import { usePathname } from "next/navigation";
 import { ArrowRight, ArrowUp, CheckCircle2, X } from "lucide-react";
 import { EnvelopeSimple, WhatsappLogo } from "@phosphor-icons/react";
-import { inquiryAttribution, inquiryMessage, inquirySchema, SALES_EMAIL, type InquiryContext } from "@/lib/inquiries";
+import { useLocale } from "./locale-provider";
+import { commonText } from "@/i18n/common";
+import { inquiryError, inquiryText, localizedInquiryMessage } from "@/i18n/inquiry";
+import { inquiryAttribution, inquirySchema, SALES_EMAIL, type InquiryContext } from "@/lib/inquiries";
 import { SALES_WHATSAPP_CONTACTS } from "@/lib/site-identity";
 import { inquiryAnalytics } from "@/lib/inquiry-analytics";
 import styles from "./inquiry-contact.module.css";
@@ -29,6 +32,7 @@ function WhatsAppContactPicker({
   const container = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const pointerType = useRef("");
+  const locale = useLocale();
   const panelId = useId();
 
   useEffect(() => {
@@ -68,10 +72,10 @@ function WhatsAppContactPicker({
       ref={trigger}
       type="button"
       className={`${styles.headerContactBtn} ${styles.headerWhatsappBtn}`}
-      aria-label="Choose a WhatsApp number"
+      aria-label={inquiryText(locale, "Choose a WhatsApp number")}
       aria-expanded={open}
       aria-controls={panelId}
-      title="Chat on WhatsApp"
+      title={inquiryText(locale, "Chat on WhatsApp")}
       onPointerDown={(event) => { pointerType.current = event.pointerType; }}
       onClick={(event) => { setAnimated(event.detail > 0); setOpen((current) => event.detail > 0 && pointerType.current === "mouse" ? true : !current); }}
     >
@@ -86,9 +90,9 @@ function WhatsAppContactPicker({
       data-motion={animated}
     >
       <div className={styles.headerWhatsappChoices}>
-        <p>Chat on WhatsApp</p>
+        <p>{inquiryText(locale, "Chat on WhatsApp")}</p>
         {SALES_WHATSAPP_CONTACTS.map(({ phone, href }) => <a key={href} href={href} target="_blank" rel="noopener noreferrer" aria-label={`WhatsApp ${phone}`}>
-          <WhatsappLogo size={18} weight="regular" aria-hidden="true" />{phone}
+          <WhatsappLogo size={18} weight="regular" aria-hidden="true" /><bdi dir="ltr">{phone}</bdi>
         </a>)}
       </div>
     </div>
@@ -96,17 +100,18 @@ function WhatsAppContactPicker({
 }
 
 export function HeaderContactBar() {
+  const locale = useLocale();
   const pathname = usePathname();
   return (
-    <div className={styles.headerContactGroup} role="group" aria-label="Direct contact" data-contact-location="header_bar">
+    <div className={styles.headerContactGroup} role="group" aria-label={inquiryText(locale, "Direct contact")} data-contact-location="header_bar">
       <a
         href={`mailto:${SALES_EMAIL}`}
         className={styles.headerContactBtn}
-        aria-label={`Email ${SALES_EMAIL}`}
+        aria-label={`${inquiryText(locale, "Email")} ${SALES_EMAIL}`}
         title={SALES_EMAIL}
       >
         <EnvelopeSimple size={17} weight="regular" aria-hidden="true" />
-        <span className={styles.headerContactLabel}>Email</span>
+        <span className={styles.headerContactLabel}>{inquiryText(locale, "Email")}</span>
       </a>
       <WhatsAppContactPicker key={pathname} showLabel placement="down" />
     </div>
@@ -114,6 +119,7 @@ export function HeaderContactBar() {
 }
 
 export function InquiryProvider({ children }: { children: ReactNode }) {
+  const locale = useLocale();
   const pathname = usePathname();
   const [request, setRequest] = useState<{ id: string; product?: InquiryContext; sourcePath: string; productSlug?: string; animate: boolean } | null>(null);
   const [showBackToTop, setShowBackToTop] = useState(false);
@@ -167,13 +173,13 @@ export function InquiryProvider({ children }: { children: ReactNode }) {
         type="button"
         className={styles.backToTopBtn}
         onClick={scrollToTop}
-        aria-label="Scroll to top"
-        title="Back to top"
+        aria-label={commonText(locale, "Back to top")}
+        title={commonText(locale, "Back to top")}
         tabIndex={showBackToTop ? 0 : -1}
         aria-hidden={!showBackToTop}
       >
         <ArrowUp size={19} aria-hidden="true" />
-        <span aria-hidden="true">Top</span>
+        <span aria-hidden="true">{commonText(locale, "Top")}</span>
       </button>
     </div>
     {request && <InquiryModal key={request.id} submissionId={request.id} product={request.product} sourcePath={request.sourcePath} productSlug={request.productSlug} animateOpen={request.animate} onClose={() => setRequest(null)} />}
@@ -181,12 +187,14 @@ export function InquiryProvider({ children }: { children: ReactNode }) {
 }
 
 function InquiryModal({ submissionId, product, sourcePath, productSlug, animateOpen, onClose }: { submissionId: string; product?: InquiryContext; sourcePath: string; productSlug?: string; animateOpen: boolean; onClose: () => void }) {
+  const locale = useLocale();
   const { dialog, close } = useDialogMotion(animateOpen, onClose);
+  const [regions] = useState(() => new Intl.DisplayNames([locale], { type: "region" }));
   const submitting = useRef(false);
   const [busy, setBusy] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState("");
-  const [values, setValues] = useState({ email: "", countryCode: "", phone: "", name: "", companyName: "", message: inquiryMessage(product), website: "" });
+  const [values, setValues] = useState({ email: "", countryCode: "", phone: "", name: "", companyName: "", message: localizedInquiryMessage(locale, product), website: "" });
 
   function change(field: keyof typeof values, value: string) { setValues((current) => ({ ...current, [field]: value })); }
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -210,49 +218,51 @@ function InquiryModal({ submissionId, product, sourcePath, productSlug, animateO
 
   return <dialog ref={dialog} className={styles.dialog} aria-labelledby="inquiry-title" aria-describedby={success ? "inquiry-received" : "inquiry-description"} onCancel={(event) => { event.preventDefault(); if (!busy) close(false); }} onClick={(event) => { if (event.target === event.currentTarget && !busy) close(event.detail > 0); }}>
     <div className={styles.panel}>
-      <button type="button" className={styles.close} aria-label="Close inquiry" disabled={busy} onClick={event => close(event.detail > 0)}><X size={23} /></button>
+      <button type="button" className={styles.close} aria-label={inquiryText(locale, "Close inquiry")} disabled={busy} onClick={event => close(event.detail > 0)}><X size={23} /></button>
       {success ? <div className={styles.success} role="status">
         <CheckCircle2 size={48} aria-hidden="true" />
-        <p className={styles.kicker}>A CONVERSATION BEGINS</p>
-        <h2 id="inquiry-title">Your project enquiry<br />has been received.</h2>
-        <p id="inquiry-received">Thank you for sharing the details. Your message and contact information have been saved for our team to review.</p>
-        <button type="button" className={styles.submit} onClick={event => close(event.detail > 0)}>Continue exploring <ArrowRight size={18} /></button>
+        <p className={styles.kicker}>{inquiryText(locale, "A CONVERSATION BEGINS")}</p>
+        <h2 id="inquiry-title">{inquiryText(locale, "Your project enquiry")}<br /> {inquiryText(locale, "has been received.")}</h2>
+        <p id="inquiry-received">{inquiryText(locale, "Thank you for sharing the details. Your message and contact information have been saved for our team to review.")}</p>
+        <button type="button" className={styles.submit} onClick={event => close(event.detail > 0)}>{inquiryText(locale, "Continue exploring")} <ArrowRight size={18} /></button>
       </div> : <>
         <div className={styles.intro}>
-          <p className={styles.kicker}>LET’S TALK MATERIALS</p>
-          <h2 id="inquiry-title">Start with<br /> an idea.</h2>
-          <p id="inquiry-description" className={styles.description}>Tell us about the space, the material, and the detail you have in mind.</p>
+          <p className={styles.kicker}>{inquiryText(locale, "LET’S TALK MATERIALS")}</p>
+          <h2 id="inquiry-title">{inquiryText(locale, "Start with")}<br /> {inquiryText(locale, "an idea.")}</h2>
+          <p id="inquiry-description" className={styles.description}>{inquiryText(locale, "Tell us about the space, the material, and the detail you have in mind.")}</p>
           <div className={styles.directContact} data-contact-location="inquiry_form">
-            <span>Prefer a direct conversation?</span>
+            <span>{inquiryText(locale, "Prefer a direct conversation?")}</span>
             <a href={`mailto:${SALES_EMAIL}`}><EnvelopeSimple size={18} aria-hidden="true" />{SALES_EMAIL}</a>
-            {SALES_WHATSAPP_CONTACTS.map(({ phone, href }) => <a key={href} href={href} target="_blank" rel="noopener noreferrer"><WhatsappLogo size={19} aria-hidden="true" />{phone}</a>)}
+            {SALES_WHATSAPP_CONTACTS.map(({ phone, href }) => <a key={href} href={href} target="_blank" rel="noopener noreferrer"><WhatsappLogo size={19} aria-hidden="true" /><bdi dir="ltr">{phone}</bdi></a>)}
           </div>
-          <p className={styles.note}>Project context is a good place to begin. Drawings, dimensions and finish references can follow in the conversation.</p>
+          <p className={styles.note}>{inquiryText(locale, "Project context is a good place to begin. Drawings, dimensions and finish references can follow in the conversation.")}</p>
         </div>
-        <form className={styles.form} onSubmit={submit} aria-busy={busy}>
+        <form className={styles.form} noValidate={locale !== "en"} onSubmit={submit} aria-busy={busy}>
           {product && <p className={styles.product}>{product.name}{product.sku ? ` · ${product.sku}` : ""}</p>}
           <fieldset disabled={busy} className={styles.fields}>
-            <label className={`${styles.field} ${styles.fullWidth}`}><span>Email <b>*</b></span><div className={styles.inputWrap}>
-              <input autoFocus name="email" type="email" autoComplete="email" required maxLength={100} placeholder="you@company.com" value={values.email} onChange={(e) => change("email", e.target.value)} />
+            <label className={`${styles.field} ${styles.fullWidth}`}><span>{inquiryText(locale, "Email")} <b>*</b></span><div className={styles.inputWrap}>
+              <input autoFocus dir="ltr" name="email" type="email" autoComplete="email" required maxLength={100} placeholder="you@company.com" value={values.email} onChange={(e) => change("email", e.target.value)} />
             </div></label>
-            <label className={styles.field}><span>Name <b>*</b></span><div className={styles.inputWrap}><input name="name" autoComplete="name" required maxLength={100} placeholder="Your name" value={values.name} onChange={(e) => change("name", e.target.value)} /></div></label>
-            <label className={styles.field}><span>Company <em>(optional)</em></span><div className={styles.inputWrap}><input name="companyName" autoComplete="organization" maxLength={200} placeholder="Company or studio" value={values.companyName} onChange={(e) => change("companyName", e.target.value)} /></div></label>
-            <div className={`${styles.field} ${styles.fullWidth}`}><label htmlFor="inquiry-phone">Mobile / WhatsApp <em>(optional)</em></label>
+            <label className={styles.field}><span>{inquiryText(locale, "Name")} <b>*</b></span><div className={styles.inputWrap}><input dir="auto" name="name" autoComplete="name" required maxLength={100} placeholder={inquiryText(locale, "Your name")} value={values.name} onChange={(e) => change("name", e.target.value)} /></div></label>
+            <label className={styles.field}><span>{inquiryText(locale, "Company")} <em>{inquiryText(locale, "(optional)")}</em></span><div className={styles.inputWrap}><input dir="auto" name="companyName" autoComplete="organization" maxLength={200} placeholder={inquiryText(locale, "Company or studio")} value={values.companyName} onChange={(e) => change("companyName", e.target.value)} /></div></label>
+            <div className={`${styles.field} ${styles.fullWidth}`}><label htmlFor="inquiry-phone">{inquiryText(locale, "Mobile / WhatsApp")} <em>{inquiryText(locale, "(optional)")}</em></label>
               <div className={styles.phoneRow}>
-                <input name="countryCode" aria-label="Country calling code" type="tel" list="inquiry-country-codes" placeholder="Code" autoComplete="tel-country-code" maxLength={5} value={values.countryCode} onChange={(e) => change("countryCode", e.target.value)} />
+                <input name="countryCode" aria-label={inquiryText(locale, "Country calling code")} type="tel" list="inquiry-country-codes" placeholder={inquiryText(locale, "Code")} autoComplete="tel-country-code" maxLength={5} value={values.countryCode} onChange={(e) => change("countryCode", e.target.value)} />
                 <datalist id="inquiry-country-codes">
-                  {[["+1", "US / Canada"], ["+44", "UK"], ["+86", "China"], ["+91", "India"], ["+971", "UAE"], ["+966", "Saudi Arabia"], ["+20", "Egypt"], ["+49", "Germany"], ["+33", "France"], ["+61", "Australia"], ["+55", "Brazil"], ["+27", "South Africa"], ["+234", "Nigeria"], ["+7", "Russia / Kazakhstan"], ["+90", "Türkiye"], ["+62", "Indonesia"], ["+60", "Malaysia"], ["+65", "Singapore"], ["+81", "Japan"], ["+82", "South Korea"]].map(([code, country]) => <option key={code} value={code}>{country}</option>)}
+                  {[["+1", "US", "CA"], ["+44", "GB"], ["+86", "CN"], ["+91", "IN"], ["+971", "AE"], ["+966", "SA"], ["+20", "EG"], ["+49", "DE"], ["+33", "FR"], ["+61", "AU"], ["+55", "BR"], ["+27", "ZA"], ["+234", "NG"], ["+7", "RU", "KZ"], ["+90", "TR"], ["+62", "ID"], ["+60", "MY"], ["+65", "SG"], ["+81", "JP"], ["+82", "KR"]].map(([code, ...countries]) => (
+                    <option key={code} value={code}>{countries.map((country) => regions.of(country)).join(" / ")}</option>
+                  ))}
                 </datalist>
-                <div className={styles.inputWrap}><input id="inquiry-phone" name="phone" type="tel" autoComplete="tel-national" maxLength={100} placeholder="Mobile number" value={values.phone} onChange={(e) => change("phone", e.target.value)} /></div>
+                <div className={styles.inputWrap}><input id="inquiry-phone" name="phone" type="tel" autoComplete="tel-national" maxLength={100} placeholder={inquiryText(locale, "Mobile number")} value={values.phone} onChange={(e) => change("phone", e.target.value)} /></div>
               </div>
-              <p className={styles.hint}>Select or enter your country code, e.g. +86.</p>
+              <p className={styles.hint}>{inquiryText(locale, "Select or enter your country code, e.g. +86.")}</p>
             </div>
-            <label className={`${styles.field} ${styles.fullWidth}`}><span>Project details <b>*</b></span><div className={styles.inputWrap}><textarea name="message" required maxLength={1000} rows={product?.brief ? 8 : 5} placeholder="Share your project context, materials, approximate dimensions, and the finish you have in mind." value={values.message} onChange={(e) => change("message", e.target.value)} /><small>{values.message.length}/1000</small></div></label>
+            <label className={`${styles.field} ${styles.fullWidth}`}><span>{inquiryText(locale, "Project details")} <b>*</b></span><div className={styles.inputWrap}><textarea dir="auto" name="message" required maxLength={1000} rows={product?.brief ? 8 : 5} placeholder={inquiryText(locale, "Share your project context, materials, approximate dimensions, and the finish you have in mind.")} value={values.message} onChange={(e) => change("message", e.target.value)} /><small>{values.message.length}/1000</small></div></label>
             <label className={styles.trap} aria-hidden="true">Website<input tabIndex={-1} autoComplete="off" name="website" value={values.website} onChange={(e) => change("website", e.target.value)} /></label>
           </fieldset>
-          {error && <p className={styles.error} role="alert">{error}</p>}
-          <button className={styles.submit} type="submit" disabled={busy}>{busy ? "Sending your enquiry…" : "Send project enquiry"}<ArrowRight size={20} aria-hidden="true" /></button>
-          <p className={styles.privacy}>We use your contact details to respond to this inquiry.</p>
+          {error && <p className={styles.error} role="alert">{inquiryError(locale, error)}</p>}
+          <button className={styles.submit} type="submit" disabled={busy}>{inquiryText(locale, busy ? "Sending your enquiry…" : "Send project enquiry")}<ArrowRight size={20} aria-hidden="true" /></button>
+          <p className={styles.privacy}>{inquiryText(locale, "We use your contact details to respond to this inquiry.")}</p>
         </form>
       </>}
     </div>

@@ -1,6 +1,8 @@
 "use client";
 
-import Link from "next/link";
+import { SiteLink as Link, useLocale } from "./locale-provider";
+import { unlocalizedPath } from "@/i18n/routing";
+import { commonText } from "@/i18n/common";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { BRIEF_CHECKLIST } from "@/data/homepage-redesign-data";
@@ -13,7 +15,9 @@ import mirror from "./home-styles/style-10-liquid.module.css";
 import alloyStyles from "./home-styles/style-13-folded-alloy.module.css";
 
 export function SiteFooter() {
-  const pathname = usePathname();
+  const locale = useLocale();
+  const pathname = unlocalizedPath(usePathname());
+  const t = (source: string) => commonText(locale, source);
   if (pathname === "/" || pathname === "/about") return null;
 
   return (
@@ -30,17 +34,16 @@ export function SiteFooter() {
       <div className={`${mirror.container} ${mirror.footerInner}`}>
         <div className={mirror.footerCard}>
           <div className={mirror.footerMain}>
-            <p className={mirror.eyebrow}>Start a Fabrication Brief</p>
+            <p className={mirror.eyebrow}>{t("Start a Fabrication Brief")}</p>
             <h2 id="site-footer-brief-title">
-              Send your drawings. <span className={mirror.displayItalic}>We’ll shape the alloy.</span>
+              {t("Send your drawings.")} <span className={mirror.displayItalic}>{t("We’ll shape the alloy.")}</span>
             </h2>
             <p className={mirror.footerLead}>
-              Share architectural plans, surface samples, or concept Rhino models with our Guangzhou
-              engineering team for technical feasibility review and sample quoting.
+              {t("Share architectural plans, surface samples, or concept Rhino models with our Guangzhou engineering team for technical feasibility review and sample quoting.")}
             </p>
             <div className={mirror.heroActions}>
               <InquiryButton className={mirror.moltenCtaLg}>
-                Discuss Your Project <ArrowUpRight size={17} aria-hidden="true" />
+                {t("Discuss Your Project")} <ArrowUpRight size={17} aria-hidden="true" />
               </InquiryButton>
               <a href={`mailto:${SALES_EMAIL}`} className={mirror.outlineCta}>
                 {SALES_EMAIL}
@@ -49,12 +52,12 @@ export function SiteFooter() {
           </div>
 
           <div className={mirror.checklistBox}>
-            <h3>Recommended Brief Package</h3>
+            <h3>{t("Recommended Brief Package")}</h3>
             <ul>
               {BRIEF_CHECKLIST.map((item) => (
                 <li key={item.num}>
                   <span>{item.num}</span>
-                  <p>{item.label}</p>
+                  <p>{t(item.label)}</p>
                 </li>
               ))}
             </ul>
@@ -63,7 +66,7 @@ export function SiteFooter() {
 
         <div className={`${mirror.footerBottom} ${alloyStyles.footerBottom}`}>
           <div style={{ display: "flex", alignItems: "center", gap: "18px", flexWrap: "wrap" }}>
-            <a href="#main-content" className={mirror.brand} aria-label="Guoyao Metal, back to top">
+            <a href="#main-content" className={mirror.brand} dir="ltr" aria-label={t("Guoyao Metal, back to top")}>
               <span className={mirror.brandOrb} aria-hidden="true" />
               <span>GUOYAO</span>
               <span className={mirror.brandSub}>METAL</span>
@@ -72,13 +75,13 @@ export function SiteFooter() {
           </div>
           <nav
             className={`${mirror.footerLinks} ${alloyStyles.footerLinks}`}
-            aria-label="Footer navigation"
+            aria-label={t("Footer navigation")}
           >
-            <Link href="/">Home</Link>
-            <Link href="/case-studies">Case Studies</Link>
-            <Link href="/blog">Technical Journal</Link>
-            <Link href="/about">About Guoyao</Link>
-            <a href="#main-content">Back to top ↑</a>
+            <Link href="/">{t("Home")}</Link>
+            <Link href="/case-studies">{t("Case Studies")}</Link>
+            <Link href="/blog">{t("Technical Journal")}</Link>
+            <Link href="/about">{t("About Guoyao")}</Link>
+            <a href="#main-content">{t("Back to top")} ↑</a>
           </nav>
           <CapabilityFooterLinks className={`${mirror.footerLinks} ${alloyStyles.footerLinks} ${alloyStyles.footerCapabilities}`} />
         </div>

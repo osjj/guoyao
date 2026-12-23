@@ -1,5 +1,7 @@
 import Image from "next/image";
-import Link from "next/link";
+import { SiteLink as Link } from "@/components/site/locale-provider";
+import type { Locale } from "@/i18n/routing";
+import { capabilityLabels } from "@/i18n/capabilities";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { CAPABILITIES_PATH, type CapabilityPageData } from "@/data/capabilities";
 import type { PublicCaseStudySummary } from "@/lib/public-case-studies";
@@ -10,14 +12,17 @@ import alloy from "./alloy-subpages.module.css";
 import styles from "./capabilities.module.css";
 
 export function CapabilityDetail({
+  locale,
   capability,
   caseStudies,
   articles,
 }: {
+  locale: Locale;
   capability: CapabilityPageData;
   caseStudies: readonly PublicCaseStudySummary[];
   articles: readonly PublicBlogPostSummary[];
 }) {
+  const ui = capabilityLabels(locale);
   const { heroImage } = capability;
   const inquiry = { name: capability.inquiryProductName };
 
@@ -25,12 +30,12 @@ export function CapabilityDetail({
     <div className={`${alloy.page} ${styles.page}`}>
       <header className={`${styles.wrap} ${styles.hero}`}>
         <div className={styles.heroCopy}>
-          <Link className={styles.back} href={CAPABILITIES_PATH}><ArrowLeft size={15} aria-hidden="true" /> All capabilities</Link>
+          <Link className={styles.back} href={CAPABILITIES_PATH}><ArrowLeft size={15} aria-hidden="true" /> {ui.back}</Link>
           <p className={styles.label}>{capability.eyebrow}</p>
           <h1>{capability.h1}</h1>
           <p className={styles.lead}>{capability.lead}</p>
           <InquiryButton className={styles.action} product={inquiry}>
-            Discuss your project <ArrowUpRight size={17} aria-hidden="true" />
+            {ui.discuss} <ArrowUpRight size={17} aria-hidden="true" />
           </InquiryButton>
         </div>
         <figure className={styles.heroFigure}>
@@ -52,10 +57,10 @@ export function CapabilityDetail({
         <div className={styles.tableRegion} role="region" aria-labelledby="specification-scope" tabIndex={0}>
           <table>
             <thead><tr>
-              <th scope="col">Typical assemblies</th>
-              <th scope="col">Base alloys</th>
-              <th scope="col">Finish systems</th>
-              <th scope="col">Verification standard</th>
+              <th scope="col">{ui.assembly}</th>
+              <th scope="col">{ui.alloys}</th>
+              <th scope="col">{ui.finishes}</th>
+              <th scope="col">{ui.verification}</th>
             </tr></thead>
             <tbody>
               {capability.scopeMatrix.map(([assembly, alloy, finish, verification]) => (
@@ -85,7 +90,7 @@ export function CapabilityDetail({
             <div className={styles.gallery}>
               {photos.map(({ src, alt, caption, width, height }) => (
                 <figure key={src}>
-                  <Link href={src} target="_blank" rel="noopener noreferrer" aria-label={`View full image: ${alt}`}>
+                  <Link href={src} target="_blank" rel="noopener noreferrer" aria-label={`${ui.fullImage} — ${alt}`}>
                     <Image src={src} alt={alt} width={width} height={height} sizes="(max-width: 650px) 92vw, (max-width: 950px) 45vw, 30vw" />
                   </Link>
                   <figcaption>{caption}</figcaption>
@@ -107,7 +112,7 @@ export function CapabilityDetail({
 
       {caseStudies.length > 0 && (
         <section className={`${styles.wrap} ${styles.section}`} aria-labelledby="related-projects">
-          <h2 id="related-projects">Published case studies</h2>
+          <h2 id="related-projects">{ui.projects}</h2>
           <div className={styles.relatedProjects}>
             {caseStudies.map((study) => (
               <Link key={study.slug} className={styles.projectCard} href={`/case-studies/${study.slug}`}>
@@ -133,7 +138,7 @@ export function CapabilityDetail({
       )}
 
       <section className={`${styles.wrap} ${styles.section} ${styles.engineering}`} aria-labelledby="buyer-faq">
-        <h2 id="buyer-faq">Questions before you specify</h2>
+        <h2 id="buyer-faq">{ui.faq}</h2>
         <dl className={styles.faq}>
           {capability.buyerFaqs.map(({ question, answer }) => (
             <div key={question}><dt>{question}</dt><dd>{answer}</dd></div>
@@ -143,7 +148,7 @@ export function CapabilityDetail({
 
       {articles.length > 0 && (
         <section className={`${styles.wrap} ${styles.section}`} aria-labelledby="related-reading">
-          <h2 id="related-reading">Related technical reading</h2>
+          <h2 id="related-reading">{ui.reading}</h2>
           <ul className={styles.articleLinks}>
             {articles.map((article) => (
               <li key={article.slug}><Link href={`/blog/${article.slug}`}>{article.title} <ArrowUpRight size={16} aria-hidden="true" /></Link></li>
@@ -153,9 +158,9 @@ export function CapabilityDetail({
       )}
 
       <section className={`${styles.wrap} ${styles.section} ${styles.closing}`} aria-labelledby="capability-inquiry">
-        <div><h2 id="capability-inquiry">Share your project drawings</h2><p>Send the scope, finish references and key site constraints so we can review the work with you.</p></div>
+        <div><h2 id="capability-inquiry">{ui.share}</h2><p>{ui.review}</p></div>
         <InquiryButton className={styles.action} product={inquiry}>
-          Start a project enquiry <ArrowUpRight size={17} aria-hidden="true" />
+          {ui.enquiry} <ArrowUpRight size={17} aria-hidden="true" />
         </InquiryButton>
       </section>
     </div>

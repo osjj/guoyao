@@ -1,5 +1,9 @@
 import Image from "next/image";
-import Link from "next/link";
+import { SiteLink as Link } from "@/components/site/locale-provider";
+import { localizedPath, type Locale } from "@/i18n/routing";
+import { editorial, editorialCategory, editorialDate } from "@/i18n/editorial";
+import { editorialMedia } from "@/i18n/editorial-media";
+import { commonText } from "@/i18n/common";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import type { CustomerCaseStudy } from "@/data/shangri-la-case-study";
 import { getCaseSectionImages, getCaseVideoSectionId } from "@/lib/case-study-content";
@@ -52,11 +56,16 @@ function CaseReadingNote({ slug, sectionId }: { slug: string; sectionId: string 
 export function MetalCaseStudyArticle({
   study,
   preview = false,
+  locale = "en",
 }: {
   study: CustomerCaseStudy;
   preview?: boolean;
+  locale?: Locale;
 }) {
   const siteUrl = getSiteUrl();
+  const t = editorial(locale);
+  const casesUrl = siteUrl + localizedPath(locale, "/case-studies");
+  const videoLabels = locale === "en" ? undefined : editorialMedia[locale].video;
   const videoSectionId = getCaseVideoSectionId(study.sections);
   let conclusionId = "project-reflections";
   let conclusionSuffix = 2;
@@ -77,6 +86,7 @@ export function MetalCaseStudyArticle({
       {
         "@type": "Article",
         headline: study.title,
+        inLanguage: "en",
         description: study.excerpt,
         dateModified: study.updatedAt,
         mainEntityOfPage: `${siteUrl}/case-studies/${study.slug}`,
@@ -96,13 +106,13 @@ export function MetalCaseStudyArticle({
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
-          { "@type": "ListItem", position: 2, name: "Case Studies", item: `${siteUrl}/case-studies` },
+          { "@type": "ListItem", position: 1, name: commonText(locale, "Home"), item: siteUrl + localizedPath(locale, "/") },
+          { "@type": "ListItem", position: 2, name: commonText(locale, "Case Studies"), item: casesUrl },
           {
             "@type": "ListItem",
             position: 3,
             name: study.title,
-            item: `${siteUrl}/case-studies/${study.slug}`,
+            item: `${casesUrl}/${study.slug}`,
           },
         ],
       },
@@ -124,25 +134,24 @@ export function MetalCaseStudyArticle({
         <header className={`${styles.container} ${styles.detailHeader}`}>
           <Link href="/case-studies" className={styles.back}>
             <ArrowLeft size={15} aria-hidden="true" />
-            Back to case studies
+            {t("backCases")}
           </Link>
-          <p className={styles.eyebrow}>{study.category}</p>
-          <h1>{study.title}</h1>
-          <p className={styles.detailSummary}>{study.excerpt}</p>
+          <p className={styles.eyebrow}>{editorialCategory(locale, study.category)}</p>
+          <h1 dir="auto">{study.title}</h1>
+          <p className={styles.detailSummary} dir="auto">{study.excerpt}</p>
           <div className={styles.meta}>
             <span>
-              By <Link href="/about">{SITE_NAME}</Link>
+              {t("author")} <Link href="/about">{SITE_NAME}</Link>
             </span>
             <span>
-              Updated{" "}
+              {t("updated")}{" "}
               <time dateTime={study.updatedAt}>
-                {new Intl.DateTimeFormat("en", { dateStyle: "medium", timeZone: "UTC" }).format(
-                  new Date(study.updatedAt),
-                )}
+                {editorialDate(locale, study.updatedAt)}
               </time>
             </span>
-            <span>Documented Fabrication Record</span>
+            <span>{t("fabricationRecord")}</span>
           </div>
+          {locale !== "en" && <p className={styles.languageNote}>{t("englishProject")}</p>}
         </header>
 
         {study.coverImage && (
@@ -165,18 +174,18 @@ export function MetalCaseStudyArticle({
       <div className={styles.container}>
         <section className={styles.projectIntro} aria-labelledby="project-overview">
           <div>
-            <p className={styles.eyebrow}>The Project Brief</p>
+            <p className={styles.eyebrow}>{t("brief")}</p>
             <h2 id="project-overview">
-              A closer look <span className={styles.displayItalic}>at the brief.</span>
+              {t("briefFirst")} <span className={styles.displayItalic}>{t("briefSecond")}</span>
             </h2>
           </div>
-          <p>{study.introduction}</p>
+          <p lang="en" dir="ltr">{study.introduction}</p>
         </section>
 
         {study.stats.length > 0 && (
-          <dl className={styles.stats} aria-label="Project at a glance">
+          <dl className={styles.stats} aria-label={t("atGlance")}>
             {study.stats.map((stat, index) => (
-              <div key={`${stat.label}-${index}`}>
+              <div lang="en" dir="ltr" key={`${stat.label}-${index}`}>
                 <dt>{stat.label}</dt>
                 <dd>{stat.value}</dd>
               </div>
@@ -188,17 +197,17 @@ export function MetalCaseStudyArticle({
       <div className={`${styles.container} ${styles.readingLayout}`}>
         <aside className={styles.contents}>
           <div className={styles.contentsCard}>
-            <nav aria-label="In this case study">
-              <p className={styles.eyebrow}>Inside the project</p>
+            <nav aria-label={t("caseContents")}>
+              <p className={styles.eyebrow}>{t("inside")}</p>
               <ol>
                 {study.video && (
                   <li>
-                    <a href={`#${videoSectionId}`}>Project video</a>
+                    <a href={`#${videoSectionId}`}>{t("video")}</a>
                   </li>
                 )}
                 {study.sections.map((section, idx) => (
                   <li key={section.id}>
-                    <a href={`#${section.id}`}>
+                    <a href={`#${section.id}`} lang="en" dir="ltr">
                       <span>{String(idx + 1).padStart(2, "0")}</span>
                       {section.navLabel}
                     </a>
@@ -207,19 +216,19 @@ export function MetalCaseStudyArticle({
                 <li>
                   <a href={`#${conclusionId}`}>
                     <span>{String(study.sections.length + 1).padStart(2, "0")}</span>
-                    Project reflections
+                    {t("reflections")}
                   </a>
                 </li>
               </ol>
             </nav>
 
             {relatedLinks.length > 0 && (
-              <nav className={styles.related} aria-label="Related reading">
-                <p className={styles.eyebrow}>Related reading</p>
+              <nav className={styles.related} aria-label={t("related")}>
+                <p className={styles.eyebrow}>{t("related")}</p>
                 <ol>
                   {relatedLinks.map((link, index) => (
                     <li key={`${link.href}-${index}`}>
-                      <Link href={link.href}>
+                      <Link href={link.href} lang="en" dir="ltr">
                         {link.label}
                         <ArrowUpRight size={13} aria-hidden="true" />
                       </Link>
@@ -238,14 +247,14 @@ export function MetalCaseStudyArticle({
               className={styles.projectSection}
               aria-label={study.video.title}
             >
-              <p className={styles.eyebrow}>Project video</p>
-              <h2>{study.video.title}</h2>
-              <CaseStudyVideoPlayer video={study.video} />
+              <p className={styles.eyebrow}>{t("video")}</p>
+              <h2 lang="en" dir="ltr">{study.video.title}</h2>
+              <CaseStudyVideoPlayer video={study.video} locale={locale} labels={videoLabels} />
             </section>
           )}
 
           {study.sections.map((section, index) => (
-            <section id={section.id} key={section.id} className={styles.projectSection}>
+            <section lang="en" dir="ltr" id={section.id} key={section.id} className={styles.projectSection}>
               <p className={styles.eyebrow}>
                 {String(index + 1).padStart(2, "0")} · {section.navLabel}
               </p>
@@ -253,9 +262,9 @@ export function MetalCaseStudyArticle({
               {section.paragraphs.map((paragraph, paragraphIndex) => (
                 <p key={paragraphIndex}>{paragraph}</p>
               ))}
-              <CaseStudyImageGallery images={getCaseSectionImages(section)} label={section.title} />
+              <CaseStudyImageGallery locale={locale} images={getCaseSectionImages(section)} label={section.title} />
               <CaseReadingNote slug={study.slug} sectionId={section.id} />
-              {section.video && <CaseStudyVideoPlayer video={section.video} />}
+              {section.video && <CaseStudyVideoPlayer video={section.video} locale={locale} labels={videoLabels} />}
               {section.points && (
                 <ul className={styles.points}>
                   {section.points.map((point, pointIndex) => (
@@ -301,11 +310,11 @@ export function MetalCaseStudyArticle({
           ))}
 
           <section id={conclusionId} className={styles.projectConclusion}>
-            <p className={styles.eyebrow}>Project reflections</p>
+            <p className={styles.eyebrow}>{t("reflections")}</p>
             <h2>
-              From the brief <span className={styles.displayItalic}>to the detail.</span>
+              {t("conclusionFirst")} <span className={styles.displayItalic}>{t("conclusionSecond")}</span>
             </h2>
-            <p>{study.conclusion}</p>
+            <p lang="en" dir="ltr">{study.conclusion}</p>
           </section>
         </div>
       </div>
@@ -313,20 +322,20 @@ export function MetalCaseStudyArticle({
       <footer className={styles.readingEnd}>
         <div className={`${styles.container} ${styles.readingEndInner}`}>
           <div>
-            <p className={styles.eyebrow}>Continue Exploring</p>
-            <span>Discover more documented architectural metalwork stories.</span>
+            <p className={styles.eyebrow}>{t("continue")}</p>
+            <span>{t("discover")}</span>
           </div>
           <div className={styles.readingEndActions}>
             {!preview && (
               <InquiryButton
                 className={styles.moltenCta}
-                product={{ name: `Similar project to ${study.title}` }}
+                product={{ name: `${t("similarInquiry")} ${study.title}` }}
               >
-                Discuss a similar brief <ArrowUpRight size={16} aria-hidden="true" />
+                {t("discussSimilar")} <ArrowUpRight size={16} aria-hidden="true" />
               </InquiryButton>
             )}
             <Link href="/case-studies" className={styles.outlineBtn}>
-              Explore all case studies <ArrowUpRight size={16} aria-hidden="true" />
+              {t("exploreCases")} <ArrowUpRight size={16} aria-hidden="true" />
             </Link>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SiteDocument, metadata as baseMetadata } from "@/app/site-document";
 import Link from "next/link";
 import { BookOpenText, Boxes, ClipboardCheck, FolderTree, LayoutDashboard, LibraryBig, LogOut, Mail, MoveUpRight, ShieldCheck, MessageSquareText } from "lucide-react";
 import { logoutAdmin } from "@/actions/admin-auth";
@@ -6,8 +7,11 @@ import { Logo } from "@/components/site/logo";
 import { AdminSidebar } from "@/components/admin/admin-sidebar";
 import { getCurrentAdmin } from "@/lib/admin-auth";
 
+export { viewport } from "@/app/site-document";
+
 export const metadata: Metadata = {
-  title: "Admin",
+  ...baseMetadata,
+  title: "Admin | GUOYAO METAL",
   robots: { index: false, follow: false },
 };
 
@@ -23,7 +27,11 @@ const adminNavigation = [
   { href: "/admin/case-studies", label: "Case Studies", icon: ClipboardCheck },
 ] as const;
 
-export default async function AdminLayout({ children }: { children: React.ReactNode }) {
+export default function AdminLayout({ children }: { children: React.ReactNode }) {
+  return <SiteDocument><AdminWorkspace>{children}</AdminWorkspace></SiteDocument>;
+}
+
+async function AdminWorkspace({ children }: { children: React.ReactNode }) {
   const admin = await getCurrentAdmin();
 
   if (!admin) {

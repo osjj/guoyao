@@ -1,4 +1,7 @@
-import type { Metadata } from "next";
+import { editorial } from "@/i18n/editorial";
+import { localizeEditorial } from "@/i18n/editorial-content";
+import { resolveLocale } from "@/i18n/routing";
+import { createPageMetadata } from "@/lib/seo";
 import { getPublishedCaseStudySummaries } from "@/lib/public-case-studies";
 import { loadEditorialContent } from "@/components/site/metal-editorial";
 import { CaseStudiesArchive } from "@/components/site/case-studies-archive";
@@ -6,40 +9,22 @@ import { SITE_NAME } from "@/lib/site-identity";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "Architectural Metalwork Case Studies",
-  description:
-    "Explore published Guoyao Metal project stories, with the material choices, design briefs and architectural details behind each space.",
-  alternates: { canonical: "/case-studies" },
-  openGraph: {
-    title: "Architectural Metalwork Case Studies",
-    type: "website",
-    url: "/case-studies",
-    siteName: SITE_NAME,
-    description:
-      "Explore published Guoyao Metal project stories, with the material choices, design briefs and architectural details behind each space.",
-    images: [
-      {
-        url: "/images/home-projects/column-assembly.webp",
-        alt: "Sculptural metal column cladding during workshop pre-assembly",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Architectural Metalwork Case Studies",
-    description:
-      "Explore published Guoyao Metal project stories, with the material choices, design briefs and architectural details behind each space.",
-    images: [
-      {
-        url: "/images/home-projects/column-assembly.webp",
-        alt: "Sculptural metal column cladding during workshop pre-assembly",
-      },
-    ],
-  },
-};
+type Props = { params: Promise<{ locale?: string }> };
 
-export default async function CaseStudiesPage() {
+export async function generateMetadata({ params }: Props) {
+  const locale = resolveLocale((await params).locale);
+  const t = editorial(locale);
+  return createPageMetadata({
+    locale,
+    title: `${t("casesTitle")} | ${SITE_NAME}`,
+    description: t("casesDescription"),
+    path: "/case-studies",
+    image: { url: "/images/home-projects/column-assembly.webp", alt: t("casesImage") },
+  });
+}
+
+export default async function CaseStudiesPage({ params }: Props) {
+  const locale = resolveLocale((await params).locale);
   const studies = await loadEditorialContent(getPublishedCaseStudySummaries());
-  return <CaseStudiesArchive studies={studies} />;
+  return <CaseStudiesArchive studies={studies.map((study) => localizeEditorial(locale, study))} />;
 }

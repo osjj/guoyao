@@ -1,10 +1,16 @@
 "use client";
 
 import { useCallback, useId, useState } from "react";
+import type { VideoLabels } from "@/i18n/editorial-media";
+import type { Locale } from "@/i18n/routing";
 import type { CaseStudyVideo } from "@/lib/case-study-content";
 import styles from "./customer-case-study.module.css";
 
-export function CaseStudyVideoPlayer({ video }: { video: CaseStudyVideo }) {
+export function CaseStudyVideoPlayer({ video, labels, locale = "en" }: {
+  video: CaseStudyVideo;
+  labels?: VideoLabels;
+  locale?: Locale;
+}) {
   const captionId = useId();
   const [failedUrl, setFailedUrl] = useState<string>();
   const checkInitialError = useCallback((element: HTMLVideoElement | null) => {
@@ -13,7 +19,7 @@ export function CaseStudyVideoPlayer({ video }: { video: CaseStudyVideo }) {
   }, [video.url]);
 
   return (
-    <figure className={styles.videoFigure}>
+    <figure className={styles.videoFigure} lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
       <video
         key={video.url}
         ref={checkInitialError}
@@ -28,11 +34,12 @@ export function CaseStudyVideoPlayer({ video }: { video: CaseStudyVideo }) {
         onError={() => setFailedUrl(video.url)}
         onLoadedMetadata={() => setFailedUrl(undefined)}
       >
-        Your browser does not support embedded video. <a href={video.url}>Open the video</a>.
+        {labels?.unsupported ?? "Your browser does not support embedded video."}{" "}
+        <a href={video.url}>{labels?.open ?? "Open the video"}</a>.
       </video>
-      {video.caption && <figcaption id={captionId}>{video.caption}</figcaption>}
-      {failedUrl === video.url && <p className={styles.videoError} role="status">This video could not be played. Try opening the video directly.</p>}
-      <a className={styles.videoFallback} href={video.url} target="_blank" rel="noopener noreferrer">Open video in a new tab</a>
+      {video.caption && <figcaption id={captionId} lang="en" dir="auto">{video.caption}</figcaption>}
+      {failedUrl === video.url && <p className={styles.videoError} role="status">{labels?.failed ?? "This video could not be played. Try opening the video directly."}</p>}
+      <a className={styles.videoFallback} href={video.url} target="_blank" rel="noopener noreferrer">{labels?.openInTab ?? "Open video in a new tab"}</a>
     </figure>
   );
 }

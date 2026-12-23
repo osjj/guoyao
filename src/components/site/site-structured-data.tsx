@@ -1,3 +1,4 @@
+import { locales } from "@/i18n/routing";
 import {
   SALES_EMAIL,
   SALES_TELEPHONES,
@@ -51,7 +52,7 @@ export function SiteStructuredData() {
         name: SITE_NAME,
         alternateName: SITE_ALTERNATE_NAME,
         publisher: { "@id": organizationId },
-        inLanguage: "en",
+        inLanguage: locales,
       },
     ],
   };
@@ -65,4 +66,3 @@ export function SiteStructuredData() {
     />
   );
 }
-

@@ -34,6 +34,22 @@
   color: #f3f5f8;
   font-family: var(--font-home-sans), Arial, sans-serif;
 }
+/* Arabic lettering joins along the baseline. Keep room for marks above and below. */
+html[lang="ar"] :is(.metal-site, dialog) {
+  --font-home-sans: Tahoma, Arial, sans-serif;
+  --font-home-display: "Traditional Arabic", "Times New Roman", serif;
+}
+html[lang="ar"] :is(.metal-site, dialog) :lang(ar) {
+  letter-spacing: normal;
+  font-style: normal;
+}
+html[lang="ar"] :is(.metal-site, dialog) :is(h1, h2, h3):lang(ar) {
+  line-height: 1.3;
+}
+html[lang="ar"] :is(.metal-site, dialog) :is(.lucide-arrow-left, .lucide-arrow-right, .lucide-arrow-up-right):dir(rtl) {
+  scale: -1 1;
+}
+html[lang="ar"] a[href^="mailto:"] { direction: ltr; }
 .metal-main { padding-top: var(--navigation-height); }
 .metal-main:has([data-redesign-home]),
 .metal-main:has([data-alloy-shell]) { padding-top: 0; }

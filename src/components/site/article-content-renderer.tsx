@@ -1,5 +1,7 @@
 import { Fragment, type JSX, type ReactNode } from "react";
 import Image from "next/image";
+import { localizedPath, type Locale } from "@/i18n/routing";
+import { DEFAULT_SITE_URL } from "@/lib/site-identity";
 import {
   plainTextFromEditorHtml,
   readStoredArticleContent,
@@ -21,7 +23,18 @@ export function headingId(value: string, index: number) {
   return base || `section-${index + 1}`;
 }
 
-function listItems(items: ArticleListItem[], ordered: boolean): JSX.Element[] {
+function inlineHtml(value: unknown, locale: Locale) {
+  const html = sanitizeArticleInlineHtml(value);
+  if (locale === "en") return html;
+  // The CMS stores both root-relative and absolute internal links in Editor.js text.
+  return html.replace(/(<a\b[^>]*?\shref=")([^"]+)"/g, (_, prefix: string, href: string) => {
+    const path = href.startsWith(DEFAULT_SITE_URL + "/") ? href.slice(DEFAULT_SITE_URL.length) : href;
+    const target = localizedPath(locale, path);
+    return prefix + (target === path ? href : target) + '"';
+  });
+}
+
+function listItems(items: ArticleListItem[], ordered: boolean, locale: Locale): JSX.Element[] {
   return items.map((item, index) => {
     const content = typeof item === "string" ? item : item.content || "";
     const nested = typeof item === "string" ? undefined : item.items;
@@ -29,8 +42,8 @@ function listItems(items: ArticleListItem[], ordered: boolean): JSX.Element[] {
 
     return (
       <li key={index}>
-        <span dangerouslySetInnerHTML={{ __html: sanitizeArticleInlineHtml(content) }} />
-        {nested?.length ? <NestedTag>{listItems(nested, ordered)}</NestedTag> : null}
+        <span dangerouslySetInnerHTML={{ __html: inlineHtml(content, locale) }} />
+        {nested?.length ? <NestedTag>{listItems(nested, ordered, locale)}</NestedTag> : null}
       </li>
     );
   });
@@ -38,10 +51,12 @@ function listItems(items: ArticleListItem[], ordered: boolean): JSX.Element[] {
 
 export function RichContentRenderer({
   content,
+  locale = "en",
   fallbackImageAlt = "Article illustration",
   insertBeforeHeading,
 }: {
   content: string;
+  locale?: Locale;
   fallbackImageAlt?: string;
   insertBeforeHeading?: { id: string; content: ReactNode };
 }) {
@@ -58,13 +73,13 @@ export function RichContentRenderer({
           <div key={key} className={editorialStyles.tableWrap}>
             <table>
               <thead><tr>{table.headings.map((cell, column) => (
-                <th key={column} scope="col" dangerouslySetInnerHTML={{ __html: sanitizeArticleInlineHtml(cell) }} />
+                <th key={column} scope="col" dangerouslySetInnerHTML={{ __html: inlineHtml(cell, locale) }} />
               ))}</tr></thead>
               <tbody>{table.rows.map((row, rowIndex) => (
                 <tr key={rowIndex}>{row.map((cell, column) => {
                   const Cell = column === 0 ? "th" : "td";
                   return <Cell key={column} scope={column === 0 ? "row" : undefined}
-                    dangerouslySetInnerHTML={{ __html: sanitizeArticleInlineHtml(cell) }} />;
+                    dangerouslySetInnerHTML={{ __html: inlineHtml(cell, locale) }} />;
                 })}</tr>
               ))}</tbody>
             </table>
@@ -74,13 +89,13 @@ export function RichContentRenderer({
       return (
         <p
           key={key}
-          dangerouslySetInnerHTML={{ __html: sanitizeArticleInlineHtml(block.data.text) }}
+          dangerouslySetInnerHTML={{ __html: inlineHtml(block.data.text, locale) }}
         />
       );
     }
 
     if (block.type === "header") {
-      const html = sanitizeArticleInlineHtml(block.data.text);
+      const html = inlineHtml(block.data.text, locale);
       const level = Math.max(2, Math.min(4, Number(block.data.level) || 2));
       const baseId = headingId(String(block.data.text ?? ""), index);
       let id = baseId;
@@ -111,20 +126,20 @@ export function RichContentRenderer({
         </table>;
       }
       return block.data.style === "ordered" ? (
-        <ol key={key}>{listItems(items, true)}</ol>
+        <ol key={key}>{listItems(items, true, locale)}</ol>
       ) : (
-        <ul key={key}>{listItems(items, false)}</ul>
+        <ul key={key}>{listItems(items, false, locale)}</ul>
       );
     }
 
     if (block.type === "quote") {
-      const caption = sanitizeArticleInlineHtml(block.data.caption);
+      const caption = inlineHtml(block.data.caption, locale);
       return (
         <blockquote
           key={key}
           className={block.data.alignment === "center" ? "text-center" : undefined}
         >
-          <p dangerouslySetInnerHTML={{ __html: sanitizeArticleInlineHtml(block.data.text) }} />
+          <p dangerouslySetInnerHTML={{ __html: inlineHtml(block.data.text, locale) }} />
           {caption ? <cite dangerouslySetInnerHTML={{ __html: caption }} /> : null}
         </blockquote>
       );
@@ -138,7 +153,7 @@ export function RichContentRenderer({
       const file = block.data.file as { url?: unknown } | undefined;
       const url = typeof file?.url === "string" ? file.url.trim() : "";
       if (!url || !isSafeArticleImageUrl(url)) return null;
-      const captionHtml = sanitizeArticleInlineHtml(block.data.caption);
+      const captionHtml = inlineHtml(block.data.caption, locale);
       const captionText = plainTextFromEditorHtml(block.data.caption);
       const annotation = articlePhotoLabels.get(url);
       return (

@@ -271,9 +271,11 @@ function startAlloy(canvas: HTMLCanvasElement, placement: AlloyPlacement) {
     draw();
   };
 
+  const mirrored = canvas.matches(":dir(rtl)");
   const toRibbon = (event: PointerEvent) => {
     const bounds = canvas.getBoundingClientRect();
-    const x = 2 * (event.clientX - bounds.left) / bounds.width - 1;
+    const position = mirrored ? bounds.right - event.clientX : event.clientX - bounds.left;
+    const x = 2 * position / bounds.width - 1;
     const y = 1 - 2 * (event.clientY - bounds.top) / bounds.height;
     return {
       x: ((x - composition.x) * composition.aspect) / composition.scale,

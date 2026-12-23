@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
+import { localizeEditorial } from "@/i18n/editorial-content";
+import { localizedPath, resolveLocale } from "@/i18n/routing";
 import Image from "next/image";
-import Link from "next/link";
+import { SiteLink as Link } from "@/components/site/locale-provider";
+import { commonText } from "@/i18n/common";
+import { editorial, editorialCategory, editorialDate } from "@/i18n/editorial";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { notFound } from "next/navigation";
 import { cache } from "react";
@@ -16,16 +20,21 @@ import { canOptimizeImage } from "@/lib/image-optimization";
 import styles from "@/components/site/metal-editorial.module.css";
 
 export const dynamic = "force-dynamic";
-type Props = { params: Promise<{ slug: string }> };
+type Props = { params: Promise<{ slug: string; locale?: string }> };
 const getArticle = cache((slug: string) => loadEditorialContent(getPublishedBlogPostBySlug(slug)));
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const article = await getArticle((await params).slug);
-  if (!article) notFound();
+  const { slug, locale: language } = await params;
+  const locale = resolveLocale(language);
+  const source = await getArticle(slug);
+  if (!source) notFound();
+  const article = localizeEditorial(locale, source);
   const seo = getEditorialSeo("blog", article);
   return {
     title: seo.absoluteTitle ? { absolute: seo.title } : seo.title,
     description: seo.description,
+    // The full CMS text remains English. Only its canonical article should be indexed.
+    ...(locale !== "en" && { robots: { index: false, follow: true } }),
     alternates: { canonical: `/blog/${article.slug}` },
     authors: [{ name: SITE_NAME, url: `${getSiteUrl()}/` }],
     openGraph: {
@@ -49,9 +58,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function BlogPostPage({ params }: Props) {
-  const article = await getArticle((await params).slug);
-  if (!article) notFound();
+  const { slug, locale: language } = await params;
+  const locale = resolveLocale(language);
+  const source = await getArticle(slug);
+  if (!source) notFound();
+  const article = localizeEditorial(locale, source);
 
+  const t = editorial(locale);
+  const category = editorialCategory(locale, article.category);
   const usedIds = new Set<string>();
   const outline: { id: string; title: string }[] = [];
   readStoredArticleContent(article.content).blocks.forEach((block, index) => {
@@ -67,18 +81,20 @@ export default async function BlogPostPage({ params }: Props) {
   });
 
   const siteUrl = getSiteUrl();
+  const blogUrl = siteUrl + localizedPath(locale, "/blog");
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Article",
         headline: article.title,
+        inLanguage: "en",
         description: article.excerpt,
         image: new URL(article.coverImage, siteUrl).href,
         datePublished: article.publishedAt,
         dateModified: article.updatedAt.toISOString(),
         mainEntityOfPage: `${siteUrl}/blog/${article.slug}`,
-        articleSection: article.category,
+        articleSection: category,
         author: {
           "@type": "Organization",
           "@id": `${siteUrl}/#organization`,
@@ -94,13 +110,13 @@ export default async function BlogPostPage({ params }: Props) {
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
-          { "@type": "ListItem", position: 2, name: "Blog", item: `${siteUrl}/blog` },
+          { "@type": "ListItem", position: 1, name: commonText(locale, "Home"), item: siteUrl + localizedPath(locale, "/") },
+          { "@type": "ListItem", position: 2, name: commonText(locale, "Blog"), item: blogUrl },
           {
             "@type": "ListItem",
             position: 3,
             name: article.title,
-            item: `${siteUrl}/blog/${article.slug}`,
+            item: `${blogUrl}/${article.slug}`,
           },
         ],
       },
@@ -120,28 +136,27 @@ export default async function BlogPostPage({ params }: Props) {
         <header className={`${styles.container} ${styles.detailHeader}`}>
           <Link href="/blog" className={styles.back}>
             <ArrowLeft size={15} aria-hidden="true" />
-            Back to the journal
+            {t("backJournal")}
           </Link>
-          <p className={styles.eyebrow}>{article.category}</p>
-          <h1>{article.title}</h1>
-          <p className={styles.detailSummary}>{article.excerpt}</p>
+          <p className={styles.eyebrow}>{category}</p>
+          <h1 dir="auto">{article.title}</h1>
+          <p className={styles.detailSummary} dir="auto">{article.excerpt}</p>
           <div className={styles.meta}>
             <span>
-              By <Link href="/about">{SITE_NAME}</Link>
+              {t("author")} <Link href="/about">{SITE_NAME}</Link>
             </span>
             <span>
-              Published <time dateTime={article.publishedAt}>{article.publishedLabel}</time>
+              {t("published")} <time dateTime={article.publishedAt}>{editorialDate(locale, article.publishedAt)}</time>
             </span>
             <span>
-              Updated{" "}
+              {t("updated")}{" "}
               <time dateTime={article.updatedAt.toISOString()}>
-                {new Intl.DateTimeFormat("en", { dateStyle: "medium", timeZone: "UTC" }).format(
-                  article.updatedAt,
-                )}
+                {editorialDate(locale, article.updatedAt)}
               </time>
             </span>
-            <span>{article.readTime}</span>
+            <span>{t("readTime", article.readTimeMinutes)}</span>
           </div>
+          {locale !== "en" && <p className={styles.languageNote}>{t("englishArticle")}</p>}
         </header>
 
         <div className={styles.container}>
@@ -167,9 +182,9 @@ export default async function BlogPostPage({ params }: Props) {
         <aside className={styles.contents}>
           <div className={styles.contentsCard}>
             {outline.length > 0 ? (
-              <nav aria-label="In this article">
-                <p className={styles.eyebrow}>In this article</p>
-                <ol>
+              <nav aria-label={t("contents")}>
+                <p className={styles.eyebrow}>{t("contents")}</p>
+                <ol lang="en" dir="ltr">
                   {outline.map((item, idx) => (
                     <li key={item.id}>
                       <a href={`#${item.id}`}>
@@ -182,7 +197,7 @@ export default async function BlogPostPage({ params }: Props) {
               </nav>
             ) : (
               <p className={styles.eyebrow}>
-                The Material Journal
+                {t("journal")}
                 <br />
                 Guoyao Metal
               </p>
@@ -190,10 +205,11 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
         </aside>
 
-        <div className={styles.prose}>
+        <div className={styles.prose} lang="en" dir="ltr">
           <ArticleContentRenderer
+            locale={locale}
             content={article.content}
-            fallbackImageAlt={`Illustration for ${article.title}`}
+            fallbackImageAlt={`Illustration for ${source.title}`}
           />
         </div>
       </div>
@@ -201,18 +217,18 @@ export default async function BlogPostPage({ params }: Props) {
       <footer className={styles.readingEnd} id="article-inquiry">
         <div className={`${styles.container} ${styles.readingEndInner}`}>
           <div>
-            <p className={styles.eyebrow}>The Material Journal</p>
-            <span>More perspectives on architectural metal, finishes, and fabrication standards.</span>
+            <p className={styles.eyebrow}>{t("journal")}</p>
+            <span>{t("perspectives")}</span>
           </div>
           <div className={styles.readingEndActions}>
             <InquiryButton
               className={styles.moltenCta}
-              product={{ name: `Material inquiry from: ${article.title}` }}
+              product={{ name: `${t("materialInquiry")} ${article.title}` }}
             >
-              Discuss a material brief <ArrowUpRight size={16} aria-hidden="true" />
+              {t("discussMaterial")} <ArrowUpRight size={16} aria-hidden="true" />
             </InquiryButton>
             <Link href="/blog" className={styles.outlineBtn}>
-              Explore the journal <ArrowUpRight size={16} aria-hidden="true" />
+              {t("exploreJournal")} <ArrowUpRight size={16} aria-hidden="true" />
             </Link>
           </div>
         </div>

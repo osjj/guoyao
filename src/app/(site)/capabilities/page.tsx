@@ -1,18 +1,31 @@
 import { CapabilitiesIndex } from "@/components/site/capabilities-index";
-import { CAPABILITIES, CAPABILITIES_OVERVIEW, CAPABILITIES_PATH, capabilityPath } from "@/data/capabilities";
+import { CAPABILITIES, CAPABILITIES_PATH, capabilityPath } from "@/data/capabilities";
 import { createPageMetadata } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site-url";
+import { capabilityOverview, localizedCapability } from "@/i18n/capabilities";
+import { localizedPath, resolveLocale } from "@/i18n/routing";
+import { commonText } from "@/i18n/common";
 
-export const metadata = createPageMetadata({
-  title: CAPABILITIES_OVERVIEW.seoTitle,
-  description: CAPABILITIES_OVERVIEW.seoDescription,
-  path: CAPABILITIES_PATH,
-  image: { url: CAPABILITIES_OVERVIEW.heroImage.src, alt: CAPABILITIES_OVERVIEW.heroImage.alt },
-});
+type Props = { params: Promise<{ locale?: string }> };
 
-export default function CapabilitiesPage() {
+export async function generateMetadata({ params }: Props) {
+  const locale = resolveLocale((await params).locale);
+  const overview = capabilityOverview(locale);
+  return createPageMetadata({
+    locale,
+    title: overview.seoTitle,
+    description: overview.seoDescription,
+    path: CAPABILITIES_PATH,
+    image: { url: overview.heroImage.src, alt: overview.heroImage.alt },
+  });
+}
+
+export default async function CapabilitiesPage({ params }: Props) {
+  const locale = resolveLocale((await params).locale);
+  const overview = capabilityOverview(locale);
+  const capabilities = CAPABILITIES.map((item) => localizedCapability(locale, item));
   const site = getSiteUrl();
-  const path = `${site}${CAPABILITIES_PATH}`;
+  const path = site + localizedPath(locale, CAPABILITIES_PATH);
   const graph = {
     "@context": "https://schema.org",
     "@graph": [
@@ -20,21 +33,22 @@ export default function CapabilitiesPage() {
         "@type": "CollectionPage",
         "@id": `${path}#page`,
         url: path,
-        name: CAPABILITIES_OVERVIEW.h1,
-        description: CAPABILITIES_OVERVIEW.seoDescription,
-        image: `${site}${CAPABILITIES_OVERVIEW.heroImage.src}`,
+        inLanguage: locale,
+        name: overview.h1,
+        description: overview.seoDescription,
+        image: `${site}${overview.heroImage.src}`,
         mainEntity: {
           "@type": "ItemList",
-          itemListElement: CAPABILITIES.map((capability, index) => ({
-            "@type": "ListItem", position: index + 1, name: capability.navTitle, url: `${site}${capabilityPath(capability.slug)}`,
+          itemListElement: capabilities.map((capability, index) => ({
+            "@type": "ListItem", position: index + 1, name: capability.navTitle, url: site + localizedPath(locale, capabilityPath(capability.slug)),
           })),
         },
       },
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: `${site}/` },
-          { "@type": "ListItem", position: 2, name: "Capabilities", item: path },
+          { "@type": "ListItem", position: 1, name: commonText(locale, "Home"), item: site + localizedPath(locale, "/") },
+          { "@type": "ListItem", position: 2, name: commonText(locale, "Capabilities"), item: path },
         ],
       },
     ],
@@ -42,6 +56,6 @@ export default function CapabilitiesPage() {
 
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph).replace(/</g, "\\u003c") }} />
-    <CapabilitiesIndex />
+    <CapabilitiesIndex locale={locale} overview={overview} capabilities={capabilities} />
   </>;
 }

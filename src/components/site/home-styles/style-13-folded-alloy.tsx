@@ -1,7 +1,10 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import { SiteLink as Link, useLocale } from "@/components/site/locale-provider";
+import { LanguageSwitcher } from "@/components/site/language-switcher";
+import { commonText } from "@/i18n/common";
+import { homeTranslator, type HomeMessages } from "@/i18n/home-translator";
 import {
   ArrowDown,
   ArrowUpRight,
@@ -64,7 +67,8 @@ function trackCardSheen(event: PointerEvent<HTMLElement>) {
   el.style.setProperty("--my", `${((event.clientY - rect.top) / rect.height) * 100}%`);
 }
 
-function ParticleDisciplineLab() {
+function ParticleDisciplineLab({ messages }: { messages?: HomeMessages }) {
+  const t = homeTranslator(messages);
   const [selectedId, setSelectedId] = useState<MorphShape>("facades");
   const activeDiscipline = useMemo(
     () => DISCIPLINES.find((d) => d.id === selectedId) ?? DISCIPLINES[0],
@@ -82,14 +86,14 @@ function ParticleDisciplineLab() {
         <div className={styles.sectionHeader}>
           <div>
             <p className={styles.eyebrow}>
-              <Sparkles size={13} aria-hidden="true" /> 01 · Interactive Particle Forming
+              <Sparkles size={13} aria-hidden="true" /> {t("01 · Interactive Particle Forming")}
             </p>
             <h2 id="liquid-disciplines-title" className={styles.sectionTitle}>
-              From molten state to <span className={styles.displayItalic}>architectural geometry.</span>
+              {t("From molten state to")} <span className={styles.displayItalic}>{t("architectural geometry.")}</span>
             </h2>
           </div>
           <p className={styles.sectionIntro}>
-            Select a fabrication discipline to morph the live 3D particle cloud into its structural silhouette—or sweep your cursor across the field to disturb the alloy.
+            {t("Select a fabrication discipline to morph the live 3D particle cloud into its structural silhouette—or sweep your cursor across the field to disturb the alloy.")}
           </p>
         </div>
 
@@ -99,28 +103,28 @@ function ParticleDisciplineLab() {
             <div className={styles.stageHudTop}>
               <span className={styles.hudTag}>
                 <span className={styles.liveDot} aria-hidden="true" />
-                {morphMeta.tag}
+                {t(morphMeta.tag)}
               </span>
               <button
                 type="button"
                 className={`${styles.cloudBtn} ${selectedId === "cloud" ? styles.cloudBtnActive : ""}`}
                 onClick={() => setSelectedId("cloud")}
               >
-                Disperse Cloud
+                {t("Disperse Cloud")}
               </button>
             </div>
             <div className={styles.stageCrosshair} aria-hidden="true" />
             <div className={styles.stageHudBottom}>
               <div>
-                <span className={styles.hudLabel}>Active Vector</span>
-                <strong>{morphMeta.readout}</strong>
+                <span className={styles.hudLabel}>{t("Active Vector")}</span>
+                <strong>{t(morphMeta.readout)}</strong>
               </div>
-              <span className={styles.hudHint}>Move pointer over canvas to repel</span>
+              <span className={styles.hudHint}>{t("Move pointer over canvas to repel")}</span>
             </div>
           </div>
 
           <div className={styles.disciplineColumn}>
-            <div className={styles.disciplineTabs} role="tablist" aria-label="Fabrication disciplines">
+            <div className={styles.disciplineTabs} role="tablist" aria-label={t("Fabrication disciplines")}>
               {DISCIPLINES.map((item) => {
                 const isActive = selectedId === item.id;
                 return (
@@ -135,8 +139,8 @@ function ParticleDisciplineLab() {
                   >
                     <span className={styles.tabNum}>{item.index}</span>
                     <span className={styles.tabText}>
-                      <strong>{item.title}</strong>
-                      <small>{item.subtitle}</small>
+                      <strong>{t(item.title)}</strong>
+                      <small>{t(item.subtitle)}</small>
                     </span>
                     <ArrowUpRight size={16} className={styles.tabArrow} aria-hidden="true" />
                   </button>
@@ -149,48 +153,48 @@ function ParticleDisciplineLab() {
                 <figure className={styles.detailPhoto}>
                   <Image
                     src={activeDiscipline.primaryImage.src}
-                    alt={activeDiscipline.primaryImage.alt}
+                    alt={t(activeDiscipline.primaryImage.alt)}
                     fill
                     sizes="(max-width: 960px) 100vw, 28vw"
                   />
-                  <figcaption>{activeDiscipline.primaryImage.stage}</figcaption>
+                  <figcaption>{t(activeDiscipline.primaryImage.stage)}</figcaption>
                 </figure>
                 <figure className={styles.detailPhoto}>
                   <Image
                     src={activeDiscipline.secondaryImage.src}
-                    alt={activeDiscipline.secondaryImage.alt}
+                    alt={t(activeDiscipline.secondaryImage.alt)}
                     fill
                     sizes="(max-width: 960px) 100vw, 28vw"
                   />
-                  <figcaption>{activeDiscipline.secondaryImage.stage}</figcaption>
+                  <figcaption>{t(activeDiscipline.secondaryImage.stage)}</figcaption>
                 </figure>
               </div>
               <div className={styles.detailCopy}>
-                <p>{activeDiscipline.description}</p>
+                <p>{t(activeDiscipline.description)}</p>
                 <ul className={styles.specList}>
                   {activeDiscipline.specs.map((spec) => (
-                    <li key={spec}>{spec}</li>
+                    <li key={spec}>{t(spec)}</li>
                   ))}
                 </ul>
                 <div className={alloyStyles.disciplineActions}>
                   <InquiryButton
                     className={styles.glassCta}
-                    product={{ name: activeDiscipline.inquiry }}
+                    product={{ name: t(activeDiscipline.inquiry) }}
                   >
-                    Request specs for {activeDiscipline.shortTitle.toLowerCase()}
+                    {t("Request specs for {type}").replace("{type}", t(activeDiscipline.shortTitle).toLowerCase())}
                     <ArrowUpRight size={15} aria-hidden="true" />
                   </InquiryButton>
                   <Link href={activeDiscipline.href} className={alloyStyles.disciplineExplore}>
-                    Explore {activeDiscipline.shortTitle} Capabilities
+                    {t("Explore {type} Capabilities").replace("{type}", t(activeDiscipline.shortTitle))}
                     <ArrowUpRight size={15} aria-hidden="true" />
                   </Link>
                 </div>
               </div>
             </article>
-            <nav className={alloyStyles.disciplineLinks} aria-label="All fabrication disciplines">
+            <nav className={alloyStyles.disciplineLinks} aria-label={t("All fabrication disciplines")}>
               {DISCIPLINES.map(({ href, shortTitle }) => (
-                <Link key={href} href={href} aria-label={`${shortTitle} capabilities`}>
-                  {shortTitle}
+                <Link key={href} href={href} aria-label={t("{type} capabilities").replace("{type}", t(shortTitle))}>
+                  {t(shortTitle)}
                 </Link>
               ))}
             </nav>
@@ -201,7 +205,8 @@ function ParticleDisciplineLab() {
   );
 }
 
-function WorkshopLiquidCompare() {
+function WorkshopLiquidCompare({ messages }: { messages?: HomeMessages }) {
+  const t = homeTranslator(messages);
   const [activeIndex, setActiveIndex] = useState(0);
   const [split, setSplit] = useState(50);
   const pair = WORKSHOP_TO_SITE_PAIRS[activeIndex];
@@ -216,13 +221,13 @@ function WorkshopLiquidCompare() {
         <div className={styles.sectionHeader}>
           <div>
             <p className={styles.eyebrow}>
-              <Layers size={13} aria-hidden="true" /> 03 · Full-Scale 1:1 Verification
+              <Layers size={13} aria-hidden="true" /> {t("03 · Full-Scale 1:1 Verification")}
             </p>
             <h2 id="liquid-workshop-title" className={styles.sectionTitle}>
-              Trial-assembled in Guangzhou, <span className={styles.displayItalic}>exact on site.</span>
+              {t("Trial-assembled in Guangzhou,")} <span className={styles.displayItalic}>{t("exact on site.")}</span>
             </h2>
           </div>
-          <div className={styles.compareTabs} role="group" aria-label="Select workshop comparison project">
+          <div className={styles.compareTabs} role="group" aria-label={t("Select workshop comparison project")}>
             {WORKSHOP_TO_SITE_PAIRS.map((item, idx) => (
               <button
                 key={item.id}
@@ -235,11 +240,11 @@ function WorkshopLiquidCompare() {
                 }}
               >
                 <span>0{idx + 1}</span>
-                {item.id === "escalator"
+                {t(item.id === "escalator"
                   ? "Atrium Cladding"
                   : item.id === "facade"
                     ? "Backlit Facade"
-                    : "Helical Stair"}
+                    : "Helical Stair")}
               </button>
             ))}
           </div>
@@ -252,24 +257,24 @@ function WorkshopLiquidCompare() {
           <div className={styles.compareBase}>
             <Image
               src={pair.installed.src}
-              alt={pair.installed.alt}
+              alt={t(pair.installed.alt)}
               fill
               sizes="(max-width: 1360px) 100vw, 1320px"
             />
             <span className={`${styles.compareBadge} ${styles.badgeRight}`}>
-              {pair.installed.stage}
+              {t(pair.installed.stage)}
             </span>
           </div>
 
           <div className={styles.compareReveal}>
             <Image
               src={pair.workshop.src}
-              alt={pair.workshop.alt}
+              alt={t(pair.workshop.alt)}
               fill
               sizes="(max-width: 1360px) 100vw, 1320px"
             />
             <span className={`${styles.compareBadge} ${styles.badgeLeft}`}>
-              Guangzhou 1:1 Workshop
+              {t("Guangzhou 1:1 Workshop")}
             </span>
           </div>
 
@@ -281,22 +286,23 @@ function WorkshopLiquidCompare() {
 
           <input
             type="range"
+            dir="ltr"
             min={4}
             max={96}
             value={split}
             onChange={(e) => setSplit(Number(e.target.value))}
             className={styles.splitRange}
-            aria-label="Drag to compare Guangzhou workshop pre-assembly with installed site view"
-            aria-valuetext={`${split}% workshop view`}
+            aria-label={t("Drag to compare Guangzhou workshop pre-assembly with installed site view")}
+            aria-valuetext={t("{percent}% workshop view").replace("{percent}", String(split))}
           />
         </div>
 
         <div className={styles.compareMeta} aria-live="polite">
           <div>
-            <strong>{pair.label}</strong>
-            <span>{pair.scope}</span>
+            <strong>{t(pair.label)}</strong>
+            <span>{t(pair.scope)}</span>
           </div>
-          <p>{pair.metric}</p>
+          <p>{t(pair.metric)}</p>
         </div>
 
         <ol className={styles.processGrid}>
@@ -309,15 +315,15 @@ function WorkshopLiquidCompare() {
               <div className={styles.processThumb}>
                 <Image
                   src={step.image.src}
-                  alt={step.image.alt}
+                  alt={t(step.image.alt)}
                   fill
                   sizes="(max-width: 760px) 100vw, 25vw"
                 />
               </div>
               <div className={styles.processBody}>
                 <span className={styles.processNum}>{step.num}</span>
-                <h3>{step.title}</h3>
-                <p>{step.detail}</p>
+                <h3>{t(step.title)}</h3>
+                <p>{t(step.detail)}</p>
               </div>
             </li>
           ))}
@@ -327,7 +333,8 @@ function WorkshopLiquidCompare() {
   );
 }
 
-function AlloyFinishLab() {
+function AlloyFinishLab({ messages }: { messages?: HomeMessages }) {
+  const t = homeTranslator(messages);
   const [index, setIndex] = useState(0);
   const current = SURFACE_FINISHES[index];
 
@@ -345,15 +352,15 @@ function AlloyFinishLab() {
           <div className={styles.finishGlow} aria-hidden="true" />
 
           <div className={styles.finishLeft}>
-            <p className={styles.eyebrow}>04 · Surface &amp; Alloy Specular Lab</p>
+            <p className={styles.eyebrow}>{t("04 · Surface & Alloy Specular Lab")}</p>
             <h2 id="liquid-finishes-title" className={styles.sectionTitle}>
-              Tactile grain, <span className={styles.displayItalic}>controlled light.</span>
+              {t("Tactile grain,")} <span className={styles.displayItalic}>{t("controlled light.")}</span>
             </h2>
             <p className={styles.finishLead}>
-              Inspect directional brushing, fluted champagne brass, hand-hammered patina, and illuminated rod facades under grazing studio light.
+              {t("Inspect directional brushing, fluted champagne brass, hand-hammered patina, and illuminated rod facades under grazing studio light.")}
             </p>
 
-            <div className={styles.finishSelector} role="group" aria-label="Surface finishes">
+            <div className={styles.finishSelector} role="group" aria-label={t("Surface finishes")}>
               {SURFACE_FINISHES.map((item, idx) => (
                 <button
                   key={item.id}
@@ -369,7 +376,7 @@ function AlloyFinishLab() {
                   />
                   <span className={styles.finishBtnInfo}>
                     <small>{item.code}</small>
-                    <strong>{item.name}</strong>
+                    <strong>{t(item.name)}</strong>
                   </span>
                   <ArrowUpRight size={15} className={styles.finishBtnIcon} aria-hidden="true" />
                 </button>
@@ -381,7 +388,7 @@ function AlloyFinishLab() {
             <div className={styles.finishFrame}>
               <Image
                 src={current.image.src}
-                alt={current.image.alt}
+                alt={t(current.image.alt)}
                 fill
                 sizes="(max-width: 960px) 100vw, 54vw"
               />
@@ -389,10 +396,10 @@ function AlloyFinishLab() {
             </div>
             <figcaption className={styles.finishCaption}>
               <div className={styles.finishCaptionHead}>
-                <strong>{current.name}</strong>
-                <span>{current.caption}</span>
+                <strong>{t(current.name)}</strong>
+                <span>{t(current.caption)}</span>
               </div>
-              <p>{current.note}</p>
+              <p>{t(current.note)}</p>
             </figcaption>
           </figure>
         </div>
@@ -401,7 +408,15 @@ function AlloyFinishLab() {
   );
 }
 
-export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { featuredArticle?: FeaturedArticle }) {
+export function Style13FoldedAlloy({
+  featuredArticle = FEATURED_ARTICLE,
+  messages,
+}: {
+  featuredArticle?: FeaturedArticle;
+  messages?: HomeMessages;
+}) {
+  const locale = useLocale();
+  const t = homeTranslator(messages);
   const [menuOpen, setMenuOpen] = useState(false);
   const [region, setRegion] = useState<RegionFilter>("All");
   const [showAllRecords, setShowAllRecords] = useState(false);
@@ -488,41 +503,42 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
 
       <header ref={headerRef} className={`${styles.header} ${alloyStyles.navigationHeader}`}>
         <div className={styles.headerInner}>
-          <a href="#liquid-home" className={styles.brand} aria-label="Guoyao Metal, back to top" onClick={() => setMenuOpen(false)}>
+          <a href="#liquid-home" className={styles.brand} dir="ltr" aria-label={commonText(locale, "Guoyao Metal, back to top")} onClick={() => setMenuOpen(false)}>
             <span className={styles.brandOrb} aria-hidden="true" />
             <span>GUOYAO</span>
             <span className={styles.brandSub}>METAL</span>
           </a>
 
-          <nav className={`${styles.nav} ${alloyStyles.primaryNav}`} aria-label="Primary navigation">
+          <nav className={`${styles.nav} ${alloyStyles.primaryNav}`} aria-label={commonText(locale, "Primary navigation")}>
             {PRIMARY_NAVIGATION.map(({ href, label }) => (
               <Link key={href} href={href} aria-current={href === "/" ? "page" : undefined}>
-                {label}
+                {commonText(locale, label)}
               </Link>
             ))}
           </nav>
 
           <div className={styles.headerRight}>
+            <LanguageSwitcher onOpen={() => setMenuOpen(false)} />
             <HeaderContactBar />
             <InquiryButton className={`${styles.moltenCta} ${alloyStyles.desktopInquiry}`}>
-              Start a Project <ArrowUpRight size={15} aria-hidden="true" />
+              {commonText(locale, "Start a Project")} <ArrowUpRight size={15} aria-hidden="true" />
             </InquiryButton>
             <button
               type="button"
               ref={menuButtonRef}
               className={`${styles.menuBtn} ${alloyStyles.menuToggle}`}
-              aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+              aria-label={commonText(locale, menuOpen ? "Close navigation menu" : "Open navigation menu")}
               aria-expanded={menuOpen}
               aria-controls="liquid-mobile-nav"
               onClick={() => setMenuOpen((v) => !v)}
             >
               {menuOpen ? <X size={18} aria-hidden="true" /> : <Menu size={18} aria-hidden="true" />}
-              Menu
+              {commonText(locale, "Menu")}
             </button>
           </div>
         </div>
 
-        <nav id="liquid-mobile-nav" className={`${styles.mobileNav} ${alloyStyles.mobileMenu}`} hidden={!menuOpen} aria-label="Mobile navigation">
+        <nav id="liquid-mobile-nav" className={`${styles.mobileNav} ${alloyStyles.mobileMenu}`} hidden={!menuOpen} aria-label={commonText(locale, "Mobile navigation")}>
           {PRIMARY_NAVIGATION.map(({ href, label }) => (
             <Link
               key={href}
@@ -533,11 +549,11 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
                 setMenuOpen(false);
               }}
             >
-              {label}
+              {commonText(locale, label)}
             </Link>
           ))}
           <InquiryButton className={styles.moltenCta}>
-            Start a Project <ArrowUpRight size={15} aria-hidden="true" />
+            {commonText(locale, "Start a Project")} <ArrowUpRight size={15} aria-hidden="true" />
           </InquiryButton>
         </nav>
       </header>
@@ -554,50 +570,50 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
           <div className={styles.heroTopRow}>
             <span className={styles.statusChip}>
               <span className={styles.liveDot} aria-hidden="true" />
-              Architectural Metalwork · Guangzhou Foundry
+              {t("Architectural Metalwork · Guangzhou Foundry")}
             </span>
             <span className={styles.interactPrompt}>
-              Move cursor to sculpt mercury · Click to ripple
+              {t("Move cursor to sculpt mercury · Click to ripple")}
             </span>
           </div>
 
           <div className={styles.heroCenter}>
             <h1 id="liquid-hero-title" className={styles.heroTitle}>
-              <span className={styles.chromeText}>Molten precision,</span>
-              <span className={styles.heroItalic}>cast into architecture.</span>
+              <span className={styles.chromeText}>{t("Molten precision,")}</span>
+              <span className={styles.heroItalic}>{t("cast into architecture.")}</span>
             </h1>
             <p className={styles.heroLead}>
-              Bespoke facades, compound-curved cladding, helical staircases, and illuminated brass vitrines—engineered, brushed, and trial-assembled at 1:1 scale before reaching global luxury flagships.
+              {t("Bespoke facades, compound-curved cladding, helical staircases, and illuminated brass vitrines—engineered, brushed, and trial-assembled at 1:1 scale before reaching global luxury flagships.")}
             </p>
             <div className={styles.heroActions}>
               <InquiryButton className={styles.moltenCtaLg}>
-                Commission a Project <ArrowUpRight size={17} aria-hidden="true" />
+                {t("Commission a Project")} <ArrowUpRight size={17} aria-hidden="true" />
               </InquiryButton>
               <a href="#liquid-disciplines" className={styles.outlineCta}>
-                Enter Particle Lab <ArrowDown size={16} aria-hidden="true" />
+                {t("Enter Particle Lab")} <ArrowDown size={16} aria-hidden="true" />
               </a>
             </div>
           </div>
 
           <div className={styles.heroTelemetry}>
             <div className={styles.telemetryCell}>
-              <span>Pre-Assembly Protocol</span>
-              <strong>1:1 Full-Scale Guangzhou Jig</strong>
+              <span>{t("Pre-Assembly Protocol")}</span>
+              <strong>{t("1:1 Full-Scale Guangzhou Jig")}</strong>
             </div>
             <div className={styles.telemetryCell}>
-              <span>Material Mastery</span>
-              <strong>Stainless · Brass · Bronze · Glass</strong>
+              <span>{t("Material Mastery")}</span>
+              <strong>{t("Stainless · Brass · Bronze · Glass")}</strong>
             </div>
             <div className={styles.telemetryCell}>
-              <span>Project Register</span>
-              <strong>2016–2026 Luxury Flagships</strong>
+              <span>{t("Project Register")}</span>
+              <strong>{t("2016–2026 Luxury Flagships")}</strong>
             </div>
           </div>
         </div>
       </section>
 
       {/* SECTION 01: Interactive 3D Particle Morphing Disciplines */}
-      <ParticleDisciplineLab />
+      <ParticleDisciplineLab messages={messages} />
 
       {/* SECTION 02: Selected Case Studies with Dual-Image Crossfade */}
       <section
@@ -608,13 +624,13 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
         <div className={styles.container}>
           <div className={styles.sectionHeader}>
             <div>
-              <p className={styles.eyebrow}>02 · Selected Architectural Works</p>
+              <p className={styles.eyebrow}>{t("02 · Selected Architectural Works")}</p>
               <h2 id="liquid-works-title" className={styles.sectionTitle}>
-                Monumental scale, <span className={styles.displayItalic}>hairline seam.</span>
+                {t("Monumental scale,")} <span className={styles.displayItalic}>{t("hairline seam.")}</span>
               </h2>
             </div>
             <Link href="/case-studies" className={styles.inlineLink}>
-              Explore all case studies <ArrowUpRight size={16} aria-hidden="true" />
+              {t("Explore all case studies")} <ArrowUpRight size={16} aria-hidden="true" />
             </Link>
           </div>
 
@@ -629,7 +645,7 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
                 <div className={styles.caseVisual}>
                   <Image
                     src={work.leadImage.src}
-                    alt={work.leadImage.alt}
+                    alt={t(work.leadImage.alt)}
                     fill
                     className={styles.caseLeadImg}
                     sizes={idx === 0 ? "(max-width: 960px) 100vw, 62vw" : "(max-width: 960px) 100vw, 36vw"}
@@ -643,20 +659,20 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
                   />
                   <div className={styles.caseBadges}>
                     <span>{work.index}</span>
-                    <span>{work.stage}</span>
+                    <span>{t(work.stage)}</span>
                   </div>
-                  <span className={styles.caseHoverCue}>Hover for another view</span>
+                  <span className={styles.caseHoverCue}>{t("Hover for another view")}</span>
                 </div>
 
                 <div className={styles.caseBody}>
-                  <p className={styles.caseCat}>{work.category}</p>
+                  <p className={styles.caseCat}>{t(work.category)}</p>
                   <div className={styles.caseTitleRow}>
-                    <h3>{work.title}</h3>
+                    <h3>{t(work.title)}</h3>
                     <span className={styles.caseArrowBtn} aria-hidden="true">
                       <ArrowUpRight size={18} />
                     </span>
                   </div>
-                  <p className={styles.caseSummary}>{work.summary}</p>
+                  <p className={styles.caseSummary}>{t(work.summary)}</p>
                 </div>
               </Link>
             ))}
@@ -665,10 +681,10 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
       </section>
 
       {/* SECTION 03: Workshop vs Site Molten Wipe + 4-Step Process */}
-      <WorkshopLiquidCompare />
+      <WorkshopLiquidCompare messages={messages} />
 
       {/* SECTION 04: Surface & Alloy Specular Lab */}
-      <AlloyFinishLab />
+      <AlloyFinishLab messages={messages} />
 
       {/* SECTION 05: Maison Project Register & Technical Journal */}
       <section
@@ -679,12 +695,12 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
         <div className={styles.container}>
           <div className={styles.registerTop}>
             <div>
-              <p className={styles.eyebrow}>05 · Global Luxury Retail Register · 2016–2026</p>
+              <p className={styles.eyebrow}>{t("05 · Global Luxury Retail Register · 2016–2026")}</p>
               <h2 id="liquid-register-title" className={styles.sectionTitle}>
-                Destinations cast <span className={styles.displayItalic}>across cities.</span>
+                {t("Destinations cast")} <span className={styles.displayItalic}>{t("across cities.")}</span>
               </h2>
             </div>
-            <div className={styles.filterGroup} role="group" aria-label="Filter project register by region">
+            <div className={styles.filterGroup} role="group" aria-label={t("Filter project register by region")}>
               {REGION_FILTERS.map((item) => (
                 <button
                   key={item}
@@ -696,13 +712,13 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
                     setShowAllRecords(false);
                   }}
                 >
-                  {item}
+                  {t(item)}
                 </button>
               ))}
             </div>
           </div>
 
-          <ul className={styles.brandStrip} aria-label="Luxury maisons represented in project register">
+          <ul className={styles.brandStrip} aria-label={t("Luxury maisons represented in project register")}>
             {projectBrands.map((brand) => (
               <li key={brand.name}>
                 <Image
@@ -719,13 +735,13 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
           <div className={styles.ledger}>
             {visibleRecords.map((rec) => (
               <div key={rec.id} className={styles.ledgerRow}>
-                <span className={styles.ledgerPeriod}>{rec.period}</span>
+                <span className={styles.ledgerPeriod} dir="ltr">{rec.period}</span>
                 <strong className={styles.ledgerBrand}>{rec.brand}</strong>
                 <span className={styles.ledgerPlace}>
-                  {rec.place}
-                  {rec.scope ? ` · ${rec.scope}` : ""}
+                  {t(rec.place)}
+                  {rec.scope ? ` · ${t(rec.scope)}` : ""}
                 </span>
-                <span className={styles.ledgerCity}>{rec.location}</span>
+                <span className={styles.ledgerCity}>{t(rec.location)}</span>
               </div>
             ))}
           </div>
@@ -738,11 +754,11 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
                 onClick={() => setShowAllRecords((v) => !v)}
               >
                 {showAllRecords
-                  ? "Show fewer records"
-                  : `View all ${filteredRecords.length} project records`}
+                  ? t("Show fewer records")
+                  : t("View all {count} project records").replace("{count}", String(filteredRecords.length))}
               </button>
               <span className={styles.registerNote}>
-                Selected project experience from Guoyao Metal’s 2016–2026 fabrication archive.
+                {t("Selected project experience from Guoyao Metal’s 2016–2026 fabrication archive.")}
               </span>
             </div>
           )}
@@ -751,17 +767,17 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
             <div className={styles.journalMedia}>
               <Image
                 src={featuredArticle.image.src}
-                alt={featuredArticle.image.alt}
+                alt={t(featuredArticle.image.alt)}
                 fill
                 sizes="(max-width: 820px) 100vw, 34vw"
               />
             </div>
             <div className={styles.journalBody}>
-              <span className={styles.eyebrow}>{featuredArticle.kicker}</span>
-              <h3>{featuredArticle.title}</h3>
-              <p>{featuredArticle.summary}</p>
+              <span className={styles.eyebrow}>{commonText(locale, featuredArticle.kicker)}</span>
+              <h3>{t(featuredArticle.title)}</h3>
+              <p>{t(featuredArticle.summary)}</p>
               <span className={styles.inlineLink}>
-                Read technical guide <ArrowUpRight size={16} aria-hidden="true" />
+                {t("Read technical guide")} <ArrowUpRight size={16} aria-hidden="true" />
               </span>
             </div>
           </Link>
@@ -778,30 +794,30 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
         <div className={`${styles.container} ${styles.footerInner}`}>
           <div className={styles.footerCard}>
             <div className={styles.footerMain}>
-              <p className={styles.eyebrow}>Start a Fabrication Brief</p>
+              <p className={styles.eyebrow}>{commonText(locale, "Start a Fabrication Brief")}</p>
               <h2>
-                Send your drawings. <span className={styles.displayItalic}>We’ll shape the alloy.</span>
+                {commonText(locale, "Send your drawings.")} <span className={styles.displayItalic}>{commonText(locale, "We’ll shape the alloy.")}</span>
               </h2>
               <p className={styles.footerLead}>
-                Share architectural plans, surface samples, or concept Rhino models with our Guangzhou engineering team for technical feasibility and sample quoting.
+                {t("Share architectural plans, surface samples, or concept Rhino models with our Guangzhou engineering team for technical feasibility and sample quoting.")}
               </p>
               <div className={styles.heroActions}>
                 <InquiryButton className={styles.moltenCtaLg}>
-                  Discuss Your Project <ArrowUpRight size={17} aria-hidden="true" />
+                  {commonText(locale, "Discuss Your Project")} <ArrowUpRight size={17} aria-hidden="true" />
                 </InquiryButton>
-                <a href={`mailto:${SALES_EMAIL}`} className={styles.outlineCta}>
+                <a href={`mailto:${SALES_EMAIL}`} dir="ltr" className={styles.outlineCta}>
                   {SALES_EMAIL}
                 </a>
               </div>
             </div>
 
             <div className={styles.checklistBox}>
-              <h3>Recommended Brief Package</h3>
+              <h3>{commonText(locale, "Recommended Brief Package")}</h3>
               <ul>
                 {BRIEF_CHECKLIST.map((item) => (
                   <li key={item.num}>
                     <span>{item.num}</span>
-                    <p>{item.label}</p>
+                    <p>{commonText(locale, item.label)}</p>
                   </li>
                 ))}
               </ul>
@@ -809,15 +825,15 @@ export function Style13FoldedAlloy({ featuredArticle = FEATURED_ARTICLE }: { fea
           </div>
 
           <div className={`${styles.footerBottom} ${alloyStyles.footerBottom}`}>
-            <a href="#liquid-home" className={styles.brand}>
+            <a href="#liquid-home" className={styles.brand} dir="ltr">
               <span className={styles.brandOrb} aria-hidden="true" />
               <span>GUOYAO</span>
               <span className={styles.brandSub}>METAL</span>
             </a>
             <div className={`${styles.footerLinks} ${alloyStyles.footerLinks}`}>
-              <Link href="/case-studies">Case Studies</Link>
-              <Link href="/blog">Technical Journal</Link>
-              <Link href="/about">About Guoyao</Link>
+              <Link href="/case-studies">{commonText(locale, "Case Studies")}</Link>
+              <Link href="/blog">{commonText(locale, "Technical Journal")}</Link>
+              <Link href="/about">{commonText(locale, "About Guoyao")}</Link>
             </div>
             <CapabilityFooterLinks className={`${styles.footerLinks} ${alloyStyles.footerLinks} ${alloyStyles.footerCapabilities}`} />
           </div>

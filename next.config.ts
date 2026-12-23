@@ -1,11 +1,13 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // The admin, English storefront and localized storefront have separate root layouts.
+  experimental: { globalNotFound: true },
   poweredByHeader: false,
   compress: true,
   allowedDevOrigins: ["127.0.0.1"],
   async redirects() {
-    return [
+    const redirects = [
       {
         source: "/case-studies/tiffany-boutique-backlit-facade",
         destination: "/case-studies/backlit-fluted-metal-boutique-facade",
@@ -37,6 +39,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
     ];
+    return redirects.flatMap((redirect) => [redirect, {
+      ...redirect,
+      source: `/:locale(fr|es|ar|pt)${redirect.source}`,
+      destination: `/:locale${redirect.destination}`,
+    }]);
   },
   async headers() {
     return ["/admin/:path*", "/api/:path*", "/healthz"].map((source) => ({

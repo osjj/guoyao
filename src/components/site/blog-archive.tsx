@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import { SiteLink as Link, useLocale } from "@/components/site/locale-provider";
+import { editorial, editorialCategory } from "@/i18n/editorial";
 import { ArrowUpRight, BookOpen } from "lucide-react";
 import { useMemo, useState, type PointerEvent } from "react";
 import { canOptimizeImage } from "@/lib/image-optimization";
@@ -27,24 +28,9 @@ export type BlogArchiveArticle = {
 };
 
 const EDITORIAL_TOPICS = [
-  {
-    num: "01",
-    title: "Materials & finishes",
-    description:
-      "Directional brushing, antique brass patination, mirror stainless steel, and grazing-light surface control.",
-  },
-  {
-    num: "02",
-    title: "Architecture & interiors",
-    description:
-      "Illuminated boutique elevations, curved atrium cladding, sculptural staircases, and bespoke display vitrines.",
-  },
-  {
-    num: "03",
-    title: "Details & craftsmanship",
-    description:
-      "TIG and laser welding standards, concealed subframe tolerances, mitered nodes, and 1:1 workshop verification.",
-  },
+  { num: "01", title: "materials", description: "materialsDescription" },
+  { num: "02", title: "architecture", description: "architectureDescription" },
+  { num: "03", title: "details", description: "detailsDescription" },
 ] as const;
 
 function trackCardSheen(event: PointerEvent<HTMLElement>) {
@@ -56,6 +42,8 @@ function trackCardSheen(event: PointerEvent<HTMLElement>) {
 }
 
 export function BlogArchive({ articles }: { articles: BlogArchiveArticle[] }) {
+  const locale = useLocale();
+  const t = editorial(locale);
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
 
   const featured = useMemo(
@@ -91,31 +79,26 @@ export function BlogArchive({ articles }: { articles: BlogArchiveArticle[] }) {
           <div className={styles.mastheadStrip}>
             <span className={styles.mastheadStripLead}>
               <span className={mirror.liveDot} aria-hidden="true" />
-              Hand-Hammered Bronze · Ideas &amp; Observations
+              {t("journalStrip")}
             </span>
             <span>
-              {String(articles.length).padStart(2, "0")} Published{" "}
-              {articles.length === 1 ? "Article" : "Articles"}
+              {t(articles.length === 1 ? "publishedArticle" : "publishedArticles", String(articles.length).padStart(2, "0"))}
             </span>
-            <span>Move cursor to catch bronze facets · Click to ripple</span>
+            <span>{t("bronzeInteraction")}</span>
           </div>
 
           <div className={styles.mastheadMain}>
             <h1 id="journal-heading" className={styles.mastheadTitle}>
-              <span className={mirror.chromeText}>The Material</span>
-              <span className={mirror.heroItalic}>Journal.</span>
+              <span className={mirror.chromeText}>{t("journalFirst")}</span>
+              <span className={mirror.heroItalic}>{t("journalSecond")}</span>
             </h1>
 
             <div className={styles.mastheadAside}>
-              <p>
-                Notes on what we make and what goes into the making—covering alloy selection,
-                surface finishing, welding tolerances, and architectural detailing from our
-                Guangzhou studio.
-              </p>
+              <p>{t("journalLead")}</p>
               <div className={styles.mastheadMetaRow}>
-                <span className={styles.mastheadTag}>Materials &amp; Finishes</span>
-                <span className={styles.mastheadTag}>Welding &amp; Tolerances</span>
-                <span className={styles.mastheadTag}>Craftsmanship</span>
+                <span className={styles.mastheadTag}>{editorialCategory(locale, "Materials & Finishes")}</span>
+                <span className={styles.mastheadTag}>{t("welding")}</span>
+                <span className={styles.mastheadTag}>{t("craftsmanship")}</span>
               </div>
             </div>
           </div>
@@ -125,7 +108,7 @@ export function BlogArchive({ articles }: { articles: BlogArchiveArticle[] }) {
       <section
         id="featured-article"
         className={styles.journalFeatureSection}
-        aria-label="Featured article"
+        aria-label={t("featuredArticle")}
       >
         <div className={mirror.container}>
           {featured ? (
@@ -151,16 +134,16 @@ export function BlogArchive({ articles }: { articles: BlogArchiveArticle[] }) {
 
               <div className={styles.featuredBody}>
                 <div className={styles.featuredTopMeta}>
-                  <span className={styles.editorPill}>Editor’s Selection</span>
+                  <span className={styles.editorPill}>{t("editorChoice")}</span>
                   <span className={styles.readTimeBadge}>{featured.readTime}</span>
                 </div>
-                <p className={mirror.caseCat}>{featured.category}</p>
+                <p className={mirror.caseCat}>{editorialCategory(locale, featured.category)}</p>
                 <h2 className={styles.featuredTitle}>{featured.title}</h2>
                 <p className={styles.featuredExcerpt}>{featured.excerpt}</p>
                 <div className={styles.featuredFoot}>
                   <time dateTime={featured.publishedAt}>{featured.publishedLabel}</time>
                   <span className={mirror.inlineLink}>
-                    Read article <ArrowUpRight size={16} aria-hidden="true" />
+                    {t("readArticle")} <ArrowUpRight size={16} aria-hidden="true" />
                   </span>
                 </div>
               </div>
@@ -181,14 +164,14 @@ export function BlogArchive({ articles }: { articles: BlogArchiveArticle[] }) {
             <div className={styles.archiveBar}>
               <div>
                 <p className={mirror.eyebrow}>
-                  <BookOpen size={13} aria-hidden="true" /> Further Reading
+                  <BookOpen size={13} aria-hidden="true" /> {t("further")}
                 </p>
                 <h2 id="reading-heading" className={mirror.sectionTitle}>
-                  Workshop notes &amp;{" "}
-                  <span className={mirror.displayItalic}>technical guides.</span>
+                  {t("notes")}{" "}
+                  <span className={mirror.displayItalic}>{t("guides")}</span>
                 </h2>
                 <p className={styles.archiveCount}>
-                  {String(articles.length).padStart(2, "0")} articles in the journal
+                  {t("articleCount", String(articles.length).padStart(2, "0"))}
                 </p>
               </div>
 
@@ -196,7 +179,7 @@ export function BlogArchive({ articles }: { articles: BlogArchiveArticle[] }) {
                 <div
                   className={mirror.filterGroup}
                   role="group"
-                  aria-label="Filter journal articles by category"
+                  aria-label={t("filterArticles")}
                 >
                   {categories.map((category) => (
                     <button
@@ -208,7 +191,7 @@ export function BlogArchive({ articles }: { articles: BlogArchiveArticle[] }) {
                       }`}
                       onClick={() => setSelectedCategory(category)}
                     >
-                      {category}
+                      {editorialCategory(locale, category)}
                     </button>
                   ))}
                 </div>
@@ -229,11 +212,11 @@ export function BlogArchive({ articles }: { articles: BlogArchiveArticle[] }) {
                   </div>
 
                   <div className={styles.rowCopyCol}>
-                    <p className={mirror.caseCat}>{article.category}</p>
+                    <p className={mirror.caseCat}>{editorialCategory(locale, article.category)}</p>
                     <h3>{article.title}</h3>
                     <p>{article.excerpt}</p>
                     <span className={mirror.inlineLink}>
-                      Read article <ArrowUpRight size={15} aria-hidden="true" />
+                      {t("readArticle")} <ArrowUpRight size={15} aria-hidden="true" />
                     </span>
                   </div>
 
@@ -257,13 +240,13 @@ export function BlogArchive({ articles }: { articles: BlogArchiveArticle[] }) {
         </section>
       )}
 
-      <aside className={styles.lensSection} aria-label="Journal topics">
+      <aside className={styles.lensSection} aria-label={t("topics")}>
         <div className={mirror.container}>
           <div className={mirror.sectionHeader}>
             <div>
-              <p className={mirror.eyebrow}>Our Editorial Lens</p>
+              <p className={mirror.eyebrow}>{t("editorialLens")}</p>
               <h2 className={mirror.sectionTitle}>
-                Three disciplines <span className={mirror.displayItalic}>we write about.</span>
+                {t("topicsFirst")} <span className={mirror.displayItalic}>{t("topicsSecond")}</span>
               </h2>
             </div>
           </div>
@@ -271,8 +254,8 @@ export function BlogArchive({ articles }: { articles: BlogArchiveArticle[] }) {
             {EDITORIAL_TOPICS.map((topic) => (
               <div key={topic.num} className={styles.lensCard}>
                 <span className={styles.lensNum}>{topic.num}</span>
-                <h3>{topic.title}</h3>
-                <p>{topic.description}</p>
+                <h3>{t(topic.title)}</h3>
+                <p>{t(topic.description)}</p>
               </div>
             ))}
           </div>

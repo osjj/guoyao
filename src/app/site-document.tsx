@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Bodoni_Moda, DM_Sans } from "next/font/google";
 import { SITE_NAME } from "@/lib/site-identity";
 import { getSiteUrl } from "@/lib/site-url";
+import type { Locale } from "@/i18n/routing";
 import "./globals.css";
 
 const sans = DM_Sans({
@@ -53,14 +54,17 @@ export const viewport: Viewport = {
   themeColor: "#050608",
 };
 
-export default function RootLayout({
+export function SiteDocument({
+  locale = "en",
   children,
 }: Readonly<{
+  locale?: Locale;
   children: React.ReactNode;
 }>) {
   return (
     <html
-      lang="en"
+      lang={locale}
+      dir={locale === "ar" ? "rtl" : "ltr"}
       className={`${sans.variable} ${display.variable}`}
       suppressHydrationWarning
       data-scroll-behavior="smooth"
