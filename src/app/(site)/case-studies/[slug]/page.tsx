@@ -1,35 +1,43 @@
 import type { Metadata } from "next";
 import { localizeEditorial } from "@/i18n/editorial-content";
-import { resolveLocale } from "@/i18n/routing";
+import { resolveLocale, type Locale } from "@/i18n/routing";
+import { localizedBody } from "@/i18n/editorial-body";
+import { graphLocales } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { cache } from "react";
 import { getPublishedCaseStudy } from "@/lib/public-case-studies";
 import { SITE_NAME } from "@/lib/site-identity";
-import { loadEditorialContent } from "@/components/site/metal-editorial";
+import { createEditorialDetailLoader } from "@/lib/editorial-request";
 import { getSiteUrl } from "@/lib/site-url";
 import { getEditorialSeo } from "@/lib/editorial-seo";
 import { MetalCaseStudyArticle } from "@/components/site/metal-case-study-article";
 
 export const dynamic = "force-dynamic";
 type Props = { params: Promise<{ slug: string; locale?: string }> };
-const getStudy = cache((slug: string) => loadEditorialContent(getPublishedCaseStudy(slug)));
+const loadStudy = createEditorialDetailLoader(getPublishedCaseStudy);
+const getStudy = cache(async (slug: string, locale: Locale) => {
+  const source = await loadStudy(slug);
+  if (!source) notFound();
+  const { introduction, stats, video, sections, conclusion, relatedLinks } = source;
+  const body = await localizedBody("case-studies", source, locale, {
+    introduction, stats, video, sections, conclusion, relatedLinks,
+  });
+  return { study: { ...localizeEditorial(locale, source), ...body.translated }, body };
+});
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, locale: language } = await params;
   const locale = resolveLocale(language);
-  const source = await getStudy(slug);
-  if (!source) notFound();
-  const study = localizeEditorial(locale, source);
+  const { study, body } = await getStudy(slug, locale);
   const seo = getEditorialSeo("case-studies", study);
   return {
     title: seo.title, description: seo.description,
-    // The full CMS text remains English. Only its canonical article should be indexed.
-    ...(locale !== "en" && { robots: { index: false, follow: true } }),
-    alternates: { canonical: `/case-studies/${study.slug}` },
+    ...body.metadata,
     authors: [{ name: SITE_NAME, url: `${getSiteUrl()}/` }],
     openGraph: {
       title: seo.title, description: seo.description, type: "article", siteName: SITE_NAME,
-      url: `/case-studies/${study.slug}`, modifiedTime: study.updatedAt,
+      url: body.metadata.alternates.canonical, modifiedTime: study.updatedAt,
+      locale: graphLocales[body.bodyLocale],
       authors: [`${getSiteUrl()}/`],
       ...(study.coverImage ? { images: [{ url: study.coverImage, alt: study.coverImageAlt || study.title }] } : {}),
     },
@@ -44,9 +52,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CaseStudyPage({ params }: Props) {
   const { slug, locale: language } = await params;
   const locale = resolveLocale(language);
-  const source = await getStudy(slug);
-  if (!source) notFound();
-  const study = localizeEditorial(locale, source);
-
-  return <MetalCaseStudyArticle study={study} locale={locale} />;
+  const { study, body } = await getStudy(slug, locale);
+  return <MetalCaseStudyArticle study={study} locale={locale} bodyLocale={body.bodyLocale} />;
 }

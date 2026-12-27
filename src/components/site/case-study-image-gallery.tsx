@@ -6,10 +6,11 @@ import { canOptimizeImage } from "@/lib/image-optimization";
 import { ImagePreviewButton } from "@/components/admin/image-preview";
 import styles from "./case-study-image-gallery.module.css";
 
-export function CaseStudyImageGallery({ images, label, locale = "en" }: {
+export function CaseStudyImageGallery({ images, label, locale = "en", bodyLocale = "en" }: {
   images: readonly CaseStudyImage[];
   label: string;
   locale?: Locale;
+  bodyLocale?: Locale;
 }) {
   if (images.length === 0) return null;
 
@@ -25,7 +26,7 @@ export function CaseStudyImageGallery({ images, label, locale = "en" }: {
             <Image
               src={image.url}
               alt={image.alt}
-              lang="en"
+              lang={bodyLocale}
               width={1536}
               height={1024}
               unoptimized={!canOptimizeImage(image.url)}
@@ -33,7 +34,7 @@ export function CaseStudyImageGallery({ images, label, locale = "en" }: {
               sizes={multiple ? "(min-width: 1000px) 30vw, (min-width: 761px) 40vw, 92vw" : "(min-width: 1000px) 60vw, 92vw"}
             />
           </ImagePreviewButton>
-          {image.caption && <figcaption lang="en" dir="auto">{image.caption}</figcaption>}
+          {image.caption && <figcaption lang={bodyLocale} dir="auto">{image.caption}</figcaption>}
         </figure>
       ))}
     </div>

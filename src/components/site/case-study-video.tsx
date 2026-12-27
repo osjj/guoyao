@@ -6,10 +6,11 @@ import type { Locale } from "@/i18n/routing";
 import type { CaseStudyVideo } from "@/lib/case-study-content";
 import styles from "./customer-case-study.module.css";
 
-export function CaseStudyVideoPlayer({ video, labels, locale = "en" }: {
+export function CaseStudyVideoPlayer({ video, labels, locale = "en", bodyLocale = "en" }: {
   video: CaseStudyVideo;
   labels?: VideoLabels;
   locale?: Locale;
+  bodyLocale?: Locale;
 }) {
   const captionId = useId();
   const [failedUrl, setFailedUrl] = useState<string>();
@@ -37,7 +38,7 @@ export function CaseStudyVideoPlayer({ video, labels, locale = "en" }: {
         {labels?.unsupported ?? "Your browser does not support embedded video."}{" "}
         <a href={video.url}>{labels?.open ?? "Open the video"}</a>.
       </video>
-      {video.caption && <figcaption id={captionId} lang="en" dir="auto">{video.caption}</figcaption>}
+      {video.caption && <figcaption id={captionId} lang={bodyLocale} dir="auto">{video.caption}</figcaption>}
       {failedUrl === video.url && <p className={styles.videoError} role="status">{labels?.failed ?? "This video could not be played. Try opening the video directly."}</p>}
       <a className={styles.videoFallback} href={video.url} target="_blank" rel="noopener noreferrer">{labels?.openInTab ?? "Open video in a new tab"}</a>
     </figure>

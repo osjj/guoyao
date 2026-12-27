@@ -1,0 +1,1983 @@
+{
+  "blocks.0.data.text": {
+    "en": "Luxury boutiques, high-end residences and luxury hotels ask different things of architectural metalwork, yet they share one underlying logic: millimetre-level dimensional control, a reproducible surface finish, and a demountable dry-hung structure. This handbook takes 12 process steps, 28 control points and 6 joint details as its spine, breaking down the complete chain from factory prefabrication to on-site assembly, with material parameters, defect prevention and acceptance standards.",
+    "fr": "Boutiques de luxe, résidences haut de gamme et hôtels de luxe ont des attentes différentes en métallerie architecturale. Trois principes les réunissent – maîtrise des cotes au millimètre, finition reproductible et structure démontable à accrochage à sec. Ce manuel détaille en 12 étapes, 28 points de contrôle et 6 raccords types tout le processus de préfabrication en atelier et d’assemblage sur site, avec les paramètres matière, la prévention des défauts et les critères de réception.",
+    "es": "Las boutiques de lujo, las residencias de alta gama y los hoteles de lujo plantean distintas exigencias a la metalistería arquitectónica, pero comparten tres principios básicos. Control dimensional milimétrico, acabado superficial reproducible y estructura desmontable de fijación en seco. Este manual recorre toda la cadena, desde la prefabricación en taller hasta el montaje en obra, mediante 12 pasos, 28 puntos de control y 6 detalles de juntas. Incluye parámetros de materiales, prevención de defectos y criterios de recepción.",
+    "ar": "تختلف متطلبات المتاجر الفاخرة والمساكن الراقية والفنادق الفخمة من الأعمال المعدنية المعمارية، ويجمعها مبدأ واحد هو ضبط الأبعاد على مستوى المليمتر وإمكانية تكرار تشطيب السطح واستخدام هيكل معلّق جافًا قابل للفك. يتخذ هذا الدليل من 12 خطوة تنفيذ و28 نقطة ضبط و6 تفاصيل وصل أساسًا لشرح المراحل من التصنيع المسبق في المصنع إلى التجميع الموقعي مع خصائص المواد والوقاية من العيوب ومعايير الاستلام.",
+    "pt": "Boutiques de luxo, residências de alto padrão e hotéis de luxo têm exigências diferentes para os elementos metálicos arquitetônicos, mas partem de princípios comuns. É preciso controlar dimensões em milímetros, reproduzir o acabamento superficial e usar uma estrutura desmontável com fixação a seco. Este manual organiza toda a cadeia, da pré-fabricação à montagem em obra, em 12 etapas, 28 pontos de controle e 6 detalhes de juntas, com parâmetros de materiais, prevenção de defeitos e critérios de aceitação."
+  },
+  "blocks.1.data.text": {
+    "en": "Headline figures for the whole system:",
+    "fr": "Chiffres clés du système",
+    "es": "Cifras principales del sistema",
+    "ar": "أبرز بيانات النظام بأكمله:",
+    "pt": "Principais dados do sistema"
+  },
+  "blocks.2.data.items.0.content": {
+    "en": "Base materials: 316 stainless steel / brass H62 / aluminium honeycomb",
+    "fr": "Matériaux de base – inox 316 / laiton H62 / aluminium en nid d’abeilles",
+    "es": "Materiales base: acero inoxidable 316 / latón H62 / panel de nido de abeja de aluminio",
+    "ar": "المواد الأساسية: فولاذ مقاوم للصدأ 316 / نحاس أصفر H62 / ألومنيوم بقلب خلوي",
+    "pt": "Materiais de base — Inox 316 / latão H62 / alumínio colmeia"
+  },
+  "blocks.2.data.items.1.content": {
+    "en": "Surface treatment: PVD vacuum coating",
+    "fr": "Traitement de surface – dépôt PVD sous vide",
+    "es": "Tratamiento superficial: recubrimiento al vacío por PVD",
+    "ar": "معالجة السطح: طلاء PVD في الفراغ",
+    "pt": "Tratamento de superfície — Revestimento PVD a vácuo"
+  },
+  "blocks.2.data.items.2.content": {
+    "en": "Fixing system: back-bolt hanging · snap-fit tight joint",
+    "fr": "Fixation – accrochage par boulons arrière · joint serré par clipsage",
+    "es": "Sistema de fijación: suspensión con pernos traseros · junta ajustada por encaje a presión",
+    "ar": "نظام التثبيت: تعليق بمسامير خلفية · وصلة محكمة بالتعشيق الضاغط",
+    "pt": "Fixação — Suspensão com parafuso traseiro · junta fechada por encaixe"
+  },
+  "blocks.2.data.items.3.content": {
+    "en": "Joint tolerance: ≤ 0.3 mm",
+    "fr": "Tolérance de joint ≤ 0,3 mm",
+    "es": "Tolerancia de junta: ≤ 0,3 mm",
+    "ar": "تفاوت الفاصل: ≤ 0.3 mm",
+    "pt": "Tolerância de junta ≤ 0,3 mm"
+  },
+  "blocks.2.data.items.4.content": {
+    "en": "Colour control: ΔE ≤ 0.8",
+    "fr": "Maîtrise de la teinte ΔE ≤ 0,8",
+    "es": "Control de color: ΔE ≤ 0,8",
+    "ar": "ضبط اللون: ΔE ≤ 0.8",
+    "pt": "Controle de cor ΔE ≤ 0,8"
+  },
+  "blocks.2.data.items.5.content": {
+    "en": "Main process nodes: 12 steps",
+    "fr": "Processus principal en 12 étapes",
+    "es": "Etapas principales del proceso: 12 pasos",
+    "ar": "مراحل التنفيذ الرئيسية: 12 خطوة",
+    "pt": "Etapas principais do processo — 12"
+  },
+  "blocks.2.data.items.6.content": {
+    "en": "Process control points: 28",
+    "fr": "Points de contrôle du procédé – 28",
+    "es": "Puntos de control del proceso: 28",
+    "ar": "نقاط ضبط التنفيذ: 28",
+    "pt": "Pontos de controle do processo — 28"
+  },
+  "blocks.2.data.items.7.content": {
+    "en": "Boutique joint tolerance: ±0.3 mm",
+    "fr": "Tolérance des joints en boutique ±0,3 mm",
+    "es": "Tolerancia de junta en boutiques: ±0,3 mm",
+    "ar": "تفاوت فواصل المتاجر الفاخرة: ±0.3 mm",
+    "pt": "Tolerância de junta em boutique ±0,3 mm"
+  },
+  "blocks.2.data.items.8.content": {
+    "en": "PVD film thickness range: 0.3–0.5 μm",
+    "fr": "Épaisseur du film PVD 0,3–0,5 μm",
+    "es": "Intervalo de espesor de película PVD: 0,3–0,5 μm",
+    "ar": "نطاق سماكة طبقة PVD: 0.3–0.5 μm",
+    "pt": "Faixa de espessura do filme PVD — 0,3–0,5 μm"
+  },
+  "blocks.2.data.items.9.content": {
+    "en": "Typical delivery cycle: 8–14 weeks",
+    "fr": "Délai de livraison habituel 8–14 semaines",
+    "es": "Plazo de entrega habitual: 8–14 semanas",
+    "ar": "دورة التسليم المعتادة: 8–14 أسبوعًا",
+    "pt": "Prazo típico de entrega — 8–14 semanas"
+  },
+  "blocks.2.data.items.10.content": {
+    "en": "Surface-finish warranty benchmark: 15 years",
+    "fr": "Garantie de référence des finitions 15 ans",
+    "es": "Garantía de referencia del acabado superficial: 15 años",
+    "ar": "المدة المرجعية لضمان تشطيب السطح: 15 سنة",
+    "pt": "Referência de garantia do acabamento superficial — 15 anos"
+  },
+  "blocks.3.data.text": {
+    "en": "1. Process Priorities Across the Three Application Scenes",
+    "fr": "1. Priorités techniques des trois domaines d’application",
+    "es": "1. Prioridades de proceso en las tres aplicaciones",
+    "ar": "1. أولويات التنفيذ في التطبيقات الثلاثة",
+    "pt": "1. Prioridades de processo nas três aplicações"
+  },
+  "blocks.4.data.text": {
+    "en": "One metalwork logic, three very different demands on precision and appearance. The scene sets the tolerance grade, the surface treatment and the structural system — choose the wrong direction and no amount of site work can recover it later.",
+    "fr": "Une même logique de métallerie répond à trois exigences de précision et d’aspect très différentes. L’usage détermine classe de tolérance, traitement de surface et système structurel. Un mauvais choix initial ne se rattrape pas sur chantier.",
+    "es": "Un mismo principio de metalistería responde a tres niveles de exigencia muy distintos en precisión y aspecto. La aplicación determina el grado de tolerancia, el tratamiento superficial y el sistema estructural. Una elección equivocada ya no puede subsanarse en obra.",
+    "ar": "تخضع الأعمال المعدنية لمبدأ واحد مع ثلاثة مستويات مختلفة جدًا من متطلبات الدقة والمظهر. يحدد التطبيق درجة التفاوت ومعالجة السطح والنظام الإنشائي، ولا يمكن لأي قدر من العمل الموقعي تدارك الاختيار الخاطئ لاحقًا.",
+    "pt": "O mesmo trabalho em metal atende a três exigências bem diferentes de precisão e aparência. A aplicação define a classe de tolerância, o tratamento de superfície e o sistema estrutural. Uma escolha errada nessa etapa dificilmente se corrige na obra."
+  },
+  "blocks.5.data.text": {
+    "en": "1.1 Luxury Retail Flagship",
+    "fr": "1.1 Boutique phare de luxe",
+    "es": "1.1 Tienda insignia de lujo",
+    "ar": "1.1 المتجر الرئيسي لعلامة فاخرة",
+    "pt": "1.1 Loja principal de uma marca de luxo"
+  },
+  "blocks.6.data.caption": {
+    "en": "Luxury retail facade in the field: 8K mirror stainless steel and brass trim, distortion-free under spotlights",
+    "fr": "Façade de boutique de luxe réalisée en inox miroir 8K et profils de laiton, sans déformation sous les projecteurs",
+    "es": "Fachada comercial de lujo instalada con inoxidable espejo 8K y remates de latón, sin distorsión bajo los focos",
+    "ar": "واجهة متجر فاخر منفذة بفولاذ مقاوم للصدأ مرآتي 8K وحليات نحاس أصفر، بلا تشوه تحت الأضواء المركزة",
+    "pt": "Fachada de loja de luxo instalada, com inox espelhado 8K e arremates de latão sem distorção sob os refletores"
+  },
+  "blocks.7.data.text": {
+    "en": "The facade is the brand. Metal louvres, mirror stainless steel and brass trim must survive close scrutiny under strong spotlights — any ripple, colour shift or misaligned joint is magnified until it glares.",
+    "fr": "La façade incarne la marque. Les lames métalliques, l’inox miroir et les profils en laiton doivent supporter un examen rapproché sous des projecteurs puissants qui accentuent la moindre ondulation, variation de teinte ou irrégularité d’alignement.",
+    "es": "La fachada representa a la marca. Las lamas metálicas, el inoxidable espejo y los remates de latón deben superar un examen de cerca bajo focos intensos que amplifican cualquier ondulación, cambio de color o desalineación de juntas.",
+    "ar": "تجسّد الواجهة هوية العلامة. يجب أن تصمد الشرائح المعدنية والفولاذ المقاوم للصدأ المرآتي وحليات النحاس الأصفر أمام التدقيق عن قرب تحت أضواء قوية تضخّم أي تموج أو تغير لوني أو انحراف في الفواصل حتى يصبح صارخًا.",
+    "pt": "A fachada representa a marca. Brises metálicos, inox espelhado e perfis de latão precisam resistir ao exame de perto sob luz intensa. Qualquer ondulação, variação de cor ou junta desalinhada fica muito mais evidente."
+  },
+  "blocks.8.data.items.0.content": {
+    "en": "8K mirror plus fine short-grain brushing — distortion-free reflection with no visible ripple head-on",
+    "fr": "Miroir 8K et brossage fin à grain court – reflet sans déformation ni ondulation visible de face",
+    "es": "Espejo 8K y cepillado fino de veta corta para un reflejo sin distorsión ni ondulaciones visibles de frente",
+    "ar": "مرآة 8K مع تفريش دقيق قصير الخطوط، لانعكاس خالٍ من التشوه بلا تموج مرئي من الأمام",
+    "pt": "Espelhado 8K e escovado fino de traço curto — Reflexo sem distorção e sem ondulações visíveis de frente"
+  },
+  "blocks.8.data.items.1.content": {
+    "en": "Joints ≤ 0.3 mm — tight joints grain- and colour-matched, seam lines dead straight",
+    "fr": "Joints ≤ 0,3 mm – joints serrés, grain et couleur raccordés, lignes parfaitement droites",
+    "es": "Juntas ≤ 0,3 mm, ajustadas, con veta y color coincidentes y líneas perfectamente rectas",
+    "ar": "فواصل ≤ 0.3 mm، وصلات محكمة متطابقة في الخطوط واللون ومستقيمة تمامًا",
+    "pt": "Juntas ≤ 0,3 mm — Encontros fechados com grão e cor correspondentes, emendas perfeitamente retas"
+  },
+  "blocks.8.data.items.2.content": {
+    "en": "Back-bolt dry hanging — individual panels replaceable to keep up with brand refreshes",
+    "fr": "Accrochage à sec par boulons arrière – panneaux remplaçables individuellement au fil des renouvellements de la marque",
+    "es": "Suspensión en seco con pernos traseros para sustituir paneles individuales al renovar la imagen de marca",
+    "ar": "تعليق جاف بمسامير خلفية يتيح تبديل كل لوح منفردًا لمواكبة تجديد هوية العلامة",
+    "pt": "Suspensão a seco por parafusos traseiros — Painéis substituíveis individualmente para acompanhar as renovações da marca"
+  },
+  "blocks.8.data.items.3.content": {
+    "en": "CNC-formed double-curved panels — seamless transitions across curved geometries",
+    "fr": "Panneaux à double courbure formés par CNC – transitions continues entre les courbes",
+    "es": "Paneles de doble curvatura conformados por CNC con transiciones continuas entre geometrías curvas",
+    "ar": "ألواح مزدوجة الانحناء مشكّلة بتقنية CNC لانتقالات متصلة بين الأشكال المنحنية",
+    "pt": "Painéis de dupla curvatura conformados por CNC — Transições contínuas entre geometrias curvas"
+  },
+  "blocks.8.data.items.4.content": {
+    "en": "Concealed light coves integrated with the metalwork — light without visible fittings",
+    "fr": "Gorges lumineuses cachées intégrées à la métallerie – éclairage sans appareils visibles",
+    "es": "Foseados de iluminación ocultos integrados en la metalistería para iluminar sin luminarias visibles",
+    "ar": "تجاويف إضاءة مخفية مدمجة بالمعدن لتوفير الضوء دون ظهور التجهيزات",
+    "pt": "Sancas ocultas integradas ao metal — Luz sem luminárias visíveis"
+  },
+  "blocks.9.data.text": {
+    "en": "1.2 Premium Residence",
+    "fr": "1.2 Résidence haut de gamme",
+    "es": "1.2 Residencia de alta gama",
+    "ar": "1.2 المسكن الراقي",
+    "pt": "1.2 Residência de alto padrão"
+  },
+  "blocks.10.data.caption": {
+    "en": "Residence lift lobby in the field: long-grain brushed matte door casings and inlay strips blending into timber veneer",
+    "fr": "Palier d’ascenseur résidentiel avec encadrements et filets incrustés en métal mat brossé à grain long se fondant dans le placage bois",
+    "es": "Vestíbulo de ascensores residencial instalado, con recercados de puerta e incrustaciones de metal mate cepillado de veta larga integrados en la chapa de madera",
+    "ar": "ردهة مصاعد سكنية منفذة بحليات أبواب وشرائط تطعيم مفرّشة مطفأة طويلة الخطوط تندمج مع القشرة الخشبية",
+    "pt": "Hall de elevadores residencial com molduras de portas e filetes embutidos em escovado fosco de traço longo integrados à lâmina de madeira"
+  },
+  "blocks.11.data.text": {
+    "en": "Residential metalwork is sparing but precise: skirtings, door casings, wall inlay strips and stair handrails. What matters is feel and warmth — matte, never glaring, blending naturally into timber veneers and stone.",
+    "fr": "En résidence, la métallerie intervient par touches précises – plinthes, encadrements de porte, filets muraux et mains courantes. Le toucher et la chaleur priment, avec une finition mate sans éblouissement qui s’accorde au placage bois et à la pierre.",
+    "es": "En viviendas, la metalistería se usa con mesura y precisión en zócalos, recercados de puertas, incrustaciones murales y pasamanos de escaleras. Importan el tacto y la calidez de un acabado mate, sin deslumbramiento y en armonía con la chapa de madera y la piedra.",
+    "ar": "يُستخدم المعدن في المساكن باعتدال ودقة في الوزرات وحليات الأبواب وشرائط تطعيم الجدران ومساند السلالم. الأهم هو الملمس والدفء بتشطيب مطفأ لا يبهر العين ويندمج طبيعيًا مع القشرة الخشبية والحجر.",
+    "pt": "Nas residências, o metal aparece com moderação e precisão em rodapés, guarnições de portas, filetes embutidos em paredes e corrimãos. Importam o toque e o aconchego, com superfícies foscas, sem ofuscamento, integradas naturalmente à madeira e à pedra."
+  },
+  "blocks.12.data.items.0.content": {
+    "en": "Long-grain brushing plus anti-fingerprint coating — a warm touch that never feels cold",
+    "fr": "Brossage à grain long et revêtement anti-traces de doigts – toucher chaleureux sans sensation de froid",
+    "es": "Cepillado de veta larga con recubrimiento antihuellas para un tacto cálido, sin sensación de frío",
+    "ar": "تفريش طويل الخطوط مع طلاء مضاد للبصمات لملمس دافئ لا يوحي بالبرودة",
+    "pt": "Escovamento de traço longo e camada contra impressões digitais — Toque acolhedor, sem sensação de frio"
+  },
+  "blocks.12.data.items.1.content": {
+    "en": "Snap-fit installation — build-up as thin as 12 mm so no space is lost",
+    "fr": "Pose par clipsage – épaisseur totale réduite jusqu’à 12 mm pour préserver l’espace",
+    "es": "Montaje por encaje a presión con un espesor total de apenas 12 mm para aprovechar el espacio",
+    "ar": "تركيب بالتعشيق الضاغط بسماكة إجمالية قد تنخفض إلى 12 mm للحفاظ على المساحة",
+    "pt": "Instalação por encaixe — Espessura total de apenas 12 mm para poupar espaço"
+  },
+  "blocks.12.data.items.2.content": {
+    "en": "Where metal meets stone or timber, a finished transition detailed with a 3 mm shadow groove",
+    "fr": "Raccord fini du métal à la pierre ou au bois par un joint creux de 3 mm",
+    "es": "Encuentros con piedra o madera rematados con una ranura de sombra de 3 mm",
+    "ar": "تشطيب الانتقال عند التقاء المعدن بالحجر أو الخشب بأخدود ظل 3 mm",
+    "pt": "No encontro do metal com pedra ou madeira, transição acabada com junta de sombra de 3 mm"
+  },
+  "blocks.12.data.items.3.content": {
+    "en": "Rounded outer corners R2–R5 — no sharp edges, safe to the touch",
+    "fr": "Angles saillants arrondis R2–R5 – aucune arête vive, contact sûr",
+    "es": "Esquinas exteriores redondeadas R2–R5, sin aristas vivas y seguras al tacto",
+    "ar": "أركان خارجية مستديرة R2–R5 بلا حواف حادة وآمنة للمس",
+    "pt": "Cantos externos arredondados R2–R5 — Sem arestas cortantes, seguros ao toque"
+  },
+  "blocks.12.data.items.4.content": {
+    "en": "Used as accents rather than large fields, avoiding visual fatigue from wide high-reflection surfaces",
+    "fr": "Emploi par touches pour éviter la fatigue visuelle des grandes surfaces très réfléchissantes",
+    "es": "Uso en detalles puntuales para evitar la fatiga visual de las grandes superficies muy reflectantes",
+    "ar": "استخدام المعدن في تفاصيل مميزة محدودة لتفادي إجهاد العين الناتج عن المساحات الواسعة شديدة الانعكاس",
+    "pt": "Uso como destaque pontual para evitar o cansaço visual de grandes áreas muito refletivas"
+  },
+  "blocks.13.data.text": {
+    "en": "1.3 Luxury Hospitality",
+    "fr": "1.3 Hôtellerie de luxe",
+    "es": "1.3 Hotelería de lujo",
+    "ar": "1.3 الضيافة الفاخرة",
+    "pt": "1.3 Hotelaria de luxo"
+  },
+  "blocks.14.data.caption": {
+    "en": "Hotel lobby in the field: etched-texture metal screen and brushed reception counter with concealed lighting",
+    "fr": "Hall d’hôtel avec claustra métallique à texture gravée et comptoir d’accueil brossé à éclairage caché",
+    "es": "Vestíbulo de hotel instalado con celosía metálica de textura grabada y mostrador de recepción cepillado con iluminación oculta",
+    "ar": "بهو فندق منفذ بفاصل معدني ذي نسيج محفور ومنضدة استقبال مفرّشة بإضاءة مخفية",
+    "pt": "Saguão de hotel com divisória de metal texturizada por gravação e balcão de recepção escovado com iluminação oculta"
+  },
+  "blocks.15.data.text": {
+    "en": "Lobbies, lift lobbies and corridors mean large areas, many batches and heavy wear in public zones. The goals are batch-to-batch consistency and long-term fingerprint and scrub resistance.",
+    "fr": "Halls, paliers d’ascenseurs et couloirs imposent de grandes surfaces, de nombreux lots et une forte usure en zone publique. Il faut garantir l’homogénéité entre lots et résister durablement aux empreintes et aux nettoyages par frottement.",
+    "es": "Vestíbulos, zonas de ascensores y pasillos implican grandes superficies, numerosos lotes y desgaste intenso en espacios públicos. Se busca uniformidad entre lotes y resistencia duradera a las huellas y al frotado.",
+    "ar": "تتسم الأبهاء وردهات المصاعد والممرات باتساع المساحة وتعدد الدفعات وشدة الاهتراء في المناطق العامة. المطلوب هو التجانس بين الدفعات ومقاومة البصمات والفرك طويلًا.",
+    "pt": "Saguões, halls de elevadores e corredores envolvem grandes áreas, muitos lotes e desgaste intenso nas zonas públicas. Os objetivos são uniformidade entre lotes e resistência duradoura a marcas de dedos e à limpeza por fricção."
+  },
+  "blocks.16.data.items.0.content": {
+    "en": "Etched and embossed textures — scratch-resistant and touch-tolerant",
+    "fr": "Textures gravées et gaufrées – résistantes aux rayures et aux contacts répétés",
+    "es": "Texturas grabadas y en relieve, resistentes a arañazos y al contacto",
+    "ar": "أنسجة محفورة وبارزة تقاوم الخدش وتتحمل اللمس",
+    "pt": "Texturas gravadas e em relevo — Resistentes a riscos e ao toque"
+  },
+  "blocks.16.data.items.1.content": {
+    "en": "Batch colour difference ΔE ≤ 1.0 — colour locked by coating each batch in one furnace run",
+    "fr": "Écart de teinte du lot ΔE ≤ 1,0 – uniformiser la couleur par une seule fournée de revêtement par lot",
+    "es": "Diferencia de color del lote ΔE ≤ 1,0, con el color controlado al recubrir cada lote en una sola hornada",
+    "ar": "فرق لون الدفعة ΔE ≤ 1.0، ويُثبّت اللون بطلاء كل دفعة في شحنة فرن واحدة",
+    "pt": "Diferença de cor entre lotes ΔE ≤ 1,0 — Uma só carga do forno para revestir cada lote e estabilizar a cor"
+  },
+  "blocks.16.data.items.2.content": {
+    "en": "Hung panels plus tight joints — any panel removable whole for maintenance",
+    "fr": "Panneaux suspendus et joints serrés – chaque panneau se démonte entier pour l’entretien",
+    "es": "Paneles suspendidos con juntas ajustadas que permiten retirar cada panel completo para mantenimiento",
+    "ar": "ألواح معلقة بفواصل محكمة تسمح بفك أي لوح كاملًا للصيانة",
+    "pt": "Painéis suspensos com juntas fechadas — Qualquer painel pode ser removido inteiro para manutenção"
+  },
+  "blocks.16.data.items.3.content": {
+    "en": "Nano coating — anti-fingerprint, corrosion-resistant, easy to clean",
+    "fr": "Nanorevêtement – anti-traces de doigts, anticorrosion et facile à nettoyer",
+    "es": "Nanorrecubrimiento antihuellas, resistente a la corrosión y fácil de limpiar",
+    "ar": "طلاء نانوي مضاد للبصمات ومقاوم للتآكل وسهل التنظيف",
+    "pt": "Nanorrevestimento — Resistente a marcas de dedos e corrosão, fácil de limpar"
+  },
+  "blocks.16.data.items.4.content": {
+    "en": "Large areas need expansion joints to absorb thermal movement",
+    "fr": "Prévoir des joints de dilatation sur les grandes surfaces pour absorber les mouvements thermiques",
+    "es": "Las grandes superficies necesitan juntas de dilatación para absorber los movimientos térmicos",
+    "ar": "المساحات الكبيرة تحتاج فواصل تمدد لاستيعاب الحركة الحرارية",
+    "pt": "Grandes áreas precisam de juntas de dilatação para absorver movimentos térmicos"
+  },
+  "blocks.17.data.text": {
+    "en": "2. Materials and Surface Treatment System",
+    "fr": "2. Matériaux et système de traitement de surface",
+    "es": "2. Sistema de materiales y tratamientos superficiales",
+    "ar": "2. منظومة المواد ومعالجة الأسطح",
+    "pt": "2. Materiais e sistema de tratamento superficial"
+  },
+  "blocks.18.data.text": {
+    "en": "The base material decides strength and weathering; the surface treatment decides texture and lifespan. Both must be locked at the sample-approval stage — changing either mid-project shifts the colour of the whole batch, the single most common cause of rework in metalwork.",
+    "fr": "Le matériau de base détermine la résistance mécanique et la tenue aux intempéries. Le traitement de surface détermine la texture et la durée de vie. Fixer les deux à la validation de l’échantillon. Modifier l’un en cours de projet change la teinte de tout le lot, première cause de reprise en métallerie.",
+    "es": "El material base determina la resistencia mecánica y a la intemperie. El tratamiento superficial define la textura y la vida útil. Ambos deben fijarse al aprobar la muestra, pues cambiar cualquiera de ellos durante el proyecto altera el color de todo el lote, la causa más frecuente de retrabajos en metalistería.",
+    "ar": "تحدد المادة الأساسية المتانة ومقاومة الطقس، وتحدد معالجة السطح الملمس والعمر التشغيلي. يجب حسمهما عند اعتماد العينة، فتغيير أحدهما أثناء المشروع يغيّر لون الدفعة بأكملها، وهو السبب الأكثر شيوعًا لإعادة الأعمال المعدنية.",
+    "pt": "O material de base determina a resistência mecânica e às intempéries. O tratamento de superfície determina a textura e a vida útil. Defina ambos na aprovação da amostra. Mudar um deles no meio do projeto altera a cor do lote inteiro, a causa mais comum de retrabalho em peças metálicas."
+  },
+  "blocks.19.data.text": {
+    "en": "2.1 Base Material Selection",
+    "fr": "2.1 Choix du matériau de base",
+    "es": "2.1 Selección del material base",
+    "ar": "2.1 اختيار المادة الأساسية",
+    "pt": "2.1 Seleção do material de base"
+  },
+  "blocks.20.data.caption": {
+    "en": "316 stainless steel sheets: 0.8–3.0 mm thick, salt spray ≥ 1000 h, molybdenum-bearing and corrosion-resistant",
+    "fr": "Tôles d’inox 316 de 0,8–3,0 mm, brouillard salin ≥ 1000 h, au molybdène et résistantes à la corrosion",
+    "es": "Chapas de acero inoxidable 316 de 0,8–3,0 mm de espesor, niebla salina ≥ 1000 h, con molibdeno y resistentes a la corrosión",
+    "ar": "صفائح فولاذ مقاوم للصدأ 316 بسماكة 0.8–3.0 mm وتحمل للرذاذ الملحي ≥ 1000 h، تحتوي على الموليبدينوم وتقاوم التآكل",
+    "pt": "Chapas de inox 316 com espessura de 0,8–3,0 mm, névoa salina ≥ 1000 h, com molibdênio e resistentes à corrosão"
+  },
+  "blocks.21.data.items.0.content": {
+    "en": "<b>A · Stainless steel 316</b> — Type: 316 stainless steel · Thickness: 0.8–3.0 mm · Salt spray: ≥ 1000 h · Best for: retail / hotel · Key trait: molybdenum-bearing, corrosion-resistant",
+    "fr": "<b>A · Inox 316</b> — Acier inoxydable 316 · Épaisseur 0,8–3,0 mm · Brouillard salin ≥ 1000 h · Boutiques / hôtels · Contient du molybdène, résiste à la corrosion",
+    "es": "<b>A · Acero inoxidable 316</b> — Tipo: inoxidable 316 · Espesor: 0,8–3,0 mm · Niebla salina: ≥ 1000 h · Idóneo para: comercio / hotel · Rasgo clave: contiene molibdeno y resiste la corrosión",
+    "ar": "<b>A · فولاذ مقاوم للصدأ 316</b> — النوع: فولاذ مقاوم للصدأ 316 · السماكة: 0.8–3.0 mm · الرذاذ الملحي: ≥ 1000 h · الأنسب: المتاجر / الفنادق · السمة الرئيسية: يحتوي على الموليبدينوم ويقاوم التآكل",
+    "pt": "<b>A · Aço inox 316</b> — Tipo 316 · Espessura de 0,8–3,0 mm · Névoa salina ≥ 1000 h · Indicado para lojas e hotéis · Contém molibdênio e resiste à corrosão"
+  },
+  "blocks.22.data.caption": {
+    "en": "Brass H62 sheet: warm gold, can be oxidised and aged, needs anti-oxidation sealing",
+    "fr": "Tôle de laiton H62, or chaud, oxydable et patinable, protection antioxydante de scellement nécessaire",
+    "es": "Chapa de latón H62 de tono dorado cálido que admite oxidación y envejecido y requiere sellado antioxidante",
+    "ar": "صفيحة نحاس أصفر H62 ذهبية دافئة تقبل الأكسدة والتعتيق وتحتاج إلى طبقة عازلة مضادة للأكسدة",
+    "pt": "Chapa de latão H62 em dourado quente, permite oxidação e envelhecimento e exige selagem antioxidante"
+  },
+  "blocks.23.data.items.0.content": {
+    "en": "<b>B · Brass H62</b> — Type: brass alloy · Thickness: 1.0–3.0 mm · Colour: warm gold, can be aged · Best for: retail / residence · Key trait: needs anti-oxidation sealing",
+    "fr": "<b>B · Laiton H62</b> — Alliage de laiton · Épaisseur 1,0–3,0 mm · Or chaud, patinable · Boutiques / résidences · Scellement antioxydant nécessaire",
+    "es": "<b>B · Latón H62</b> — Tipo: aleación de latón · Espesor: 1,0–3,0 mm · Color: dorado cálido, admite envejecido · Idóneo para: comercio / vivienda · Rasgo clave: requiere sellado antioxidante",
+    "ar": "<b>B · نحاس أصفر H62</b> — النوع: سبيكة نحاس أصفر · السماكة: 1.0–3.0 mm · اللون: ذهبي دافئ قابل للتعتيق · الأنسب: المتاجر / المساكن · السمة الرئيسية: يحتاج إلى طبقة عازلة مضادة للأكسدة",
+    "pt": "<b>B · Latão H62</b> — Liga de latão · Espessura de 1,0–3,0 mm · Dourado quente, permite envelhecimento · Indicado para lojas e residências · Requer selagem antioxidante"
+  },
+  "blocks.24.data.caption": {
+    "en": "Aluminium honeycomb panel cross-section: 10–25 mm total, light and very flat, ideal for large areas",
+    "fr": "Coupe d’un panneau aluminium en nid d’abeilles de 10–25 mm au total, léger et très plan, idéal en grande surface",
+    "es": "Sección de panel de nido de abeja de aluminio de 10–25 mm en total, ligero y muy plano, ideal para grandes superficies",
+    "ar": "مقطع لوح ألومنيوم بقلب خلوي بسماكة إجمالية 10–25 mm خفيف وشديد الاستواء ومثالي للمساحات الكبيرة",
+    "pt": "Corte de painel colmeia de alumínio com 10–25 mm no total, leve e muito plano, ideal para grandes áreas"
+  },
+  "blocks.25.data.items.0.content": {
+    "en": "<b>C · Aluminium honeycomb</b> — Type: aluminium honeycomb panel · Total thickness: 10–25 mm · Face skin: 0.8–1.2 mm · Best for: hotel / large areas · Key trait: light and very flat",
+    "fr": "<b>C · Aluminium en nid d’abeilles</b> — Panneau aluminium alvéolaire · Épaisseur totale 10–25 mm · Peau de parement 0,8–1,2 mm · Hôtels / grandes surfaces · Léger et très plan",
+    "es": "<b>C · Nido de abeja de aluminio</b> — Tipo: panel de nido de abeja de aluminio · Espesor total: 10–25 mm · Chapa exterior: 0,8–1,2 mm · Idóneo para: hotel / grandes superficies · Rasgo clave: ligero y muy plano",
+    "ar": "<b>C · ألومنيوم بقلب خلوي</b> — النوع: لوح ألومنيوم بقلب خلوي · السماكة الإجمالية: 10–25 mm · القشرة الأمامية: 0.8–1.2 mm · الأنسب: الفنادق / المساحات الكبيرة · السمة الرئيسية: خفيف وشديد الاستواء",
+    "pt": "<b>C · Alumínio colmeia</b> — Painel de alumínio com núcleo colmeia · Espessura total de 10–25 mm · Chapa de face de 0,8–1,2 mm · Indicado para hotéis e grandes áreas · Leve e muito plano"
+  },
+  "blocks.26.data.caption": {
+    "en": "Copper T2 sheet: red-copper colour, can be patinated, needs a sealing coat",
+    "fr": "Tôle de cuivre T2 rouge cuivré, patinable, couche de scellement nécessaire",
+    "es": "Chapa de cobre T2 de tono rojizo, admite pátina y requiere una capa de sellado",
+    "ar": "صفيحة نحاس T2 بلون نحاسي أحمر تقبل تكوين الزنجار وتحتاج طبقة عازلة",
+    "pt": "Chapa de cobre T2 avermelhado, permite patinação e precisa de camada seladora"
+  },
+  "blocks.27.data.items.0.content": {
+    "en": "<b>D · Copper T2</b> — Type: copper T2 · Thickness: 0.8–2.0 mm · Colour: red-copper, can be patinated · Best for: residence / hotel · Key trait: needs a sealing coat",
+    "fr": "<b>D · Cuivre T2</b> — Cuivre T2 · Épaisseur 0,8–2,0 mm · Rouge cuivré, patinable · Résidences / hôtels · Couche de scellement nécessaire",
+    "es": "<b>D · Cobre T2</b> — Tipo: cobre T2 · Espesor: 0,8–2,0 mm · Color: cobre rojizo, admite pátina · Idóneo para: vivienda / hotel · Rasgo clave: requiere sellado",
+    "ar": "<b>D · نحاس T2</b> — النوع: نحاس T2 · السماكة: 0.8–2.0 mm · اللون: نحاسي أحمر يقبل تكوين الزنجار · الأنسب: المساكن / الفنادق · السمة الرئيسية: يحتاج طبقة عازلة",
+    "pt": "<b>D · Cobre T2</b> — Cobre T2 · Espessura de 0,8–2,0 mm · Cobre avermelhado, permite patinação · Indicado para residências e hotéis · Requer camada seladora"
+  },
+  "blocks.28.data.text": {
+    "en": "Key point: the base material and its finish must be locked together at sample approval — a late change of either resets the colour of the entire batch.",
+    "fr": "Point clé – arrêter ensemble le matériau et sa finition à l’approbation de l’échantillon. Toute modification tardive de l’un ou l’autre change la teinte du lot entier.",
+    "es": "Punto clave. Fijar conjuntamente el material base y su acabado al aprobar las muestras. Un cambio tardío de cualquiera de ellos altera el color de todo el lote.",
+    "ar": "نقطة رئيسية: يجب تثبيت المادة الأساسية وتشطيبها معًا عند اعتماد العينة، فتغيير أي منهما لاحقًا يعيد تحديد لون الدفعة كلها.",
+    "pt": "Defina o material de base e o acabamento juntos na aprovação da amostra. A alteração tardia de um deles muda a cor do lote inteiro."
+  },
+  "blocks.29.data.text": {
+    "en": "2.2 Surface Finish Comparison",
+    "fr": "2.2 Comparaison des finitions",
+    "es": "2.2 Comparación de acabados superficiales",
+    "ar": "2.2 مقارنة تشطيبات الأسطح",
+    "pt": "2.2 Comparação de acabamentos superficiais"
+  },
+  "blocks.30.data.text": {
+    "en": "Gloss level is the first thing the eye reads, and it is the parameter most often left unquantified on drawings. Measured in 60° gloss units (GU), higher values reflect more. Luxury boutiques take the high end, residences the mid-to-low end, hotels grade it zone by zone.",
+    "fr": "La brillance est le premier détail que l’œil perçoit et le paramètre le moins souvent chiffré sur les plans. Mesurée à 60° en unités de brillance (GU), elle augmente avec la réflexion. Les boutiques de luxe visent les valeurs hautes, les résidences les valeurs moyennes à basses et les hôtels les adaptent à chaque zone.",
+    "es": "El brillo es lo primero que percibe el ojo y el parámetro que más suele quedar sin cuantificar en los planos. Se mide en unidades de brillo a 60° (GU). Cuanto mayor es el valor, mayor es la reflexión. Las boutiques de lujo utilizan la gama alta, las viviendas la media o baja y los hoteles la ajustan por zonas.",
+    "ar": "اللمعان أول ما تلاحظه العين وأكثر خاصية تُترك دون قيمة رقمية في الرسومات. يُقاس بزاوية 60° بوحدات اللمعان (GU)، وكلما ارتفعت القيمة زاد الانعكاس. تستخدم المتاجر الفاخرة القيم العالية والمساكن القيم المتوسطة والمنخفضة، وتحدده الفنادق لكل منطقة على حدة.",
+    "pt": "O brilho é a primeira característica percebida pelo olho e o parâmetro que mais costuma ficar sem quantificação nos desenhos. Medido em unidades de brilho (GU) a 60°, quanto maior o valor, maior a reflexão. Boutiques de luxo usam a faixa alta, residências a média ou baixa e hotéis graduam o brilho por zona."
+  },
+  "blocks.31.data.items.0.content": {
+    "en": "<b>8K mirror polish</b> — 96 GU · Ra ≤ 0.01 μm",
+    "fr": "<b>Poli miroir 8K</b> — 96 GU · Ra ≤ 0,01 μm",
+    "es": "<b>Pulido espejo 8K</b> — 96 GU · Ra ≤ 0,01 μm",
+    "ar": "<b>تلميع مرآتي 8K</b> — 96 GU · Ra ≤ 0.01 μm",
+    "pt": "<b>Polimento espelhado 8K</b> — 96 GU · Ra ≤ 0,01 μm"
+  },
+  "blocks.31.data.items.1.content": {
+    "en": "<b>Fine short-grain brushed</b> — 52 GU · Ra 0.30 μm",
+    "fr": "<b>Brossé fin à grain court</b> — 52 GU · Ra 0,30 μm",
+    "es": "<b>Cepillado fino de veta corta</b> — 52 GU · Ra 0,30 μm",
+    "ar": "<b>تفريش دقيق قصير الخطوط</b> — 52 GU · Ra 0.30 μm",
+    "pt": "<b>Escovado fino de traço curto</b> — 52 GU · Ra 0,30 μm"
+  },
+  "blocks.31.data.items.2.content": {
+    "en": "<b>Long-grain brushed (snow-fine)</b> — 38 GU · Ra 0.50 μm",
+    "fr": "<b>Brossé à grain long (flocons fins)</b> — 38 GU · Ra 0,50 μm",
+    "es": "<b>Cepillado de veta larga (nieve fina)</b> — 38 GU · Ra 0,50 μm",
+    "ar": "<b>تفريش طويل الخطوط (ثلجي ناعم)</b> — 38 GU · Ra 0.50 μm",
+    "pt": "<b>Escovado de traço longo (fino tipo neve)</b> — 38 GU · Ra 0,50 μm"
+  },
+  "blocks.31.data.items.3.content": {
+    "en": "<b>Matte shot-blasted</b> — 12 GU · Ra 1.20 μm",
+    "fr": "<b>Grenaillé mat</b> — 12 GU · Ra 1,20 μm",
+    "es": "<b>Granallado mate</b> — 12 GU · Ra 1,20 μm",
+    "ar": "<b>سفع مطفأ بالحبيبات</b> — 12 GU · Ra 1.20 μm",
+    "pt": "<b>Jateado fosco com granalha</b> — 12 GU · Ra 1,20 μm"
+  },
+  "blocks.31.data.items.4.content": {
+    "en": "<b>Chemical etched texture</b> — 6 GU · Ra 2.00 μm",
+    "fr": "<b>Texture gravée chimiquement</b> — 6 GU · Ra 2,00 μm",
+    "es": "<b>Textura de grabado químico</b> — 6 GU · Ra 2,00 μm",
+    "ar": "<b>نسيج محفور كيميائيًا</b> — 6 GU · Ra 2.00 μm",
+    "pt": "<b>Textura por gravação química</b> — 6 GU · Ra 2,00 μm"
+  },
+  "blocks.31.data.items.5.content": {
+    "en": "<b>Shot-blasted + nano coating</b> — 3 GU · Ra 2.50 μm",
+    "fr": "<b>Grenaillé + nanorevêtement</b> — 3 GU · Ra 2,50 μm",
+    "es": "<b>Granallado + nanorrecubrimiento</b> — 3 GU · Ra 2,50 μm",
+    "ar": "<b>سفع بالحبيبات + طلاء نانوي</b> — 3 GU · Ra 2.50 μm",
+    "pt": "<b>Jateado com granalha + nanorrevestimento</b> — 3 GU · Ra 2,50 μm"
+  },
+  "blocks.32.data.caption": {
+    "en": "8K mirror polish close-up",
+    "fr": "Gros plan du poli miroir 8K",
+    "es": "Detalle del pulido espejo 8K",
+    "ar": "لقطة قريبة لتلميع مرآتي 8K",
+    "pt": "Detalhe do polimento espelhado 8K"
+  },
+  "blocks.33.data.caption": {
+    "en": "Fine short-grain brushed finish close-up",
+    "fr": "Gros plan du brossé fin à grain court",
+    "es": "Detalle del acabado cepillado fino de veta corta",
+    "ar": "لقطة قريبة لتشطيب مفرّش دقيق قصير الخطوط",
+    "pt": "Detalhe do escovado fino de traço curto"
+  },
+  "blocks.34.data.caption": {
+    "en": "Long-grain brushed (snow-fine) finish close-up",
+    "fr": "Gros plan du brossé à grain long (flocons fins)",
+    "es": "Detalle del acabado cepillado de veta larga (nieve fina)",
+    "ar": "لقطة قريبة لتشطيب مفرّش طويل الخطوط (ثلجي ناعم)",
+    "pt": "Detalhe do escovado de traço longo (fino tipo neve)"
+  },
+  "blocks.35.data.caption": {
+    "en": "Matte shot-blasted finish close-up",
+    "fr": "Gros plan du grenaillé mat",
+    "es": "Detalle del acabado granallado mate",
+    "ar": "لقطة قريبة لتشطيب مطفأ مسفوع بالحبيبات",
+    "pt": "Detalhe do acabamento fosco jateado com granalha"
+  },
+  "blocks.36.data.caption": {
+    "en": "Chemical etched texture close-up",
+    "fr": "Gros plan de la texture gravée chimiquement",
+    "es": "Detalle de la textura de grabado químico",
+    "ar": "لقطة قريبة لنسيج محفور كيميائيًا",
+    "pt": "Detalhe da textura por gravação química"
+  },
+  "blocks.37.data.caption": {
+    "en": "Shot-blasted with nano coating close-up",
+    "fr": "Gros plan du grenaillé avec nanorevêtement",
+    "es": "Detalle del granallado con nanorrecubrimiento",
+    "ar": "لقطة قريبة لسطح مسفوع بالحبيبات مع طلاء نانوي",
+    "pt": "Detalhe do jateado com granalha e nanorrevestimento"
+  },
+  "blocks.38.data.text": {
+    "en": "2.3 PVD Colour Options",
+    "fr": "2.3 Teintes PVD disponibles",
+    "es": "2.3 Opciones de color PVD",
+    "ar": "2.3 خيارات ألوان PVD",
+    "pt": "2.3 Opções de cor PVD"
+  },
+  "blocks.39.data.text": {
+    "en": "PVD vacuum coating gives a film of 0.3–0.5 μm and a hardness of HV 1500–2500. Colours must be approved against physical sample boards at the sealing-sample stage — screen and render previews will not hold the tone.",
+    "fr": "Le dépôt PVD sous vide produit un film de 0,3–0,5 μm de dureté HV 1500–2500. Valider les teintes sur plaquettes physiques au moment du scellement des témoins. Les aperçus à l’écran et les rendus ne restituent pas fidèlement le ton.",
+    "es": "El recubrimiento al vacío por PVD produce una película de 0,3–0,5 μm con dureza HV 1500–2500. Al sellar las muestras, aprobar los colores mediante paneles físicos. Las vistas en pantalla y las imágenes renderizadas no reproducen fielmente el tono.",
+    "ar": "يعطي طلاء PVD في الفراغ طبقة بسماكة 0.3–0.5 μm وصلادة HV 1500–2500. يلزم اعتماد الألوان على ألواح عينات فعلية عند ختم العينة المرجعية، فمعاينات الشاشة والصور المحاكاة لا تحفظ درجة اللون بدقة.",
+    "pt": "O revestimento PVD a vácuo produz um filme de 0,3–0,5 μm com dureza HV 1500–2500. Aprove as cores com painéis de amostras físicas na etapa de lacração do padrão. Telas e renderizações não reproduzem o tom com fidelidade."
+  },
+  "blocks.40.data.caption": {
+    "en": "Physical PVD colour sample boards: gold TiN / champagne gold / bronze / black titanium / rose gold / blue titanium",
+    "fr": "Plaquettes physiques de couleurs PVD – or TiN / or champagne / bronze / titane noir / or rose / titane bleu",
+    "es": "Paneles físicos de color PVD en oro TiN / oro champán / bronce / titanio negro / oro rosa / titanio azul",
+    "ar": "ألواح عينات PVD فعلية: ذهبي TiN / ذهبي شمبانيا / برونزي / تيتانيوم أسود / ذهبي وردي / تيتانيوم أزرق",
+    "pt": "Painéis físicos de cores PVD com ouro TiN / ouro champanhe / bronze / titânio preto / ouro rosé / titânio azul"
+  },
+  "blocks.41.data.items.0.content": {
+    "en": "<b>Colours, left to right</b> — Gold TiN (classic gold) · champagne gold · bronze · black titanium · rose gold · blue titanium",
+    "fr": "<b>De gauche à droite</b> — Or TiN (or classique) · or champagne · bronze · titane noir · or rose · titane bleu",
+    "es": "<b>Colores de izquierda a derecha</b> — Oro TiN (oro clásico) · oro champán · bronce · titanio negro · oro rosa · titanio azul",
+    "ar": "<b>الألوان من اليسار إلى اليمين</b> — ذهبي TiN (ذهبي كلاسيكي) · ذهبي شمبانيا · برونزي · تيتانيوم أسود · ذهبي وردي · تيتانيوم أزرق",
+    "pt": "<b>Cores da esquerda para a direita</b> — Ouro TiN (ouro clássico) · ouro champanhe · bronze · titânio preto · ouro rosé · titânio azul"
+  },
+  "blocks.41.data.items.1.content": {
+    "en": "<b>Film</b> — 0.3–0.5 μm",
+    "fr": "<b>Film</b> — 0,3–0,5 μm",
+    "es": "<b>Película</b> — 0,3–0,5 μm",
+    "ar": "<b>الطبقة</b> — 0.3–0.5 μm",
+    "pt": "<b>Filme</b> — 0,3–0,5 μm"
+  },
+  "blocks.41.data.items.2.content": {
+    "en": "<b>Hardness</b> — HV 1500–2500",
+    "fr": "<b>Dureté</b> — HV 1500–2500",
+    "es": "<b>Dureza</b> — HV 1500–2500",
+    "ar": "<b>الصلادة</b> — HV 1500–2500",
+    "pt": "<b>Dureza</b> — HV 1500–2500"
+  },
+  "blocks.41.data.items.3.content": {
+    "en": "<b>Salt spray</b> — ≥ 500 h",
+    "fr": "<b>Brouillard salin</b> — ≥ 500 h",
+    "es": "<b>Niebla salina</b> — ≥ 500 h",
+    "ar": "<b>الرذاذ الملحي</b> — ≥ 500 h",
+    "pt": "<b>Névoa salina</b> — ≥ 500 h"
+  },
+  "blocks.41.data.items.4.content": {
+    "en": "<b>Approval</b> — colours approved against physical boards only",
+    "fr": "<b>Validation</b> — Teintes validées uniquement sur plaquettes physiques",
+    "es": "<b>Aprobación</b> — Aprobar colores únicamente mediante paneles físicos",
+    "ar": "<b>الاعتماد</b> — تُعتمد الألوان على ألواح فعلية فقط",
+    "pt": "<b>Aprovação</b> — Cores aprovadas apenas com painéis físicos"
+  },
+  "blocks.42.data.text": {
+    "en": "Key point: PVD colour is fixed by the furnace run, not by the recipe on paper — always keep the sealed board and check incoming panels against it.",
+    "fr": "Point clé – la fournée détermine la couleur PVD réelle au-delà de la formule écrite. Toujours conserver la plaquette scellée et y comparer les panneaux reçus.",
+    "es": "Punto clave. La hornada determina el color PVD real más allá de la fórmula escrita. Conservar siempre el panel sellado y comparar con él los paneles recibidos.",
+    "ar": "نقطة رئيسية: يتحدد لون PVD بدورة الفرن الفعلية ولا تكفي التركيبة المكتوبة، فاحتفظ دائمًا باللوح المختوم وطابق به الألواح الواردة.",
+    "pt": "A carga do forno determina a cor do PVD. A receita no papel é insuficiente. Guarde sempre o painel lacrado e compare com ele os painéis recebidos."
+  },
+  "blocks.43.data.text": {
+    "en": "2.4 Cost Structure",
+    "fr": "2.4 Structure des coûts",
+    "es": "2.4 Estructura de costes",
+    "ar": "2.4 هيكل التكلفة",
+    "pt": "2.4 Composição do custo"
+  },
+  "blocks.44.data.text": {
+    "en": "For mid-to-high-end architectural metalwork, total cost taken as a 100% baseline (design fees excluded). Material plus surface treatment is about 60% — the heart of cost control.",
+    "fr": "En métallerie architecturale de moyen et haut de gamme, sur une base de 100% du coût total hors études, matière et traitement de surface représentent environ 60%. Ce sont les deux leviers essentiels de maîtrise du coût.",
+    "es": "En metalistería arquitectónica de gama media-alta, la referencia del 100% es el coste total sin honorarios de diseño. Material y tratamiento superficial suman alrededor del 60% y concentran el control de costes.",
+    "ar": "للأعمال المعدنية المعمارية المتوسطة والراقية يُعتبر إجمالي التكلفة 100% (دون أتعاب التصميم). تشكل المواد ومعالجة السطح نحو 60% وهما محور ضبط التكلفة.",
+    "pt": "Para elementos metálicos arquitetônicos de médio e alto padrão, adota-se o custo total como base de 100%, excluídos honorários de projeto. Material e tratamento superficial somam cerca de 60% e concentram o controle de custos."
+  },
+  "blocks.45.data.items.0.content": {
+    "en": "<b>Sheet metal and profiles</b> — 42%",
+    "fr": "<b>Tôles et profilés</b> — 42%",
+    "es": "<b>Chapa y perfiles metálicos</b> — 42%",
+    "ar": "<b>الصفائح والقطاعات المعدنية</b> — 42%",
+    "pt": "<b>Chapas e perfis</b> — 42%"
+  },
+  "blocks.45.data.items.1.content": {
+    "en": "<b>Factory fabrication</b> — 20%",
+    "fr": "<b>Fabrication en atelier</b> — 20%",
+    "es": "<b>Fabricación en taller</b> — 20%",
+    "ar": "<b>التصنيع في المصنع</b> — 20%",
+    "pt": "<b>Fabricação em oficina</b> — 20%"
+  },
+  "blocks.45.data.items.2.content": {
+    "en": "<b>Surface treatment and coating</b> — 18%",
+    "fr": "<b>Traitement de surface et revêtement</b> — 18%",
+    "es": "<b>Tratamiento superficial y recubrimiento</b> — 18%",
+    "ar": "<b>معالجة السطح والطلاء</b> — 18%",
+    "pt": "<b>Tratamento e revestimento superficial</b> — 18%"
+  },
+  "blocks.45.data.items.3.content": {
+    "en": "<b>Site installation labour</b> — 12%",
+    "fr": "<b>Main-d’œuvre de pose</b> — 12%",
+    "es": "<b>Mano de obra de montaje</b> — 12%",
+    "ar": "<b>عمالة التركيب الموقعي</b> — 12%",
+    "pt": "<b>Mão de obra de instalação</b> — 12%"
+  },
+  "blocks.45.data.items.4.content": {
+    "en": "<b>Packing, transport and other</b> — 8%",
+    "fr": "<b>Emballage, transport et divers</b> — 8%",
+    "es": "<b>Embalaje, transporte y otros</b> — 8%",
+    "ar": "<b>التغليف والنقل وغيرها</b> — 8%",
+    "pt": "<b>Embalagem, transporte e outros</b> — 8%"
+  },
+  "blocks.46.data.caption": {
+    "en": "A completed architectural metalwork feature wall — the carrier of the cost structure",
+    "fr": "Mur décoratif en métallerie architecturale achevé servant de référence pour la structure des coûts",
+    "es": "Pared decorativa de metalistería arquitectónica terminada que sirve de referencia para la estructura de costes",
+    "ar": "جدار معماري معدني مميز مكتمل يوضح توزيع عناصر التكلفة",
+    "pt": "Parede de destaque em metal arquitetônico concluída, exemplo da composição de custos"
+  },
+  "blocks.47.data.text": {
+    "en": "The factors that move the total cost, and by how much:",
+    "fr": "Facteurs de variation du coût total et ampleur de leur effet",
+    "es": "Factores que modifican el coste total y magnitud de su efecto",
+    "ar": "العوامل المؤثرة في التكلفة الإجمالية ومقدار تأثيرها:",
+    "pt": "Fatores que alteram o custo total e magnitude do impacto"
+  },
+  "blocks.48.data.caption": {
+    "en": "Sheet metal stockyard and purchasing area — material decisions drive cost sensitivity",
+    "fr": "Parc de stockage des tôles et zone d’achat – le choix des matériaux détermine la sensibilité du coût",
+    "es": "Zona de almacenamiento y compra de chapa metálica. La elección del material determina la sensibilidad del coste",
+    "ar": "ساحة مخزون الصفائح ومنطقة الشراء، حيث تحدد قرارات المواد مدى تغير التكلفة",
+    "pt": "Pátio de chapas e área de compras — As decisões sobre materiais determinam a sensibilidade do custo"
+  },
+  "blocks.49.data.items.0.content": {
+    "en": "<b>Sheet thickness</b> — +18%",
+    "fr": "<b>Épaisseur de tôle</b> — +18%",
+    "es": "<b>Espesor de chapa</b> — +18%",
+    "ar": "<b>سماكة الصفيحة</b> — +18%",
+    "pt": "<b>Espessura da chapa</b> — +18%"
+  },
+  "blocks.49.data.items.1.content": {
+    "en": "<b>Surface-finish grade</b> — +22%",
+    "fr": "<b>Niveau de finition</b> — +22%",
+    "es": "<b>Categoría de acabado superficial</b> — +22%",
+    "ar": "<b>درجة تشطيب السطح</b> — +22%",
+    "pt": "<b>Classe de acabamento superficial</b> — +22%"
+  },
+  "blocks.49.data.items.2.content": {
+    "en": "<b>Joint tolerance</b> — +14%",
+    "fr": "<b>Tolérance des joints</b> — +14%",
+    "es": "<b>Tolerancia de juntas</b> — +14%",
+    "ar": "<b>تفاوت الفواصل</b> — +14%",
+    "pt": "<b>Tolerância de junta</b> — +14%"
+  },
+  "blocks.49.data.items.3.content": {
+    "en": "<b>Curved or shaped work</b> — +26%",
+    "fr": "<b>Pièces cintrées ou de forme</b> — +26%",
+    "es": "<b>Formas curvas o especiales</b> — +26%",
+    "ar": "<b>أعمال منحنية أو مشكّلة</b> — +26%",
+    "pt": "<b>Peças curvas ou especiais</b> — +26%"
+  },
+  "blocks.49.data.items.4.content": {
+    "en": "<b>Larger batch</b> — −8%",
+    "fr": "<b>Lot plus important</b> — −8%",
+    "es": "<b>Lote mayor</b> — −8%",
+    "ar": "<b>دفعة أكبر</b> — −8%",
+    "pt": "<b>Lote maior</b> — −8%"
+  },
+  "blocks.49.data.items.5.content": {
+    "en": "<b>Compressed schedule</b> — +16%",
+    "fr": "<b>Délai réduit</b> — +16%",
+    "es": "<b>Plazo reducido</b> — +16%",
+    "ar": "<b>جدول زمني مضغوط</b> — +16%",
+    "pt": "<b>Prazo reduzido</b> — +16%"
+  },
+  "blocks.50.data.text": {
+    "en": "3. Metal Assembly and Fit-Out: 12 Main Process Steps",
+    "fr": "3. Assemblage et agencement métalliques en 12 étapes",
+    "es": "3. Ensamblaje e instalación de metalistería en 12 pasos principales",
+    "ar": "3. تجميع المعدن وتركيبه في 12 خطوة رئيسية",
+    "pt": "3. Montagem e instalação de elementos metálicos em 12 etapas principais"
+  },
+  "blocks.51.data.text": {
+    "en": "The first six steps happen in the factory (prefabrication), the last six on site (assembly). The higher the prefab ratio, the shorter the site programme and the tighter the control. Every step lists its control points and common pitfalls.",
+    "fr": "Les six premières étapes se déroulent en atelier (préfabrication), les six dernières sur site (assemblage). Plus la part préfabriquée est importante, plus le chantier est court et maîtrisé. Chaque étape précise les contrôles et les pièges courants.",
+    "es": "Los primeros seis pasos corresponden al taller (prefabricación) y los últimos seis a la obra (montaje). Cuanto mayor sea la prefabricación, más corto será el plazo en obra y más preciso el control. Cada paso incluye puntos de control y errores frecuentes.",
+    "ar": "تجري الخطوات الست الأولى في المصنع (التصنيع المسبق) والست الأخيرة في الموقع (التجميع). وكلما ارتفعت نسبة التصنيع المسبق قصرت مدة العمل الموقعي وأحكم الضبط. ترد لكل خطوة نقاط الضبط والأخطاء الشائعة.",
+    "pt": "As seis primeiras etapas ocorrem na fábrica (pré-fabricação) e as seis últimas na obra (montagem). Quanto maior a parcela pré-fabricada, menor o prazo em obra e mais rigoroso o controle. Cada etapa apresenta os pontos de controle e erros frequentes."
+  },
+  "blocks.52.data.text": {
+    "en": "3.1 Phase 1 · Factory prefabrication (W0–W5)",
+    "fr": "3.1 Phase 1 · Préfabrication en atelier (W0–W5)",
+    "es": "3.1 Fase 1 · Prefabricación en taller (W0–W5)",
+    "ar": "3.1 المرحلة 1 · التصنيع المسبق في المصنع (W0–W5)",
+    "pt": "3.1 Fase 1 · Pré-fabricação em fábrica (W0–W5)"
+  },
+  "blocks.53.data.text": {
+    "en": "Step 01 — Site survey and design development",
+    "fr": "Étape 01 — Relevé sur site et études de détail",
+    "es": "Paso 01 — Levantamiento en obra y desarrollo del diseño",
+    "ar": "الخطوة 01 — رفع الموقع وتطوير التصميم",
+    "pt": "Etapa 01 — Levantamento em obra e desenvolvimento do projeto"
+  },
+  "blocks.54.data.caption": {
+    "en": "Site survey: 3D laser scanning captures true substrate dimensions for the BIM model",
+    "fr": "Relevé sur site par numérisation laser 3D des dimensions réelles du support pour la maquette BIM",
+    "es": "Levantamiento en obra mediante escaneado láser 3D para captar las dimensiones reales del soporte y trasladarlas al modelo BIM",
+    "ar": "رفع الموقع بالمسح الليزري 3D لالتقاط أبعاد القاعدة الفعلية لنموذج BIM",
+    "pt": "Levantamento em obra com escaneamento a laser 3D para obter dimensões reais da base para o modelo BIM"
+  },
+  "blocks.55.data.text": {
+    "en": "3D laser scanning captures the true dimensions of the substrate; a BIM / Rhino model then produces the panel layout, detail drawings and fabrication tickets. Every joint position is frozen at this stage — the site may fine-tune within tolerance, never re-plan.",
+    "fr": "La numérisation laser 3D relève les dimensions réelles du support. La maquette BIM / Rhino sert ensuite à produire le calepinage, les plans de détail et les fiches de fabrication. Arrêter ici la position de chaque joint. Le chantier permet des ajustements dans les tolérances, sans modification du calepinage.",
+    "es": "El escaneado láser 3D registra las dimensiones reales del soporte. A partir de un modelo BIM / Rhino se generan el despiece de paneles, los planos de detalle y las órdenes de fabricación. En esta etapa se fija la posición de cada junta. En obra solo se permite ajustar dentro de tolerancia, sin replantear la distribución.",
+    "ar": "يلتقط المسح الليزري 3D الأبعاد الفعلية للقاعدة، ثم يُستخدم نموذج BIM / Rhino لإعداد مخطط الألواح والرسومات التفصيلية وأوامر التصنيع. يُثبّت موضع كل فاصل هنا، ويُسمح موقعيًا بضبط دقيق ضمن التفاوت دون إعادة التخطيط.",
+    "pt": "O escaneamento a laser 3D capta as dimensões reais do substrato. Um modelo BIM / Rhino gera o plano de painéis, desenhos de detalhe e fichas de fabricação. Nessa etapa se define a posição de cada junta. A obra pode fazer ajustes finos dentro da tolerância, sem alterar o plano."
+  },
+  "blocks.56.data.items.0.content": {
+    "en": "<b>Deliverables</b> — fabrication tickets, panel layout, detail drawings, bill of materials",
+    "fr": "<b>Livrables</b> — Fiches de fabrication, calepinage, plans de détail, nomenclature",
+    "es": "<b>Entregables</b> — Órdenes de fabricación, despiece de paneles, planos de detalle y lista de materiales",
+    "ar": "<b>المخرجات</b> — أوامر التصنيع ومخطط الألواح والرسومات التفصيلية وقائمة المواد",
+    "pt": "<b>Entregas</b> — Fichas de fabricação, plano de painéis, desenhos de detalhe e lista de materiais"
+  },
+  "blocks.56.data.items.1.content": {
+    "en": "<b>Control points</b> — joints kept out of the centre of sight; panel weight ≤ 35 kg; expansion-joint positions reserved",
+    "fr": "<b>Contrôles</b> — Joints hors du centre du champ visuel, poids par panneau ≤ 35 kg, emplacements réservés pour les joints de dilatation",
+    "es": "<b>Controles</b> — Juntas fuera del centro visual, peso de panel ≤ 35 kg y espacio reservado para juntas de dilatación",
+    "ar": "<b>نقاط الضبط</b> — إبعاد الفواصل عن مركز الرؤية ووزن اللوح ≤ 35 kg وحجز مواضع فواصل التمدد",
+    "pt": "<b>Pontos de controle</b> — Juntas fora do centro de visão, peso por painel ≤ 35 kg e posições reservadas para juntas de dilatação"
+  },
+  "blocks.57.data.text": {
+    "en": "Step 02 — Material selection and sample approval",
+    "fr": "Étape 02 — Choix des matériaux et validation des échantillons",
+    "es": "Paso 02 — Selección de materiales y aprobación de muestras",
+    "ar": "الخطوة 02 — اختيار المواد واعتماد العينات",
+    "pt": "Etapa 02 — Seleção de materiais e aprovação de amostras"
+  },
+  "blocks.58.data.caption": {
+    "en": "Sample approval: 300 × 300 mm physical samples checked and signed off under actual site lighting",
+    "fr": "Examen et validation signée des échantillons physiques de 300 × 300 mm sous l’éclairage réel du site",
+    "es": "Comprobación y firma de muestras físicas de 300 × 300 mm bajo la iluminación real de obra",
+    "ar": "اعتماد العينات بفحص عينات فعلية 300 × 300 mm وتوقيعها تحت إضاءة الموقع الحقيقية",
+    "pt": "Amostras físicas de 300 × 300 mm conferidas e assinadas sob a iluminação real da obra"
+  },
+  "blocks.59.data.text": {
+    "en": "Fix the grade, the thickness and the surface treatment, then make 300 × 300 mm physical samples and approve them under the actual site lighting. Showroom and site colour temperatures differ enough to mislead the eye.",
+    "fr": "Définir nuance, épaisseur et traitement de surface, puis réaliser des échantillons de 300 × 300 mm et les approuver sous l’éclairage réel. L’écart de température de couleur entre salle d’exposition et site suffit à tromper l’œil.",
+    "es": "Fijar el grado, el espesor y el tratamiento superficial. Preparar muestras físicas de 300 × 300 mm y aprobarlas bajo la iluminación real de obra. Las temperaturas de color de la sala de exposición y de la obra pueden diferir lo suficiente para engañar a la vista.",
+    "ar": "حدّد الصنف والسماكة ومعالجة السطح، ثم حضّر عينات فعلية 300 × 300 mm واعتمدها تحت إضاءة الموقع الحقيقية. فقد يضلل العينَ اختلافُ حرارة اللون بين صالة العرض والموقع.",
+    "pt": "Defina o tipo, a espessura e o tratamento superficial. Faça amostras físicas de 300 × 300 mm e aprove-as sob a iluminação real da obra. A diferença de temperatura de cor entre mostruário e obra pode enganar os olhos."
+  },
+  "blocks.60.data.items.0.content": {
+    "en": "<b>Deliverables</b> — three signed sealed sample sets (owner / designer / contractor, one each)",
+    "fr": "<b>Livrables</b> — Trois jeux de témoins signés et scellés (un pour le maître d’ouvrage, un pour le concepteur et un pour l’entreprise)",
+    "es": "<b>Entregables</b> — Tres juegos de muestras selladas y firmadas (uno para cada parte, propiedad / diseñador / contratista)",
+    "ar": "<b>المخرجات</b> — ثلاث مجموعات عينات مختومة وموقّعة (مجموعة لكل من المالك / المصمم / المقاول)",
+    "pt": "<b>Entregas</b> — Três jogos de amostras lacradas e assinadas, um para cada parte (proprietário / projetista / empreiteiro)"
+  },
+  "blocks.60.data.items.1.content": {
+    "en": "<b>Control points</b> — sealed samples labelled with batch numbers; colour meter records the ΔE baseline",
+    "fr": "<b>Contrôles</b> — Numéros de lot sur les témoins scellés, valeur ΔE de référence enregistrée au colorimètre",
+    "es": "<b>Controles</b> — Etiquetar las muestras selladas con números de lote y registrar el valor de referencia ΔE con colorímetro",
+    "ar": "<b>نقاط الضبط</b> — وسم العينات المختومة بأرقام الدفعات وتسجيل القيمة المرجعية ΔE بمقياس اللون",
+    "pt": "<b>Pontos de controle</b> — Amostras lacradas com números de lote e referência de ΔE registrada por colorímetro"
+  },
+  "blocks.61.data.text": {
+    "en": "Step 03 — Factory cutting, bending and welding",
+    "fr": "Étape 03 — Découpe, pliage et soudage en atelier",
+    "es": "Paso 03 — Corte, plegado y soldadura en taller",
+    "ar": "الخطوة 03 — القص والثني واللحام في المصنع",
+    "pt": "Etapa 03 — Corte, dobra e soldagem na fábrica"
+  },
+  "blocks.62.data.caption": {
+    "en": "Factory cutting: CNC laser cutting (accuracy ±0.1 mm) and press-brake forming",
+    "fr": "Découpe laser CNC en atelier (précision ±0,1 mm) et formage à la presse plieuse",
+    "es": "Corte en taller por láser CNC (precisión ±0,1 mm) y conformado en plegadora",
+    "ar": "القص في المصنع بليزر CNC (دقة ±0.1 mm) والتشكيل بمكبس الثني",
+    "pt": "Corte a laser CNC na fábrica (precisão de ±0,1 mm) e conformação em prensa dobradeira"
+  },
+  "blocks.63.data.text": {
+    "en": "CNC laser cutting (accuracy ±0.1 mm), press-brake forming, and TIG or laser welding as required. Deslag immediately after welding so oxide tint never creeps into the base metal, and coordinate bend lines with the brushing direction.",
+    "fr": "Découpe laser CNC (précision ±0,1 mm), formage à la presse plieuse et soudage TIG ou laser selon besoin. Éliminer le laitier immédiatement pour éviter que la coloration d’oxydation ne gagne le métal de base. Coordonner les plis avec le sens du brossage.",
+    "es": "Cortar por láser CNC (precisión ±0,1 mm), conformar en plegadora y soldar por TIG o láser según se requiera. Eliminar la escoria inmediatamente tras soldar para que el color del óxido no penetre en el metal base. Coordinar las líneas de plegado con el sentido del cepillado.",
+    "ar": "القص بليزر CNC (دقة ±0.1 mm) والتشكيل بمكبس الثني واللحام بتقنية TIG أو الليزر حسب الحاجة. يُزال الخبث فور اللحام لمنع تغلغل لون الأكسيد في المعدن الأساسي وتُنسّق خطوط الثني مع اتجاه التفريش.",
+    "pt": "Corte a laser CNC (precisão de ±0,1 mm), conformação em prensa dobradeira e soldagem TIG ou a laser conforme a necessidade. Remova a escória logo após a soldagem para evitar que a coloração por oxidação se estenda ao metal de base e compatibilize as linhas de dobra com a direção do escovamento."
+  },
+  "blocks.64.data.items.0.content": {
+    "en": "<b>Equipment</b> — fibre laser cutter, CNC press brake, TIG welder",
+    "fr": "<b>Équipement</b> — Machine de découpe laser fibre, presse plieuse CNC, poste TIG",
+    "es": "<b>Equipos</b> — Cortadora láser de fibra, plegadora CNC y equipo TIG",
+    "ar": "<b>المعدات</b> — آلة قص بليزر الألياف ومكبس ثني CNC وماكينة لحام TIG",
+    "pt": "<b>Equipamentos</b> — Máquina de corte a laser de fibra, dobradeira CNC e equipamento de soldagem TIG"
+  },
+  "blocks.64.data.items.1.content": {
+    "en": "<b>Control points</b> — bend radius matched to sheet thickness (R ≥ 1.5t) to prevent orange peel and cracking",
+    "fr": "<b>Contrôles</b> — Rayon de pliage adapté à l’épaisseur (R ≥ 1,5t) pour éviter peau d’orange et fissures",
+    "es": "<b>Controles</b> — Adaptar el radio de plegado al espesor de chapa (R ≥ 1,5t) para evitar piel de naranja y grietas",
+    "ar": "<b>نقاط الضبط</b> — مواءمة نصف قطر الثني مع السماكة (R ≥ 1.5t) لمنع ملمس قشر البرتقال والتشقق",
+    "pt": "<b>Pontos de controle</b> — Raio de dobra compatível com a espessura da chapa (R ≥ 1,5t) para evitar casca de laranja e trincas"
+  },
+  "blocks.65.data.text": {
+    "en": "Step 04 — Weld grinding and reshaping",
+    "fr": "Étape 04 — Meulage des soudures et redressage",
+    "es": "Paso 04 — Desbaste de soldaduras y corrección de forma",
+    "ar": "الخطوة 04 — جلخ اللحام وإعادة ضبط الشكل",
+    "pt": "Etapa 04 — Desbaste das soldas e correção da forma"
+  },
+  "blocks.66.data.caption": {
+    "en": "Weld grinding: grit-by-grit blending to remove bumps and colour shift, flatness checked with a 1 m straightedge",
+    "fr": "Reprise des soudures grain par grain pour supprimer bosses et variations de teinte, contrôle de planéité à la règle de 1 m",
+    "es": "Desbaste progresivo por granos para eliminar resaltes y cambios de color, con control de planitud mediante regla de 1 m",
+    "ar": "جلخ اللحام بدرجات حبيبات متتابعة لإزالة النتوءات وفروق اللون وفحص الاستواء بمسطرة بطول 1 m",
+    "pt": "Desbaste gradual da solda para eliminar saliências e diferenças de cor, com planicidade verificada por régua de 1 m"
+  },
+  "blocks.67.data.text": {
+    "en": "Grind welds grit by grit (coarse → fine → polish) to remove bumps and colour shift, then flatten the panel overall and control flatness. This step decides whether a mirror surface distorts like a funfair mirror.",
+    "fr": "Meuler progressivement les soudures (gros grain → grain fin → polissage) pour supprimer bosses et écarts de teinte, puis planer le panneau entier et contrôler sa planéité. Cette étape détermine si la finition miroir déforme les reflets comme une glace de fête foraine.",
+    "es": "Desbastar las soldaduras grano a grano (grueso → fino → pulido) hasta eliminar resaltes y cambios de color. Después, aplanar el conjunto del panel y controlar la planitud. De esta etapa depende que una superficie espejo no deforme la imagen como un espejo de feria.",
+    "ar": "تُجلخ اللحامات تدريجيًا (خشن ← ناعم ← تلميع) لإزالة النتوءات وفروق اللون، ثم يُسوّى اللوح بالكامل ويُضبط استواؤه. تحدد هذه الخطوة ما إذا كان السطح المرآتي سيشوّه الصورة كمرايا الملاهي.",
+    "pt": "Desbaste as soldas em granulometrias sucessivas (grossa → fina → polimento) para eliminar saliências e diferenças de cor. Depois, desempenhe o painel inteiro e controle a planicidade. Essa etapa determina se uma superfície espelhada vai distorcer imagens como um espelho de parque de diversões."
+  },
+  "blocks.68.data.items.0.content": {
+    "en": "<b>Tools</b> — angle grinder, belt sander, polishing wheel, levelling press",
+    "fr": "<b>Outillage</b> — Meuleuse d’angle, ponceuse à bande, roue de polissage, presse de planage",
+    "es": "<b>Herramientas</b> — Amoladora angular, lijadora de banda, rueda de pulido y prensa de nivelación",
+    "ar": "<b>الأدوات</b> — جلاخة زاوية وصنفرة سيرية وعجلة تلميع ومكبس تسوية",
+    "pt": "<b>Ferramentas</b> — Esmerilhadeira angular, lixadeira de cinta, roda de polimento e prensa de desempeno"
+  },
+  "blocks.68.data.items.1.content": {
+    "en": "<b>Control points</b> — checked with a 1 m straightedge, flatness ≤ 0.5 mm/m; mirror panels get a reflection test",
+    "fr": "<b>Contrôles</b> — Règle de 1 m, planéité ≤ 0,5 mm/m, essai de réflexion sur les panneaux miroir",
+    "es": "<b>Controles</b> — Comprobar con regla de 1 m una planitud ≤ 0,5 mm/m y ensayar la reflexión de paneles espejo",
+    "ar": "<b>نقاط الضبط</b> — الفحص بمسطرة بطول 1 m وانحراف الاستواء ≤ 0.5 mm/m، مع اختبار الانعكاس للألواح المرآتية",
+    "pt": "<b>Pontos de controle</b> — Régua de 1 m, planicidade ≤ 0,5 mm/m e teste de reflexão nos painéis espelhados"
+  },
+  "blocks.69.data.text": {
+    "en": "Step 05 — Surface treatment and coating",
+    "fr": "Étape 05 — Traitement de surface et revêtement",
+    "es": "Paso 05 — Tratamiento superficial y recubrimiento",
+    "ar": "الخطوة 05 — معالجة السطح والطلاء",
+    "pt": "Etapa 05 — Tratamento e revestimento superficial"
+  },
+  "blocks.70.data.caption": {
+    "en": "Surface treatment: brushing/mirror then PVD vacuum coating, one furnace run per batch to lock colour",
+    "fr": "Brossage ou polissage miroir puis dépôt PVD sous vide, une fournée par lot pour stabiliser la teinte",
+    "es": "Tratamiento superficial mediante cepillado/espejo y posterior PVD al vacío, con una sola hornada por lote para fijar el color",
+    "ar": "معالجة السطح بالتفريش / التلميع المرآتي ثم طلاء PVD في الفراغ بشحنة فرن واحدة لكل دفعة لتثبيت اللون",
+    "pt": "Escovamento ou polimento espelhado seguido de PVD a vácuo, com uma carga de forno por lote para uniformizar a cor"
+  },
+  "blocks.71.data.text": {
+    "en": "Brushing, mirror, shot blasting or etching, followed by PVD vacuum coating for colour. One batch must be coated in a single furnace run to hold colour difference. Inadequate pre-treatment cleaning is what makes the film peel.",
+    "fr": "Brossage, polissage miroir, grenaillage ou gravure, puis dépôt PVD coloré sous vide. Traiter chaque lot en une fournée pour limiter les écarts de teinte. Un nettoyage préalable insuffisant provoque l’écaillage du film.",
+    "es": "Cepillar, pulir a espejo, granallar o grabar y después aplicar PVD al vacío para dar color. Recubrir cada lote en una sola hornada para limitar las diferencias de color. Una limpieza previa deficiente provoca desprendimientos de la película.",
+    "ar": "تفريش أو تلميع مرآتي أو سفع بالحبيبات أو حفر، يتبعه طلاء PVD في الفراغ لإضفاء اللون. يجب طلاء الدفعة الواحدة في شحنة فرن واحدة لضبط فرق اللون. يؤدي ضعف التنظيف التحضيري إلى تقشر الطبقة.",
+    "pt": "Escovamento, espelhamento, jateamento com granalha ou gravação, seguidos de PVD a vácuo para coloração. Revista cada lote numa única carga do forno para controlar a diferença de cor. Limpeza insuficiente no pré-tratamento provoca o desprendimento do filme."
+  },
+  "blocks.72.data.items.0.content": {
+    "en": "<b>Equipment</b> — brushing machine, polishing machine, PVD vacuum coater",
+    "fr": "<b>Équipement</b> — Brosseuse, polisseuse, installation de dépôt PVD sous vide",
+    "es": "<b>Equipos</b> — Cepilladora, pulidora y equipo de recubrimiento PVD al vacío",
+    "ar": "<b>المعدات</b> — ماكينة تفريش وماكينة تلميع وجهاز طلاء PVD في الفراغ",
+    "pt": "<b>Equipamentos</b> — Escovadeira, politriz e equipamento de PVD a vácuo"
+  },
+  "blocks.72.data.items.1.content": {
+    "en": "<b>Control points</b> — batch colour difference ΔE ≤ 1.0; film 0.3–0.5 μm; cross-hatch adhesion class 0",
+    "fr": "<b>Contrôles</b> — Écart de teinte du lot ΔE ≤ 1,0, film 0,3–0,5 μm, adhérence par quadrillage classe 0",
+    "es": "<b>Controles</b> — Diferencia de color del lote ΔE ≤ 1,0, película de 0,3–0,5 μm y adherencia por corte en rejilla de clase 0",
+    "ar": "<b>نقاط الضبط</b> — فرق لون الدفعة ΔE ≤ 1.0 وسماكة الطبقة 0.3–0.5 μm والفئة 0 للالتصاق باختبار القطع الشبكي",
+    "pt": "<b>Pontos de controle</b> — Diferença de cor do lote ΔE ≤ 1,0, filme de 0,3–0,5 μm e aderência classe 0 no corte em grade"
+  },
+  "blocks.73.data.text": {
+    "en": "Step 06 — Film, packing and logistics",
+    "fr": "Étape 06 — Film, emballage et logistique",
+    "es": "Paso 06 — Lámina protectora, embalaje y logística",
+    "ar": "الخطوة 06 — الغشاء والتغليف والخدمات اللوجستية",
+    "pt": "Etapa 06 — Película, embalagem e logística"
+  },
+  "blocks.74.data.caption": {
+    "en": "Packing: PE protective film and corner guards, upright in timber crates, never stacked flat",
+    "fr": "Emballage sous film PE avec cornières de protection, panneaux debout en caisses bois, jamais empilés à plat",
+    "es": "Embalaje con lámina protectora de PE y cantoneras, en vertical en cajones de madera, nunca apilado en horizontal",
+    "ar": "التغليف بغشاء PE وواقيات زوايا ووضع القطع رأسيًا في صناديق خشبية مع منع التكديس الأفقي",
+    "pt": "Embalagem com película protetora de PE e cantoneiras, em caixotes de madeira na vertical, sem empilhamento horizontal"
+  },
+  "blocks.75.data.text": {
+    "en": "PE protective film over the surface, corner guards on all four edges, and transport upright in timber crates — never stacked flat. Every panel carries a QR code that looks up its machining parameters and installation position, and pearl cotton separates the panels in transit.",
+    "fr": "Recouvrir la surface de film PE, protéger les quatre arêtes par des cornières et transporter debout en caisses bois, sans jamais empiler à plat. Le code QR de chaque panneau donne ses paramètres d’usinage et sa position de pose. Séparer les panneaux par de la mousse de polyéthylène pendant le transport.",
+    "es": "Cubrir la superficie con lámina protectora de PE, colocar cantoneras en los cuatro bordes y transportar en vertical en cajones de madera, sin apilar en horizontal. Cada panel lleva un código QR para consultar sus parámetros de mecanizado y posición de montaje. Separar los paneles con espuma de polietileno expandido durante el transporte.",
+    "ar": "تُغطى الأسطح بغشاء PE وتُحمى الحواف الأربع بواقيات زوايا وتُنقل رأسيًا في صناديق خشبية مع منع التكديس الأفقي. يحمل كل لوح رمز QR لاسترجاع إعدادات تشغيله وموضع تركيبه، وتفصل بين الألواح رغوة لؤلؤية أثناء النقل.",
+    "pt": "Cubra a superfície com película de PE, proteja as quatro bordas com cantoneiras e transporte em caixotes de madeira na vertical. Nunca empilhe na horizontal. Cada painel leva um código QR para consultar parâmetros de usinagem e posição de instalação. Espuma de polietileno expandido separa os painéis no transporte."
+  },
+  "blocks.76.data.items.0.content": {
+    "en": "<b>Packing</b> — PE film + pearl cotton + timber crate + corner guards",
+    "fr": "<b>Emballage</b> — Film PE + mousse de polyéthylène + caisse bois + cornières",
+    "es": "<b>Embalaje</b> — Lámina de PE + espuma de polietileno expandido + cajón de madera + cantoneras",
+    "ar": "<b>التغليف</b> — غشاء PE + رغوة لؤلؤية + صندوق خشبي + واقيات زوايا",
+    "pt": "<b>Embalagem</b> — Película PE + espuma de polietileno expandido + caixote de madeira + cantoneiras"
+  },
+  "blocks.76.data.items.1.content": {
+    "en": "<b>Control points</b> — upright transport; crate weight ≤ 800 kg; packing list and QR codes attached",
+    "fr": "<b>Contrôles</b> — Transport vertical, poids par caisse ≤ 800 kg, liste de colisage et codes QR joints",
+    "es": "<b>Controles</b> — Transporte vertical, peso del cajón ≤ 800 kg, lista de empaque y códigos QR adjuntos",
+    "ar": "<b>نقاط الضبط</b> — نقل رأسي ووزن الصندوق ≤ 800 kg مع إرفاق قائمة التعبئة ورموز QR",
+    "pt": "<b>Pontos de controle</b> — Transporte vertical, peso por caixote ≤ 800 kg, lista de embalagem e códigos QR anexos"
+  },
+  "blocks.77.data.caption": {
+    "en": "Workshop trial fit shows four curved runs on the stair frame and how their profiles meet the outer balustrade panels.",
+    "fr": "Le montage d’essai en atelier montre quatre tronçons courbes sur l’ossature de l’escalier et la jonction de leurs profilés aux panneaux du garde-corps extérieur.",
+    "es": "El montaje de prueba en taller muestra cuatro tramos curvos sobre la estructura de la escalera y el encuentro de sus perfiles con los paneles exteriores de la barandilla.",
+    "ar": "تُظهر تجربة التركيب في الورشة أربعة مسارات منحنية على هيكل السلم وكيف تلتقي قطاعاتها بألواح الدرابزين الخارجية.",
+    "pt": "O ajuste de teste na oficina mostra quatro trechos curvos sobre a estrutura da escada e o encontro de seus perfis com os painéis externos do guarda-corpo."
+  },
+  "blocks.78.data.caption": {
+    "en": "A floor jig holds the curved runs and reveals how their edges align along the sweep.",
+    "fr": "Un gabarit au sol maintient les tronçons cintrés et révèle l’alignement de leurs bords tout au long de la courbe.",
+    "es": "Un útil de suelo sujeta los tramos curvos y permite ver la alineación de los bordes a lo largo de la curva.",
+    "ar": "يُثبّت قالب أرضي المسارات المنحنية ويُظهر محاذاة حوافها على امتداد المنحنى.",
+    "pt": "Um gabarito no piso sustenta os trechos curvos e revela o alinhamento das bordas ao longo da curva."
+  },
+  "blocks.79.data.text": {
+    "en": "A full-scale workshop fit lets a team review interfaces before the parts are packed. On stairs, check how the rail meets the final post. On a balustrade run, check alignment across sections along the sweep. See the <a>staircase and balustrade fabrication scope</a>, the <a>storefront framing and module fit-up scope</a>, and the <a>full-scale escalator cladding fit-up</a> for examples of different interfaces.",
+    "fr": "Un montage grandeur nature en atelier permet de contrôler les interfaces avant emballage. Sur l’escalier, examiner le raccord entre main courante et dernier poteau. Sur le garde-corps, vérifier l’alignement des sections le long de la courbe. Voir les <a>prestations de fabrication d’escaliers et de garde-corps</a>, les <a>prestations d’ossature de devanture et d’ajustage des modules</a> et le <a>montage grandeur nature d’un habillage d’escalier mécanique</a> pour différents exemples de raccords.",
+    "es": "Una prueba a escala real en taller permite revisar los encuentros antes de embalar. En escaleras, comprobar la unión del pasamanos con el último poste. En barandillas, verificar la alineación de los tramos a lo largo de la curva. Como ejemplos de distintos encuentros, consulte el <a>alcance de fabricación de escaleras y barandillas</a>, el <a>alcance de ajuste de bastidores y módulos de fachadas comerciales</a> y el <a>ajuste a escala real de revestimientos de escaleras mecánicas</a>.",
+    "ar": "يسمح التجميع بالحجم الكامل في الورشة بمراجعة نقاط الالتقاء قبل تغليف القطع. في السلالم افحص التقاء المسند بالقائم الأخير، وفي الدرابزين راجع محاذاة المقاطع على امتداد المنحنى. للاطلاع على أمثلة مختلفة راجع <a>نطاق تصنيع السلالم والدرابزين</a> و<a>نطاق تجميع إطارات واجهات المتاجر ووحداتها</a> و<a>تجميع كسوة السلم المتحرك بالحجم الكامل</a>.",
+    "pt": "O ajuste em escala real na oficina permite avaliar os encontros antes de embalar as peças. Nas escadas, verifique como o corrimão encontra o último montante. Nos guarda-corpos, confira o alinhamento dos trechos ao longo da curva. Veja exemplos de diferentes encontros no <a>escopo de fabricação de escadas e guarda-corpos</a>, no <a>escopo de estruturas e ajuste de módulos de fachada</a> e no <a>ajuste em escala real do revestimento de escada rolante</a>."
+  },
+  "blocks.80.data.text": {
+    "en": "3.2 Phase 2 · Site assembly (W6–W12)",
+    "fr": "3.2 Phase 2 · Assemblage sur site (W6–W12)",
+    "es": "3.2 Fase 2 · Montaje en obra (W6–W12)",
+    "ar": "3.2 المرحلة 2 · التجميع الموقعي (W6–W12)",
+    "pt": "3.2 Fase 2 · Montagem na obra (W6–W12)"
+  },
+  "blocks.81.data.text": {
+    "en": "Step 07 — Site setting-out and substrate re-check",
+    "fr": "Étape 07 — Implantation et contre-contrôle du support",
+    "es": "Paso 07 — Replanteo en obra y nueva comprobación del soporte",
+    "ar": "الخطوة 07 — توقيع المحاور وإعادة فحص القاعدة",
+    "pt": "Etapa 07 — Locação na obra e nova verificação do substrato"
+  },
+  "blocks.82.data.caption": {
+    "en": "Setting out: laser level control lines, substrate re-checked to flatness ≤ 3 mm/2 m",
+    "fr": "Implantation au niveau laser et contrôle de planéité du support ≤ 3 mm/2 m",
+    "es": "Replanteo de líneas de control con nivel láser y nueva comprobación de la planitud del soporte ≤ 3 mm/2 m",
+    "ar": "توقيع المحاور بخطوط ضبط بميزان ليزر وإعادة فحص انحراف استواء القاعدة ≤ 3 mm/2 m",
+    "pt": "Locação com linhas de controle por nível a laser e nova verificação da planicidade do substrato ≤ 3 mm/2 m"
+  },
+  "blocks.83.data.text": {
+    "en": "Snap out the control lines (level, plumb, offset) from the developed drawings, then re-survey the civil substrate. Anything beyond tolerance must be levelled first — never force metal panels to absorb substrate error, which misaligns the joints directly.",
+    "fr": "Tracer au cordeau les repères de niveau, d’aplomb et de déport selon les plans d’exécution, puis relever à nouveau le support de gros œuvre. Corriger d’abord tout défaut hors tolérance. Forcer les panneaux à reprendre les écarts du support désaligne directement les joints.",
+    "es": "Marcar con tiralíneas las referencias de nivel, plomo y separación según los planos desarrollados y volver a medir el soporte de obra civil. Nivelar primero cualquier desviación fuera de tolerancia. Forzar los paneles metálicos para absorber errores del soporte desalinea directamente las juntas.",
+    "ar": "تُرسم خطوط الضبط (المنسوب والشاقول والإزاحة) وفق الرسومات المطوّرة ثم تُرفع القاعدة الإنشائية مجددًا. تُسوّى أولًا المواضع الخارجة عن التفاوت، ويُمنع إجبار الألواح المعدنية على استيعاب خطأ القاعدة لأنه يخل بمحاذاة الفواصل مباشرة.",
+    "pt": "Marque as linhas de controle (nível, prumo, afastamento) a partir dos desenhos detalhados e meça novamente a base da construção. Primeiro nivele o que estiver fora da tolerância. Forçar os painéis metálicos a absorver o erro da base desalinha diretamente as juntas."
+  },
+  "blocks.84.data.items.0.content": {
+    "en": "<b>Tools</b> — laser level, total station, straightedge, feeler gauges",
+    "fr": "<b>Outillage</b> — Niveau laser, station totale, règle, jeu de cales",
+    "es": "<b>Herramientas</b> — Nivel láser, estación total, regla y galgas de espesores",
+    "ar": "<b>الأدوات</b> — ميزان ليزر ومحطة رصد متكاملة ومسطرة ومقاييس خلوص",
+    "pt": "<b>Ferramentas</b> — Nível a laser, estação total, régua e calibradores de folga"
+  },
+  "blocks.84.data.items.1.content": {
+    "en": "<b>Control points</b> — substrate flatness ≤ 3 mm/2 m; plumb ≤ 3 mm; rectify first if exceeded",
+    "fr": "<b>Contrôles</b> — Planéité du support ≤ 3 mm/2 m, défaut d’aplomb ≤ 3 mm. Corriger avant de poursuivre en cas de dépassement",
+    "es": "<b>Controles</b> — Planitud del soporte ≤ 3 mm/2 m, desplome ≤ 3 mm. Corregir previamente si se superan",
+    "ar": "<b>نقاط الضبط</b> — انحراف استواء القاعدة ≤ 3 mm/2 m وانحراف الشاقول ≤ 3 mm، والتصحيح أولًا عند التجاوز",
+    "pt": "<b>Pontos de controle</b> — Planicidade do substrato ≤ 3 mm/2 m, desvio de prumo ≤ 3 mm. Corrigir antes de prosseguir se ultrapassar os limites"
+  },
+  "blocks.85.data.text": {
+    "en": "Step 08 — Framing and steel substructure",
+    "fr": "Étape 08 — Ossature et sous-structure acier",
+    "es": "Paso 08 — Bastidor y subestructura de acero",
+    "ar": "الخطوة 08 — الإطار والهيكل الفولاذي الفرعي",
+    "pt": "Etapa 08 — Estrutura de apoio e subestrutura de aço"
+  },
+  "blocks.86.data.caption": {
+    "en": "Framing: 40 × 40 square steel / aluminium profiles on chemical anchors, adjustable in three dimensions",
+    "fr": "Ossature en tube carré acier 40 × 40 / profilés aluminium sur scellements chimiques, réglable sur trois axes",
+    "es": "Bastidor de perfiles cuadrados de acero / aluminio de 40 × 40 sobre anclajes químicos, regulable en tres dimensiones",
+    "ar": "إطار من قطاعات فولاذ / ألومنيوم مربعة 40 × 40 على مراسٍ كيميائية قابل للضبط في الأبعاد الثلاثة",
+    "pt": "Estrutura com perfis quadrados 40 × 40 de aço ou alumínio em chumbadores químicos, regulável em três dimensões"
+  },
+  "blocks.87.data.text": {
+    "en": "Fix vertical and horizontal framing (square steel or aluminium profiles) to the structural wall with cleats and chemical anchors. Framing centres are typically 400–600 mm and must be adjustable in three dimensions, leaving tuning range for the panels.",
+    "fr": "Fixer montants et traverses (tubes carrés acier ou profilés aluminium) au mur porteur par pattes et scellements chimiques. Prévoir un entraxe habituel de 400–600 mm et un réglage sur trois axes gardant une marge d’ajustement des panneaux.",
+    "es": "Fijar los perfiles verticales y horizontales (acero cuadrado o aluminio) al muro estructural con escuadras y anclajes químicos. La separación habitual entre ejes de perfiles es de 400–600 mm y el bastidor debe ser regulable en tres dimensiones para permitir el ajuste de paneles.",
+    "ar": "تُثبّت عناصر الإطار الرأسية والأفقية (قطاعات فولاذ أو ألومنيوم مربعة) على الجدار الإنشائي بمشابك ومراسٍ كيميائية. تتباعد محاور الإطار عادةً بمقدار 400–600 mm ويلزم إمكان ضبطه في الأبعاد الثلاثة مع ترك مجال لضبط الألواح.",
+    "pt": "Fixe a estrutura vertical e horizontal (perfis quadrados de aço ou alumínio) à parede estrutural com cantoneiras e chumbadores químicos. O espaçamento entre eixos costuma ser de 400–600 mm e deve haver regulagem em três dimensões para ajustes dos painéis."
+  },
+  "blocks.88.data.items.0.content": {
+    "en": "<b>Materials</b> — 40 × 40 square steel / aluminium profiles, chemical anchors, cleats",
+    "fr": "<b>Matériaux</b> — Tube carré acier 40 × 40 / profilés aluminium, scellements chimiques, pattes",
+    "es": "<b>Materiales</b> — Perfiles cuadrados de acero / aluminio de 40 × 40, anclajes químicos y escuadras",
+    "ar": "<b>المواد</b> — قطاعات فولاذ / ألومنيوم مربعة 40 × 40 ومراسٍ كيميائية ومشابك",
+    "pt": "<b>Materiais</b> — Perfis quadrados 40 × 40 de aço ou alumínio, chumbadores químicos e cantoneiras"
+  },
+  "blocks.88.data.items.1.content": {
+    "en": "<b>Control points</b> — framing offset adjustable ±15 mm; plumb ≤ 2 mm; anchor pull-out capacity verified",
+    "fr": "<b>Contrôles</b> — Déport réglable ±15 mm, défaut d’aplomb ≤ 2 mm, résistance à l’arrachement des ancrages vérifiée",
+    "es": "<b>Controles</b> — Separación del bastidor regulable ±15 mm, desplome ≤ 2 mm y resistencia al arrancamiento de anclajes verificada",
+    "ar": "<b>نقاط الضبط</b> — إزاحة إطار قابلة للضبط ±15 mm وانحراف شاقولي ≤ 2 mm مع التحقق من مقاومة المراسي للاقتلاع",
+    "pt": "<b>Pontos de controle</b> — Afastamento da estrutura ajustável em ±15 mm, desvio de prumo ≤ 2 mm e capacidade de arrancamento dos chumbadores verificada"
+  },
+  "blocks.89.data.text": {
+    "en": "Step 09 — Panel installation",
+    "fr": "Étape 09 — Pose des panneaux",
+    "es": "Paso 09 — Instalación de paneles",
+    "ar": "الخطوة 09 — تركيب الألواح",
+    "pt": "Etapa 09 — Instalação dos painéis"
+  },
+  "blocks.90.data.caption": {
+    "en": "Panel installation: back-bolt hanging outwards from the datum line, re-checked every 5–8 panels",
+    "fr": "Accrochage par boulons arrière en partant de l’axe de référence, contrôle tous les 5–8 panneaux",
+    "es": "Montaje con pernos traseros desde la línea de referencia hacia fuera, con comprobación cada 5–8 paneles",
+    "ar": "تركيب الألواح بالتعليق بمسامير خلفية من خط المرجع إلى الخارج وإعادة الفحص كل 5–8 ألواح",
+    "pt": "Painéis suspensos por parafusos traseiros a partir da linha de referência, com nova verificação a cada 5–8 painéis"
+  },
+  "blocks.91.data.text": {
+    "en": "Back-bolt hanging, aluminium brackets or snap-fit, working outwards from the datum line. Re-check joints and flatness every 5–8 panels so error never accumulates to a point where the end cannot be closed. Install in the closure direction.",
+    "fr": "Poser par boulons arrière, consoles aluminium ou clipsage, en progressant depuis l’axe de référence. Revérifier joints et planéité tous les 5–8 panneaux pour éviter qu’un cumul d’erreurs empêche le raccord final. Avancer dans le sens de fermeture.",
+    "es": "Montar con pernos traseros, ménsulas de aluminio o encaje a presión desde la línea de referencia hacia fuera. Comprobar las juntas y la planitud cada 5–8 paneles para evitar que el error acumulado impida cerrar el extremo. Avanzar en el sentido de cierre.",
+    "ar": "يُستخدم التعليق بمسامير خلفية أو حوامل ألومنيوم أو التعشيق الضاغط انطلاقًا من خط المرجع إلى الخارج. تُراجع الفواصل والاستواء كل 5–8 ألواح لتجنب تراكم الخطأ إلى حد تعذر إنهاء الطرف، ويجري التركيب باتجاه نقطة الإغلاق.",
+    "pt": "Use parafusos traseiros de suspensão, suportes de alumínio ou encaixes, avançando para fora a partir da linha de referência. Confira as juntas e a planicidade a cada 5–8 painéis para evitar o acúmulo de erros que impeça o fechamento final. Instale no sentido do fechamento."
+  },
+  "blocks.92.data.items.0.content": {
+    "en": "<b>Sequence</b> — fields before closures; top before bottom; centre outwards to both sides",
+    "fr": "<b>Ordre</b> — Parties courantes avant raccords, haut avant bas, du centre vers les deux côtés",
+    "es": "<b>Secuencia</b> — Paños generales antes que remates, de arriba abajo y del centro hacia ambos lados",
+    "ar": "<b>التسلسل</b> — المساحات الرئيسية قبل النهايات، والأعلى قبل الأسفل، ومن الوسط نحو الجانبين",
+    "pt": "<b>Sequência</b> — Panos antes dos fechamentos, de cima para baixo, do centro para os dois lados"
+  },
+  "blocks.92.data.items.1.content": {
+    "en": "<b>Control points</b> — joint width variation ≤ 0.2 mm; lipping between panels ≤ 0.3 mm; seam lines straight through",
+    "fr": "<b>Contrôles</b> — Variation de largeur des joints ≤ 0,2 mm, désaffleurement entre panneaux ≤ 0,3 mm, lignes de joint droites et continues",
+    "es": "<b>Controles</b> — Variación de anchura de junta ≤ 0,2 mm, resalto entre paneles ≤ 0,3 mm y líneas de junta rectas y continuas",
+    "ar": "<b>نقاط الضبط</b> — تفاوت عرض الفاصل ≤ 0.2 mm وفرق المنسوب بين الألواح ≤ 0.3 mm مع استقامة خطوط الوصل على امتدادها",
+    "pt": "<b>Pontos de controle</b> — Variação da largura das juntas ≤ 0,2 mm, desnível entre painéis ≤ 0,3 mm e emendas retas de ponta a ponta"
+  },
+  "blocks.93.data.text": {
+    "en": "Step 10 — Closure, sealant and joint adjustment",
+    "fr": "Étape 10 — Raccords, mastic et réglage des joints",
+    "es": "Paso 10 — Remates, sellado y ajuste de juntas",
+    "ar": "الخطوة 10 — إنهاء الأطراف ووضع مانع التسرب وضبط الفواصل",
+    "pt": "Etapa 10 — Fechamentos, selagem e ajuste de juntas"
+  },
+  "blocks.94.data.caption": {
+    "en": "Sealant work: tight joints take none; open joints get even colour-matched silicone beads",
+    "fr": "Jointoiement sans mastic pour les joints serrés, cordons de silicone réguliers et assortis pour les joints ouverts",
+    "es": "Las juntas ajustadas se dejan sin sellador. En las abiertas se aplican cordones uniformes de silicona del mismo color",
+    "ar": "أعمال منع التسرب، تُترك الوصلات المحكمة بلا حشو وتُملأ المفتوحة بشرائط سيليكون منتظمة مطابقة للون",
+    "pt": "Juntas fechadas sem selante e juntas abertas com cordões uniformes de silicone na cor correspondente"
+  },
+  "blocks.95.data.text": {
+    "en": "Tight joints take no sealant — precision alone controls them; open joints use colour-matched silicone or a backing rod. Internal corners, external corners and junctions with stone or timber veneer need dedicated detailing to prevent later cracking.",
+    "fr": "Les joints serrés reposent sur la seule précision d’ajustage, sans mastic. Les joints ouverts reçoivent du silicone assorti ou un fond de joint. Prévoir des détails spécifiques aux angles rentrants et saillants et aux raccords à la pierre ou au placage bois pour éviter les fissures ultérieures.",
+    "es": "Las juntas ajustadas dependen exclusivamente de la precisión, sin sellador. Las abiertas llevan silicona del mismo color o cordón de respaldo. Los ángulos entrantes y salientes y los encuentros con piedra o chapa de madera requieren detalles específicos para evitar fisuras posteriores.",
+    "ar": "تُضبط الوصلات المحكمة بالدقة وحدها دون مانع تسرب، وللمفتوحة يُستخدم سيليكون مطابق للون أو حبل حشو خلفي. تحتاج الأركان الداخلية والخارجية ونقاط الالتقاء بالحجر أو القشرة الخشبية تفاصيل خاصة لمنع التشقق لاحقًا.",
+    "pt": "O controle das juntas fechadas depende apenas da precisão e dispensa selante. Use silicone de cor compatível ou cordão de fundo nas juntas abertas. Cantos internos e externos e encontros com pedra ou lâmina de madeira precisam de detalhes específicos para evitar fissuras posteriores."
+  },
+  "blocks.96.data.items.0.content": {
+    "en": "<b>Materials</b> — neutral silicone, backing rod, masking tape",
+    "fr": "<b>Matériaux</b> — Silicone neutre, fond de joint, ruban de masquage",
+    "es": "<b>Materiales</b> — Silicona neutra, cordón de respaldo y cinta de enmascarar",
+    "ar": "<b>المواد</b> — سيليكون متعادل وحبل حشو خلفي وشريط تغطية",
+    "pt": "<b>Materiais</b> — Silicone neutro, cordão de fundo e fita de mascaramento"
+  },
+  "blocks.96.data.items.1.content": {
+    "en": "<b>Control points</b> — sealant lines even in width; smooth bead, no bubbles; colour-matched silicone checked against a sample board",
+    "fr": "<b>Contrôles</b> — Cordons de largeur uniforme, lisses et sans bulles, teinte du silicone vérifiée sur plaquette témoin",
+    "es": "<b>Controles</b> — Anchura uniforme del sellado, cordón liso sin burbujas y color de la silicona contrastado con un panel de muestra",
+    "ar": "<b>نقاط الضبط</b> — خطوط مانع التسرب متساوية العرض وناعمة بلا فقاعات، مع مطابقة لون السيليكون بلوحة عينة",
+    "pt": "<b>Pontos de controle</b> — Largura uniforme das linhas de selante, cordão liso e sem bolhas, cor do silicone conferida com painel de amostras"
+  },
+  "blocks.97.data.text": {
+    "en": "Step 11 — Cleaning and protection of the finished work",
+    "fr": "Étape 11 — Nettoyage et protection des ouvrages finis",
+    "es": "Paso 11 — Limpieza y protección de la obra terminada",
+    "ar": "الخطوة 11 — تنظيف الأعمال المنجزة وحمايتها",
+    "pt": "Etapa 11 — Limpeza e proteção do trabalho acabado"
+  },
+  "blocks.98.data.caption": {
+    "en": "Cleaning: neutral cleaner and microfibre cloth, protective film kept ≤ 30 days",
+    "fr": "Nettoyage au produit neutre et au chiffon microfibre, maintien du film protecteur ≤ 30 jours",
+    "es": "Limpieza con producto neutro y paño de microfibra, permanencia de la lámina protectora ≤ 30 días",
+    "ar": "تنظيف بمنظف متعادل وقماش ألياف دقيقة، ومدة إبقاء الغشاء الواقي ≤ 30 يومًا",
+    "pt": "Limpeza com produto neutro e pano de microfibra, com película protetora mantida por ≤ 30 dias"
+  },
+  "blocks.99.data.text": {
+    "en": "Peel the protective film (after 30 days, soften it first to avoid adhesive residue). Cleaners must be neutral — never chlorine or strong alkali, which destroy the PVD film and the brushed grain.",
+    "fr": "Retirer le film protecteur (après 30 jours, le ramollir d’abord pour éviter les résidus de colle). Utiliser impérativement des nettoyants neutres. Le chlore et les bases fortes détruisent le film PVD et le grain brossé.",
+    "es": "Retirar la lámina protectora (pasados 30 días, ablandarla primero para evitar restos de adhesivo). Usar limpiadores neutros y evitar cloro y álcalis fuertes, que destruyen la película PVD y la veta del cepillado.",
+    "ar": "انزع الغشاء الواقي (بعد 30 يومًا ليّنه أولًا لتجنب بقايا اللاصق). يجب استخدام منظفات متعادلة ويُمنع الكلور والقلويات القوية لأنها تتلف طبقة PVD وخطوط التفريش.",
+    "pt": "Retire a película protetora (após 30 dias, amoleça-a primeiro para evitar resíduos de adesivo). Use produtos neutros. Cloro e álcalis fortes destroem o filme PVD e o grão escovado."
+  },
+  "blocks.100.data.items.0.content": {
+    "en": "<b>Cleaning</b> — neutral cleaner plus microfibre cloth; no steel wool, no scouring pads",
+    "fr": "<b>Nettoyage</b> — Produit neutre et chiffon microfibre, sans laine d’acier ni tampon abrasif",
+    "es": "<b>Limpieza</b> — Limpiador neutro y paño de microfibra, sin lana de acero ni estropajos",
+    "ar": "<b>التنظيف</b> — منظف متعادل وقماش ألياف دقيقة، دون صوف فولاذي أو وسادات كشط",
+    "pt": "<b>Limpeza</b> — Produto neutro e pano de microfibra, sem palha de aço nem esponjas abrasivas"
+  },
+  "blocks.100.data.items.1.content": {
+    "en": "<b>Control points</b> — protective film kept ≤ 30 days; inspect for scratches immediately after cleaning",
+    "fr": "<b>Contrôles</b> — Maintien du film protecteur ≤ 30 jours, recherche de rayures dès le nettoyage terminé",
+    "es": "<b>Controles</b> — Mantener la lámina protectora ≤ 30 días y buscar arañazos inmediatamente después de limpiar",
+    "ar": "<b>نقاط الضبط</b> — مدة إبقاء الغشاء الواقي ≤ 30 يومًا وفحص الخدوش فور التنظيف",
+    "pt": "<b>Pontos de controle</b> — Manter a película protetora por ≤ 30 dias e inspecionar riscos logo após a limpeza"
+  },
+  "blocks.101.data.text": {
+    "en": "Step 12 — Handover and maintenance briefing",
+    "fr": "Étape 12 — Remise de l’ouvrage et consignes d’entretien",
+    "es": "Paso 12 — Entrega e instrucciones de mantenimiento",
+    "ar": "الخطوة 12 — التسليم وشرح الصيانة",
+    "pt": "Etapa 12 — Entrega e orientações de manutenção"
+  },
+  "blocks.102.data.caption": {
+    "en": "Handover: acceptance against sealed samples, recording colour difference, joints and flatness",
+    "fr": "Réception par comparaison aux témoins scellés, relevé des écarts de teinte, des joints et de la planéité",
+    "es": "Recepción por comparación con las muestras selladas y registro de diferencias de color, juntas y planitud",
+    "ar": "التسليم بالاستلام وفق العينات المختومة وتسجيل فرق اللون والفواصل والاستواء",
+    "pt": "Aceitação na entrega com base nas amostras lacradas e registro de diferença de cor, juntas e planicidade"
+  },
+  "blocks.103.data.text": {
+    "en": "Accept against the sealed samples, recording colour difference, joints and flatness. Hand the owner a maintenance manual: cleaning frequency, approved cleaner list, single-panel replacement method, and where the spare panels are stored.",
+    "fr": "Réceptionner selon les témoins scellés et consigner les écarts de teinte, les joints et la planéité. Remettre au maître d’ouvrage un guide indiquant fréquence de nettoyage, produits agréés, méthode de remplacement d’un panneau isolé et lieu de stockage des panneaux de réserve.",
+    "es": "Recibir la obra según las muestras selladas, registrando diferencias de color, juntas y planitud. Entregar a la propiedad un manual con frecuencia de limpieza, productos autorizados, método de sustitución de paneles individuales y lugar de almacenamiento de repuestos.",
+    "ar": "يُستلم العمل وفق العينات المختومة وتُسجل فروق اللون والفواصل والاستواء. يُسلّم المالك دليل صيانة يشمل دورية التنظيف وقائمة المنظفات المعتمدة وطريقة استبدال لوح منفرد ومكان تخزين الألواح الاحتياطية.",
+    "pt": "Faça o aceite com as amostras lacradas e registre diferença de cor, juntas e planicidade. Entregue ao proprietário um manual de manutenção com frequência de limpeza, lista de produtos aprovados, método para substituir um painel isolado e local de armazenamento das reservas."
+  },
+  "blocks.104.data.items.0.content": {
+    "en": "<b>Handover items</b> — acceptance report, photo record, maintenance manual, spare panels",
+    "fr": "<b>Documents et pièces à remettre</b> — Procès-verbal de réception, dossier photo, guide d’entretien, panneaux de réserve",
+    "es": "<b>Elementos de entrega</b> — Informe de recepción, registro fotográfico, manual de mantenimiento y paneles de repuesto",
+    "ar": "<b>عناصر التسليم</b> — تقرير الاستلام وسجل الصور ودليل الصيانة والألواح الاحتياطية",
+    "pt": "<b>Itens de entrega</b> — Relatório de aceitação, registro fotográfico, manual de manutenção e painéis sobressalentes"
+  },
+  "blocks.104.data.items.1.content": {
+    "en": "<b>Control points</b> — as-built photo record kept; spare panels ≥ 3% from the same batch; maintenance briefing signed",
+    "fr": "<b>Contrôles</b> — Photos de l’ouvrage réalisé archivées, panneaux de réserve ≥ 3% du même lot, consignes d’entretien signées",
+    "es": "<b>Controles</b> — Conservar fotografías de la obra ejecutada, repuestos ≥ 3% del mismo lote y constancia firmada de las instrucciones de mantenimiento",
+    "ar": "<b>نقاط الضبط</b> — حفظ سجل صوري للتنفيذ الفعلي وألواح احتياطية ≥ 3% من الدفعة نفسها وتوقيع محضر شرح الصيانة",
+    "pt": "<b>Pontos de controle</b> — Guardar fotos da obra executada, painéis de reserva ≥ 3% do mesmo lote e orientações de manutenção assinadas"
+  },
+  "blocks.105.data.text": {
+    "en": "Key point: the higher the prefabrication ratio, the shorter the site programme, the tighter the control and the lower the rework.",
+    "fr": "Point clé – plus le taux de préfabrication est élevé, plus le chantier est court et maîtrisé et moins il nécessite de reprises.",
+    "es": "Punto clave. A mayor prefabricación, menor plazo en obra, control más preciso y menos retrabajos.",
+    "ar": "نقطة رئيسية: كلما ارتفعت نسبة التصنيع المسبق قصرت مدة العمل الموقعي وأحكم الضبط وقلّت إعادة العمل.",
+    "pt": "Quanto maior a parcela pré-fabricada, menor o prazo em obra, mais rigoroso o controle e menor o retrabalho."
+  },
+  "blocks.106.data.text": {
+    "en": "4. Six Key Joint Details",
+    "fr": "4. Six détails d’assemblage essentiels",
+    "es": "4. Seis detalles clave de juntas",
+    "ar": "4. ستة تفاصيل وصل أساسية",
+    "pt": "4. Seis detalhes essenciais de juntas"
+  },
+  "blocks.107.data.text": {
+    "en": "Details decide success or failure. The six most common ways of fixing metal panels to the substrate directly determine joint precision, demountability and cost. Each must be finalised at design development stage.",
+    "fr": "La réussite se joue dans les détails. Les six modes courants de fixation au support déterminent directement la précision des joints, la démontabilité et le coût. Arrêter chacun dès les études de détail.",
+    "es": "Los detalles determinan el resultado. Las seis formas más habituales de fijar paneles metálicos al soporte afectan directamente a la precisión de las juntas, la facilidad de desmontaje y el coste. Cada una debe quedar definida durante el desarrollo del diseño.",
+    "ar": "تحسم التفاصيل النجاح أو الإخفاق. تحدد أكثر ست طرق شيوعًا لتثبيت الألواح المعدنية بالقاعدة دقة الفواصل وقابلية الفك والتكلفة مباشرة، ويجب حسم كل منها في مرحلة تطوير التصميم.",
+    "pt": "Os detalhes determinam o resultado. As seis formas mais comuns de fixar painéis metálicos ao substrato afetam diretamente a precisão das juntas, a facilidade de desmontagem e o custo. Defina cada uma ao detalhar o projeto."
+  },
+  "blocks.108.data.text": {
+    "en": "4.1 ① Back-bolt hanging",
+    "fr": "4.1 ① Accrochage par boulons arrière",
+    "es": "4.1 ① Suspensión con pernos traseros",
+    "ar": "4.1 ① التعليق بمسامير خلفية",
+    "pt": "4.1 ① Suspensão por parafuso traseiro"
+  },
+  "blocks.109.data.caption": {
+    "en": "Back-bolt joint in the field: panels on aluminium brackets from vertical framing, 50–80 mm cavity, panel-by-panel removal",
+    "fr": "Accrochage réalisé sur consoles aluminium et montants verticaux, vide de 50–80 mm, démontage panneau par panneau",
+    "es": "Unión instalada con pernos traseros, paneles sobre ménsulas de aluminio fijadas al bastidor vertical, cámara de 50–80 mm y desmontaje individual",
+    "ar": "وصلة منفذة بمسامير خلفية، ألواح على حوامل ألومنيوم معلّقة بإطار رأسي وتجويف 50–80 mm مع فك كل لوح على حدة",
+    "pt": "Ligação por parafuso traseiro na obra, com painéis em suportes de alumínio na estrutura vertical, cavidade de 50–80 mm e remoção individual"
+  },
+  "blocks.110.data.text": {
+    "en": "Panels hang on aluminium brackets from the vertical framing and are adjustable in three dimensions. Any single panel can be removed independently — ideal where brand graphics will be swapped or local repairs are expected.",
+    "fr": "Les panneaux suspendus aux montants par consoles aluminium sont réglables sur trois axes. Chaque panneau se retire indépendamment, ce qui facilite le renouvellement de l’identité graphique ou les réparations locales.",
+    "es": "Los paneles cuelgan de ménsulas de aluminio fijadas al bastidor vertical y se regulan en tres dimensiones. Cada panel puede desmontarse por separado, una ventaja cuando se prevén cambios de imagen de marca o reparaciones locales.",
+    "ar": "تُعلّق الألواح بحوامل ألومنيوم على الإطار الرأسي وتُضبط في الأبعاد الثلاثة. يمكن فك أي لوح مستقلًا، وهذا مثالي عند توقع تغيير رسومات العلامة أو إجراء إصلاحات موضعية.",
+    "pt": "Os painéis ficam suspensos por suportes de alumínio presos à estrutura vertical e permitem ajustes em três dimensões. A remoção independente de cada painel é ideal quando se prevê trocar a identidade visual da marca ou fazer reparos localizados."
+  },
+  "blocks.111.data.items.0.content": {
+    "en": "<b>Cavity</b> — 50–80 mm",
+    "fr": "<b>Vide</b> — 50–80 mm",
+    "es": "<b>Cámara</b> — 50–80 mm",
+    "ar": "<b>التجويف</b> — 50–80 mm",
+    "pt": "<b>Cavidade</b> — 50–80 mm"
+  },
+  "blocks.111.data.items.1.content": {
+    "en": "<b>Adjustment</b> — ±15 mm",
+    "fr": "<b>Réglage</b> — ±15 mm",
+    "es": "<b>Ajuste</b> — ±15 mm",
+    "ar": "<b>الضبط</b> — ±15 mm",
+    "pt": "<b>Ajuste</b> — ±15 mm"
+  },
+  "blocks.111.data.items.2.content": {
+    "en": "<b>Best for</b> — retail / hotel",
+    "fr": "<b>Usages privilégiés</b> — Boutiques / hôtels",
+    "es": "<b>Idóneo para</b> — Comercio / hotel",
+    "ar": "<b>الأنسب</b> — المتاجر / الفنادق",
+    "pt": "<b>Indicado para</b> — Lojas e hotéis"
+  },
+  "blocks.111.data.items.3.content": {
+    "en": "<b>Removal</b> — panel by panel",
+    "fr": "<b>Démontage</b> — Panneau par panneau",
+    "es": "<b>Desmontaje</b> — Panel por panel",
+    "ar": "<b>الفك</b> — كل لوح على حدة",
+    "pt": "<b>Remoção</b> — Painel por painel"
+  },
+  "blocks.112.data.text": {
+    "en": "4.2 ② Snap-fit tight joint",
+    "fr": "4.2 ② Joint serré par clipsage",
+    "es": "4.2 ② Junta ajustada por encaje a presión",
+    "ar": "4.2 ② وصلة محكمة بالتعشيق الضاغط",
+    "pt": "4.2 ② Junta fechada por encaixe"
+  },
+  "blocks.113.data.caption": {
+    "en": "Snap-fit joint in the field: U-clips onto aluminium profile, 25–30 mm build-up, panels slide out one by one",
+    "fr": "Assemblage réalisé par clips en U sur profilé aluminium, épaisseur totale de 25–30 mm, retrait par coulissement successif",
+    "es": "Unión instalada mediante grapas en U sobre perfil de aluminio, espesor de 25–30 mm y extracción por deslizamiento de cada panel",
+    "ar": "وصلة تعشيق منفذة بمشابك U على قطاع ألومنيوم بسماكة كلية 25–30 mm، وتنسحب الألواح تباعًا",
+    "pt": "Junta de encaixe instalada com presilhas em U sobre perfil de alumínio, conjunto de 25–30 mm e retirada dos painéis um a um por deslizamento"
+  },
+  "blocks.114.data.text": {
+    "en": "U-shaped clips pre-fitted to the panel backs snap straight onto aluminium profiles on the substrate board. Total build-up is only 25–30 mm — space-saving and fast to install, but panels must be slid out one by one from the end.",
+    "fr": "Les clips en U prémontés au dos des panneaux s’enclenchent directement sur les profilés aluminium du panneau support. Une épaisseur totale de seulement 25–30 mm économise de la place et accélère la pose, mais les panneaux se dégagent un par un par coulissement depuis l’extrémité.",
+    "es": "Las grapas en U premontadas en el dorso de los paneles encajan directamente en los perfiles de aluminio del tablero de soporte. Con un espesor total de solo 25–30 mm, se ahorra espacio y se instala con rapidez, aunque es preciso extraer los paneles uno a uno deslizándolos desde un extremo.",
+    "ar": "تتعشق مشابك U المثبتة مسبقًا بظهر الألواح مباشرة مع قطاعات الألومنيوم على لوح القاعدة. لا تتجاوز السماكة الإجمالية 25–30 mm مما يوفر المساحة ويسرّع التركيب، لكن يجب سحب الألواح واحدًا تلو الآخر من الطرف.",
+    "pt": "Presilhas em U pré-instaladas no verso dos painéis encaixam diretamente em perfis de alumínio na placa de base. A espessura total de apenas 25–30 mm poupa espaço e a instalação é rápida, mas a retirada exige deslizar os painéis um a um a partir da ponta."
+  },
+  "blocks.115.data.items.0.content": {
+    "en": "<b>Build-up</b> — 25–30 mm",
+    "fr": "<b>Épaisseur totale</b> — 25–30 mm",
+    "es": "<b>Espesor total</b> — 25–30 mm",
+    "ar": "<b>السماكة الكلية</b> — 25–30 mm",
+    "pt": "<b>Espessura total</b> — 25–30 mm"
+  },
+  "blocks.115.data.items.1.content": {
+    "en": "<b>Joint</b> — ≤ 0.5 mm",
+    "fr": "<b>Joint</b> — ≤ 0,5 mm",
+    "es": "<b>Junta</b> — ≤ 0,5 mm",
+    "ar": "<b>الفاصل</b> — ≤ 0.5 mm",
+    "pt": "<b>Junta</b> — ≤ 0,5 mm"
+  },
+  "blocks.115.data.items.2.content": {
+    "en": "<b>Best for</b> — premium residence",
+    "fr": "<b>Usage privilégié</b> — Résidence haut de gamme",
+    "es": "<b>Idóneo para</b> — Vivienda de alta gama",
+    "ar": "<b>الأنسب</b> — المساكن الراقية",
+    "pt": "<b>Indicado para</b> — Residência de alto padrão"
+  },
+  "blocks.115.data.items.3.content": {
+    "en": "<b>Removal</b> — slide out one by one",
+    "fr": "<b>Démontage</b> — Coulissement panneau par panneau",
+    "es": "<b>Desmontaje</b> — Deslizar los paneles uno a uno",
+    "ar": "<b>الفك</b> — سحب الألواح تباعًا",
+    "pt": "<b>Remoção</b> — Deslizar um a um"
+  },
+  "blocks.116.data.text": {
+    "en": "4.3 ③ Outer corner",
+    "fr": "4.3 ③ Angle saillant",
+    "es": "4.3 ③ Esquina exterior",
+    "ar": "4.3 ③ الركن الخارجي",
+    "pt": "4.3 ③ Canto externo"
+  },
+  "blocks.117.data.caption": {
+    "en": "Outer corner in the field: single-panel fold, R2–R5 radius, no sharp edge, joints ≥ 50 mm off the corner",
+    "fr": "Angle saillant réalisé par pliage d’un panneau unique, rayon R2–R5, sans arête vive, joints à ≥ 50 mm de l’angle",
+    "es": "Esquina exterior instalada mediante plegado de un solo panel, radio R2–R5, sin aristas vivas y con juntas a ≥ 50 mm de la esquina",
+    "ar": "ركن خارجي منفذ بثني لوح واحد ونصف قطر R2–R5 بلا حافة حادة، وبُعد الفواصل عن الركن ≥ 50 mm",
+    "pt": "Canto externo instalado com dobra de um único painel, raio R2–R5, sem aresta cortante e juntas a ≥ 50 mm do canto"
+  },
+  "blocks.118.data.text": {
+    "en": "Form corners from a single folded panel wherever possible instead of butting two. The R2–R5 fold radius avoids sharp edges and softens the break in the highlight reflection. If a joint is unavoidable, keep it at least 50 mm off the corner.",
+    "fr": "Former si possible l’angle par pliage d’un seul panneau pour éviter de juxtaposer deux pièces. Le rayon R2–R5 supprime l’arête vive et adoucit la rupture du reflet lumineux. Si un joint s’impose, le décaler d’au moins 50 mm de l’angle.",
+    "es": "Siempre que sea posible, formar la esquina plegando un único panel para evitar la unión a tope de dos piezas. Un radio de plegado R2–R5 elimina aristas vivas y suaviza la interrupción del reflejo brillante. Si la junta es inevitable, alejarla al menos 50 mm de la esquina.",
+    "ar": "شكّل الأركان بثني لوح واحد حيثما أمكن وتجنّب جمع لوحين عند الركن. يمنع نصف قطر الثني R2–R5 الحواف الحادة ويلطّف انقطاع انعكاس الضوء الساطع. وإذا تعذّر تجنب الفاصل فأبعده عن الركن 50 mm على الأقل.",
+    "pt": "Sempre que possível, forme o canto dobrando um painel único em vez de encostar dois. O raio R2–R5 evita arestas cortantes e suaviza a quebra da faixa refletida. Se a junta for inevitável, mantenha-a a pelo menos 50 mm do canto."
+  },
+  "blocks.119.data.items.0.content": {
+    "en": "<b>Radius</b> — R2–R5",
+    "fr": "<b>Rayon</b> — R2–R5",
+    "es": "<b>Radio</b> — R2–R5",
+    "ar": "<b>نصف القطر</b> — R2–R5",
+    "pt": "<b>Raio</b> — R2–R5"
+  },
+  "blocks.119.data.items.1.content": {
+    "en": "<b>Joint offset</b> — ≥ 50 mm",
+    "fr": "<b>Déport du joint</b> — ≥ 50 mm",
+    "es": "<b>Distancia de la junta</b> — ≥ 50 mm",
+    "ar": "<b>إزاحة الفاصل</b> — ≥ 50 mm",
+    "pt": "<b>Afastamento da junta</b> — ≥ 50 mm"
+  },
+  "blocks.119.data.items.2.content": {
+    "en": "<b>Method</b> — single-panel fold",
+    "fr": "<b>Méthode</b> — Pliage d’un seul panneau",
+    "es": "<b>Método</b> — Plegado de un solo panel",
+    "ar": "<b>الطريقة</b> — ثني لوح واحد",
+    "pt": "<b>Método</b> — Dobra de painel único"
+  },
+  "blocks.119.data.items.3.content": {
+    "en": "<b>Best for</b> — all scenes",
+    "fr": "<b>Usages privilégiés</b> — Tous domaines",
+    "es": "<b>Idóneo para</b> — Todas las aplicaciones",
+    "ar": "<b>الأنسب</b> — كل التطبيقات",
+    "pt": "<b>Indicado para</b> — Todas as aplicações"
+  },
+  "blocks.120.data.text": {
+    "en": "4.4 ④ Junction with stone",
+    "fr": "4.4 ④ Raccord à la pierre",
+    "es": "4.4 ④ Encuentro con piedra",
+    "ar": "4.4 ④ الالتقاء بالحجر",
+    "pt": "4.4 ④ Encontro com pedra"
+  },
+  "blocks.121.data.caption": {
+    "en": "Metal-to-stone junction in the field: 3 mm shadow groove with elastic sealant or open, expansion differing about 4×",
+    "fr": "Raccord métal-pierre réalisé avec joint creux de 3 mm ouvert ou garni de mastic élastique, rapport de dilatation d’environ 4×",
+    "es": "Encuentro de metal y piedra en obra con ranura de sombra de 3 mm, abierta o con sellador elástico, y diferencia de dilatación de unas 4×",
+    "ar": "التقاء منفذ بين المعدن والحجر بأخدود ظل 3 mm مفتوح أو بمانع تسرب مرن، والفارق في التمدد نحو 4×",
+    "pt": "Encontro de metal e pedra na obra com junta de sombra de 3 mm aberta ou com selante elástico, dilatação diferente em cerca de 4×"
+  },
+  "blocks.122.data.text": {
+    "en": "Metal and stone expand at very different rates (aluminium 23 × 10⁻⁶ versus stone 6 × 10⁻⁶); butting them hard will crack under temperature swings. Always leave a 3 mm shadow groove, filled with elastic sealant or left open.",
+    "fr": "Métal et pierre se dilatent très différemment (aluminium 23 × 10⁻⁶ contre pierre 6 × 10⁻⁶). Un joint rigide bord à bord se fissure avec les variations de température. Ménager systématiquement un joint creux de 3 mm, garni de mastic élastique ou ouvert.",
+    "es": "El metal y la piedra se dilatan a ritmos muy distintos (aluminio 23 × 10⁻⁶ frente a piedra 6 × 10⁻⁶). Una unión rígida a tope se agrietará con los cambios térmicos. Dejar siempre una ranura de sombra de 3 mm, abierta o rellena de sellador elástico.",
+    "ar": "يتمدد المعدن والحجر بمعدلين مختلفين جدًا (الألومنيوم 23 × 10⁻⁶ والحجر 6 × 10⁻⁶)، ويؤدي تلامسهما الصلب إلى التشقق مع تقلب الحرارة. اترك دائمًا أخدود ظل 3 mm مفتوحًا أو مملوءًا بمانع تسرب مرن.",
+    "pt": "Metal e pedra têm coeficientes de dilatação muito diferentes (alumínio 23 × 10⁻⁶ e pedra 6 × 10⁻⁶). O contato rígido provocará fissuras com as variações de temperatura. Deixe sempre uma junta de sombra de 3 mm, aberta ou preenchida com selante elástico."
+  },
+  "blocks.123.data.items.0.content": {
+    "en": "<b>Groove</b> — 3 mm",
+    "fr": "<b>Joint creux</b> — 3 mm",
+    "es": "<b>Ranura</b> — 3 mm",
+    "ar": "<b>الأخدود</b> — 3 mm",
+    "pt": "<b>Junta</b> — 3 mm"
+  },
+  "blocks.123.data.items.1.content": {
+    "en": "<b>Fill</b> — elastic sealant / open",
+    "fr": "<b>Garnissage</b> — Mastic élastique / ouvert",
+    "es": "<b>Relleno</b> — Sellador elástico / abierta",
+    "ar": "<b>الحشو</b> — مانع تسرب مرن / مفتوح",
+    "pt": "<b>Preenchimento</b> — Selante elástico / aberta"
+  },
+  "blocks.123.data.items.2.content": {
+    "en": "<b>Expansion gap</b> — ≈ 4×",
+    "fr": "<b>Rapport de dilatation</b> — ≈ 4×",
+    "es": "<b>Diferencia de dilatación</b> — ≈ 4×",
+    "ar": "<b>فارق التمدد</b> — ≈ 4×",
+    "pt": "<b>Diferença de dilatação</b> — ≈ 4×"
+  },
+  "blocks.123.data.items.3.content": {
+    "en": "<b>Best for</b> — retail / residence",
+    "fr": "<b>Usages privilégiés</b> — Boutiques / résidences",
+    "es": "<b>Idóneo para</b> — Comercio / vivienda",
+    "ar": "<b>الأنسب</b> — المتاجر / المساكن",
+    "pt": "<b>Indicado para</b> — Lojas e residências"
+  },
+  "blocks.124.data.text": {
+    "en": "4.5 ⑤ Expansion joint",
+    "fr": "4.5 ⑤ Joint de dilatation",
+    "es": "4.5 ⑤ Junta de dilatación",
+    "ar": "4.5 ⑤ فاصل التمدد",
+    "pt": "4.5 ⑤ Junta de dilatação"
+  },
+  "blocks.125.data.caption": {
+    "en": "Expansion joint in the field: 15–20 mm wide, sliding cover plate above, spaced every 6–8 m",
+    "fr": "Joint de dilatation réalisé sur 15–20 mm de largeur sous couvre-joint coulissant, tous les 6–8 m",
+    "es": "Junta de dilatación instalada de 15–20 mm de ancho con cubrejuntas deslizante superior y separación de 6–8 m",
+    "ar": "فاصل تمدد منفذ بعرض 15–20 mm تعلوه صفيحة غطاء منزلقة، ويتكرر كل 6–8 m",
+    "pt": "Junta de dilatação instalada com 15–20 mm de largura, cobre-junta deslizante por cima e espaçamento de 6–8 m"
+  },
+  "blocks.126.data.text": {
+    "en": "Metal expands strongly, so large continuous finishes must be broken by expansion joints. 15–20 mm wide with a sliding cover plate above — the cover hides the gap while the panels move freely.",
+    "fr": "Le métal se dilate fortement. Fractionner les grands parements continus par des joints de dilatation de 15–20 mm de large. Un couvre-joint coulissant masque le jeu tout en laissant les panneaux libres de bouger.",
+    "es": "El metal se dilata considerablemente. Los acabados continuos de gran extensión requieren juntas de dilatación de 15–20 mm de ancho con un cubrejuntas deslizante superior que oculte la abertura y permita el libre movimiento de los paneles.",
+    "ar": "يتمدد المعدن بقوة، لذا يجب تقسيم التشطيبات الكبيرة المستمرة بفواصل تمدد بعرض 15–20 mm تعلوها صفيحة منزلقة تخفي الفجوة وتترك للألواح حرية الحركة.",
+    "pt": "O metal dilata bastante. Por isso, interrompa grandes revestimentos contínuos com juntas de dilatação de 15–20 mm de largura e um cobre-junta deslizante por cima. Ele oculta a abertura e permite o movimento livre dos painéis."
+  },
+  "blocks.127.data.items.0.content": {
+    "en": "<b>Joint width</b> — 15–20 mm",
+    "fr": "<b>Largeur</b> — 15–20 mm",
+    "es": "<b>Anchura de junta</b> — 15–20 mm",
+    "ar": "<b>عرض الفاصل</b> — 15–20 mm",
+    "pt": "<b>Largura da junta</b> — 15–20 mm"
+  },
+  "blocks.127.data.items.1.content": {
+    "en": "<b>Spacing</b> — 6–8 m",
+    "fr": "<b>Espacement</b> — 6–8 m",
+    "es": "<b>Separación</b> — 6–8 m",
+    "ar": "<b>التباعد</b> — 6–8 m",
+    "pt": "<b>Espaçamento</b> — 6–8 m"
+  },
+  "blocks.127.data.items.2.content": {
+    "en": "<b>Cover plate</b> — sliding",
+    "fr": "<b>Couvre-joint</b> — Coulissant",
+    "es": "<b>Cubrejuntas</b> — Deslizante",
+    "ar": "<b>صفيحة الغطاء</b> — منزلقة",
+    "pt": "<b>Cobre-junta</b> — Deslizante"
+  },
+  "blocks.127.data.items.3.content": {
+    "en": "<b>Best for</b> — hotel / large areas",
+    "fr": "<b>Usages privilégiés</b> — Hôtels / grandes surfaces",
+    "es": "<b>Idóneo para</b> — Hotel / grandes superficies",
+    "ar": "<b>الأنسب</b> — الفنادق / المساحات الكبيرة",
+    "pt": "<b>Indicado para</b> — Hotéis e grandes áreas"
+  },
+  "blocks.128.data.text": {
+    "en": "4.6 ⑥ Concealed light cove",
+    "fr": "4.6 ⑥ Gorge lumineuse cachée",
+    "es": "4.6 ⑥ Foseado de iluminación oculto",
+    "ar": "4.6 ⑥ تجويف الإضاءة المخفي",
+    "pt": "4.6 ⑥ Sanca de iluminação oculta"
+  },
+  "blocks.129.data.caption": {
+    "en": "Concealed light cove in the field: 40 mm folded edge, 24V LED at 2700–3500K, light without visible fittings",
+    "fr": "Gorge réalisée par retour plié de 40 mm, LED 24V à 2700–3500K, éclairage sans appareil visible",
+    "es": "Foseado oculto instalado con borde plegado de 40 mm, LED de 24V a 2700–3500K e iluminación sin luminarias visibles",
+    "ar": "تجويف إضاءة مخفي منفذ بحافة مثنية 40 mm وشريط LED بجهد 24V وحرارة لون 2700–3500K، وضوء دون تجهيزات ظاهرة",
+    "pt": "Sanca instalada com borda dobrada de 40 mm e LED de 24V a 2700–3500K, sem luminárias aparentes"
+  },
+  "blocks.130.data.text": {
+    "en": "Metalwork and lighting designed as one. The panel folds 40 mm to form the cove and the LED strip hides inside; light diffuses off the metal surface for a wall-wash effect with no visible fitting.",
+    "fr": "Concevoir ensemble métallerie et éclairage. Le retour de 40 mm du panneau forme la gorge qui dissimule le ruban LED. La lumière réfléchie sur le métal baigne le mur sans laisser voir le luminaire.",
+    "es": "Metalistería e iluminación se diseñan en conjunto. Un pliegue de 40 mm en el panel forma el foseado que oculta la tira LED. La luz se difunde en la superficie metálica y baña la pared sin dejar visible la luminaria.",
+    "ar": "يُصمّم المعدن والإضاءة معًا. يُثنى اللوح بمقدار 40 mm لتشكيل التجويف وإخفاء شريط LED داخله، فينتشر الضوء عن سطح المعدن ويغمر الجدار دون ظهور وحدة الإضاءة.",
+    "pt": "Metal e iluminação são projetados juntos. Uma dobra de 40 mm no painel forma a sanca e oculta a fita de LED. A luz se difunde pela superfície metálica e banha a parede sem expor a luminária."
+  },
+  "blocks.131.data.items.0.content": {
+    "en": "<b>Fold height</b> — 40 mm",
+    "fr": "<b>Hauteur du retour</b> — 40 mm",
+    "es": "<b>Altura del pliegue</b> — 40 mm",
+    "ar": "<b>ارتفاع الثنية</b> — 40 mm",
+    "pt": "<b>Altura da dobra</b> — 40 mm"
+  },
+  "blocks.131.data.items.1.content": {
+    "en": "<b>LED strip</b> — 24 V",
+    "fr": "<b>Ruban LED</b> — 24 V",
+    "es": "<b>Tira LED</b> — 24 V",
+    "ar": "<b>شريط LED</b> — 24 V",
+    "pt": "<b>Fita de LED</b> — 24 V"
+  },
+  "blocks.131.data.items.2.content": {
+    "en": "<b>Colour temperature</b> — 2700–3500 K",
+    "fr": "<b>Température de couleur</b> — 2700–3500 K",
+    "es": "<b>Temperatura de color</b> — 2700–3500 K",
+    "ar": "<b>حرارة اللون</b> — 2700–3500 K",
+    "pt": "<b>Temperatura de cor</b> — 2700–3500 K"
+  },
+  "blocks.131.data.items.3.content": {
+    "en": "<b>Best for</b> — retail / hotel",
+    "fr": "<b>Usages privilégiés</b> — Boutiques / hôtels",
+    "es": "<b>Idóneo para</b> — Comercio / hotel",
+    "ar": "<b>الأنسب</b> — المتاجر / الفنادق",
+    "pt": "<b>Indicado para</b> — Lojas e hotéis"
+  },
+  "blocks.132.data.text": {
+    "en": "5. Typical Programme (12 Weeks)",
+    "fr": "5. Calendrier type (12 semaines)",
+    "es": "5. Programa habitual (12 semanas)",
+    "ar": "5. الجدول المعتاد (12 أسبوعًا)",
+    "pt": "5. Cronograma típico (12 semanas)"
+  },
+  "blocks.133.data.text": {
+    "en": "Factory prefabrication and site works partially overlap — that overlap is the key to compressing the programme. Site setting-out must be briefed and completed before factory cutting starts, or the fabrication tickets can never be finalised.",
+    "fr": "La préfabrication et le chantier se chevauchent en partie, ce qui permet de réduire le délai. Transmettre les consignes d’implantation et achever le tracé sur site avant toute découpe en atelier pour pouvoir arrêter les fiches de fabrication.",
+    "es": "La prefabricación en taller y las tareas en obra se solapan parcialmente, lo que permite acortar el plazo. Antes de iniciar el corte en taller deben comunicarse las instrucciones de replanteo y completarse el replanteo en obra para poder cerrar las órdenes de fabricación.",
+    "ar": "يتداخل التصنيع المسبق وأعمال الموقع جزئيًا وهذا التداخل مفتاح اختصار المدة. يجب شرح توقيع محاور الموقع وإتمامه قبل قص المصنع، وإلا تعذر اعتماد أوامر التصنيع نهائيًا.",
+    "pt": "A pré-fabricação e os trabalhos na obra se sobrepõem em parte. Essa sobreposição é essencial para reduzir o prazo. É preciso comunicar e concluir a locação em obra antes de iniciar os cortes na fábrica para que seja possível finalizar as fichas de fabricação."
+  },
+  "blocks.134.data.text": {
+    "en": "5.1 Programme and process timeline",
+    "fr": "5.1 Calendrier et chronologie des opérations",
+    "es": "5.1 Programa y cronograma de procesos",
+    "ar": "5.1 الجدول الزمني وتتابع العمليات",
+    "pt": "5.1 Cronograma e sequência dos processos"
+  },
+  "blocks.135.data.text": {
+    "en": "Horizontal axis in weeks; bar length shows each step's duration. Gold deepens to pale with stage progress, and diamonds mark the key milestones.",
+    "fr": "L’axe horizontal indique les semaines et la longueur des barres la durée de chaque étape. L’or passe du foncé au clair à mesure de l’avancement. Les losanges signalent les jalons clés.",
+    "es": "El eje horizontal indica semanas y la longitud de cada barra señala la duración del paso. El dorado pasa de intenso a claro conforme avanzan las fases y los rombos señalan los hitos principales.",
+    "ar": "المحور الأفقي بالأسابيع، ويمثل طول الشريط مدة كل خطوة. يتدرج الذهبي من الداكن إلى الفاتح مع تقدم المراحل وتشير المعينات إلى المحطات الرئيسية.",
+    "pt": "O eixo horizontal representa as semanas e o comprimento das barras indica a duração de cada etapa. O dourado passa do intenso ao claro conforme as etapas avançam, e os losangos marcam os principais eventos."
+  },
+  "blocks.136.data.caption": {
+    "en": "Production scheduling board in the field: factory prefabrication and site assembly run in parallel",
+    "fr": "Tableau de planification de production sur site, préfabrication et assemblage avancent en parallèle",
+    "es": "Tablero de planificación de producción en obra con prefabricación en taller y montaje en obra en paralelo",
+    "ar": "لوحة جدولة الإنتاج في الموقع حيث يتوازي التصنيع المسبق والتجميع الموقعي",
+    "pt": "Quadro de programação da produção com pré-fabricação e montagem em obra em paralelo"
+  },
+  "blocks.137.data.items.0.content": {
+    "en": "<b>Factory prefabrication, W0–W5</b> — setting-out briefing → sample approval → cutting, bending and welding → grinding → surface treatment → packing and logistics",
+    "fr": "<b>Préfabrication en atelier, W0–W5</b> — Consignes d’implantation → validation des échantillons → découpe, pliage et soudage → meulage → traitement de surface → emballage et logistique",
+    "es": "<b>Prefabricación en taller, W0–W5</b> — Instrucciones de replanteo → aprobación de muestras → corte, plegado y soldadura → desbaste → tratamiento superficial → embalaje y logística",
+    "ar": "<b>التصنيع المسبق في المصنع، W0–W5</b> — شرح توقيع المحاور ← اعتماد العينة ← القص والثني واللحام ← الجلخ ← معالجة السطح ← التغليف والخدمات اللوجستية",
+    "pt": "<b>Pré-fabricação, W0–W5</b> — Instruções de locação → aprovação de amostras → corte, dobra e soldagem → desbaste → tratamento superficial → embalagem e logística"
+  },
+  "blocks.137.data.items.1.content": {
+    "en": "<b>Site assembly, W6–W12</b> — setting-out and re-check → framing → panels → closures → cleaning → handover",
+    "fr": "<b>Assemblage sur site, W6–W12</b> — Implantation et vérification → ossature → panneaux → raccords → nettoyage → remise",
+    "es": "<b>Montaje en obra, W6–W12</b> — Replanteo y comprobación → bastidor → paneles → remates → limpieza → entrega",
+    "ar": "<b>التجميع الموقعي، W6–W12</b> — توقيع المحاور وإعادة الفحص ← الإطار ← الألواح ← النهايات ← التنظيف ← التسليم",
+    "pt": "<b>Montagem na obra, W6–W12</b> — Locação e nova verificação → estrutura → painéis → fechamentos → limpeza → entrega"
+  },
+  "blocks.137.data.items.2.content": {
+    "en": "<b>Overlap</b> — the two phases partially overlap",
+    "fr": "<b>Chevauchement</b> — Les deux phases se recouvrent en partie",
+    "es": "<b>Solapamiento</b> — Las dos fases coinciden parcialmente",
+    "ar": "<b>التداخل</b> — تتداخل المرحلتان جزئيًا",
+    "pt": "<b>Sobreposição</b> — As duas fases se sobrepõem parcialmente"
+  },
+  "blocks.137.data.items.3.content": {
+    "en": "<b>Key milestones</b> — sample freeze · site mobilisation · handover",
+    "fr": "<b>Jalons clés</b> — Validation définitive des témoins · mobilisation sur site · remise",
+    "es": "<b>Hitos clave</b> — Muestra definitiva · movilización en obra · entrega",
+    "ar": "<b>المحطات الرئيسية</b> — اعتماد العينة النهائي · حشد الموارد في الموقع · التسليم",
+    "pt": "<b>Marcos principais</b> — Definição das amostras · mobilização em obra · entrega"
+  },
+  "blocks.138.data.text": {
+    "en": "Key point: site setting-out must be briefed before factory cutting begins, otherwise the fabrication tickets cannot be frozen.",
+    "fr": "Point clé – transmettre les consignes d’implantation avant la découpe en atelier pour pouvoir arrêter les fiches de fabrication.",
+    "es": "Punto clave. Comunicar las instrucciones de replanteo antes del corte en taller para poder cerrar definitivamente las órdenes de fabricación.",
+    "ar": "نقطة رئيسية: يجب شرح توقيع المحاور في الموقع قبل بدء قص المصنع وإلا تعذّر تثبيت أوامر التصنيع.",
+    "pt": "Comunique a locação da obra antes do início dos cortes na fábrica. Sem ela, não é possível fechar as fichas de fabricação."
+  },
+  "blocks.139.data.text": {
+    "en": "5.2 Thermal expansion data",
+    "fr": "5.2 Données de dilatation thermique",
+    "es": "5.2 Datos de dilatación térmica",
+    "ar": "5.2 بيانات التمدد الحراري",
+    "pt": "5.2 Dados de dilatação térmica"
+  },
+  "blocks.140.data.text": {
+    "en": "Linear expansion coefficients (units 10⁻⁶ / K). The higher the value, the more the material moves with temperature — and the more it needs expansion joints.",
+    "fr": "Coefficients de dilatation linéaire (unité 10⁻⁶ / K). Plus la valeur est élevée, plus le matériau bouge avec la température et plus il a besoin de joints de dilatation.",
+    "es": "Coeficientes de dilatación lineal (unidades 10⁻⁶ / K). Cuanto mayor es el valor, mayor es el movimiento térmico del material y más necesarias son las juntas de dilatación.",
+    "ar": "معاملات التمدد الخطي (بوحدة 10⁻⁶ / K). كلما ارتفعت القيمة زادت حركة المادة مع الحرارة وازدادت حاجتها إلى فواصل تمدد.",
+    "pt": "Coeficientes de dilatação linear (unidade 10⁻⁶ / K). Quanto maior o valor, mais o material se move com a temperatura e mais precisa de juntas de dilatação."
+  },
+  "blocks.141.data.caption": {
+    "en": "Large metal finish in the field: expansion coefficients dictate where movement joints go",
+    "fr": "Grand parement métallique réalisé sur site, position des joints de mouvement dictée par les coefficients de dilatation",
+    "es": "Acabado metálico de gran superficie en obra. Los coeficientes de dilatación determinan la ubicación de las juntas de movimiento",
+    "ar": "تشطيب معدني كبير منفذ حيث تحدد معاملات التمدد مواضع فواصل الحركة",
+    "pt": "Grande revestimento metálico instalado, com juntas de movimentação posicionadas conforme os coeficientes de dilatação"
+  },
+  "blocks.142.data.items.0.content": {
+    "en": "<b>Aluminium</b> — 23",
+    "fr": "<b>Aluminium</b> — 23",
+    "es": "<b>Aluminio</b> — 23",
+    "ar": "<b>الألومنيوم</b> — 23",
+    "pt": "<b>Alumínio</b> — 23"
+  },
+  "blocks.142.data.items.1.content": {
+    "en": "<b>Brass</b> — 19",
+    "fr": "<b>Laiton</b> — 19",
+    "es": "<b>Latón</b> — 19",
+    "ar": "<b>النحاس الأصفر</b> — 19",
+    "pt": "<b>Latão</b> — 19"
+  },
+  "blocks.142.data.items.2.content": {
+    "en": "<b>Stainless steel</b> — 17",
+    "fr": "<b>Acier inoxydable</b> — 17",
+    "es": "<b>Acero inoxidable</b> — 17",
+    "ar": "<b>الفولاذ المقاوم للصدأ</b> — 17",
+    "pt": "<b>Aço inox</b> — 17"
+  },
+  "blocks.142.data.items.3.content": {
+    "en": "<b>Glass</b> — 9",
+    "fr": "<b>Verre</b> — 9",
+    "es": "<b>Vidrio</b> — 9",
+    "ar": "<b>الزجاج</b> — 9",
+    "pt": "<b>Vidro</b> — 9"
+  },
+  "blocks.142.data.items.4.content": {
+    "en": "<b>Stone</b> — 6",
+    "fr": "<b>Pierre</b> — 6",
+    "es": "<b>Piedra</b> — 6",
+    "ar": "<b>الحجر</b> — 6",
+    "pt": "<b>Pedra</b> — 6"
+  },
+  "blocks.143.data.text": {
+    "en": "Movement of a 6 m panel over a 40 K temperature swing, by material (mm):",
+    "fr": "Déplacement d’un panneau de 6 m pour une variation de température de 40 K, par matériau (mm)",
+    "es": "Movimiento de un panel de 6 m ante una variación térmica de 40 K según material (mm)",
+    "ar": "حركة لوح بطول 6 m عند تغير الحرارة بمقدار 40 K حسب المادة (mm):",
+    "pt": "Movimento de um painel de 6 m com variação de temperatura de 40 K por material (mm)"
+  },
+  "blocks.144.data.caption": {
+    "en": "Feeler gauge and caliper re-checking a panel joint and an expansion-joint gap on site",
+    "fr": "Contrôle sur site d’un joint de panneau et du jeu de dilatation aux cales et au pied à coulisse",
+    "es": "Comprobación de una junta de paneles y una abertura de dilatación en obra con galga de espesores y calibre",
+    "ar": "إعادة فحص فاصل لوحين وفجوة فاصل تمدد في الموقع بمقياس خلوص وقدمة",
+    "pt": "Calibrador de folga e paquímetro conferindo uma emenda de painel e uma abertura de junta de dilatação na obra"
+  },
+  "blocks.145.data.items.0.content": {
+    "en": "<b>Aluminium</b> — 5.52 mm",
+    "fr": "<b>Aluminium</b> — 5,52 mm",
+    "es": "<b>Aluminio</b> — 5,52 mm",
+    "ar": "<b>الألومنيوم</b> — 5.52 mm",
+    "pt": "<b>Alumínio</b> — 5,52 mm"
+  },
+  "blocks.145.data.items.1.content": {
+    "en": "<b>Brass</b> — 4.56 mm",
+    "fr": "<b>Laiton</b> — 4,56 mm",
+    "es": "<b>Latón</b> — 4,56 mm",
+    "ar": "<b>النحاس الأصفر</b> — 4.56 mm",
+    "pt": "<b>Latão</b> — 4,56 mm"
+  },
+  "blocks.145.data.items.2.content": {
+    "en": "<b>Stainless steel</b> — 4.08 mm",
+    "fr": "<b>Acier inoxydable</b> — 4,08 mm",
+    "es": "<b>Acero inoxidable</b> — 4,08 mm",
+    "ar": "<b>الفولاذ المقاوم للصدأ</b> — 4.08 mm",
+    "pt": "<b>Aço inox</b> — 4,08 mm"
+  },
+  "blocks.145.data.items.3.content": {
+    "en": "<b>Glass</b> — 2.16 mm",
+    "fr": "<b>Verre</b> — 2,16 mm",
+    "es": "<b>Vidrio</b> — 2,16 mm",
+    "ar": "<b>الزجاج</b> — 2.16 mm",
+    "pt": "<b>Vidro</b> — 2,16 mm"
+  },
+  "blocks.145.data.items.4.content": {
+    "en": "<b>Stone</b> — 1.44 mm",
+    "fr": "<b>Pierre</b> — 1,44 mm",
+    "es": "<b>Piedra</b> — 1,44 mm",
+    "ar": "<b>الحجر</b> — 1.44 mm",
+    "pt": "<b>Pedra</b> — 1,44 mm"
+  },
+  "blocks.146.data.text": {
+    "en": "5.3 Failure modes",
+    "fr": "5.3 Modes de défaillance",
+    "es": "5.3 Tipos de fallo",
+    "ar": "5.3 أنماط الإخفاق",
+    "pt": "5.3 Modos de falha"
+  },
+  "blocks.147.data.text": {
+    "en": "Typical distribution of after-sales issues in architectural metalwork — colour difference and joints together account for more than half.",
+    "fr": "Répartition habituelle des problèmes après livraison en métallerie architecturale. Écarts de teinte et joints représentent ensemble plus de la moitié des cas.",
+    "es": "Distribución habitual de incidencias posventa en metalistería arquitectónica. Las diferencias de color y las juntas suman más de la mitad.",
+    "ar": "التوزيع المعتاد لمشكلات ما بعد البيع في الأعمال المعدنية المعمارية، حيث يشكل فرق اللون والفواصل معًا أكثر من النصف.",
+    "pt": "Distribuição típica dos problemas de pós-venda em metalurgia arquitetônica. Diferenças de cor e juntas somam mais da metade."
+  },
+  "blocks.148.data.caption": {
+    "en": "After-sales colour comparison and rework: colour difference and joints cause over half of failures",
+    "fr": "Comparaison des teintes et reprises après livraison, plus de la moitié des défaillances tiennent à la teinte et aux joints",
+    "es": "Comparación de color y retrabajo posventa. Las diferencias de color y las juntas causan más de la mitad de los fallos",
+    "ar": "مقارنة الألوان وإعادة العمل بعد البيع، إذ يتسبب فرق اللون والفواصل في أكثر من نصف الإخفاقات",
+    "pt": "Comparação de cor e retrabalho no pós-venda. Diferenças de cor e juntas causam mais da metade das falhas"
+  },
+  "blocks.149.data.items.0.content": {
+    "en": "<b>Colour difference</b> — 32%",
+    "fr": "<b>Écarts de teinte</b> — 32%",
+    "es": "<b>Diferencias de color</b> — 32%",
+    "ar": "<b>فرق اللون</b> — 32%",
+    "pt": "<b>Diferença de cor</b> — 32%"
+  },
+  "blocks.149.data.items.1.content": {
+    "en": "<b>Uneven joints</b> — 20%",
+    "fr": "<b>Joints irréguliers</b> — 20%",
+    "es": "<b>Juntas desiguales</b> — 20%",
+    "ar": "<b>فواصل غير منتظمة</b> — 20%",
+    "pt": "<b>Juntas irregulares</b> — 20%"
+  },
+  "blocks.149.data.items.2.content": {
+    "en": "<b>Scratches</b> — 14%",
+    "fr": "<b>Rayures</b> — 14%",
+    "es": "<b>Arañazos</b> — 14%",
+    "ar": "<b>خدوش</b> — 14%",
+    "pt": "<b>Riscos</b> — 14%"
+  },
+  "blocks.149.data.items.3.content": {
+    "en": "<b>Poor flatness</b> — 12%",
+    "fr": "<b>Planéité insuffisante</b> — 12%",
+    "es": "<b>Planitud deficiente</b> — 12%",
+    "ar": "<b>ضعف الاستواء</b> — 12%",
+    "pt": "<b>Planicidade deficiente</b> — 12%"
+  },
+  "blocks.149.data.items.4.content": {
+    "en": "<b>Film peeling</b> — 10%",
+    "fr": "<b>Écaillage du film</b> — 10%",
+    "es": "<b>Desprendimiento de película</b> — 10%",
+    "ar": "<b>تقشر الطبقة</b> — 10%",
+    "pt": "<b>Desprendimento do filme</b> — 10%"
+  },
+  "blocks.149.data.items.5.content": {
+    "en": "<b>Other</b> — 12%",
+    "fr": "<b>Autres</b> — 12%",
+    "es": "<b>Otros</b> — 12%",
+    "ar": "<b>أخرى</b> — 12%",
+    "pt": "<b>Outros</b> — 12%"
+  },
+  "blocks.150.data.text": {
+    "en": "6. Common Defects and Prevention",
+    "fr": "6. Défauts courants et prévention",
+    "es": "6. Defectos habituales y prevención",
+    "ar": "6. العيوب الشائعة والوقاية منها",
+    "pt": "6. Defeitos comuns e prevenção"
+  },
+  "blocks.151.data.text": {
+    "en": "These six problems account for over 80% of after-sales complaints in architectural metalwork. Spotting the causes and defending early in the process costs an order of magnitude less than repairing afterwards.",
+    "fr": "Ces six problèmes représentent plus de 80% des réclamations après livraison en métallerie architecturale. En identifier les causes et agir en amont coûte environ dix fois moins cher que les réparations ultérieures.",
+    "es": "Estos seis problemas representan más del 80% de las reclamaciones posventa en metalistería arquitectónica. Detectar las causas y prevenirlas al inicio del proceso cuesta un orden de magnitud menos que reparar después.",
+    "ar": "تشكّل هذه المشكلات الست أكثر من 80% من شكاوى ما بعد البيع في الأعمال المعدنية المعمارية. يكلف اكتشاف الأسباب والوقاية المبكرة نحو عُشر تكلفة الإصلاح اللاحق.",
+    "pt": "Estes seis problemas respondem por mais de 80% das reclamações de pós-venda em metalurgia arquitetônica. Identificar as causas e agir no início do processo custa cerca de dez vezes menos que reparar depois."
+  },
+  "blocks.152.data.text": {
+    "en": "6.1 Colour difference",
+    "fr": "6.1 Écart de teinte",
+    "es": "6.1 Diferencias de color",
+    "ar": "6.1 فرق اللون",
+    "pt": "6.1 Diferença de cor"
+  },
+  "blocks.153.data.text": {
+    "en": "Different sheet batches, different coating furnace runs, uneven PVD film or inconsistent brushing depth all shift the colour between adjacent panels.",
+    "fr": "Des lots de tôles ou des fournées de revêtement différents, un film PVD irrégulier ou un brossage de profondeur variable modifient la couleur entre panneaux voisins.",
+    "es": "Los distintos lotes de chapa u hornadas de recubrimiento, una película PVD irregular o profundidades de cepillado desiguales modifican el color entre paneles contiguos.",
+    "ar": "تغيّر دفعات الصفائح أو دورات فرن الطلاء أو عدم انتظام طبقة PVD أو اختلاف عمق التفريش كلها تُحدث تفاوتًا لونيًا بين الألواح المتجاورة.",
+    "pt": "Chapas de lotes diferentes, cargas de forno distintas, filme PVD irregular ou profundidade de escovamento inconsistente alteram a cor entre painéis adjacentes."
+  },
+  "blocks.154.data.items.0.content": {
+    "en": "<b>Prevention</b> — buy one area's panels from one batch; coat PVD in one furnace run; archive the sealed samples and compare every panel's colour-meter data on arrival",
+    "fr": "<b>Prévention</b> — Acheter les panneaux d’une zone dans un même lot, déposer le PVD en une fournée, archiver les témoins scellés et comparer les relevés colorimétriques de chaque panneau à réception",
+    "es": "<b>Prevención</b> — Comprar los paneles de una zona en un único lote, aplicar el PVD en una sola hornada, archivar las muestras selladas y comparar a la llegada las lecturas del colorímetro de cada panel",
+    "ar": "<b>الوقاية</b> — شراء ألواح المنطقة الواحدة من دفعة واحدة وطلاؤها بتقنية PVD في شحنة فرن واحدة وأرشفة العينات المختومة ومقارنة قراءات لون كل لوح عند وصوله",
+    "pt": "<b>Prevenção</b> — Compre os painéis de uma área do mesmo lote, aplique PVD numa única carga do forno, arquive as amostras lacradas e compare os dados do colorímetro de cada painel no recebimento"
+  },
+  "blocks.155.data.text": {
+    "en": "6.2 Uneven joints",
+    "fr": "6.2 Joints irréguliers",
+    "es": "6.2 Juntas desiguales",
+    "ar": "6.2 عدم انتظام الفواصل",
+    "pt": "6.2 Juntas irregulares"
+  },
+  "blocks.156.data.text": {
+    "en": "Cumulative cutting errors, bend-angle deviation, installing without working out from the centre, and uneven substrates that throw panels out of line.",
+    "fr": "Cumul d’erreurs de coupe, écarts d’angle de pliage, pose sans partir du centre et irrégularités du support qui désalignent les panneaux.",
+    "es": "Errores acumulados de corte, desviaciones del ángulo de plegado, instalación sin avanzar desde el centro y soportes irregulares que desalinean los paneles.",
+    "ar": "تراكم أخطاء القص وانحراف زاوية الثني وعدم بدء التركيب من الوسط نحو الخارج وتفاوت استواء القاعدة بما يخل بمحاذاة الألواح.",
+    "pt": "Erros acumulados de corte, desvios do ângulo de dobra, instalação sem partir do centro e substratos irregulares que desalinham os painéis."
+  },
+  "blocks.157.data.items.0.content": {
+    "en": "<b>Prevention</b> — hold cutting tolerance to ±0.1 mm; work outwards from the datum line; re-check the joints every 5–8 panels",
+    "fr": "<b>Prévention</b> — Tenir une tolérance de coupe de ±0,1 mm, progresser depuis l’axe de référence et vérifier les joints tous les 5–8 panneaux",
+    "es": "<b>Prevención</b> — Mantener la tolerancia de corte en ±0,1 mm, avanzar desde la línea de referencia hacia fuera y revisar las juntas cada 5–8 paneles",
+    "ar": "<b>الوقاية</b> — ضبط تفاوت القص عند ±0.1 mm والعمل من خط المرجع إلى الخارج وإعادة فحص الفواصل كل 5–8 ألواح",
+    "pt": "<b>Prevenção</b> — Mantenha a tolerância de corte em ±0,1 mm, avance a partir da linha de referência e confira as juntas a cada 5–8 painéis"
+  },
+  "blocks.158.data.text": {
+    "en": "6.3 Surface scratches",
+    "fr": "6.3 Rayures de surface",
+    "es": "6.3 Arañazos superficiales",
+    "ar": "6.3 خدوش السطح",
+    "pt": "6.3 Riscos superficiais"
+  },
+  "blocks.159.data.text": {
+    "en": "Film peeled too early, panels stacked in transport, tool knocks during installation, or hard scouring pads and steel wool when cleaning.",
+    "fr": "Film retiré trop tôt, panneaux empilés pendant le transport, chocs d’outils à la pose ou nettoyage au tampon dur et à la laine d’acier.",
+    "es": "Retirada prematura de la lámina, paneles apilados en transporte, golpes de herramientas durante el montaje o uso de estropajos duros y lana de acero en la limpieza.",
+    "ar": "نزع الغشاء مبكرًا وتكديس الألواح في النقل وصدمات الأدوات أثناء التركيب أو استعمال وسادات كشط صلبة وصوف فولاذي في التنظيف.",
+    "pt": "Retirada precoce da película, painéis empilhados no transporte, impactos de ferramentas na instalação ou limpeza com esponjas abrasivas duras e palha de aço."
+  },
+  "blocks.160.data.items.0.content": {
+    "en": "<b>Prevention</b> — keep the film on until handover; transport upright; pad installation tools with soft sleeves; clean with microfibre cloth only",
+    "fr": "<b>Prévention</b> — Conserver le film jusqu’à la remise, transporter debout, gainer les outils de pose de protections souples et nettoyer uniquement au chiffon microfibre",
+    "es": "<b>Prevención</b> — Mantener la lámina hasta la entrega, transportar en vertical, acolchar las herramientas de montaje con fundas blandas y limpiar solo con paño de microfibra",
+    "ar": "<b>الوقاية</b> — إبقاء الغشاء حتى التسليم والنقل رأسيًا وتغطية أدوات التركيب بأغلفة لينة والتنظيف بقماش ألياف دقيقة فقط",
+    "pt": "<b>Prevenção</b> — Mantenha a película até a entrega, transporte na vertical, revista as ferramentas de instalação com capas macias e limpe apenas com pano de microfibra"
+  },
+  "blocks.161.data.text": {
+    "en": "6.4 Poor flatness",
+    "fr": "6.4 Planéité insuffisante",
+    "es": "6.4 Planitud deficiente",
+    "ar": "6.4 ضعف الاستواء",
+    "pt": "6.4 Planicidade deficiente"
+  },
+  "blocks.162.data.text": {
+    "en": "Sheet too thin, folded edges too soft, framing spaced too wide, weld heat distortion never flattened, or panels forced onto an uneven substrate.",
+    "fr": "Tôle trop mince, rives pliées trop souples, ossature trop espacée, déformations de soudage non redressées ou pose forcée sur support irrégulier.",
+    "es": "Chapa demasiado fina, bordes plegados poco rígidos, perfiles muy separados, deformaciones térmicas de soldadura sin corregir o paneles forzados sobre un soporte irregular.",
+    "ar": "رقة الصفيحة أو ليونة الحواف المثنية المفرطة أو تباعد الإطارات الزائد أو ترك التشوه الحراري للحام دون تسوية أو إجبار الألواح على قاعدة غير مستوية.",
+    "pt": "Chapa fina demais, bordas dobradas pouco rígidas, apoios muito espaçados, deformação térmica da solda sem correção ou painéis forçados sobre uma base irregular."
+  },
+  "blocks.163.data.items.0.content": {
+    "en": "<b>Prevention</b> — sheet ≥ 1.2 mm; framing centres ≤ 600 mm; flatten after welding; rectify the substrate before installing if out of tolerance",
+    "fr": "<b>Prévention</b> — Tôle ≥ 1,2 mm, entraxe d’ossature ≤ 600 mm, planage après soudage et correction du support hors tolérance avant pose",
+    "es": "<b>Prevención</b> — Chapa ≥ 1,2 mm, distancia entre ejes de perfiles ≤ 600 mm, aplanado tras soldar y corrección previa del soporte si excede la tolerancia",
+    "ar": "<b>الوقاية</b> — سماكة الصفيحة ≥ 1.2 mm وتباعد محاور الإطار ≤ 600 mm والتسوية بعد اللحام وتصحيح القاعدة قبل التركيب عند تجاوز التفاوت",
+    "pt": "<b>Prevenção</b> — Chapa ≥ 1,2 mm, espaçamento entre eixos da estrutura ≤ 600 mm, desempeno após soldagem e correção do substrato fora de tolerância antes da instalação"
+  },
+  "blocks.164.data.text": {
+    "en": "6.5 Film peeling",
+    "fr": "6.5 Écaillage du film",
+    "es": "6.5 Desprendimiento de película",
+    "ar": "6.5 تقشر الطبقة",
+    "pt": "6.5 Desprendimento do filme"
+  },
+  "blocks.165.data.text": {
+    "en": "Incomplete PVD pre-treatment cleaning, insufficient vacuum during coating, film too thin, or later attack by strong-alkali or chlorine cleaners.",
+    "fr": "Nettoyage incomplet avant PVD, vide insuffisant lors du dépôt, film trop mince ou agression ultérieure par des nettoyants fortement alcalins ou chlorés.",
+    "es": "Limpieza previa al PVD incompleta, vacío insuficiente durante el recubrimiento, película demasiado fina o ataque posterior de limpiadores muy alcalinos o clorados.",
+    "ar": "عدم اكتمال التنظيف قبل PVD أو قصور التفريغ أثناء الطلاء أو رقة الطبقة أو تعرضها لاحقًا لمنظفات قلوية قوية أو كلورية.",
+    "pt": "Limpeza incompleta antes do PVD, vácuo insuficiente na deposição, filme fino demais ou ataque posterior de produtos de limpeza muito alcalinos ou clorados."
+  },
+  "blocks.166.data.items.0.content": {
+    "en": "<b>Prevention</b> — multi-stage ultrasonic pre-treatment; film ≥ 0.3 μm; cross-hatch adhesion class 0; supply a neutral-cleaner list",
+    "fr": "<b>Prévention</b> — Prétraitement ultrasonique en plusieurs étapes, film ≥ 0,3 μm, adhérence par quadrillage classe 0, liste de nettoyants neutres fournie",
+    "es": "<b>Prevención</b> — Pretratamiento ultrasónico en varias etapas, película ≥ 0,3 μm, adherencia por corte en rejilla de clase 0 y lista de limpiadores neutros",
+    "ar": "<b>الوقاية</b> — تحضير متعدد المراحل بالموجات فوق الصوتية وسماكة طبقة ≥ 0.3 μm والتصاق من الفئة 0 بالقطع الشبكي وتقديم قائمة منظفات متعادلة",
+    "pt": "<b>Prevenção</b> — Pré-tratamento ultrassônico em várias etapas, filme ≥ 0,3 μm, aderência classe 0 no corte em grade e fornecimento de lista de produtos de limpeza neutros"
+  },
+  "blocks.167.data.text": {
+    "en": "6.6 Sealant cracking",
+    "fr": "6.6 Fissuration du mastic",
+    "es": "6.6 Fisuración del sellador",
+    "ar": "6.6 تشقق مانع التسرب",
+    "pt": "6.6 Fissuração do selante"
+  },
+  "blocks.168.data.text": {
+    "en": "Metal butted hard against stone with no groove, sealant with too little elasticity, or shear failure as the two materials move differently with temperature.",
+    "fr": "Métal en butée rigide contre la pierre sans joint creux, mastic peu élastique ou rupture par cisaillement sous les mouvements thermiques différentiels.",
+    "es": "Unión rígida de metal y piedra sin ranura, sellador poco elástico o fallo por cizallamiento debido al distinto movimiento térmico de ambos materiales.",
+    "ar": "تلامس صلب بين المعدن والحجر بلا أخدود أو ضعف مرونة مانع التسرب أو انهيار بالقص نتيجة اختلاف حركة المادتين مع الحرارة.",
+    "pt": "Metal encostado rigidamente à pedra sem junta, selante com elasticidade insuficiente ou ruptura por cisalhamento devido à movimentação térmica diferente dos materiais."
+  },
+  "blocks.169.data.items.0.content": {
+    "en": "<b>Prevention</b> — leave a 3 mm groove where dissimilar materials meet; use high-elasticity silicone; add expansion joints in large areas",
+    "fr": "<b>Prévention</b> — Réserver un joint creux de 3 mm entre matériaux différents, utiliser un silicone très élastique et ajouter des joints de dilatation sur les grandes surfaces",
+    "es": "<b>Prevención</b> — Dejar una ranura de 3 mm entre materiales distintos, emplear silicona de alta elasticidad y añadir juntas de dilatación en grandes superficies",
+    "ar": "<b>الوقاية</b> — ترك أخدود 3 mm عند التقاء المواد المختلفة واستخدام سيليكون عالي المرونة وإضافة فواصل تمدد في المساحات الكبيرة",
+    "pt": "<b>Prevenção</b> — Deixe uma junta de 3 mm entre materiais diferentes, use silicone de alta elasticidade e acrescente juntas de dilatação em grandes áreas"
+  },
+  "blocks.170.data.text": {
+    "en": "7. Tools and Acceptance Standards",
+    "fr": "7. Outillage et critères de réception",
+    "es": "7. Herramientas y criterios de recepción",
+    "ar": "7. الأدوات ومعايير الاستلام",
+    "pt": "7. Ferramentas e critérios de aceitação"
+  },
+  "blocks.171.data.text": {
+    "en": "Craft precision depends on tool precision. The main equipment and inspection tools across the process, and the acceptance criteria for the three scenes side by side.",
+    "fr": "La précision du travail dépend de celle des outils. Voici les principaux équipements et instruments de contrôle, puis les critères de réception comparés des trois domaines.",
+    "es": "La precisión del trabajo depende de la precisión de las herramientas. Se detallan los principales equipos e instrumentos de inspección del proceso y se comparan los criterios de recepción de las tres aplicaciones.",
+    "ar": "تعتمد دقة الصنعة على دقة الأدوات. فيما يلي أبرز المعدات وأدوات الفحص في مختلف المراحل ومقارنة معايير الاستلام للتطبيقات الثلاثة.",
+    "pt": "A precisão do trabalho depende da precisão das ferramentas. A seguir, os principais equipamentos e instrumentos de inspeção do processo e a comparação dos critérios de aceitação das três aplicações."
+  },
+  "blocks.172.data.text": {
+    "en": "7.1 Tools and equipment",
+    "fr": "7.1 Outillage et équipements",
+    "es": "7.1 Herramientas y equipos",
+    "ar": "7.1 الأدوات والمعدات",
+    "pt": "7.1 Ferramentas e equipamentos"
+  },
+  "blocks.173.data.items.0.content": {
+    "en": "<b>Cutting</b> — fibre laser cutter · CNC plasma cutter · guillotine shear",
+    "fr": "<b>Découpe</b> — Laser fibre · plasma CNC · cisaille guillotine",
+    "es": "<b>Corte</b> — Cortadora láser de fibra · cortadora de plasma CNC · cizalla guillotina",
+    "ar": "<b>القص</b> — آلة قص بليزر الألياف · قاطعة بلازما CNC · مقص مقصلة",
+    "pt": "<b>Corte</b> — Máquina a laser de fibra · máquina de plasma CNC · guilhotina"
+  },
+  "blocks.173.data.items.1.content": {
+    "en": "<b>Forming and bending</b> — CNC press brake · plate rolling machine · hydraulic stretch former",
+    "fr": "<b>Formage et pliage</b> — Presse plieuse CNC · rouleuse de tôle · machine de formage par étirage hydraulique",
+    "es": "<b>Conformado y plegado</b> — Plegadora CNC · cilindradora de chapa · conformadora hidráulica por estirado",
+    "ar": "<b>التشكيل والثني</b> — مكبس ثني CNC · درفيل لف الألواح · آلة تشكيل بالشد الهيدروليكي",
+    "pt": "<b>Conformação e dobra</b> — Dobradeira CNC · calandra de chapas · conformadora hidráulica por estiramento"
+  },
+  "blocks.173.data.items.2.content": {
+    "en": "<b>Welding</b> — TIG welder · laser welder · spot welder",
+    "fr": "<b>Soudage</b> — Poste TIG · poste laser · soudeuse par points",
+    "es": "<b>Soldadura</b> — Equipo TIG · soldadora láser · soldadora por puntos",
+    "ar": "<b>اللحام</b> — ماكينة لحام TIG · ماكينة لحام بالليزر · ماكينة لحام نقطي",
+    "pt": "<b>Soldagem</b> — Equipamento TIG · máquina de solda a laser · máquina de solda por pontos"
+  },
+  "blocks.173.data.items.3.content": {
+    "en": "<b>Surface finishing</b> — brushing / polishing machines · shot-blasting cabinet · PVD vacuum coating furnace",
+    "fr": "<b>Finition de surface</b> — Brosseuses / polisseuses · cabine de grenaillage · four de dépôt PVD sous vide",
+    "es": "<b>Acabado superficial</b> — Cepilladoras / pulidoras · cabina de granallado · horno de recubrimiento PVD al vacío",
+    "ar": "<b>تشطيب السطح</b> — ماكينات تفريش / تلميع · حجرة سفع بالحبيبات · فرن طلاء PVD في الفراغ",
+    "pt": "<b>Acabamento superficial</b> — Escovadeiras / politrizes · cabine de jateamento com granalha · forno de PVD a vácuo"
+  },
+  "blocks.173.data.items.4.content": {
+    "en": "<b>Survey and setting out</b> — 3D laser scanner · total station / laser level · straightedge / feeler gauges / vernier caliper",
+    "fr": "<b>Relevé et implantation</b> — Scanner laser 3D · station totale / niveau laser · règle / cales / pied à coulisse à vernier",
+    "es": "<b>Levantamiento y replanteo</b> — Escáner láser 3D · estación total / nivel láser · regla / galgas de espesores / calibre vernier",
+    "ar": "<b>الرفع وتوقيع المحاور</b> — ماسح ليزري 3D · محطة رصد متكاملة / ميزان ليزر · مسطرة / مقاييس خلوص / قدمة ذات ورنية",
+    "pt": "<b>Levantamento e locação</b> — Scanner a laser 3D · estação total / nível a laser · régua / calibradores de folga / paquímetro com nônio"
+  },
+  "blocks.173.data.items.5.content": {
+    "en": "<b>Inspection</b> — colour meter (spectrophotometer) · coating thickness gauge · cross-hatch adhesion cutter",
+    "fr": "<b>Contrôle</b> — Colorimètre (spectrophotomètre) · jauge d’épaisseur de revêtement · peigne de quadrillage pour essai d’adhérence",
+    "es": "<b>Inspección</b> — Colorímetro (espectrofotómetro) · medidor de espesor de recubrimiento · cortador de rejilla para ensayos de adherencia",
+    "ar": "<b>الفحص</b> — مقياس لون (مقياس طيف ضوئي) · مقياس سماكة الطلاء · أداة قطع شبكي لفحص الالتصاق",
+    "pt": "<b>Inspeção</b> — Medidor de cor (espectrofotômetro) · medidor de espessura de revestimento · cortador em grade para ensaio de aderência"
+  },
+  "blocks.173.data.items.6.content": {
+    "en": "<b>Installation</b> — chemical anchor gun · torque wrench · suction cups / vacuum lifter",
+    "fr": "<b>Pose</b> — Pistolet de scellement chimique · clé dynamométrique · ventouses / palonnier à vide",
+    "es": "<b>Montaje</b> — Pistola de anclaje químico · llave dinamométrica · ventosas / elevador de vacío",
+    "ar": "<b>التركيب</b> — مسدس مراسٍ كيميائية · مفتاح عزم · كؤوس شفط / رافعة تفريغ",
+    "pt": "<b>Instalação</b> — Aplicador de chumbador químico · torquímetro · ventosas / elevador a vácuo"
+  },
+  "blocks.173.data.items.7.content": {
+    "en": "<b>Cleaning and protection</b> — neutral cleaner · microfibre cloth · PE protective film / pearl cotton",
+    "fr": "<b>Nettoyage et protection</b> — Nettoyant neutre · chiffon microfibre · film PE / mousse de polyéthylène",
+    "es": "<b>Limpieza y protección</b> — Limpiador neutro · paño de microfibra · lámina protectora de PE / espuma de polietileno expandido",
+    "ar": "<b>التنظيف والحماية</b> — منظف متعادل · قماش ألياف دقيقة · غشاء PE واقٍ / رغوة لؤلؤية",
+    "pt": "<b>Limpeza e proteção</b> — Produto neutro · pano de microfibra · película protetora de PE / espuma de polietileno expandido"
+  },
+  "blocks.174.data.text": {
+    "en": "7.2 Acceptance criteria by scene",
+    "fr": "7.2 Critères de réception par domaine",
+    "es": "7.2 Criterios de recepción por aplicación",
+    "ar": "7.2 معايير الاستلام حسب التطبيق",
+    "pt": "7.2 Critérios de aceitação por aplicação"
+  },
+  "blocks.175.data.items.0.content": {
+    "en": "<b>Base materials</b> — Luxury Retail Flagship: 316 stainless / brass H62 / aluminium sheet · Premium Residence: 304 stainless / copper / aluminium honeycomb · Luxury Hospitality: 304 / 316 stainless / aluminium panel",
+    "fr": "<b>Matériaux de base</b> — Boutique phare de luxe – inox 316 / laiton H62 / tôle aluminium · Résidence haut de gamme – inox 304 / cuivre / aluminium alvéolaire · Hôtellerie de luxe – inox 304 / 316 / panneau aluminium",
+    "es": "<b>Materiales base</b> — Tienda insignia de lujo: inoxidable 316 / latón H62 / chapa de aluminio · Residencia de alta gama: inoxidable 304 / cobre / nido de abeja de aluminio · Hotelería de lujo: inoxidable 304 / 316 / panel de aluminio",
+    "ar": "<b>المواد الأساسية</b> — المتجر الرئيسي الفاخر: فولاذ مقاوم للصدأ 316 / نحاس أصفر H62 / صفيحة ألومنيوم · المسكن الراقي: فولاذ مقاوم للصدأ 304 / نحاس / ألومنيوم بقلب خلوي · الضيافة الفاخرة: فولاذ مقاوم للصدأ 304 / 316 / لوح ألومنيوم",
+    "pt": "<b>Materiais de base</b> — Loja de luxo, inox 316 / latão H62 / chapa de alumínio · Residência de alto padrão, inox 304 / cobre / alumínio colmeia · Hotel de luxo, inox 304 / 316 / painel de alumínio"
+  },
+  "blocks.175.data.items.1.content": {
+    "en": "<b>Sheet thickness</b> — Luxury Retail Flagship: 1.5–3.0 mm · Premium Residence: 1.0–1.5 mm · Luxury Hospitality: 1.5–2.5 mm",
+    "fr": "<b>Épaisseur de tôle</b> — Boutique phare de luxe 1,5–3,0 mm · Résidence haut de gamme 1,0–1,5 mm · Hôtellerie de luxe 1,5–2,5 mm",
+    "es": "<b>Espesor de chapa</b> — Tienda insignia de lujo: 1,5–3,0 mm · Residencia de alta gama: 1,0–1,5 mm · Hotelería de lujo: 1,5–2,5 mm",
+    "ar": "<b>سماكة الصفيحة</b> — المتجر الرئيسي الفاخر: 1.5–3.0 mm · المسكن الراقي: 1.0–1.5 mm · الضيافة الفاخرة: 1.5–2.5 mm",
+    "pt": "<b>Espessura da chapa</b> — Loja de luxo, 1,5–3,0 mm · Residência de alto padrão, 1,0–1,5 mm · Hotel de luxo, 1,5–2,5 mm"
+  },
+  "blocks.175.data.items.2.content": {
+    "en": "<b>Surface finishing</b> — Luxury Retail Flagship: 8K mirror / fine brushing / PVD coating · Premium Residence: long-grain brushing / matte / anti-fingerprint · Luxury Hospitality: brushing + etching / embossing / nano coating",
+    "fr": "<b>Finition de surface</b> — Boutique phare de luxe – miroir 8K / brossage fin / PVD · Résidence haut de gamme – brossage à grain long / mat / anti-traces · Hôtellerie de luxe – brossage + gravure / gaufrage / nanorevêtement",
+    "es": "<b>Acabado superficial</b> — Tienda insignia de lujo: espejo 8K / cepillado fino / recubrimiento PVD · Residencia de alta gama: cepillado de veta larga / mate / antihuellas · Hotelería de lujo: cepillado + grabado / relieve / nanorrecubrimiento",
+    "ar": "<b>تشطيب السطح</b> — المتجر الرئيسي الفاخر: مرآة 8K / تفريش ناعم / طلاء PVD · المسكن الراقي: تفريش طويل الخطوط / مطفأ / مضاد للبصمات · الضيافة الفاخرة: تفريش + حفر / نقش بارز / طلاء نانوي",
+    "pt": "<b>Acabamento superficial</b> — Loja de luxo, espelhado 8K / escovado fino / PVD · Residência de alto padrão, escovado de traço longo / fosco / proteção contra impressões digitais · Hotel de luxo, escovado + gravação / relevo / nanorrevestimento"
+  },
+  "blocks.175.data.items.3.content": {
+    "en": "<b>Joint tolerance</b> — Luxury Retail Flagship: ≤ 0.3 mm · Premium Residence: ≤ 0.8 mm · Luxury Hospitality: ≤ 0.5 mm",
+    "fr": "<b>Tolérance de joint</b> — Boutique phare de luxe ≤ 0,3 mm · Résidence haut de gamme ≤ 0,8 mm · Hôtellerie de luxe ≤ 0,5 mm",
+    "es": "<b>Tolerancia de junta</b> — Tienda insignia de lujo: ≤ 0,3 mm · Residencia de alta gama: ≤ 0,8 mm · Hotelería de lujo: ≤ 0,5 mm",
+    "ar": "<b>تفاوت الفواصل</b> — المتجر الرئيسي الفاخر: ≤ 0.3 mm · المسكن الراقي: ≤ 0.8 mm · الضيافة الفاخرة: ≤ 0.5 mm",
+    "pt": "<b>Tolerância de junta</b> — Loja de luxo ≤ 0,3 mm · Residência de alto padrão ≤ 0,8 mm · Hotel de luxo ≤ 0,5 mm"
+  },
+  "blocks.175.data.items.4.content": {
+    "en": "<b>Surface flatness</b> — Luxury Retail Flagship: ≤ 0.5 mm/m · Premium Residence: ≤ 1.5 mm/m · Luxury Hospitality: ≤ 1.0 mm/m",
+    "fr": "<b>Planéité de surface</b> — Boutique phare de luxe ≤ 0,5 mm/m · Résidence haut de gamme ≤ 1,5 mm/m · Hôtellerie de luxe ≤ 1,0 mm/m",
+    "es": "<b>Planitud superficial</b> — Tienda insignia de lujo: ≤ 0,5 mm/m · Residencia de alta gama: ≤ 1,5 mm/m · Hotelería de lujo: ≤ 1,0 mm/m",
+    "ar": "<b>انحراف استواء السطح</b> — المتجر الرئيسي الفاخر: ≤ 0.5 mm/m · المسكن الراقي: ≤ 1.5 mm/m · الضيافة الفاخرة: ≤ 1.0 mm/m",
+    "pt": "<b>Planicidade superficial</b> — Loja de luxo ≤ 0,5 mm/m · Residência de alto padrão ≤ 1,5 mm/m · Hotel de luxo ≤ 1,0 mm/m"
+  },
+  "blocks.175.data.items.5.content": {
+    "en": "<b>Lipping between panels</b> — Luxury Retail Flagship: ≤ 0.3 mm · Premium Residence: ≤ 0.6 mm · Luxury Hospitality: ≤ 0.4 mm",
+    "fr": "<b>Désaffleurement entre panneaux</b> — Boutique phare de luxe ≤ 0,3 mm · Résidence haut de gamme ≤ 0,6 mm · Hôtellerie de luxe ≤ 0,4 mm",
+    "es": "<b>Resalto entre paneles</b> — Tienda insignia de lujo: ≤ 0,3 mm · Residencia de alta gama: ≤ 0,6 mm · Hotelería de lujo: ≤ 0,4 mm",
+    "ar": "<b>فرق المنسوب بين الألواح</b> — المتجر الرئيسي الفاخر: ≤ 0.3 mm · المسكن الراقي: ≤ 0.6 mm · الضيافة الفاخرة: ≤ 0.4 mm",
+    "pt": "<b>Desnível entre painéis</b> — Loja de luxo ≤ 0,3 mm · Residência de alto padrão ≤ 0,6 mm · Hotel de luxo ≤ 0,4 mm"
+  },
+  "blocks.175.data.items.6.content": {
+    "en": "<b>Batch colour difference</b> — Luxury Retail Flagship: ΔE ≤ 0.8 · Premium Residence: ΔE ≤ 1.5 · Luxury Hospitality: ΔE ≤ 1.0",
+    "fr": "<b>Écart de teinte du lot</b> — Boutique phare de luxe ΔE ≤ 0,8 · Résidence haut de gamme ΔE ≤ 1,5 · Hôtellerie de luxe ΔE ≤ 1,0",
+    "es": "<b>Diferencia de color del lote</b> — Tienda insignia de lujo: ΔE ≤ 0,8 · Residencia de alta gama: ΔE ≤ 1,5 · Hotelería de lujo: ΔE ≤ 1,0",
+    "ar": "<b>فرق لون الدفعة</b> — المتجر الرئيسي الفاخر: ΔE ≤ 0.8 · المسكن الراقي: ΔE ≤ 1.5 · الضيافة الفاخرة: ΔE ≤ 1.0",
+    "pt": "<b>Diferença de cor entre lotes</b> — Loja de luxo ΔE ≤ 0,8 · Residência de alto padrão ΔE ≤ 1,5 · Hotel de luxo ΔE ≤ 1,0"
+  },
+  "blocks.175.data.items.7.content": {
+    "en": "<b>PVD film thickness</b> — Luxury Retail Flagship: 0.4–0.5 μm · Premium Residence: 0.3–0.4 μm · Luxury Hospitality: 0.3–0.5 μm",
+    "fr": "<b>Épaisseur du film PVD</b> — Boutique phare de luxe 0,4–0,5 μm · Résidence haut de gamme 0,3–0,4 μm · Hôtellerie de luxe 0,3–0,5 μm",
+    "es": "<b>Espesor de película PVD</b> — Tienda insignia de lujo: 0,4–0,5 μm · Residencia de alta gama: 0,3–0,4 μm · Hotelería de lujo: 0,3–0,5 μm",
+    "ar": "<b>سماكة طبقة PVD</b> — المتجر الرئيسي الفاخر: 0.4–0.5 μm · المسكن الراقي: 0.3–0.4 μm · الضيافة الفاخرة: 0.3–0.5 μm",
+    "pt": "<b>Espessura do filme PVD</b> — Loja de luxo, 0,4–0,5 μm · Residência de alto padrão, 0,3–0,4 μm · Hotel de luxo, 0,3–0,5 μm"
+  },
+  "blocks.175.data.items.8.content": {
+    "en": "<b>Fixing method</b> — Luxury Retail Flagship: back-bolt hanging + concealed cove · Premium Residence: snap-fit + adhesive hybrid · Luxury Hospitality: hung panels + tight joints",
+    "fr": "<b>Fixation</b> — Boutique phare de luxe – boulons arrière + gorge cachée · Résidence haut de gamme – clipsage et collage combinés · Hôtellerie de luxe – panneaux suspendus + joints serrés",
+    "es": "<b>Método de fijación</b> — Tienda insignia de lujo: suspensión con pernos traseros + foseado oculto · Residencia de alta gama: combinación de encaje a presión + adhesivo · Hotelería de lujo: paneles suspendidos + juntas ajustadas",
+    "ar": "<b>طريقة التثبيت</b> — المتجر الرئيسي الفاخر: تعليق بمسامير خلفية + تجويف إضاءة مخفي · المسكن الراقي: تعشيق ضاغط + لاصق · الضيافة الفاخرة: ألواح معلقة + فواصل محكمة",
+    "pt": "<b>Método de fixação</b> — Loja de luxo, suspensão por parafuso traseiro + sanca oculta · Residência de alto padrão, sistema híbrido de encaixe + adesivo · Hotel de luxo, painéis suspensos + juntas fechadas"
+  },
+  "blocks.175.data.items.9.content": {
+    "en": "<b>Expansion joint spacing</b> — Luxury Retail Flagship: ≤ 6 m · Premium Residence: ≤ 8 m · Luxury Hospitality: ≤ 6 m",
+    "fr": "<b>Espacement des joints de dilatation</b> — Boutique phare de luxe ≤ 6 m · Résidence haut de gamme ≤ 8 m · Hôtellerie de luxe ≤ 6 m",
+    "es": "<b>Separación de juntas de dilatación</b> — Tienda insignia de lujo: ≤ 6 m · Residencia de alta gama: ≤ 8 m · Hotelería de lujo: ≤ 6 m",
+    "ar": "<b>تباعد فواصل التمدد</b> — المتجر الرئيسي الفاخر: ≤ 6 m · المسكن الراقي: ≤ 8 m · الضيافة الفاخرة: ≤ 6 m",
+    "pt": "<b>Espaçamento das juntas de dilatação</b> — Loja de luxo ≤ 6 m · Residência de alto padrão ≤ 8 m · Hotel de luxo ≤ 6 m"
+  },
+  "blocks.175.data.items.10.content": {
+    "en": "<b>Typical programme</b> — Luxury Retail Flagship: 6–10 weeks · Premium Residence: 4–6 weeks · Luxury Hospitality: 8–14 weeks",
+    "fr": "<b>Délai type</b> — Boutique phare de luxe 6–10 semaines · Résidence haut de gamme 4–6 semaines · Hôtellerie de luxe 8–14 semaines",
+    "es": "<b>Plazo habitual</b> — Tienda insignia de lujo: 6–10 semanas · Residencia de alta gama: 4–6 semanas · Hotelería de lujo: 8–14 semanas",
+    "ar": "<b>الجدول المعتاد</b> — المتجر الرئيسي الفاخر: 6–10 أسابيع · المسكن الراقي: 4–6 أسابيع · الضيافة الفاخرة: 8–14 أسبوعًا",
+    "pt": "<b>Cronograma típico</b> — Loja de luxo, 6–10 semanas · Residência de alto padrão, 4–6 semanas · Hotel de luxo, 8–14 semanas"
+  },
+  "blocks.175.data.items.11.content": {
+    "en": "<b>Acceptance focus</b> — Luxury Retail Flagship: photography-grade finish, no ripple head-on · Premium Residence: soft to the touch, natural transition to stone and timber · Luxury Hospitality: batch consistency, long-term stain and wear resistance",
+    "fr": "<b>Priorité à la réception</b> — Boutique phare de luxe – finition de qualité photographique, aucune ondulation de face · Résidence haut de gamme – toucher doux, transition naturelle vers la pierre et le bois · Hôtellerie de luxe – cohérence des lots et résistance durable aux taches et à l’usure",
+    "es": "<b>Prioridad de recepción</b> — Tienda insignia de lujo: acabado de calidad fotográfica, sin ondulaciones de frente · Residencia de alta gama: tacto suave, transición natural a piedra y madera · Hotelería de lujo: uniformidad de lotes y resistencia duradera a manchas y desgaste",
+    "ar": "<b>محور الاستلام</b> — المتجر الرئيسي الفاخر: تشطيب بجودة مناسبة للتصوير بلا تموج من الأمام · المسكن الراقي: ملمس ناعم وانتقال طبيعي إلى الحجر والخشب · الضيافة الفاخرة: تجانس الدفعات ومقاومة البقع والاهتراء على المدى الطويل",
+    "pt": "<b>Foco da aceitação</b> — Loja de luxo, acabamento de qualidade fotográfica sem ondulação de frente · Residência de alto padrão, toque suave e transição natural para pedra e madeira · Hotel de luxo, uniformidade entre lotes e resistência prolongada a manchas e desgaste"
+  },
+  "blocks.176.data.text": {
+    "en": "Note: values are industry reference figures; actual projects are governed by the developed drawings, sealed samples and contract technical clauses. ΔE uses the CIE Lab formula, measured under a D65 standard source.",
+    "fr": "Ces chiffres sont des références du secteur. Pour chaque projet, les plans d’exécution, les témoins scellés et les clauses techniques du contrat font foi. Le ΔE est calculé selon la formule CIE Lab et mesuré sous source normalisée D65.",
+    "es": "Nota. Los valores son referencias del sector. En cada proyecto rigen los planos desarrollados, las muestras selladas y las cláusulas técnicas del contrato. El ΔE se calcula con la fórmula CIE Lab y se mide con iluminante estándar D65.",
+    "ar": "ملاحظة: القيم مرجع صناعي، وتحكم المشاريع الفعلية الرسومات المطوّرة والعينات المختومة والبنود الفنية للعقد. يُحسب ΔE بمعادلة CIE Lab ويُقاس تحت مصدر ضوء قياسي D65.",
+    "pt": "Estes valores são referências do setor. Nos projetos reais prevalecem os desenhos detalhados, as amostras lacradas e as cláusulas técnicas do contrato. O ΔE usa a fórmula CIE Lab e é medido sob iluminante padrão D65."
+  },
+  "blocks.177.data.text": {
+    "en": "Core principle: the final look of architectural metalwork is 70% decided by factory prefabrication precision and 30% by site installation. Every joint, panel division and closure position must be fully locked at design development and issued as fabrication tickets; the site may only fine-tune within the adjustable range — metal panels must never be used to absorb structural error.",
+    "fr": "Principe essentiel – la précision de la préfabrication en atelier détermine à 70% le rendu final de la métallerie architecturale et la pose à 30%. Arrêter chaque joint, découpage des panneaux et raccord aux études de détail et les reporter sur les fiches de fabrication. Sur site, se limiter aux réglages fins dans la plage prévue. Ne jamais faire absorber les écarts structurels par les panneaux métalliques.",
+    "es": "Principio básico. La precisión de la prefabricación en taller determina el 70% del aspecto final de la metalistería arquitectónica y el montaje en obra el 30%. Fijar cada junta, división de paneles y posición de remate al desarrollar el diseño y consignarlas en las órdenes de fabricación. En obra solo cabe afinar dentro del margen de regulación. Nunca utilizar los paneles metálicos para absorber errores estructurales.",
+    "ar": "المبدأ الأساسي: يتحدد مظهر الأعمال المعدنية المعمارية النهائي بنسبة 70% بدقة التصنيع المسبق في المصنع و30% بالتركيب الموقعي. يجب حسم موضع كل وصلة وتقسيم للألواح ونهاية في مرحلة تطوير التصميم وإصداره في أوامر التصنيع. يقتصر العمل الموقعي على التعديل الدقيق ضمن مجال الضبط، ويُمنع استخدام الألواح المعدنية لاستيعاب الأخطاء الإنشائية.",
+    "pt": "A precisão da pré-fabricação determina 70% da aparência final dos elementos metálicos arquitetônicos e a instalação em obra, 30%. Defina por completo a posição de cada junta, divisão de painel e fechamento no detalhamento e emita as fichas de fabricação. A obra pode apenas fazer ajustes finos dentro da faixa de regulagem. Nunca use painéis metálicos para compensar erros estruturais."
+  },
+  "blocks.178.data.text": {
+    "en": "12 process steps · 28 control points · 6 joint details · acceptance criteria for 3 scenes. Process parameters are industry reference values; actual projects are governed by the developed drawings and sealed samples.",
+    "fr": "12 étapes · 28 points de contrôle · 6 détails d’assemblage · critères de réception pour 3 domaines. Les paramètres techniques sont des références du secteur. Les plans d’exécution et les témoins scellés font foi sur chaque projet.",
+    "es": "12 pasos de proceso · 28 puntos de control · 6 detalles de juntas · criterios de recepción para 3 aplicaciones. Los parámetros son referencias del sector. En los proyectos reales prevalecen los planos desarrollados y las muestras selladas.",
+    "ar": "12 خطوة تنفيذ · 28 نقطة ضبط · 6 تفاصيل وصل · معايير استلام لـ3 تطبيقات. إعدادات العمليات قيم مرجعية صناعية، وتحكم المشاريع الفعلية الرسومات المطوّرة والعينات المختومة.",
+    "pt": "12 etapas de processo · 28 pontos de controle · 6 detalhes de juntas · critérios de aceitação para 3 aplicações. Os parâmetros são referências do setor. Nos projetos reais prevalecem os desenhos detalhados e as amostras lacradas."
+  }
+}

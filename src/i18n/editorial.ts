@@ -165,6 +165,7 @@ const copy = {
   englishArticle: ["", "Le texte intégral est en anglais.", "El artículo completo está en inglés.", "النص الكامل للمقال متاح باللغة الإنجليزية.", "O artigo completo está em inglês."],
   englishProject: ["", "Le dossier complet est en anglais.", "El proyecto completo está documentado en inglés.", "تفاصيل المشروع الكاملة متاحة باللغة الإنجليزية.", "A documentação completa do projeto está em inglês."],
   contents: ["In this article", "Dans cet article", "En este artículo", "محتويات المقال", "Neste artigo"],
+  scrollTable: ["Scroll sideways to see all columns", "Faites défiler pour voir toutes les colonnes", "Desliza para ver todas las columnas", "مرّر أفقيًا لرؤية جميع الأعمدة", "Deslize para ver todas as colunas"],
   journal: ["The Material Journal", "Le journal des matières", "La revista de materiales", "مجلة المواد", "A revista de materiais"],
   perspectives: ["More perspectives on architectural metal, finishes, and fabrication standards.", "Retrouvez nos articles sur les métaux architecturaux, les finitions et les normes de fabrication.", "Más artículos sobre metales arquitectónicos, acabados y normas de fabricación.", "المزيد عن المعادن المعمارية والتشطيبات ومعايير التصنيع.", "Mais artigos sobre metais arquitetônicos, acabamentos e normas de fabricação."],
   materialInquiry: ["Material inquiry from:", "Demande de renseignements sur les matériaux ·", "Consulta sobre materiales ·", "استفسار عن المواد ·", "Consulta sobre materiais ·"],

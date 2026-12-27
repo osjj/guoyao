@@ -1,0 +1,604 @@
+{
+  "conclusion": {
+    "en": "A full-size workshop assembly lets a curved retail entrance be reviewed from the overall oval down to each post head and fascia joint. The same approach applies to custom portals where a thin curved enclosure has to meet a controlled opening. Send a CAD or PDF plan and sections with the finish and access requirements to scope a representative trial.",
+    "fr": "Un montage grandeur nature en atelier permet d’examiner une entrée commerciale cintrée, de l’ovale d’ensemble à chaque tête de poteau et joint de bandeau. La démarche s’applique aussi aux portails sur mesure où une mince enveloppe courbe rejoint une baie aux cotes précises. Envoyez plan et coupes CAD ou PDF avec les exigences de finition et d’accès pour définir un essai représentatif.",
+    "es": "El montaje a escala real en taller permite revisar una entrada comercial curva desde el óvalo completo hasta cada cabeza de poste y junta de la fascia. El mismo método sirve para portales a medida donde una envolvente curva delgada debe ajustarse a un hueco de dimensiones controladas. Envíe planta y secciones en CAD o PDF con los requisitos de acabado y acceso para definir una prueba representativa.",
+    "ar": "يتيح التجميع بالحجم الكامل في الورشة مراجعة مدخل متجر منحنٍ بدءًا من الشكل البيضاوي الإجمالي حتى رأس كل قائم ووصلة شريط الواجهة. يصلح النهج نفسه للبوابات المخصصة التي يلتقي فيها غلاف منحنٍ رقيق بفتحة مضبوطة. أرسل مسقطًا ومقاطع بصيغة CAD أو PDF مع متطلبات التشطيب والوصول لتحديد نطاق تجربة ممثلة للعمل.",
+    "pt": "A montagem em tamanho natural na oficina permite avaliar a entrada curva de uma loja, desde a forma oval do conjunto até o topo de cada pilar e as juntas da testeira. O mesmo método se aplica a portais sob medida em que um fechamento curvo delgado precisa se ajustar a um vão de dimensões controladas. Envie planta e cortes em CAD ou PDF, com os requisitos de acabamento e acesso, para definir um ensaio representativo."
+  },
+  "introduction": {
+    "en": "An elliptical metal pavilion was developed as a freestanding entrance feature for a high-end retail setting. Rolled upper ring beams, straight steel ties and slim paired posts establish the shape, while the curved fascia cladding and base pieces follow the oval perimeter. The workshop photographs record the full-size pre-assembly and the fit of the post heads, curved fascia transitions and lower returns before site work.",
+    "fr": "Un pavillon métallique elliptique a été conçu comme entrée autoportante d’un espace commercial haut de gamme. Les poutres annulaires hautes roulées, les tirants droits en acier et les fins poteaux jumelés définissent la forme. L’habillage cintré du bandeau et les éléments de socle suivent le pourtour ovale. Les photos d’atelier documentent le prémontage grandeur nature et l’ajustage des têtes de poteaux, transitions du bandeau courbe et retours bas avant les travaux sur site.",
+    "es": "Se desarrolló un pabellón metálico elíptico como elemento de entrada independiente para un espacio comercial de alta gama. Las vigas anulares superiores curvadas por rodillos, los tirantes rectos de acero y los esbeltos postes pareados definen su forma. El revestimiento curvo de la fascia y las piezas de base siguen el perímetro ovalado. Las fotografías de taller documentan el premontaje a escala real y el ajuste de las cabezas de poste, las transiciones de la fascia curva y los retornos inferiores antes de la obra.",
+    "ar": "طُوّر جناح معدني بيضاوي كعنصر مدخل مستقل في بيئة تسوق راقية. ترسم شكله كمرات حلقية علوية ملفوفة بالدرافيل وروابط فولاذية مستقيمة وقوائم رشيقة مزدوجة، فيما تتبع كسوة شريط الواجهة المنحني وقطع القاعدة المحيط البيضاوي. توثّق صور الورشة التجميع المسبق بالحجم الكامل وتطابق رؤوس القوائم وانتقالات شريط الواجهة المنحني والردّات السفلية قبل العمل الموقعي.",
+    "pt": "Um pavilhão metálico elíptico foi desenvolvido como elemento de entrada independente para uma loja de alto padrão. Vigas anelares superiores calandradas, tirantes retos de aço e pares de pilares esbeltos definem a forma, enquanto o revestimento curvo da testeira e as peças da base acompanham o perímetro oval. As fotos de oficina registram a pré-montagem em tamanho natural e o ajuste dos topos dos pilares, das transições curvas da testeira e dos retornos inferiores antes dos trabalhos na obra."
+  },
+  "relatedLinks.0.label": {
+    "en": "Backlit fluted storefront facade",
+    "fr": "Devanture cannelée rétroéclairée",
+    "es": "Fachada comercial acanalada retroiluminada",
+    "ar": "واجهة متجر مخددة مضاءة خلفيًا",
+    "pt": "Fachada canelada e retroiluminada de loja"
+  },
+  "relatedLinks.1.label": {
+    "en": "Double-curved stainless steel column cladding trial",
+    "fr": "Essai d’habillage de colonne en inox à double courbure",
+    "es": "Prueba de revestimiento de columnas de inoxidable de doble curvatura",
+    "ar": "تجربة كسوة أعمدة مزدوجة الانحناء من الفولاذ المقاوم للصدأ",
+    "pt": "Ensaio de revestimento de coluna em aço inox de dupla curvatura"
+  },
+  "relatedLinks.2.label": {
+    "en": "Metalwork assembly and fit-out",
+    "fr": "Assemblage et agencement métalliques",
+    "es": "Ensamblaje e instalación de metalistería",
+    "ar": "تجميع الأعمال المعدنية وتركيبها",
+    "pt": "Montagem e instalação de elementos metálicos"
+  },
+  "relatedLinks.3.label": {
+    "en": "Metalwork requirements for designers and owners",
+    "fr": "Exigences de métallerie des concepteurs et maîtres d’ouvrage",
+    "es": "Requisitos de metalistería para diseñadores y propietarios",
+    "ar": "متطلبات الأعمال المعدنية للمصممين والمالكين",
+    "pt": "Requisitos da metalurgia arquitetônica para projetistas e proprietários"
+  },
+  "sections.0.navLabel": {
+    "en": "Project Scope",
+    "fr": "Périmètre du projet",
+    "es": "Alcance del proyecto",
+    "ar": "نطاق المشروع",
+    "pt": "Escopo do projeto"
+  },
+  "sections.0.paragraphs.0": {
+    "en": "The assembly brings the rolled upper rings, steel ties, paired posts and curved lower plinth into one opening. The fascia sheets and infill follow the outer ring, while the paired posts leave the central entrance clear. The scope shown here is fabrication and full-scale workshop verification.",
+    "fr": "L’ensemble réunit autour d’une baie les anneaux supérieurs roulés, les tirants acier, les poteaux jumelés et le socle cintré. Les tôles du bandeau et le remplissage suivent l’anneau extérieur tandis que les poteaux jumelés dégagent l’entrée centrale. Le dossier couvre la fabrication et les contrôles grandeur nature en atelier.",
+    "es": "El conjunto reúne en un único hueco los anillos superiores curvados, los tirantes de acero, los postes pareados y el zócalo inferior curvo. Las chapas de fascia y el relleno siguen el anillo exterior mientras los postes pareados dejan libre la entrada central. El alcance mostrado incluye fabricación y verificación a escala real en taller.",
+    "ar": "تجمع التجميعة الحلقات العلوية الملفوفة بالدرافيل والروابط الفولاذية والقوائم المزدوجة والقاعدة السفلية المنحنية في فتحة واحدة. تتبع صفائح الواجهة وحشواتها الحلقة الخارجية وتترك القوائم المزدوجة المدخل الأوسط خاليًا. يشمل النطاق المعروض التصنيع والتحقق بالحجم الكامل في الورشة.",
+    "pt": "O conjunto reúne os anéis superiores calandrados, os tirantes de aço, os pares de pilares e o embasamento curvo num único vão. As chapas da testeira e os painéis de fechamento seguem o anel externo, enquanto os pilares aos pares deixam livre a entrada central. Este caso abrange a fabricação e a verificação em escala real na oficina."
+  },
+  "sections.0.table.caption": {
+    "en": "Pavilion components and full-scale workshop checks",
+    "fr": "Composants du pavillon et contrôles grandeur nature en atelier",
+    "es": "Componentes del pabellón y controles a escala real en taller",
+    "ar": "مكونات الجناح وفحوص الورشة بالحجم الكامل",
+    "pt": "Componentes do pavilhão e verificações em escala real na oficina"
+  },
+  "sections.0.table.headings.0": {
+    "en": "Component",
+    "fr": "Composant",
+    "es": "Componente",
+    "ar": "المكوّن",
+    "pt": "Componente"
+  },
+  "sections.0.table.headings.1": {
+    "en": "Base Material & Finish",
+    "fr": "Matériau de base et finition",
+    "es": "Material base y acabado",
+    "ar": "المادة الأساسية والتشطيب",
+    "pt": "Material de base e acabamento"
+  },
+  "sections.0.table.headings.2": {
+    "en": "Key Control Focus",
+    "fr": "Point de contrôle principal",
+    "es": "Principal aspecto de control",
+    "ar": "محور الضبط الرئيسي",
+    "pt": "Principal ponto de controle"
+  },
+  "sections.0.table.headings.3": {
+    "en": "Verification Method",
+    "fr": "Méthode de vérification",
+    "es": "Método de verificación",
+    "ar": "طريقة التحقق",
+    "pt": "Método de verificação"
+  },
+  "sections.0.table.rows.0.0": {
+    "en": "Upper ring and straight ties",
+    "fr": "Anneau supérieur et tirants droits",
+    "es": "Anillo superior y tirantes rectos",
+    "ar": "الحلقة العلوية والروابط المستقيمة",
+    "pt": "Anel superior e tirantes retos"
+  },
+  "sections.0.table.rows.0.1": {
+    "en": "Rolled metal perimeter and steel ties",
+    "fr": "Pourtour métallique roulé et tirants acier",
+    "es": "Perímetro metálico curvado por rodillos y tirantes de acero",
+    "ar": "محيط معدني ملفوف بالدرافيل وروابط فولاذية",
+    "pt": "Perímetro metálico calandrado e tirantes de aço"
+  },
+  "sections.0.table.rows.0.2": {
+    "en": "Continuity of the oval and tie connections",
+    "fr": "Continuité de l’ovale et liaisons des tirants",
+    "es": "Continuidad del óvalo y conexiones de los tirantes",
+    "ar": "استمرارية الشكل البيضاوي ووصلات الروابط",
+    "pt": "Continuidade do contorno oval e ligações dos tirantes"
+  },
+  "sections.0.table.rows.0.3": {
+    "en": "Underside view of the standing mock-up",
+    "fr": "Vue de dessous de la maquette debout",
+    "es": "Vista inferior del prototipo en vertical",
+    "ar": "منظر سفلي للنموذج القائم",
+    "pt": "Vista inferior do protótipo em pé"
+  },
+  "sections.0.table.rows.1.0": {
+    "en": "Paired posts and head nodes",
+    "fr": "Poteaux jumelés et nœuds de tête",
+    "es": "Postes pareados y nudos de cabeza",
+    "ar": "القوائم المزدوجة وعقد الرؤوس",
+    "pt": "Pares de pilares e nós superiores"
+  },
+  "sections.0.table.rows.1.1": {
+    "en": "Metal uprights with metal head trim",
+    "fr": "Montants métalliques à garniture de tête métallique",
+    "es": "Montantes metálicos con remate superior metálico",
+    "ar": "قوائم معدنية بحليات رؤوس معدنية",
+    "pt": "Montantes metálicos com arremate metálico no topo"
+  },
+  "sections.0.table.rows.1.2": {
+    "en": "Fit between uprights, ties and ring bands",
+    "fr": "Ajustage des montants, tirants et bandes annulaires",
+    "es": "Ajuste entre montantes, tirantes y bandas anulares",
+    "ar": "التطابق بين القوائم والروابط والأشرطة الحلقية",
+    "pt": "Encaixe entre montantes, tirantes e faixas anelares"
+  },
+  "sections.0.table.rows.1.3": {
+    "en": "Close review at the post head",
+    "fr": "Examen rapproché de la tête de poteau",
+    "es": "Revisión cercana de la cabeza del poste",
+    "ar": "فحص قريب عند رأس القائم",
+    "pt": "Inspeção de perto no topo do pilar"
+  },
+  "sections.0.table.rows.2.0": {
+    "en": "Curved fascia and lower plinth",
+    "fr": "Bandeau cintré et socle inférieur",
+    "es": "Fascia curva y zócalo inferior",
+    "ar": "شريط الواجهة المنحني والقاعدة السفلية",
+    "pt": "Testeira curva e embasamento inferior"
+  },
+  "sections.0.table.rows.2.1": {
+    "en": "Shaped metal trim with fascia infill",
+    "fr": "Profil métallique formé et remplissage du bandeau",
+    "es": "Remate metálico conformado con relleno de fascia",
+    "ar": "حلية معدنية مشكّلة بحشوة لشريط الواجهة",
+    "pt": "Arremate metálico conformado com fechamento da testeira"
+  },
+  "sections.0.table.rows.2.2": {
+    "en": "Panel transitions and curved base alignment",
+    "fr": "Transitions des panneaux et alignement du socle cintré",
+    "es": "Transiciones de paneles y alineación de la base curva",
+    "ar": "انتقالات الألواح ومحاذاة القاعدة المنحنية",
+    "pt": "Transições entre painéis e alinhamento da base curva"
+  },
+  "sections.0.table.rows.2.3": {
+    "en": "Trial fit of fascia edges and base returns",
+    "fr": "Montage d’essai des rives du bandeau et des retours du socle",
+    "es": "Prueba de ajuste de bordes de fascia y retornos de base",
+    "ar": "تركيب تجريبي لحواف شريط الواجهة وردّات القاعدة",
+    "pt": "Ajuste de teste das bordas da testeira e retornos da base"
+  },
+  "sections.0.title": {
+    "en": "A freestanding oval entrance frame with curved perimeter trim",
+    "fr": "Cadre ovale d’entrée autoportant à habillage périphérique cintré",
+    "es": "Marco de entrada ovalado independiente con remate perimetral curvo",
+    "ar": "إطار مدخل بيضاوي مستقل بحلية محيطية منحنية",
+    "pt": "Estrutura oval de entrada independente com arremate curvo no perímetro"
+  },
+  "sections.1.navLabel": {
+    "en": "Engineering Challenges",
+    "fr": "Défis techniques",
+    "es": "Retos de ingeniería",
+    "ar": "التحديات الهندسية",
+    "pt": "Desafios de engenharia"
+  },
+  "sections.1.paragraphs.0": {
+    "en": "The upper and lower curves must resolve to the same post positions. That relationship is important at the head of the assembly, where ring segments, panel edges and straight ties converge.",
+    "fr": "Les courbes haute et basse doivent aboutir aux mêmes positions de poteaux. Cette relation est essentielle en tête de l’ouvrage où convergent segments annulaires, rives de panneaux et tirants droits.",
+    "es": "Las curvas superior e inferior deben coincidir en las posiciones de los postes. Esta relación es importante en la cabeza del conjunto, donde confluyen segmentos de anillo, bordes de paneles y tirantes rectos.",
+    "ar": "يجب أن تتطابق المنحنيات العلوية والسفلية عند مواضع القوائم نفسها. تهم هذه العلاقة عند رأس التجميعة حيث تتلاقى قطاعات الحلقات وحواف الألواح والروابط المستقيمة.",
+    "pt": "As curvas superior e inferior devem coincidir com as mesmas posições dos pilares. Essa relação é importante no topo do conjunto, onde convergem os segmentos anelares, as bordas dos painéis e os tirantes retos."
+  },
+  "sections.1.points.0.text": {
+    "en": "The two curved bands have to meet at their split joints without interrupting the oval profile or shifting the fascia line.",
+    "fr": "Les deux bandes cintrées doivent se rejoindre aux joints de fractionnement sans briser le profil ovale ni décaler la ligne du bandeau.",
+    "es": "Las dos bandas curvas deben unirse en las juntas de despiece sin interrumpir el perfil ovalado ni desplazar la línea de fascia.",
+    "ar": "يجب أن يلتقي الشريطان المنحنيان عند فواصل تقسيمهما دون قطع الشكل البيضاوي أو إزاحة خط شريط الواجهة.",
+    "pt": "As duas faixas curvas devem se encontrar nas juntas de divisão sem interromper o perfil oval nem deslocar a linha da testeira."
+  },
+  "sections.1.points.0.title": {
+    "en": "Ring closure",
+    "fr": "Fermeture de l’anneau",
+    "es": "Cierre del anillo",
+    "ar": "إغلاق الحلقة",
+    "pt": "Fechamento dos anéis"
+  },
+  "sections.1.points.1.text": {
+    "en": "The post heads receive both the curved framing and the straight ties. A full-size fit lets the team inspect closely spaced connections together.",
+    "fr": "Les têtes de poteaux reçoivent à la fois l’ossature cintrée et les tirants droits. Un montage grandeur nature permet d’examiner ensemble ces raccords rapprochés.",
+    "es": "Las cabezas de los postes reciben tanto el bastidor curvo como los tirantes rectos. Un ajuste a escala real permite al equipo inspeccionar juntas las conexiones muy próximas entre sí.",
+    "ar": "تستقبل رؤوس القوائم الإطار المنحني والروابط المستقيمة معًا. يتيح التجميع بالحجم الكامل للفريق فحص الوصلات المتقاربة معًا.",
+    "pt": "Os topos dos pilares recebem tanto a estrutura curva quanto os tirantes retos. O ajuste em tamanho natural permite examinar em conjunto as conexões muito próximas entre si."
+  },
+  "sections.1.points.1.title": {
+    "en": "Post-head interfaces",
+    "fr": "Interfaces en tête de poteau",
+    "es": "Encuentros en las cabezas de poste",
+    "ar": "نقاط الالتقاء برأس القائم",
+    "pt": "Encontros no topo dos pilares"
+  },
+  "sections.1.points.2.text": {
+    "en": "At the top and bottom, the visible edge must follow the perimeter into the post trim while allowing the pieces to be assembled in sequence.",
+    "fr": "En haut comme en bas, la rive visible doit suivre le pourtour jusqu’à l’habillage du poteau tout en permettant l’assemblage successif des pièces.",
+    "es": "Arriba y abajo, la arista vista debe seguir el perímetro hasta el remate del poste y permitir el montaje secuencial de las piezas.",
+    "ar": "في الأعلى والأسفل يجب أن تتبع الحافة الظاهرة المحيط حتى حلية القائم مع إتاحة تجميع القطع بالتسلسل.",
+    "pt": "Em cima e embaixo, a borda visível deve seguir o perímetro até o arremate do pilar e permitir a montagem das peças na sequência prevista."
+  },
+  "sections.1.points.2.title": {
+    "en": "Finish and base continuity",
+    "fr": "Continuité des finitions et du socle",
+    "es": "Continuidad del acabado y de la base",
+    "ar": "استمرارية التشطيب والقاعدة",
+    "pt": "Continuidade do acabamento e da base"
+  },
+  "sections.1.title": {
+    "en": "Close the oval while keeping the opening and joints aligned",
+    "fr": "Refermer l’ovale en maintenant l’alignement de la baie et des joints",
+    "es": "Cerrar el óvalo manteniendo alineados el hueco y las juntas",
+    "ar": "أغلق الشكل البيضاوي مع الحفاظ على محاذاة الفتحة والفواصل",
+    "pt": "Fechar o contorno oval mantendo alinhados o vão e as juntas"
+  },
+  "sections.2.gallery.0.alt": {
+    "en": "Curved base segment fitted between paired pavilion posts",
+    "fr": "Segment de socle cintré ajusté entre les poteaux jumelés du pavillon",
+    "es": "Segmento de base curva ajustado entre postes pareados del pabellón",
+    "ar": "قطاع قاعدة منحني مركّب بين قوائم الجناح المزدوجة",
+    "pt": "Segmento curvo da base encaixado entre pares de pilares do pavilhão"
+  },
+  "sections.2.gallery.0.caption": {
+    "en": "The curved plinth locates the two post groups and establishes the lower edge of the oval assembly.",
+    "fr": "Le socle courbe positionne les deux groupes de poteaux et définit la rive basse de l’ensemble ovale.",
+    "es": "El zócalo curvo sitúa los dos grupos de postes y determina el borde inferior del conjunto ovalado.",
+    "ar": "تحدّد القاعدة المنحنية موضع مجموعتي القوائم وترسم الحافة السفلية للتجميعة البيضاوية.",
+    "pt": "O embasamento curvo posiciona os dois grupos de pilares e define a borda inferior do conjunto oval."
+  },
+  "sections.2.gallery.1.alt": {
+    "en": "Oval upper ring with steel cross ties seen from directly below",
+    "fr": "Anneau supérieur ovale et tirants transversaux acier vus à la verticale depuis le dessous",
+    "es": "Anillo superior ovalado con tirantes transversales de acero visto directamente desde abajo",
+    "ar": "حلقة علوية بيضاوية بروابط فولاذية عرضية تُرى من الأسفل مباشرةً",
+    "pt": "Anel superior oval com tirantes transversais de aço visto diretamente de baixo"
+  },
+  "sections.2.gallery.1.caption": {
+    "en": "Cross ties span the rolled perimeter and meet at the middle of the oval.",
+    "fr": "Les tirants transversaux franchissent le pourtour roulé et se rejoignent au milieu de l’ovale.",
+    "es": "Los tirantes transversales salvan la distancia entre lados del perímetro curvado y se encuentran en el centro del óvalo.",
+    "ar": "تمتد الروابط العرضية عبر المحيط الملفوف بالدرافيل وتلتقي في وسط الشكل البيضاوي.",
+    "pt": "Os tirantes transversais atravessam o perímetro calandrado e se encontram no centro da elipse."
+  },
+  "sections.2.gallery.2.alt": {
+    "en": "Close workshop view of steel ties and curved rim at a pavilion post head",
+    "fr": "Gros plan en atelier des tirants acier et de la rive cintrée en tête d’un poteau du pavillon",
+    "es": "Detalle de taller de tirantes de acero y borde curvo en la cabeza de un poste del pabellón",
+    "ar": "لقطة قريبة بالورشة للروابط الفولاذية والحافة المنحنية عند رأس قائم الجناح",
+    "pt": "Detalhe dos tirantes de aço e da borda curva no topo de um pilar do pavilhão na oficina"
+  },
+  "sections.2.gallery.2.caption": {
+    "en": "The post head brings the straight tie member, inner ring and outer fascia into the same connection zone.",
+    "fr": "La tête de poteau rassemble tirant droit, anneau intérieur et bandeau extérieur dans une même zone de liaison.",
+    "es": "La cabeza del poste reúne el tirante recto, el anillo interior y la fascia exterior en una misma zona de conexión.",
+    "ar": "يجمع رأس القائم الرابط المستقيم والحلقة الداخلية وشريط الواجهة الخارجي في منطقة اتصال واحدة.",
+    "pt": "O topo do pilar reúne o tirante reto, o anel interno e a testeira externa na mesma zona de ligação."
+  },
+  "sections.2.navLabel": {
+    "en": "Fabrication & Substructure",
+    "fr": "Fabrication et sous-structure",
+    "es": "Fabricación y subestructura",
+    "ar": "التصنيع والهيكل الفرعي",
+    "pt": "Fabricação e subestrutura"
+  },
+  "sections.2.paragraphs.0": {
+    "en": "The underside views show the rolled rings in relation to the cross ties. At the post head, a boxed junction connects the straight and curved members within the same depth of framing.",
+    "fr": "Les vues de dessous montrent les anneaux roulés par rapport aux tirants transversaux. En tête de poteau, un nœud en caisson réunit les éléments droits et cintrés dans une même épaisseur d’ossature.",
+    "es": "Las vistas inferiores muestran los anillos curvados por rodillos en relación con los tirantes transversales. En la cabeza del poste, un nudo en cajón conecta los elementos rectos y curvos dentro del mismo canto de bastidor.",
+    "ar": "تُظهر المناظر السفلية الحلقات الملفوفة بالدرافيل وعلاقتها بالروابط العرضية. عند رأس القائم تصل عقدة صندوقية العناصر المستقيمة والمنحنية ضمن عمق الإطار نفسه.",
+    "pt": "As vistas inferiores mostram a relação dos anéis calandrados com os tirantes transversais. No topo do pilar, um nó em caixão liga os elementos retos e curvos dentro da mesma altura de estrutura."
+  },
+  "sections.2.paragraphs.1": {
+    "en": "The lower radius piece sits between post groups. Its photographed fit makes it possible to compare the lower line with the plan shape of the ring above.",
+    "fr": "La pièce cintrée inférieure se place entre les groupes de poteaux. La photo de son ajustage permet de comparer sa ligne basse à la forme en plan de l’anneau supérieur.",
+    "es": "La pieza curva inferior queda entre los grupos de postes. La foto del ajuste permite comparar la línea inferior con la forma en planta del anillo superior.",
+    "ar": "تقع القطعة السفلية المقوّسة بين مجموعتي القوائم. تُتيح صورة تركيبها مقارنة الخط السفلي بشكل الحلقة العلوية في المسقط.",
+    "pt": "A peça curva inferior fica entre grupos de pilares. A foto do ajuste permite comparar a linha inferior com a forma em planta do anel superior."
+  },
+  "sections.2.title": {
+    "en": "Rolled ring segments, straight ties and curved bases",
+    "fr": "Segments annulaires roulés, tirants droits et socles cintrés",
+    "es": "Segmentos de anillo curvados por rodillos, tirantes rectos y bases curvas",
+    "ar": "قطاعات حلقية ملفوفة بالدرافيل وروابط مستقيمة وقواعد منحنية",
+    "pt": "Segmentos anelares calandrados, tirantes retos e bases curvas"
+  },
+  "sections.3.gallery.0.alt": {
+    "en": "Front view of an elliptical entrance pavilion standing in the workshop",
+    "fr": "Vue de face d’un pavillon d’entrée elliptique dressé dans l’atelier",
+    "es": "Vista frontal de un pabellón de entrada elíptico montado en el taller",
+    "ar": "منظر أمامي لجناح مدخل بيضاوي قائم في الورشة",
+    "pt": "Vista frontal do pavilhão elíptico de entrada montado na oficina"
+  },
+  "sections.3.gallery.0.caption": {
+    "en": "The front view records the full-size assembly with the curved fascia, paired posts and bracing visible together.",
+    "fr": "La vue de face montre ensemble le bandeau cintré, les poteaux jumelés et le contreventement du montage grandeur nature.",
+    "es": "La vista frontal documenta el conjunto a escala real y muestra a la vez la fascia curva, los postes pareados y el arriostramiento.",
+    "ar": "يوثّق المنظر الأمامي التجميعة بالحجم الكامل ويُظهر معًا شريط الواجهة المنحني والقوائم المزدوجة والتدعيم.",
+    "pt": "A vista frontal registra o conjunto em tamanho natural com a testeira curva, os pares de pilares e os contraventamentos à vista."
+  },
+  "sections.3.gallery.1.alt": {
+    "en": "Oblique view of the entrance pavilion during full-size workshop trial fit",
+    "fr": "Vue oblique du pavillon d’entrée pendant le montage d’essai grandeur nature en atelier",
+    "es": "Vista oblicua del pabellón de entrada durante el ajuste de prueba a escala real en taller",
+    "ar": "منظر مائل لجناح المدخل أثناء التجميع التجريبي بالحجم الكامل في الورشة",
+    "pt": "Vista oblíqua do pavilhão de entrada durante o ajuste em tamanho natural na oficina"
+  },
+  "sections.3.gallery.1.caption": {
+    "en": "The oblique view shows the relationship between the oval fascia above and the curved base below.",
+    "fr": "La vue oblique montre le rapport entre le bandeau ovale haut et le socle cintré bas.",
+    "es": "La vista oblicua muestra la relación entre la fascia ovalada superior y la base curva inferior.",
+    "ar": "يُظهر المنظر المائل العلاقة بين شريط الواجهة البيضاوي في الأعلى والقاعدة المنحنية في الأسفل.",
+    "pt": "A vista oblíqua mostra a relação entre a testeira oval superior e a base curva inferior."
+  },
+  "sections.3.gallery.2.alt": {
+    "en": "Inner face of the curved fascia and posts during factory pre-assembly",
+    "fr": "Face intérieure du bandeau cintré et poteaux pendant le prémontage en atelier",
+    "es": "Cara interior de la fascia curva y postes durante el premontaje en taller",
+    "ar": "الوجه الداخلي لشريط الواجهة المنحني والقوائم أثناء التجميع المسبق بالمصنع",
+    "pt": "Face interna da testeira curva e pilares durante a pré-montagem na fábrica"
+  },
+  "sections.3.gallery.2.caption": {
+    "en": "From inside the frame, the curved upper bands and vertical posts can be viewed together across the span.",
+    "fr": "Depuis l’intérieur du cadre, on peut examiner ensemble les bandes cintrées hautes et les poteaux verticaux sur toute la portée.",
+    "es": "Desde el interior del bastidor pueden verse conjuntamente las bandas curvas superiores y los postes verticales a lo largo del vano.",
+    "ar": "من داخل الإطار يمكن رؤية الأشرطة العلوية المنحنية والقوائم الرأسية معًا عبر البحر.",
+    "pt": "De dentro da estrutura, é possível ver em conjunto as faixas curvas superiores e os pilares verticais ao longo do vão."
+  },
+  "sections.3.gallery.3.alt": {
+    "en": "Oblique underside view of an assembled pavilion ring and steel ties",
+    "fr": "Vue oblique de dessous de l’anneau assemblé du pavillon et des tirants acier",
+    "es": "Vista inferior oblicua de un anillo del pabellón montado con tirantes de acero",
+    "ar": "منظر سفلي مائل لحلقة جناح مجمّعة وروابط فولاذية",
+    "pt": "Vista inferior oblíqua do anel montado e dos tirantes de aço do pavilhão"
+  },
+  "sections.3.gallery.3.caption": {
+    "en": "Looking upward from one side makes the junction of the two ring bands and diagonal ties visible.",
+    "fr": "La vue en contre-plongée d’un côté révèle la jonction des deux bandes annulaires et des tirants diagonaux.",
+    "es": "Mirar hacia arriba desde un lado permite ver el nudo de las dos bandas anulares y los tirantes diagonales.",
+    "ar": "تُظهر النظرة إلى أعلى من أحد الجانبين التقاء الشريطين الحلقيين والروابط القطرية.",
+    "pt": "Ao olhar para cima a partir de um dos lados, vê-se o encontro das duas faixas anelares com os tirantes diagonais."
+  },
+  "sections.3.navLabel": {
+    "en": "1:1 Trial Assembly",
+    "fr": "Montage d’essai 1:1",
+    "es": "Montaje de prueba 1:1",
+    "ar": "تجميع تجريبي بمقياس 1:1",
+    "pt": "Pré-montagem 1:1"
+  },
+  "sections.3.paragraphs.0": {
+    "en": "The pavilion stood at full height so the workshop team could see the curved fascia, post groups, diagonal ties and base segments as one assembly. Front and oblique views show the stepped layers of the fascia and how the vertical members relate to the base radius.",
+    "fr": "Le pavillon a été dressé sur toute sa hauteur pour examiner comme un tout le bandeau cintré, les groupes de poteaux, les tirants diagonaux et les segments du socle. Vues frontales et obliques montrent les couches en retrait du bandeau et la relation entre éléments verticaux et rayon du socle.",
+    "es": "El pabellón se levantó a toda altura para que el equipo de taller pudiera ver la fascia curva, los grupos de postes, los tirantes diagonales y los segmentos de base como un solo conjunto. Las vistas frontal y oblicua muestran las capas escalonadas de la fascia y la relación entre los elementos verticales y el radio de base.",
+    "ar": "نُصب الجناح بكامل ارتفاعه ليرى فريق الورشة شريط الواجهة المنحني ومجموعات القوائم والروابط القطرية وقطاعات القاعدة كتجميعة واحدة. تُظهر المناظر الأمامية والمائلة طبقات شريط الواجهة المتدرجة وعلاقة العناصر الرأسية بنصف قطر القاعدة.",
+    "pt": "A equipe da oficina ergueu o pavilhão em altura total para observar a testeira curva, os grupos de pilares, os tirantes diagonais e os segmentos da base como um único conjunto. As vistas frontal e oblíqua mostram as camadas escalonadas da testeira e a relação dos elementos verticais com o raio da base."
+  },
+  "sections.3.paragraphs.1": {
+    "en": "The underside views show the perimeter from inside the opening. This angle reveals changes of plane at the fascia and the way the upper bands meet the post heads.",
+    "fr": "Les vues de dessous montrent le pourtour depuis l’intérieur de la baie. Cet angle révèle les changements de plan du bandeau et la rencontre des bandes hautes avec les têtes de poteaux.",
+    "es": "Las vistas inferiores muestran el perímetro desde dentro del hueco. Este ángulo revela los cambios de plano de la fascia y el encuentro de las bandas superiores con las cabezas de poste.",
+    "ar": "تُظهر المناظر السفلية المحيط من داخل الفتحة. وتكشف هذه الزاوية تغيرات المستوى عند شريط الواجهة وكيفية التقاء الأشرطة العلوية برؤوس القوائم.",
+    "pt": "As vistas inferiores mostram o perímetro por dentro do vão. Desse ângulo, é possível observar as mudanças de plano na testeira e o encontro das faixas superiores com o topo dos pilares."
+  },
+  "sections.3.title": {
+    "en": "Assemble the complete ellipse at full height in the workshop",
+    "fr": "Monter l’ellipse complète sur toute sa hauteur en atelier",
+    "es": "Montar en taller la elipse completa a toda altura",
+    "ar": "تجميع الشكل البيضاوي كاملًا بكامل الارتفاع في الورشة",
+    "pt": "Montar a elipse completa em altura total na oficina"
+  },
+  "sections.4.gallery.0.alt": {
+    "en": "Detail of the end of the curved plinth and adjacent vertical post",
+    "fr": "Détail de l’extrémité du socle cintré et du poteau vertical voisin",
+    "es": "Detalle del extremo del zócalo curvo y el poste vertical contiguo",
+    "ar": "تفصيل نهاية القاعدة المنحنية والقائم الرأسي المجاور",
+    "pt": "Detalhe da extremidade do embasamento curvo e do pilar vertical adjacente"
+  },
+  "sections.4.gallery.0.caption": {
+    "en": "The lower return shows how the curved base terminates against the post group while the frame is still in the workshop.",
+    "fr": "Le retour bas montre comment le socle cintré s’arrête contre les poteaux alors que le cadre se trouve encore en atelier.",
+    "es": "El retorno inferior muestra cómo termina la base curva contra el grupo de postes mientras el bastidor sigue en el taller.",
+    "ar": "تُظهر الردّة السفلية كيف تنتهي القاعدة المنحنية عند مجموعة القوائم والإطار لا يزال في الورشة.",
+    "pt": "O retorno inferior mostra como a base curva termina junto ao grupo de pilares, ainda na oficina."
+  },
+  "sections.4.gallery.1.alt": {
+    "en": "Close side view of the fascia return joint at a pavilion post head",
+    "fr": "Gros plan latéral du joint de retour du bandeau en tête d’un poteau du pavillon",
+    "es": "Vista lateral cercana de la junta de retorno de fascia en la cabeza de un poste del pabellón",
+    "ar": "منظر جانبي قريب لوصلة ردّة شريط الواجهة عند رأس قائم الجناح",
+    "pt": "Detalhe lateral da junta de retorno da testeira no topo de um pilar do pavilhão"
+  },
+  "sections.4.gallery.1.caption": {
+    "en": "The close-up records the angled meeting line at the fascia return and the post head.",
+    "fr": "Le gros plan montre la ligne de jonction oblique du retour du bandeau et de la tête de poteau.",
+    "es": "El detalle registra la línea de encuentro inclinada entre el retorno de la fascia y la cabeza del poste.",
+    "ar": "توثّق اللقطة القريبة خط الالتقاء المائل عند ردّة شريط الواجهة ورأس القائم.",
+    "pt": "A foto de perto registra a linha de encontro em ângulo entre o retorno da testeira e o topo do pilar."
+  },
+  "sections.4.gallery.2.alt": {
+    "en": "Detailed view of the curved fascia trim crossing a pavilion post",
+    "fr": "Vue détaillée du profil cintré du bandeau passant devant un poteau du pavillon",
+    "es": "Detalle del remate de fascia curva al cruzar un poste del pabellón",
+    "ar": "منظر تفصيلي لحلية شريط الواجهة المنحنية وهي تعبر قائم الجناح",
+    "pt": "Detalhe do arremate curvo da testeira passando por um pilar do pavilhão"
+  },
+  "sections.4.gallery.2.caption": {
+    "en": "The junction shows the transition between the finished outer trim, curved infill panel and inner framing.",
+    "fr": "Le raccord montre la transition entre profil extérieur fini, panneau de remplissage cintré et ossature intérieure.",
+    "es": "El encuentro muestra la transición entre el remate exterior acabado, el panel curvo de relleno y el bastidor interior.",
+    "ar": "تُظهر الوصلة الانتقال بين الحلية الخارجية المشطّبة ولوح الحشوة المنحني والإطار الداخلي.",
+    "pt": "O encontro mostra a transição entre o arremate externo acabado, o painel curvo de fechamento e a estrutura interna."
+  },
+  "sections.4.gallery.3.alt": {
+    "en": "Underside view of the ring joint and paired upright ends",
+    "fr": "Vue de dessous du joint annulaire et des extrémités des montants jumelés",
+    "es": "Vista inferior de la junta del anillo y los extremos de los montantes pareados",
+    "ar": "منظر سفلي لوصلة الحلقة ونهايتي القائمين المزدوجين",
+    "pt": "Vista inferior da junta do anel e dos topos do par de montantes"
+  },
+  "sections.4.gallery.3.caption": {
+    "en": "From below, the boxed connection makes the alignment between the two ring edges and upright ends visible.",
+    "fr": "Vue de dessous, la liaison en caisson révèle l’alignement des deux rives annulaires et des extrémités des montants.",
+    "es": "Desde abajo, la conexión en cajón permite ver la alineación de los dos bordes anulares con los extremos de los montantes.",
+    "ar": "تُظهر الوصلة الصندوقية من الأسفل محاذاة حافتي الحلقة ونهايتي القائمين.",
+    "pt": "Por baixo, a ligação em caixão permite observar o alinhamento entre as duas bordas do anel e as extremidades dos montantes."
+  },
+  "sections.4.navLabel": {
+    "en": "Finish & Detail Verification",
+    "fr": "Vérification des finitions et des détails",
+    "es": "Verificación de acabados y detalles",
+    "ar": "التحقق من التشطيب والتفاصيل",
+    "pt": "Verificação dos acabamentos e detalhes"
+  },
+  "sections.4.paragraphs.0": {
+    "en": "Close workshop views show the angled fascia return and the transition from outer trim to curved infill at the post head. An underside view shows where the inner band and steel tie approach the same node.",
+    "fr": "Les gros plans d’atelier montrent le retour oblique du bandeau et la transition du profil extérieur au remplissage cintré en tête de poteau. Une vue de dessous montre la bande intérieure et le tirant acier convergeant au même nœud.",
+    "es": "Las vistas cercanas de taller muestran el retorno inclinado de fascia y la transición del remate exterior al relleno curvo en la cabeza del poste. Una vista inferior muestra dónde la banda interior y el tirante de acero se aproximan al mismo nudo.",
+    "ar": "تُظهر لقطات الورشة القريبة ردّة شريط الواجهة المائلة والانتقال من الحلية الخارجية إلى الحشوة المنحنية عند رأس القائم. ويُظهر منظر سفلي اقتراب الشريط الداخلي والرابط الفولاذي من العقدة نفسها.",
+    "pt": "As fotos de perto na oficina mostram o retorno em ângulo da testeira e a transição do arremate externo para o fechamento curvo no topo do pilar. Uma vista inferior mostra onde a faixa interna e o tirante de aço convergem para o mesmo nó."
+  },
+  "sections.4.paragraphs.1": {
+    "en": "At floor level, the curved plinth ends against a post group. This junction shows how the exposed trim returns into the foot of the upright during fit-up.",
+    "fr": "Au sol, le socle cintré s’arrête contre un groupe de poteaux. Ce raccord montre comment le profil apparent revient au pied du montant à l’ajustage.",
+    "es": "A ras de suelo, el zócalo curvo termina contra un grupo de postes. Este encuentro muestra cómo retorna el remate visto al pie del montante durante el ajuste.",
+    "ar": "عند منسوب الأرضية تنتهي القاعدة المنحنية عند مجموعة قوائم. تبيّن هذه الوصلة كيفية ارتداد الحلية المكشوفة إلى قدم القائم أثناء التجميع.",
+    "pt": "No nível do piso, o embasamento curvo termina junto a um grupo de pilares. Durante o ajuste, esse encontro mostra como o perfil aparente retorna até o pé do montante."
+  },
+  "sections.4.title": {
+    "en": "Follow the fascia return and its connections into the posts",
+    "fr": "Suivre le retour du bandeau et ses liaisons avec les poteaux",
+    "es": "Seguir el retorno de la fascia y sus conexiones con los postes",
+    "ar": "تتبّع ردّة شريط الواجهة ووصلاتها بالقوائم",
+    "pt": "Acompanhar o retorno da testeira e suas ligações com os pilares"
+  },
+  "sections.5.navLabel": {
+    "en": "Specification Checklist",
+    "fr": "Points à préciser dans le cahier des charges",
+    "es": "Lista de comprobación de especificaciones",
+    "ar": "قائمة فحص المواصفات",
+    "pt": "Lista de verificação para especificação"
+  },
+  "sections.5.paragraphs.0": {
+    "en": "An elliptical layout benefits from a coordinated plan, elevation and node sections so the visible joints can be reviewed against the hidden supports.",
+    "fr": "Sur une implantation elliptique, coordonner plan, élévation et coupes de nœuds pour examiner les joints visibles par rapport aux supports cachés.",
+    "es": "En un trazado elíptico conviene coordinar planta, alzado y secciones de nudos para revisar las juntas vistas respecto a los soportes ocultos.",
+    "ar": "يستفيد المخطط البيضاوي من تنسيق المسقط والواجهة ومقاطع العقد لمراجعة الوصلات الظاهرة مقابل الدعامات المخفية.",
+    "pt": "Para um traçado elíptico, compatibilize planta, elevação e cortes dos nós para comparar as juntas visíveis com os apoios ocultos."
+  },
+  "sections.5.points.0.text": {
+    "en": "Provide CAD or PDF plans with the oval axes, post positions and opening dimensions. Add head-node and base sections with available anchoring points.",
+    "fr": "Fournir les plans CAD ou PDF avec les axes de l’ovale, les positions de poteaux et les dimensions de la baie. Ajouter les coupes en tête et au pied et les points d’ancrage disponibles.",
+    "es": "Facilite plantas en CAD o PDF con los ejes del óvalo, posiciones de los postes y dimensiones del hueco. Añada secciones de nudos superiores y bases con los puntos de anclaje disponibles.",
+    "ar": "قدّم مساقط CAD أو PDF بمحوري الشكل البيضاوي ومواضع القوائم وأبعاد الفتحة. أضف مقاطع عقد الرؤوس والقاعدة مع نقاط التثبيت المتاحة.",
+    "pt": "Forneça plantas em CAD ou PDF com os eixos da elipse, as posições dos pilares e as dimensões do vão. Inclua cortes dos nós superiores e da base com os pontos disponíveis para ancoragem."
+  },
+  "sections.5.points.0.title": {
+    "en": "Setting-out drawings",
+    "fr": "Plans d’implantation",
+    "es": "Planos de replanteo",
+    "ar": "رسومات التوقيع المساحي",
+    "pt": "Desenhos de locação"
+  },
+  "sections.5.points.1.text": {
+    "en": "Sequence the visible split joints and set their look in the fascia sample. Confirm which junctions require access and which should read as a continuous line.",
+    "fr": "Définir la succession des joints de fractionnement apparents et fixer leur aspect sur le témoin du bandeau. Confirmer les raccords qui exigent un accès et ceux qui doivent former une ligne continue.",
+    "es": "Ordene las juntas de despiece visibles y defina su aspecto en la muestra de fascia. Confirme qué encuentros requieren acceso y cuáles deben percibirse como una línea continua.",
+    "ar": "رتّب فواصل التقسيم الظاهرة وثبّت مظهرها في عينة شريط الواجهة. أكّد نقاط الالتقاء التي تتطلب وصولًا وتلك التي ينبغي أن تبدو خطًا متصلًا.",
+    "pt": "Defina a sequência das juntas de divisão visíveis e sua aparência na amostra da testeira. Confirme quais encontros precisam ser acessíveis e quais devem apresentar uma linha contínua."
+  },
+  "sections.5.points.1.title": {
+    "en": "Finish sample and joint intent",
+    "fr": "Témoin de finition et aspect des joints",
+    "es": "Muestra de acabado y criterio de juntas",
+    "ar": "عينة التشطيب والمظهر المقصود للوصلات",
+    "pt": "Amostra de acabamento e aspecto das juntas"
+  },
+  "sections.5.points.2.text": {
+    "en": "Check delivery routes, door openings, headroom and limits on temporary supports before agreeing how to divide the ring and lower plinth for handling.",
+    "fr": "Vérifier parcours de livraison, ouvertures de portes, hauteur libre et limites des appuis provisoires avant de convenir du fractionnement de l’anneau et du socle pour la manutention.",
+    "es": "Compruebe las rutas de entrega, los huecos de puertas, la altura libre y las limitaciones de apoyos provisionales antes de acordar cómo dividir el anillo y el zócalo inferior para manipularlos.",
+    "ar": "افحص مسارات التوريد وفتحات الأبواب والخلوص الرأسي وقيود الدعامات المؤقتة قبل الاتفاق على كيفية تقسيم الحلقة والقاعدة السفلية للمناولة.",
+    "pt": "Verifique os trajetos de entrega, os vãos das portas, a altura livre e os limites de uso de apoios temporários antes de combinar como dividir o anel e o embasamento para manuseio."
+  },
+  "sections.5.points.2.title": {
+    "en": "Transport and venue access",
+    "fr": "Transport et accès au lieu",
+    "es": "Transporte y acceso al recinto",
+    "ar": "النقل والدخول إلى الموقع",
+    "pt": "Transporte e acesso ao local"
+  },
+  "sections.5.title": {
+    "en": "Specify the oval, its supports and the assembly route",
+    "fr": "Définir l’ovale, ses supports et le parcours de montage",
+    "es": "Especificar el óvalo, los apoyos y la ruta de montaje",
+    "ar": "حدّد الشكل البيضاوي ودعاماته ومسار التجميع",
+    "pt": "Especificar o contorno oval, os apoios e o trajeto de montagem"
+  },
+  "stats.0.label": {
+    "en": "Plan geometry",
+    "fr": "Géométrie en plan",
+    "es": "Geometría en planta",
+    "ar": "هندسة المسقط",
+    "pt": "Geometria em planta"
+  },
+  "stats.0.value": {
+    "en": "Elliptical",
+    "fr": "Elliptique",
+    "es": "Elíptica",
+    "ar": "بيضاوية",
+    "pt": "Elíptica"
+  },
+  "stats.1.label": {
+    "en": "Upper frame",
+    "fr": "Ossature supérieure",
+    "es": "Bastidor superior",
+    "ar": "الإطار العلوي",
+    "pt": "Estrutura superior"
+  },
+  "stats.1.value": {
+    "en": "Rolled rings and ties",
+    "fr": "Anneaux roulés et tirants",
+    "es": "Anillos curvados por rodillos y tirantes",
+    "ar": "حلقات ملفوفة بالدرافيل وروابط",
+    "pt": "Anéis calandrados e tirantes"
+  },
+  "stats.2.label": {
+    "en": "Post arrangement",
+    "fr": "Disposition des poteaux",
+    "es": "Disposición de postes",
+    "ar": "ترتيب القوائم",
+    "pt": "Disposição dos pilares"
+  },
+  "stats.2.value": {
+    "en": "Paired metal uprights",
+    "fr": "Montants métalliques jumelés",
+    "es": "Montantes metálicos pareados",
+    "ar": "قوائم معدنية مزدوجة",
+    "pt": "Montantes metálicos aos pares"
+  },
+  "stats.3.label": {
+    "en": "Assembly verification",
+    "fr": "Vérification de l’assemblage",
+    "es": "Verificación del montaje",
+    "ar": "التحقق من التجميع",
+    "pt": "Verificação da montagem"
+  },
+  "stats.3.value": {
+    "en": "1:1 workshop dry fit",
+    "fr": "Montage à blanc 1:1 en atelier",
+    "es": "Montaje en seco 1:1 en taller",
+    "ar": "تجميع جاف بالورشة بمقياس 1:1",
+    "pt": "Montagem a seco 1:1 na oficina"
+  }
+}

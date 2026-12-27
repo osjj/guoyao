@@ -4,6 +4,8 @@ import { getPublishedBlogSitemapEntries } from "@/lib/public-blog";
 import { languageAlternates, locales, localizedPath } from "@/i18n/routing";
 import { getSiteUrl } from "@/lib/site-url";
 import { getPublishedCaseStudySitemapEntries } from "@/lib/public-case-studies";
+import { translatedRevision } from "@/i18n/editorial-body";
+import type { EditorialKind } from "@/lib/editorial-seo";
 
 export const dynamic = "force-dynamic";
 
@@ -25,7 +27,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     getPublishedCaseStudySitemapEntries(),
   ]);
 
-  // CMS article bodies remain English until a full translation is available.
+  function editorialEntries(kind: EditorialKind, entries: typeof articles) {
+    return entries.flatMap((entry) => {
+      const path = `/${kind}/${entry.slug}`;
+      const translated = translatedRevision(kind, entry);
+      return (translated ? locales : (["en"] as const)).map((locale) => ({
+        url: baseUrl + localizedPath(locale, path),
+        lastModified: entry.updatedAt,
+        ...(translated && { alternates: { languages: languageAlternates(path, baseUrl) } }),
+        images: sitemapImages(entry.coverImage, baseUrl),
+      }));
+    });
+  }
+
   const pages = [
     { path: "/", image: "/images/home-projects/extra/cartier-night.webp" },
     { path: "/about", image: "https://media.guoyaometal.com/about/hero-factory.webp" },
@@ -42,15 +56,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       alternates: { languages: languageAlternates(path, baseUrl) },
       images: sitemapImages(image, baseUrl),
     }))),
-    ...caseStudies.map((study) => ({
-      url: `${baseUrl}/case-studies/${study.slug}`,
-      lastModified: study.updatedAt,
-      images: sitemapImages(study.coverImage, baseUrl),
-    })),
-    ...articles.map((article) => ({
-      url: `${baseUrl}/blog/${article.slug}`,
-      lastModified: article.updatedAt,
-      images: sitemapImages(article.coverImage, baseUrl),
-    })),
+    ...editorialEntries("case-studies", caseStudies),
+    ...editorialEntries("blog", articles),
   ];
 }

@@ -1,0 +1,674 @@
+{
+  "conclusion": {
+    "en": "This fabrication record illustrates how segmented satin stainless steel can follow a compound curve while retaining a controlled seam at full height. It is relevant to feature columns in commercial towers, public lobbies and atria. Send CAD or PDF sections with the supporting envelope, finish intent and access limits to define a useful trial-assembly scope.",
+    "fr": "Ce dossier de fabrication montre comment des segments d’inox satiné épousent une double courbure tout en gardant un joint maîtrisé sur toute la hauteur. Il concerne notamment les colonnes remarquables de tours commerciales, halls publics et atriums. Envoyez des coupes CAD ou PDF précisant le gabarit du support, la finition visée et les contraintes d’accès pour définir un montage d’essai pertinent.",
+    "es": "Este registro de fabricación ilustra cómo los segmentos de acero inoxidable satinado pueden seguir una curva compuesta manteniendo una junta controlada a toda altura. Es aplicable a columnas singulares de torres comerciales, vestíbulos públicos y atrios. Envíe secciones en CAD o PDF con el gálibo del soporte, el acabado previsto y los límites de acceso para definir un montaje de prueba útil.",
+    "ar": "يوضح سجل التصنيع هذا كيف تتبع قطاعات الفولاذ المقاوم للصدأ الساتاني منحنى مركبًا مع الحفاظ على وصلة مضبوطة بكامل الارتفاع. ينطبق ذلك على الأعمدة المميزة في الأبراج التجارية والردهات العامة والأبهاء. أرسل مقاطع بصيغة CAD أو PDF مع حدود حيز الدعم وتصور التشطيب وقيود الوصول لتحديد نطاق مفيد للتجميع التجريبي.",
+    "pt": "Este registro de fabricação mostra como segmentos de aço inox acetinado podem acompanhar uma curva composta e manter uma junta controlada em toda a altura. O exemplo se aplica a colunas de destaque em torres comerciais, saguões públicos e átrios. Envie cortes em CAD ou PDF com o envelope da estrutura de apoio, a proposta de acabamento e as restrições de acesso para definir o escopo da pré-montagem."
+  },
+  "introduction": {
+    "en": "For a commercial tower on Murray Road in Central Hong Kong, double-curved satin stainless steel skins formed a lobed column enclosure whose outline changed with height. Steel ring frames and vertical members established the shape behind the segmented skin. This workshop record follows the formed pieces through a full-height dry fit, where upright lamp arrays made surface reflections easier to read and let neighboring seams be inspected together.",
+    "fr": "Pour une tour commerciale de Murray Road à Central, Hong Kong, des parements d’inox satiné à double courbure forment une enveloppe de colonne lobée dont le contour varie avec la hauteur. Des cadres annulaires et des montants acier définissent la forme derrière le parement segmenté. Ce dossier d’atelier suit les pièces formées jusqu’au montage à blanc toute hauteur, où des rangées de lampes verticales facilitent la lecture des reflets et la comparaison des joints voisins.",
+    "es": "En una torre comercial de Murray Road, en Central, Hong Kong, las envolventes de inoxidable satinado de doble curvatura formaron un revestimiento de columna lobulado cuyo contorno cambiaba con la altura. Los bastidores anulares de acero y los elementos verticales definieron la forma detrás del revestimiento segmentado. Este registro de taller sigue las piezas conformadas hasta el montaje en seco a toda altura, donde las baterías verticales de lámparas facilitaron la lectura de los reflejos y la inspección conjunta de las juntas contiguas.",
+    "ar": "في برج تجاري على Murray Road بمنطقة Central في Hong Kong شكّلت أغلفة ساتانية مزدوجة الانحناء من الفولاذ المقاوم للصدأ كسوة عمود مفصصة يتغير محيطها مع الارتفاع. حدّدت إطارات حلقية فولاذية وعناصر رأسية الشكل خلف الكسوة المقسّمة. يتابع سجل الورشة القطع المشكّلة خلال تجميع جاف كامل الارتفاع سهّلت فيه صفوف المصابيح الرأسية تمييز انعكاسات السطح وفحص الوصلات المتجاورة معًا.",
+    "pt": "Em uma torre comercial na Murray Road, no distrito Central de Hong Kong, painéis de aço inox acetinado com dupla curvatura formaram um revestimento de coluna lobado cujo contorno variava ao longo da altura. Anéis e montantes de aço definiam a forma por trás dos painéis segmentados. Este registro de oficina acompanha as peças conformadas até a montagem a seco em altura total. Fileiras verticais de luminárias facilitaram a leitura dos reflexos na superfície e a inspeção conjunta das emendas vizinhas."
+  },
+  "relatedLinks.0.label": {
+    "en": "Double-curved fluted escalator cladding",
+    "fr": "Habillage cannelé d’escalier mécanique à double courbure",
+    "es": "Revestimiento acanalado de doble curvatura para escalera mecánica",
+    "ar": "كسوة سلم متحرك مخددة مزدوجة الانحناء",
+    "pt": "Revestimento canelado de dupla curvatura para escada rolante"
+  },
+  "relatedLinks.1.label": {
+    "en": "Architectural metalwork welding and quality control",
+    "fr": "Soudage et contrôle qualité en métallerie architecturale",
+    "es": "Soldadura y control de calidad en metalistería arquitectónica",
+    "ar": "لحام الأعمال المعدنية المعمارية وضبط الجودة",
+    "pt": "Soldagem e controle de qualidade em metalurgia arquitetônica"
+  },
+  "relatedLinks.2.label": {
+    "en": "Raw material screening for architectural metalwork",
+    "fr": "Sélection des matières premières pour la métallerie architecturale",
+    "es": "Selección de materias primas para metalistería arquitectónica",
+    "ar": "فرز الخامات للأعمال المعدنية المعمارية",
+    "pt": "Seleção de matérias-primas para metalurgia arquitetônica"
+  },
+  "relatedLinks.3.label": {
+    "en": "Metalwork assembly and fit-out",
+    "fr": "Assemblage et agencement métalliques",
+    "es": "Ensamblaje e instalación de metalistería",
+    "ar": "تجميع الأعمال المعدنية وتركيبها",
+    "pt": "Montagem e instalação de elementos metálicos"
+  },
+  "sections.0.navLabel": {
+    "en": "Project Scope",
+    "fr": "Périmètre du projet",
+    "es": "Alcance del proyecto",
+    "ar": "نطاق المشروع",
+    "pt": "Escopo do projeto"
+  },
+  "sections.0.paragraphs.0": {
+    "en": "The work covered the formed cladding and supporting framework for the architectural column enclosure. The design depended on two continuous lines through the height of the enclosure: the silhouette of the lobes and the narrow reveal between them. The record documents manufacturing, trial assembly and surface inspection in the workshop.",
+    "fr": "Les travaux couvrent l’habillage formé et l’ossature porteuse de l’enveloppe architecturale de la colonne. La conception repose sur deux lignes continues sur toute la hauteur – le contour des lobes et le joint creux étroit qui les sépare. Le dossier documente la fabrication, le montage d’essai et le contrôle de surface en atelier.",
+    "es": "El trabajo abarcó el revestimiento conformado y el bastidor de soporte de la envolvente arquitectónica de la columna. El diseño dependía de dos líneas continuas en toda su altura, la silueta de los lóbulos y la estrecha entrecalle que los separaba. El registro documenta la fabricación, el montaje de prueba y la inspección superficial en taller.",
+    "ar": "شمل العمل الكسوة المشكّلة والإطار الداعم لغلاف العمود المعماري. اعتمد التصميم على خطين مستمرين بكامل الارتفاع، هما محيط الفصوص والفاصل الغائر الضيق بينها. يوثّق السجل التصنيع والتجميع التجريبي وفحص السطح في الورشة.",
+    "pt": "O trabalho abrangeu os painéis conformados e a estrutura de apoio do revestimento arquitetônico da coluna. O projeto dependia da continuidade de duas linhas em toda a altura do conjunto, a silhueta dos lóbulos e a junta estreita rebaixada entre eles. O registro documenta a fabricação, a pré-montagem e a inspeção das superfícies na oficina."
+  },
+  "sections.0.table.caption": {
+    "en": "Column cladding systems and workshop checks",
+    "fr": "Systèmes d’habillage de colonne et contrôles en atelier",
+    "es": "Sistemas de revestimiento de columna y controles de taller",
+    "ar": "أنظمة كسوة الأعمدة وفحوص الورشة",
+    "pt": "Sistemas de revestimento da coluna e verificações na oficina"
+  },
+  "sections.0.table.headings.0": {
+    "en": "Component",
+    "fr": "Composant",
+    "es": "Componente",
+    "ar": "المكوّن",
+    "pt": "Componente"
+  },
+  "sections.0.table.headings.1": {
+    "en": "Base Material & Finish",
+    "fr": "Matériau de base et finition",
+    "es": "Material base y acabado",
+    "ar": "المادة الأساسية والتشطيب",
+    "pt": "Material de base e acabamento"
+  },
+  "sections.0.table.headings.2": {
+    "en": "Key Control Focus",
+    "fr": "Point de contrôle principal",
+    "es": "Principal aspecto de control",
+    "ar": "محور الضبط الرئيسي",
+    "pt": "Principal ponto de controle"
+  },
+  "sections.0.table.headings.3": {
+    "en": "Verification Method",
+    "fr": "Méthode de vérification",
+    "es": "Método de verificación",
+    "ar": "طريقة التحقق",
+    "pt": "Método de verificação"
+  },
+  "sections.0.table.rows.0.0": {
+    "en": "Formed skins",
+    "fr": "Parements formés",
+    "es": "Envolventes conformadas",
+    "ar": "أغلفة مشكّلة",
+    "pt": "Painéis conformados"
+  },
+  "sections.0.table.rows.0.1": {
+    "en": "Satin stainless steel",
+    "fr": "Inox satiné",
+    "es": "Acero inoxidable satinado",
+    "ar": "فولاذ مقاوم للصدأ ساتاني",
+    "pt": "Aço inox acetinado"
+  },
+  "sections.0.table.rows.0.2": {
+    "en": "Compound profile and surface reflections",
+    "fr": "Profil à double courbure et reflets de surface",
+    "es": "Perfil compuesto y reflejos superficiales",
+    "ar": "القطاع المركّب وانعكاسات السطح",
+    "pt": "Perfil composto e reflexos na superfície"
+  },
+  "sections.0.table.rows.0.3": {
+    "en": "Full-height trial fit with directional light",
+    "fr": "Montage d’essai toute hauteur sous éclairage directionnel",
+    "es": "Prueba de ajuste a toda altura con luz direccional",
+    "ar": "تركيب تجريبي كامل الارتفاع بإضاءة موجّهة",
+    "pt": "Ajuste em altura total com luz direcional"
+  },
+  "sections.0.table.rows.1.0": {
+    "en": "Ring frame and vertical framework",
+    "fr": "Cadre annulaire et ossature verticale",
+    "es": "Bastidor anular y estructura vertical",
+    "ar": "الإطار الحلقي والهيكل الرأسي",
+    "pt": "Estrutura anelar e montantes"
+  },
+  "sections.0.table.rows.1.1": {
+    "en": "Steel",
+    "fr": "Acier",
+    "es": "Acero",
+    "ar": "فولاذ",
+    "pt": "Aço"
+  },
+  "sections.0.table.rows.1.2": {
+    "en": "Support profile behind the skin",
+    "fr": "Profil du support derrière le parement",
+    "es": "Perfil de apoyo detrás de la envolvente",
+    "ar": "شكل الدعم خلف الكسوة",
+    "pt": "Perfil dos apoios por trás dos painéis"
+  },
+  "sections.0.table.rows.1.3": {
+    "en": "Exposed framework and rear-face trial views",
+    "fr": "Vues de l’ossature apparente et de l’envers du montage",
+    "es": "Bastidor descubierto y vistas posteriores de la prueba",
+    "ar": "الهيكل المكشوف ومناظر التجربة من الخلف",
+    "pt": "Vistas da estrutura exposta e da face posterior durante o ensaio"
+  },
+  "sections.0.table.rows.2.0": {
+    "en": "Vertical reveal and transverse joints",
+    "fr": "Joint creux vertical et joints transversaux",
+    "es": "Entrecalle vertical y juntas transversales",
+    "ar": "الفاصل الرأسي الغائر والوصلات العرضية",
+    "pt": "Junta vertical rebaixada e emendas transversais"
+  },
+  "sections.0.table.rows.2.1": {
+    "en": "Satin stainless steel edges with a recessed backing",
+    "fr": "Rives en inox satiné avec fond en retrait",
+    "es": "Bordes de inoxidable satinado con respaldo retranqueado",
+    "ar": "حواف فولاذ مقاوم للصدأ ساتاني ببطانة غائرة",
+    "pt": "Bordas de aço inox acetinado com fundo recuado"
+  },
+  "sections.0.table.rows.2.2": {
+    "en": "Continuous reveal and alignment across neighboring faces",
+    "fr": "Continuité du joint creux et alignement entre faces voisines",
+    "es": "Continuidad de la entrecalle y alineación de las caras contiguas",
+    "ar": "استمرارية الفاصل الغائر والمحاذاة عبر الأوجه المتجاورة",
+    "pt": "Continuidade da junta e alinhamento entre faces vizinhas"
+  },
+  "sections.0.table.rows.2.3": {
+    "en": "Close visual comparison on the standing mock-up",
+    "fr": "Comparaison visuelle rapprochée sur maquette debout",
+    "es": "Comparación visual cercana en el prototipo vertical",
+    "ar": "مقارنة بصرية عن قرب للنموذج القائم",
+    "pt": "Comparação visual de perto no protótipo em pé"
+  },
+  "sections.0.title": {
+    "en": "A lobed column enclosure with a changing cross-section",
+    "fr": "Enveloppe de colonne lobée à section variable",
+    "es": "Envolvente de columna lobulada con sección transversal variable",
+    "ar": "غلاف عمود مفصص بمقطع عرضي متغير",
+    "pt": "Revestimento lobado de coluna com seção transversal variável"
+  },
+  "sections.1.navLabel": {
+    "en": "Engineering Challenges",
+    "fr": "Défis techniques",
+    "es": "Retos de ingeniería",
+    "ar": "التحديات الهندسية",
+    "pt": "Desafios de engenharia"
+  },
+  "sections.1.paragraphs.0": {
+    "en": "The cladding narrows and widens in both directions. A small change in one panel edge can alter the silhouette and the reflection across the neighboring lobe. Fabrication and trial fitting therefore had to be considered together.",
+    "fr": "L’habillage se resserre et s’élargit dans les deux directions. Une faible modification de la rive d’un panneau peut changer le contour et le reflet sur le lobe voisin. Il a donc fallu étudier ensemble la fabrication et le montage d’essai.",
+    "es": "El revestimiento se estrecha y se ensancha en ambas direcciones. Un pequeño cambio en el borde de un panel puede alterar la silueta y el reflejo en el lóbulo contiguo. Por ello hubo que planificar conjuntamente la fabricación y el ajuste de prueba.",
+    "ar": "تضيق الكسوة وتتسع في الاتجاهين. قد يغيّر تعديل صغير بحافة لوح واحد المحيط والانعكاس عبر الفص المجاور. لذلك لزم النظر في التصنيع والتركيب التجريبي معًا.",
+    "pt": "O revestimento se estreita e se alarga nas duas direções. Uma pequena mudança na borda de um painel pode alterar a silhueta e o reflexo no lóbulo vizinho. Por isso, foi preciso planejar a fabricação e o ajuste de teste em conjunto."
+  },
+  "sections.1.points.0.text": {
+    "en": "The face was divided into formable pieces. Each piece had to follow the local curve while leaving the returns needed for the adjoining parts.",
+    "fr": "La face a été divisée en pièces pouvant être formées. Chacune devait épouser la courbe locale tout en ménageant les retours nécessaires aux pièces voisines.",
+    "es": "La cara se dividió en piezas que pudieran conformarse. Cada una debía seguir la curva local y conservar los retornos necesarios para las piezas contiguas.",
+    "ar": "قُسّم الوجه إلى قطع قابلة للتشكيل. وجب على كل قطعة تتبع الانحناء الموضعي مع ترك الردّات اللازمة للأجزاء المتاخمة.",
+    "pt": "A superfície foi dividida em peças que pudessem ser conformadas. Cada uma precisava seguir a curva local e reservar os retornos necessários ao encaixe das peças vizinhas."
+  },
+  "sections.1.points.0.title": {
+    "en": "Compound curvature",
+    "fr": "Double courbure",
+    "es": "Curvatura compuesta",
+    "ar": "الانحناء المركّب",
+    "pt": "Curvatura composta"
+  },
+  "sections.1.points.1.text": {
+    "en": "Continuous rows of inspection lamps make interruptions in the reflected line visible across a much larger area than a bench view.",
+    "fr": "Des rangées continues de lampes de contrôle révèlent les ruptures de la ligne réfléchie sur une surface bien plus étendue qu’un examen sur établi.",
+    "es": "Las hileras continuas de lámparas de inspección hacen visibles las interrupciones de la línea reflejada en una superficie mucho mayor que la que se observa sobre una mesa.",
+    "ar": "تكشف صفوف مصابيح الفحص المتصلة انقطاعات الخط المنعكس على مساحة أوسع بكثير مما تتيحه المعاينة على الطاولة.",
+    "pt": "Fileiras contínuas de luminárias de inspeção permitem detectar interrupções na linha refletida numa área muito maior do que a visível na bancada."
+  },
+  "sections.1.points.1.title": {
+    "en": "Reading waviness on satin metal",
+    "fr": "Lecture des ondulations sur métal satiné",
+    "es": "Detección de ondulaciones en metal satinado",
+    "ar": "تمييز التموج على المعدن الساتاني",
+    "pt": "Como identificar ondulações no metal acetinado"
+  },
+  "sections.1.points.2.text": {
+    "en": "The vertical reveal and the transverse panel seams meet on a surface that keeps changing angle, so the fit needs to be judged across both sides of the junction.",
+    "fr": "Le joint creux vertical et les raccords transversaux des panneaux se croisent sur une surface dont l’angle varie constamment. Il faut donc juger l’ajustement des deux côtés du raccord.",
+    "es": "La entrecalle vertical y las juntas transversales de panel confluyen en una superficie cuyo ángulo varía continuamente. El ajuste debe evaluarse a ambos lados del encuentro.",
+    "ar": "يلتقي الفاصل الرأسي الغائر بوصلات الألواح العرضية على سطح تتغير زاويته باستمرار، فيلزم تقييم التطابق على جانبي نقطة الالتقاء.",
+    "pt": "A junta vertical rebaixada e as emendas transversais dos painéis se encontram numa superfície cujo ângulo varia constantemente. É preciso avaliar o ajuste nos dois lados do encontro."
+  },
+  "sections.1.points.2.title": {
+    "en": "Seam intersections",
+    "fr": "Croisements des joints",
+    "es": "Cruces de juntas",
+    "ar": "تقاطعات الوصلات",
+    "pt": "Cruzamento das emendas"
+  },
+  "sections.1.title": {
+    "en": "Control the shape across formed pieces and narrow seams",
+    "fr": "Maîtriser la forme entre pièces formées et joints étroits",
+    "es": "Controlar la forma entre piezas conformadas y juntas estrechas",
+    "ar": "ضبط الشكل عبر القطع المشكّلة والوصلات الضيقة",
+    "pt": "Controlar a forma ao longo dos segmentos conformados e das emendas estreitas"
+  },
+  "sections.2.gallery.0.alt": {
+    "en": "Formed curved stainless steel segments standing on the workshop floor",
+    "fr": "Segments cintrés en inox formé dressés sur le sol de l’atelier",
+    "es": "Segmentos curvos de acero inoxidable conformados y colocados en vertical en el suelo del taller",
+    "ar": "قطاعات مشكّلة من الفولاذ المقاوم للصدأ المنحني قائمة على أرض الورشة",
+    "pt": "Segmentos curvos de aço inox conformados, em pé no piso da oficina"
+  },
+  "sections.2.gallery.0.caption": {
+    "en": "The formed skins vary in curvature and return depth as the cladding profile narrows.",
+    "fr": "La courbure et la profondeur des retours des parements formés évoluent à mesure que le profil de l’habillage se resserre.",
+    "es": "La curvatura y la profundidad de retorno de las envolventes conformadas varían a medida que se estrecha el perfil del revestimiento.",
+    "ar": "تختلف انحناءات الأغلفة المشكّلة وأعماق ردّاتها مع تضاؤل عرض قطاع الكسوة.",
+    "pt": "À medida que o perfil do revestimento se estreita, variam a curvatura dos painéis e a profundidade dos retornos."
+  },
+  "sections.2.gallery.1.alt": {
+    "en": "Curved sheet metal pieces laid out on the floor",
+    "fr": "Pièces de tôle cintrées disposées au sol",
+    "es": "Piezas curvas de chapa metálica distribuidas sobre el suelo",
+    "ar": "قطع صفائح معدنية منحنية موزّعة على الأرض",
+    "pt": "Peças curvas de chapa metálica dispostas no piso"
+  },
+  "sections.2.gallery.1.caption": {
+    "en": "Individual sheet pieces show how the compound profile is broken into workable segments.",
+    "fr": "Les différentes tôles montrent le fractionnement du profil à double courbure en segments réalisables.",
+    "es": "Las piezas individuales de chapa muestran cómo se divide el perfil compuesto en segmentos viables de fabricar.",
+    "ar": "تُظهر قطع الصفائح المنفردة تقسيم القطاع المركّب إلى أجزاء قابلة للتشغيل.",
+    "pt": "As chapas individuais mostram como o perfil composto foi dividido em segmentos viáveis para fabricação."
+  },
+  "sections.2.gallery.2.alt": {
+    "en": "Curved sheet metal return with its exposed flange",
+    "fr": "Retour cintré en tôle avec aile apparente",
+    "es": "Retorno de chapa metálica curva con pestaña expuesta",
+    "ar": "ردّة صفيحة معدنية منحنية بشفتها المكشوفة",
+    "pt": "Retorno curvo de chapa metálica com aba exposta"
+  },
+  "sections.2.gallery.2.caption": {
+    "en": "A formed return shows the depth and curvature of the edge before trial fit.",
+    "fr": "Un retour formé montre la profondeur et la courbure de la rive avant l’essai.",
+    "es": "El retorno conformado muestra la profundidad y la curvatura del borde antes del ajuste de prueba.",
+    "ar": "توضّح ردّة مشكّلة عمق الحافة وانحناءها قبل التركيب التجريبي.",
+    "pt": "Um retorno conformado mostra a profundidade e a curvatura da borda antes do ajuste de teste."
+  },
+  "sections.2.gallery.3.alt": {
+    "en": "Part-formed stainless steel skin panels with reference marks",
+    "fr": "Panneaux inox partiellement formés portant des repères",
+    "es": "Paneles de revestimiento de inoxidable parcialmente conformados con marcas de referencia",
+    "ar": "ألواح كسوة من الفولاذ المقاوم للصدأ مشكّلة جزئيًا بعلامات مرجعية",
+    "pt": "Painéis de aço inox parcialmente conformados com marcas de referência"
+  },
+  "sections.2.gallery.3.caption": {
+    "en": "Workshop marks remain visible on the formed pieces before surface finishing.",
+    "fr": "Les marques d’atelier restent visibles sur les pièces formées avant finition.",
+    "es": "Las marcas de taller siguen visibles en las piezas conformadas antes del acabado superficial.",
+    "ar": "تظل علامات الورشة ظاهرة على القطع المشكّلة قبل تشطيب السطح.",
+    "pt": "As marcações de oficina ainda aparecem nas peças conformadas antes do acabamento superficial."
+  },
+  "sections.2.gallery.4.alt": {
+    "en": "Upright steel column framework inside assembly scaffolding",
+    "fr": "Ossature acier de colonne dressée dans l’échafaudage de montage",
+    "es": "Bastidor vertical de acero de la columna dentro del andamio de montaje",
+    "ar": "إطار عمود فولاذي قائم داخل سقالة التجميع",
+    "pt": "Estrutura vertical de aço da coluna dentro do andaime de montagem"
+  },
+  "sections.2.gallery.4.caption": {
+    "en": "The steel ring framework and vertical members establish the shape behind the stainless skin.",
+    "fr": "Les cadres annulaires acier et les montants verticaux définissent la forme derrière le parement inox.",
+    "es": "El bastidor anular de acero y los elementos verticales definen la forma detrás de la envolvente inoxidable.",
+    "ar": "يحدّد الهيكل الحلقي الفولاذي والعناصر الرأسية الشكل خلف كسوة الفولاذ المقاوم للصدأ.",
+    "pt": "A estrutura anelar de aço e os montantes definem a forma por trás do revestimento de inox."
+  },
+  "sections.2.gallery.5.alt": {
+    "en": "Rear view of the curved stainless skin and steel support grid",
+    "fr": "Vue arrière du parement inox cintré et de la trame porteuse acier",
+    "es": "Vista posterior de la envolvente curva de inoxidable y la retícula de apoyo de acero",
+    "ar": "منظر خلفي لكسوة الفولاذ المقاوم للصدأ المنحنية وشبكة الدعم الفولاذية",
+    "pt": "Vista traseira do painel curvo de inox e da malha de apoio de aço"
+  },
+  "sections.2.gallery.5.caption": {
+    "en": "The rear view shows how the support grid follows the curved face from behind.",
+    "fr": "La vue arrière montre comment la trame porteuse épouse le dos de la face cintrée.",
+    "es": "La vista posterior muestra cómo la retícula de apoyo sigue la cara curva desde atrás.",
+    "ar": "يُظهر المنظر الخلفي كيف تتبع شبكة الدعم الوجه المنحني من الخلف.",
+    "pt": "A vista traseira mostra como a malha de apoio acompanha a face curva por trás."
+  },
+  "sections.2.navLabel": {
+    "en": "Fabrication & Substructure",
+    "fr": "Fabrication et sous-structure",
+    "es": "Fabricación y subestructura",
+    "ar": "التصنيع والهيكل الفرعي",
+    "pt": "Fabricação e subestrutura"
+  },
+  "sections.2.paragraphs.0": {
+    "en": "The compound face was divided into sheet segments with different profiles and return depths. The workshop photographs show the individual formed pieces and their edges before they were fitted into the standing cladding assembly.",
+    "fr": "La face à double courbure est divisée en segments de tôle aux profils et profondeurs de retour variés. Les photos d’atelier montrent les pièces formées et leurs rives avant intégration dans l’habillage dressé.",
+    "es": "La cara de curvatura compuesta se dividió en segmentos de chapa de distintos perfiles y profundidades de retorno. Las fotografías de taller muestran las piezas conformadas y sus bordes antes de ajustarlas en el conjunto de revestimiento vertical.",
+    "ar": "قُسّم الوجه المركّب إلى قطاعات صفائح مختلفة الأشكال وأعماق الردّات. تبيّن صور الورشة القطع المشكّلة المنفردة وحوافها قبل تركيبها ضمن تجميعة الكسوة القائمة.",
+    "pt": "A superfície de curvatura composta foi dividida em segmentos de chapa com perfis e profundidades de retorno diferentes. As fotos da oficina mostram cada peça conformada e suas bordas antes do encaixe no conjunto vertical do revestimento."
+  },
+  "sections.2.paragraphs.1": {
+    "en": "The steel ring frame sets the cross-section at successive levels. Vertical members connect those levels, and the rear view shows the support grid behind the curved skin.",
+    "fr": "L’ossature annulaire acier fixe la section aux niveaux successifs. Les montants verticaux relient ces niveaux. La vue arrière montre la trame porteuse derrière le parement cintré.",
+    "es": "El bastidor anular de acero fija la sección transversal a distintas alturas. Los elementos verticales conectan esos niveles y la vista posterior muestra la retícula de apoyo detrás de la envolvente curva.",
+    "ar": "يضبط الإطار الحلقي الفولاذي المقطع العرضي عند مناسيب متتالية. تصل العناصر الرأسية بين هذه المناسيب، ويُظهر المنظر الخلفي شبكة الدعم خلف الكسوة المنحنية.",
+    "pt": "Os anéis de aço definem a seção transversal em níveis sucessivos. Montantes ligam esses níveis, e a vista traseira mostra a malha de apoio por trás do revestimento curvo."
+  },
+  "sections.2.title": {
+    "en": "Formed skin segments over an internal steel framework",
+    "fr": "Segments de parement formés sur ossature intérieure acier",
+    "es": "Segmentos de revestimiento conformados sobre un bastidor interior de acero",
+    "ar": "قطاعات كسوة مشكّلة فوق هيكل فولاذي داخلي",
+    "pt": "Segmentos conformados sobre uma estrutura interna de aço"
+  },
+  "sections.3.gallery.0.alt": {
+    "en": "Full-height curved stainless steel mock-ups beside inspection lights",
+    "fr": "Maquettes inox cintrées toute hauteur près de l’éclairage de contrôle",
+    "es": "Prototipos curvos de inoxidable a toda altura junto a las luces de inspección",
+    "ar": "نماذج منحنية كاملة الارتفاع من الفولاذ المقاوم للصدأ بجانب أضواء الفحص",
+    "pt": "Protótipos curvos de aço inox em altura total junto às luzes de inspeção"
+  },
+  "sections.3.gallery.0.caption": {
+    "en": "The full-height mock-ups stand upright in the workshop beside vertical rows of inspection lamps.",
+    "fr": "Les maquettes toute hauteur se dressent en atelier à côté de rangées verticales de lampes de contrôle.",
+    "es": "Los prototipos a toda altura se mantienen en vertical en el taller junto a hileras verticales de lámparas de inspección.",
+    "ar": "تنتصب النماذج كاملة الارتفاع في الورشة بجانب صفوف رأسية من مصابيح الفحص.",
+    "pt": "Os protótipos em altura total estão em pé na oficina, ao lado de fileiras verticais de luminárias de inspeção."
+  },
+  "sections.3.gallery.1.alt": {
+    "en": "Satin steel column mock-up between workshop inspection light arrays",
+    "fr": "Maquette de colonne en acier satiné entre les rampes d’éclairage de contrôle de l’atelier",
+    "es": "Prototipo de columna de acero satinado entre baterías de luces de inspección en taller",
+    "ar": "نموذج عمود فولاذي ساتاني بين مجموعات أضواء الفحص بالورشة",
+    "pt": "Protótipo de coluna de aço acetinado entre fileiras de luminárias de inspeção na oficina"
+  },
+  "sections.3.gallery.1.caption": {
+    "en": "The upright form is viewed across its height under directional lighting to make surface waviness easier to see.",
+    "fr": "La forme dressée est examinée sur toute la hauteur sous éclairage directionnel pour mieux distinguer les ondulations de surface.",
+    "es": "Se observa la forma erguida a lo largo de toda su altura con iluminación direccional para facilitar la detección de ondulaciones superficiales.",
+    "ar": "يُعايَن الشكل القائم على امتداد ارتفاعه تحت إضاءة موجّهة لتسهيل رؤية تموج السطح.",
+    "pt": "A equipe observa toda a altura da peça na vertical sob luz direcional para identificar com mais facilidade ondulações na superfície."
+  },
+  "sections.3.gallery.2.alt": {
+    "en": "Slender side profile of a column mock-up on a temporary support",
+    "fr": "Profil latéral élancé d’une maquette de colonne sur support provisoire",
+    "es": "Perfil lateral esbelto de un prototipo de columna sobre un apoyo provisional",
+    "ar": "منظر جانبي نحيل لنموذج عمود على دعامة مؤقتة",
+    "pt": "Perfil lateral esbelto de um protótipo de coluna sobre apoio provisório"
+  },
+  "sections.3.gallery.2.caption": {
+    "en": "The side view shows the change in envelope along the height of the curved skin.",
+    "fr": "La vue latérale montre la variation de l’enveloppe sur la hauteur du parement cintré.",
+    "es": "La vista lateral muestra la variación del contorno a lo largo de la altura de la envolvente curva.",
+    "ar": "يُظهر المنظر الجانبي تغيّر الحدود الخارجية على ارتفاع الكسوة المنحنية.",
+    "pt": "A vista lateral mostra como o contorno varia ao longo da altura do revestimento curvo."
+  },
+  "sections.3.gallery.3.alt": {
+    "en": "Front view of the full-height lobed stainless steel mock-up",
+    "fr": "Vue de face de la maquette inox lobée toute hauteur",
+    "es": "Vista frontal del prototipo lobulado de inoxidable a toda altura",
+    "ar": "منظر أمامي لنموذج مفصّص كامل الارتفاع من الفولاذ المقاوم للصدأ",
+    "pt": "Vista frontal do protótipo lobado de aço inox em altura total"
+  },
+  "sections.3.gallery.3.caption": {
+    "en": "The vertical reveal and transverse joints can be read together when the lobed panels are stood upright.",
+    "fr": "Les panneaux lobés dressés permettent d’examiner ensemble le joint creux vertical et les joints transversaux.",
+    "es": "Con los paneles lobulados en vertical se aprecian a la vez la entrecalle vertical y las juntas transversales.",
+    "ar": "يمكن تمييز الفاصل الرأسي الغائر والوصلات العرضية معًا عند نصب الألواح المفصصة رأسيًا.",
+    "pt": "Com os painéis lobados na vertical, é possível observar em conjunto a junta vertical rebaixada e as emendas transversais."
+  },
+  "sections.3.gallery.4.alt": {
+    "en": "Column shell during trial fit with the lower area open",
+    "fr": "Coque de colonne en cours de montage d’essai avec partie basse ouverte",
+    "es": "Envolvente de columna durante la prueba de ajuste con la zona inferior abierta",
+    "ar": "غلاف عمود أثناء التركيب التجريبي مع ترك الجزء السفلي مفتوحًا",
+    "pt": "Revestimento da coluna durante o ajuste de teste com a parte inferior aberta"
+  },
+  "sections.3.gallery.4.caption": {
+    "en": "The open lower area shows the relationship between the curved cover and the framework beneath it.",
+    "fr": "L’ouverture basse montre le rapport entre l’habillage cintré et l’ossature sous-jacente.",
+    "es": "La abertura inferior muestra la relación entre la cubierta curva y el bastidor que la sostiene.",
+    "ar": "يُظهر الجزء السفلي المفتوح العلاقة بين الغطاء المنحني والهيكل تحته.",
+    "pt": "A abertura inferior mostra a relação entre o revestimento curvo e a estrutura por baixo dele."
+  },
+  "sections.3.navLabel": {
+    "en": "1:1 Trial Assembly",
+    "fr": "Montage d’essai 1:1",
+    "es": "Montaje de prueba 1:1",
+    "ar": "تجميع تجريبي بمقياس 1:1",
+    "pt": "Pré-montagem 1:1"
+  },
+  "sections.3.paragraphs.0": {
+    "en": "The full-height mock-ups stood on temporary workshop supports alongside vertical arrays of inspection lamps. Viewed across the face and in profile, the reflected bands showed where to look closely for waviness, changes in curvature or discontinuities across panel joints.",
+    "fr": "Les maquettes toute hauteur se dressaient sur des supports provisoires d’atelier le long de rampes verticales de lampes de contrôle. De face et de profil, les bandes réfléchies indiquaient où chercher de près ondulations, changements de courbure ou ruptures aux joints de panneaux.",
+    "es": "Los prototipos a toda altura se colocaron sobre apoyos provisionales de taller junto a baterías verticales de lámparas de inspección. Vistas de frente y de perfil, las franjas reflejadas indicaban dónde examinar de cerca posibles ondulaciones, cambios de curvatura o discontinuidades entre juntas de paneles.",
+    "ar": "انتصبت النماذج كاملة الارتفاع على دعامات مؤقتة في الورشة بجوار صفوف رأسية من مصابيح الفحص. عند المعاينة عبر الوجه ومن الجانب دلّت أشرطة الانعكاس على مواضع التدقيق لكشف التموج أو تغير الانحناء أو انقطاع الخطوط عند فواصل الألواح.",
+    "pt": "Os protótipos em altura total ficaram sobre apoios provisórios na oficina junto a fileiras verticais de luminárias de inspeção. De frente e de perfil, as faixas refletidas indicavam onde examinar de perto possíveis ondulações, variações de curvatura ou descontinuidades nas juntas entre painéis."
+  },
+  "sections.3.paragraphs.1": {
+    "en": "The workshop video walks from the satin shell to the adjacent scaffolding and exposed framework. Together with the photos, it shows how the skin and the supporting geometry were brought together at full scale.",
+    "fr": "La vidéo d’atelier passe de la coque satinée à l’échafaudage voisin et à l’ossature apparente. Avec les photos, elle montre comment parement et géométrie porteuse ont été réunis à grandeur nature.",
+    "es": "El vídeo de taller recorre desde la envolvente satinada hasta el andamio contiguo y el bastidor expuesto. Junto con las fotos, muestra cómo se ajustaron a escala real la envolvente y la geometría de soporte.",
+    "ar": "ينتقل تصوير الورشة من الغلاف الساتاني إلى السقالة المجاورة والهيكل المكشوف. ويوضح مع الصور كيفية الجمع بين الكسوة وهندسة الدعم بالحجم الكامل.",
+    "pt": "O vídeo da oficina percorre o revestimento acetinado até o andaime vizinho e a estrutura exposta. Junto com as fotos, mostra o encaixe entre os painéis e a geometria de suporte em escala real."
+  },
+  "sections.3.title": {
+    "en": "Stand the assembly upright and read it under directional light",
+    "fr": "Dresser l’ensemble et l’examiner sous éclairage directionnel",
+    "es": "Colocar el conjunto en vertical y observarlo bajo luz direccional",
+    "ar": "انصب التجميعة رأسيًا وعاينها تحت إضاءة موجّهة",
+    "pt": "Erguer o conjunto e examiná-lo sob luz direcional"
+  },
+  "sections.3.video.caption": {
+    "en": "Workshop footage of the upright satin stainless steel cladding shells beside the vertical inspection lights.",
+    "fr": "Vidéo d’atelier des coques d’habillage en inox satiné dressées près des éclairages verticaux de contrôle.",
+    "es": "Vídeo de taller de las envolventes de inoxidable satinado en vertical junto a las luces verticales de inspección.",
+    "ar": "مشاهد من الورشة لأغلفة الكسوة الساتانية القائمة من الفولاذ المقاوم للصدأ بجوار أضواء الفحص الرأسية.",
+    "pt": "Vídeo da oficina com os revestimentos de aço inox acetinado em pé junto às luzes verticais de inspeção."
+  },
+  "sections.3.video.title": {
+    "en": "Full-Height Column Cladding Trial Assembly",
+    "fr": "Montage d’essai toute hauteur d’un habillage de colonne",
+    "es": "Montaje de prueba a toda altura del revestimiento de columna",
+    "ar": "تجميع تجريبي لكسوة عمود بكامل الارتفاع",
+    "pt": "Pré-montagem do revestimento da coluna em altura total"
+  },
+  "sections.4.gallery.0.alt": {
+    "en": "Close view of inspection-light reflections on satin stainless steel",
+    "fr": "Gros plan des reflets de l’éclairage de contrôle sur l’inox satiné",
+    "es": "Detalle de los reflejos de las luces de inspección en el inoxidable satinado",
+    "ar": "لقطة قريبة لانعكاسات أضواء الفحص على فولاذ مقاوم للصدأ ساتاني",
+    "pt": "Detalhe dos reflexos das luzes de inspeção no aço inox acetinado"
+  },
+  "sections.4.gallery.0.caption": {
+    "en": "Glancing light traces the compound curve and reveals changes in the satin surface.",
+    "fr": "La lumière rasante dessine la double courbure et révèle les variations de la surface satinée.",
+    "es": "La luz rasante recorre la curva compuesta y revela cambios en la superficie satinada.",
+    "ar": "يتتبّع الضوء المماسي المنحنى المركّب ويكشف تغيرات السطح الساتاني.",
+    "pt": "A luz rasante acompanha a curva composta e revela variações na superfície acetinada."
+  },
+  "sections.4.gallery.1.alt": {
+    "en": "Base of two curved stainless skins and an adjacent return piece",
+    "fr": "Pied de deux parements inox cintrés et pièce de retour voisine",
+    "es": "Base de dos envolventes curvas de inoxidable y una pieza de retorno contigua",
+    "ar": "قاعدة غلافين منحنيين من الفولاذ المقاوم للصدأ وقطعة ردّة مجاورة",
+    "pt": "Base de dois painéis curvos de inox e peça de retorno adjacente"
+  },
+  "sections.4.gallery.1.caption": {
+    "en": "The lower detail shows where the skin returns narrow toward the floor beside an adjacent formed piece.",
+    "fr": "Le détail bas montre les retours des parements se rétrécissant vers le sol à côté d’une pièce formée voisine.",
+    "es": "El detalle inferior muestra dónde se estrechan los retornos hacia el suelo junto a una pieza conformada adyacente.",
+    "ar": "يُظهر التفصيل السفلي موضع تضيق ردّات الكسوة نحو الأرضية بجانب قطعة مشكّلة مجاورة.",
+    "pt": "O detalhe inferior mostra onde os retornos dos painéis se estreitam em direção ao piso junto a uma peça conformada vizinha."
+  },
+  "sections.4.gallery.2.alt": {
+    "en": "Close view of horizontal stainless steel joints meeting a vertical reveal",
+    "fr": "Gros plan des joints horizontaux de l’inox rejoignant un joint creux vertical",
+    "es": "Detalle del encuentro de juntas horizontales de inoxidable con una entrecalle vertical",
+    "ar": "لقطة قريبة لوصلات أفقية من الفولاذ المقاوم للصدأ تلتقي بفاصل رأسي غائر",
+    "pt": "Detalhe do encontro das juntas horizontais de aço inox com uma junta vertical rebaixada"
+  },
+  "sections.4.gallery.2.caption": {
+    "en": "The transverse joints approach the recessed vertical seam from both sides of the curved face.",
+    "fr": "Les joints transversaux rejoignent le joint vertical en retrait de part et d’autre de la face cintrée.",
+    "es": "Las juntas transversales se aproximan a la junta vertical rehundida desde ambos lados de la cara curva.",
+    "ar": "تقترب الوصلات العرضية من الفاصل الرأسي الغائر من جانبي الوجه المنحني.",
+    "pt": "As juntas transversais se aproximam da emenda vertical rebaixada pelos dois lados da face curva."
+  },
+  "sections.4.gallery.3.alt": {
+    "en": "Recessed strip behind a close joint between formed stainless steel faces",
+    "fr": "Bande en retrait derrière un joint serré entre deux faces d’inox formées",
+    "es": "Tira retranqueada detrás de una junta ajustada entre caras de inoxidable conformado",
+    "ar": "شريط غائر خلف وصلة ضيقة بين وجهين مشكّلين من الفولاذ المقاوم للصدأ",
+    "pt": "Tira recuada atrás de uma junta estreita entre faces conformadas de aço inox"
+  },
+  "sections.4.gallery.3.caption": {
+    "en": "The close-up shows the recessed strip between adjacent formed skins and the line it creates.",
+    "fr": "Le gros plan montre la bande en retrait entre deux parements formés voisins et la ligne qu’elle dessine.",
+    "es": "El detalle muestra la tira retranqueada entre envolventes conformadas contiguas y la línea que genera.",
+    "ar": "تُظهر اللقطة القريبة الشريط الغائر بين غلافين مشكّلين متجاورين والخط الذي يرسمه.",
+    "pt": "A foto de perto mostra a tira recuada entre painéis conformados adjacentes e a linha que ela cria."
+  },
+  "sections.4.navLabel": {
+    "en": "Surface & Joint Details",
+    "fr": "Détails de surface et de joint",
+    "es": "Detalles de superficie y juntas",
+    "ar": "تفاصيل السطح والوصلات",
+    "pt": "Detalhes de superfície e juntas"
+  },
+  "sections.4.paragraphs.0": {
+    "en": "Close views of the standing mock-up show the backing strip recessed between the curved skins and the transverse seams approaching it from each side. The same views also show how the satin grain and reflected light read over the joint.",
+    "fr": "Les gros plans de la maquette debout montrent la bande de fond en retrait entre parements cintrés et les joints transversaux qui la rejoignent de chaque côté. Ces vues révèlent aussi le grain satiné et le passage du reflet au droit du joint.",
+    "es": "Las vistas cercanas del prototipo vertical muestran la tira de respaldo retranqueada entre las envolventes curvas y las juntas transversales que llegan a ella por ambos lados. También muestran cómo se perciben la veta satinada y la luz reflejada al cruzar la junta.",
+    "ar": "تُظهر اللقطات القريبة للنموذج القائم شريط البطانة الغائر بين الأغلفة المنحنية والوصلات العرضية المقتربة منه من الجانبين. وتوضح المناظر ذاتها مظهر الخطوط الساتانية والضوء المنعكس عبر الوصلة.",
+    "pt": "As fotos de perto do protótipo em pé mostram a tira de fundo recuada entre os painéis curvos e as emendas transversais que chegam a ela pelos dois lados. As mesmas vistas mostram a aparência do grão acetinado e da luz refletida na região da junta."
+  },
+  "sections.4.paragraphs.1": {
+    "en": "At the bottom of the assembly, the curved faces draw together near the floor. That part of the trial makes the relationship between the main skin and the adjacent return visible.",
+    "fr": "En bas de l’ensemble, les faces cintrées se rapprochent au niveau du sol. Cette partie de l’essai révèle le rapport entre le parement principal et le retour adjacent.",
+    "es": "En la parte inferior del conjunto, las caras curvas se aproximan cerca del suelo. Esta zona de la prueba permite ver la relación entre la envolvente principal y el retorno contiguo.",
+    "ar": "في أسفل التجميعة تتقارب الأوجه المنحنية قرب الأرضية. يُبرز هذا الجزء من التجربة العلاقة بين الكسوة الرئيسية والردّة المجاورة.",
+    "pt": "Na parte inferior do conjunto, as faces curvas se aproximam junto ao piso. Essa etapa do ensaio revela a relação entre o painel principal e o retorno vizinho."
+  },
+  "sections.4.title": {
+    "en": "Satin reflections and the recessed joint between lobes",
+    "fr": "Reflets satinés et joint en retrait entre les lobes",
+    "es": "Reflejos satinados y junta rehundida entre lóbulos",
+    "ar": "الانعكاسات الساتانية والفاصل الغائر بين الفصوص",
+    "pt": "Reflexos acetinados e junta rebaixada entre lóbulos"
+  },
+  "sections.5.navLabel": {
+    "en": "Specification Checklist",
+    "fr": "Points à préciser dans le cahier des charges",
+    "es": "Lista de comprobación de especificaciones",
+    "ar": "قائمة فحص المواصفات",
+    "pt": "Lista de verificação para especificação"
+  },
+  "sections.5.paragraphs.0": {
+    "en": "Set out the geometry and the visual acceptance method in the same brief. A sample can establish the satin finish while a representative full-scale assembly shows how the light and seams read across the curve.",
+    "fr": "Définir la géométrie et la méthode de réception visuelle dans le même document. Un échantillon peut fixer le satiné tandis qu’un assemblage représentatif grandeur nature montre comment la lumière et les joints se lisent sur la courbe.",
+    "es": "Defina la geometría y el método de aceptación visual en el mismo encargo. Una muestra permite fijar el acabado satinado y un conjunto representativo a escala real muestra cómo se perciben la luz y las juntas a lo largo de la curva.",
+    "ar": "حدّد الهندسة وطريقة الاستلام البصري في الموجز نفسه. يمكن لعينة أن تحسم التشطيب الساتاني، وتُظهر تجميعة ممثلة بالحجم الكامل مظهر الإضاءة والوصلات عبر المنحنى.",
+    "pt": "Defina a geometria e o método de aceitação visual no mesmo documento. Uma amostra pode estabelecer o acabamento acetinado e uma montagem representativa em escala real mostra o efeito da luz e das emendas ao longo da curva."
+  },
+  "sections.5.points.0.text": {
+    "en": "Provide a CAD or STEP model with section cuts at key heights, the structural column envelope and any floor or ceiling interfaces. Mark where visible joints and removable access panels may occur.",
+    "fr": "Fournir un modèle CAD ou STEP avec coupes aux hauteurs clés, gabarit de la colonne structurelle et interfaces avec sol ou plafond. Marquer les emplacements possibles des joints apparents et des panneaux de visite amovibles.",
+    "es": "Facilite un modelo CAD o STEP con secciones a alturas clave, el gálibo de la columna estructural y los encuentros con suelo o techo. Marque las posibles posiciones de juntas vistas y registros desmontables.",
+    "ar": "قدّم نموذج CAD أو STEP بمقاطع عند الارتفاعات الرئيسية وحدود حيز العمود الإنشائي وأي التقاء بالأرضية أو السقف. حدّد المواضع المحتملة للوصلات الظاهرة وألواح الوصول القابلة للفك.",
+    "pt": "Forneça um modelo CAD ou STEP com cortes em alturas importantes, o envelope da coluna estrutural e os encontros com piso ou forro. Marque as possíveis posições das juntas aparentes e dos painéis de acesso removíveis."
+  },
+  "sections.5.points.0.title": {
+    "en": "Geometry files and setting-out",
+    "fr": "Fichiers de géométrie et implantation",
+    "es": "Archivos de geometría y replanteo",
+    "ar": "ملفات الهندسة والتوقيع المساحي",
+    "pt": "Arquivos de geometria e locação"
+  },
+  "sections.5.points.1.text": {
+    "en": "Identify the desired satin grain direction, proposed seam treatment and viewing conditions. Agree what the owner will review in the sample and what needs to be seen at full scale.",
+    "fr": "Préciser le sens souhaité du grain satiné, le traitement proposé des joints et les conditions d’observation. Convenir des aspects que le maître d’ouvrage examinera sur échantillon et de ceux à voir grandeur nature.",
+    "es": "Identifique el sentido de veta satinada deseado, el tratamiento de junta propuesto y las condiciones de observación. Acuerde qué revisará la propiedad en la muestra y qué necesita ver a escala real.",
+    "ar": "حدّد الاتجاه المطلوب للخطوط الساتانية والمعالجة المقترحة للوصلات وظروف المشاهدة. اتفق على ما سيراجعه المالك في العينة وما يلزم رؤيته بالحجم الكامل.",
+    "pt": "Indique a direção desejada do grão acetinado, o tratamento proposto para as juntas e as condições de observação. Combine o que o proprietário avaliará na amostra e o que precisa ser visto em escala real."
+  },
+  "sections.5.points.1.title": {
+    "en": "Finish sample and mock-up lighting",
+    "fr": "Témoin de finition et éclairage de la maquette",
+    "es": "Muestra de acabado e iluminación del prototipo",
+    "ar": "عينة التشطيب وإضاءة النموذج",
+    "pt": "Amostra de acabamento e iluminação do protótipo"
+  },
+  "sections.5.points.2.text": {
+    "en": "Provide the maximum transport envelope, unloading route, lifting access and erection clearances before setting segment lengths and dividing lines.",
+    "fr": "Indiquer le gabarit maximal de transport, le parcours de déchargement, l’accès au levage et les dégagements de montage avant d’arrêter les longueurs de segments et les lignes de fractionnement.",
+    "es": "Indique el gálibo máximo de transporte, la ruta de descarga, el acceso de izado y las holguras de montaje antes de fijar longitudes de segmentos y líneas de división.",
+    "ar": "قدّم الحدود القصوى لأبعاد النقل ومسار التفريغ وإمكانية الوصول للرفع وخلوصات التركيب قبل تحديد أطوال القطاعات وخطوط التقسيم.",
+    "pt": "Antes de definir comprimentos dos segmentos e linhas de divisão, informe as dimensões máximas para transporte, o trajeto de descarga, o acesso para içamento e as folgas de montagem."
+  },
+  "sections.5.points.2.title": {
+    "en": "Handling and installation interfaces",
+    "fr": "Interfaces de manutention et de pose",
+    "es": "Manipulación y encuentros de instalación",
+    "ar": "نقاط التقاء المناولة والتركيب",
+    "pt": "Manuseio e interfaces de instalação"
+  },
+  "sections.5.title": {
+    "en": "What to include in a compound-curved cladding brief",
+    "fr": "Contenu du cahier des charges d’un habillage à double courbure",
+    "es": "Qué incluir en un encargo de revestimiento de curvatura compuesta",
+    "ar": "ما الذي يتضمنه موجز كسوة مركبة الانحناء؟",
+    "pt": "O que incluir no programa de um revestimento de curvatura composta"
+  },
+  "stats.0.label": {
+    "en": "Cladding geometry",
+    "fr": "Géométrie de l’habillage",
+    "es": "Geometría del revestimiento",
+    "ar": "هندسة الكسوة",
+    "pt": "Geometria do revestimento"
+  },
+  "stats.0.value": {
+    "en": "Double-curved skins",
+    "fr": "Parements à double courbure",
+    "es": "Envolventes de doble curvatura",
+    "ar": "أغلفة مزدوجة الانحناء",
+    "pt": "Painéis de dupla curvatura"
+  },
+  "stats.1.label": {
+    "en": "Exposed surface",
+    "fr": "Surface apparente",
+    "es": "Superficie vista",
+    "ar": "السطح المكشوف",
+    "pt": "Superfície exposta"
+  },
+  "stats.1.value": {
+    "en": "Satin stainless steel",
+    "fr": "Inox satiné",
+    "es": "Acero inoxidable satinado",
+    "ar": "فولاذ مقاوم للصدأ ساتاني",
+    "pt": "Aço inox acetinado"
+  },
+  "stats.2.label": {
+    "en": "Internal support",
+    "fr": "Support interne",
+    "es": "Soporte interior",
+    "ar": "الدعم الداخلي",
+    "pt": "Suporte interno"
+  },
+  "stats.2.value": {
+    "en": "Steel ring frames",
+    "fr": "Cadres annulaires acier",
+    "es": "Bastidores anulares de acero",
+    "ar": "إطارات حلقية فولاذية",
+    "pt": "Anéis estruturais de aço"
+  },
+  "stats.3.label": {
+    "en": "Workshop verification",
+    "fr": "Vérification en atelier",
+    "es": "Verificación en taller",
+    "ar": "التحقق في الورشة",
+    "pt": "Verificação na oficina"
+  },
+  "stats.3.value": {
+    "en": "Full-height 1:1 dry fit",
+    "fr": "Montage à blanc 1:1 toute hauteur",
+    "es": "Montaje en seco 1:1 a toda altura",
+    "ar": "تجميع جاف كامل الارتفاع بمقياس 1:1",
+    "pt": "Montagem a seco 1:1 em altura total"
+  }
+}

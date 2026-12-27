@@ -14,54 +14,27 @@ import { CaseStudyImageGallery } from "./case-study-image-gallery";
 import { CaseStudyVideoPlayer } from "./case-study-video";
 import { InquiryButton } from "./inquiry-contact";
 import styles from "./metal-editorial.module.css";
+import { caseNotes } from "@/i18n/case-notes";
 
-function CaseReadingNote({ slug, sectionId }: { slug: string; sectionId: string }) {
-  if (slug === "curved-fluted-escalator-atrium-cladding" && sectionId === "workshop-trial-assembly") {
-    return (
-      <p>
-        Follow one flute from the inclined underside into the rounded nose. Our{" "}
-        <Link href="/blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide#set-out-the-side-soffit-and-end-pod-as-adjoining-surfaces">
-          escalator cladding guide
-        </Link>{" "}
-        shows where the soffit, side fascia and end pod meet and which drawings to compare before fixing the panel splits.
-      </p>
-    );
-  }
-  if (slug !== "backlit-fluted-metal-boutique-facade") return null;
-  if (sectionId === "forming-and-substructure") {
-    return (
-      <p>
-        Look at the bolted corner where the head meets the jamb. Before releasing the frame, mark the glass line and the
-        finished metal edge on the same section. See{" "}
-        <Link href="/blog/architectural-storefront-subframes-datums-glazing-tolerances">
-          how to coordinate storefront datums and glazing interfaces
-        </Link>.
-      </p>
-    );
-  }
-  if (sectionId === "workshop-trial-assembly") {
-    return (
-      <p>
-        Compare the same fold in the white and warm light trials. Follow the bright edge from top to bottom, then check
-        the shadow beside it. The photographs show the pattern. For a measured comparison, see{" "}
-        <Link href="/blog/backlit-metal-storefront-facades-diffuser-depth-led-uniformity-access">
-          how to review diffuser depth and light uniformity on a lit facade mock-up
-        </Link>.
-      </p>
-    );
-  }
-  return null;
+function CaseReadingNote({ slug, sectionId, locale }: { slug: string; sectionId: string; locale: Locale }) {
+  const note = caseNotes[`${slug}/${sectionId}`];
+  if (!note) return null;
+  const [before, label, after] = note.text[locale];
+  return <p>{before}<Link href={note.href}>{label}</Link>{after}</p>;
 }
 
 export function MetalCaseStudyArticle({
   study,
   preview = false,
   locale = "en",
+  bodyLocale = "en",
 }: {
   study: CustomerCaseStudy;
   preview?: boolean;
   locale?: Locale;
+  bodyLocale?: Locale;
 }) {
+  const bodyLanguage = { lang: bodyLocale, dir: bodyLocale === "ar" ? "rtl" : "ltr" };
   const siteUrl = getSiteUrl();
   const t = editorial(locale);
   const casesUrl = siteUrl + localizedPath(locale, "/case-studies");
@@ -86,10 +59,10 @@ export function MetalCaseStudyArticle({
       {
         "@type": "Article",
         headline: study.title,
-        inLanguage: "en",
+        inLanguage: bodyLocale,
         description: study.excerpt,
         dateModified: study.updatedAt,
-        mainEntityOfPage: `${siteUrl}/case-studies/${study.slug}`,
+        mainEntityOfPage: siteUrl + localizedPath(bodyLocale, `/case-studies/${study.slug}`),
         ...(study.coverImage ? { image: new URL(study.coverImage, siteUrl).href } : {}),
         author: {
           "@type": "Organization",
@@ -151,7 +124,7 @@ export function MetalCaseStudyArticle({
             </span>
             <span>{t("fabricationRecord")}</span>
           </div>
-          {locale !== "en" && <p className={styles.languageNote}>{t("englishProject")}</p>}
+          {locale !== bodyLocale && <p className={styles.languageNote}>{t("englishProject")}</p>}
         </header>
 
         {study.coverImage && (
@@ -179,13 +152,13 @@ export function MetalCaseStudyArticle({
               {t("briefFirst")} <span className={styles.displayItalic}>{t("briefSecond")}</span>
             </h2>
           </div>
-          <p lang="en" dir="ltr">{study.introduction}</p>
+          <p {...bodyLanguage}>{study.introduction}</p>
         </section>
 
         {study.stats.length > 0 && (
           <dl className={styles.stats} aria-label={t("atGlance")}>
             {study.stats.map((stat, index) => (
-              <div lang="en" dir="ltr" key={`${stat.label}-${index}`}>
+              <div {...bodyLanguage} key={`${stat.label}-${index}`}>
                 <dt>{stat.label}</dt>
                 <dd>{stat.value}</dd>
               </div>
@@ -207,7 +180,7 @@ export function MetalCaseStudyArticle({
                 )}
                 {study.sections.map((section, idx) => (
                   <li key={section.id}>
-                    <a href={`#${section.id}`} lang="en" dir="ltr">
+                    <a href={`#${section.id}`} {...bodyLanguage}>
                       <span>{String(idx + 1).padStart(2, "0")}</span>
                       {section.navLabel}
                     </a>
@@ -228,7 +201,7 @@ export function MetalCaseStudyArticle({
                 <ol>
                   {relatedLinks.map((link, index) => (
                     <li key={`${link.href}-${index}`}>
-                      <Link href={link.href} lang="en" dir="ltr">
+                      <Link href={link.href} {...bodyLanguage}>
                         {link.label}
                         <ArrowUpRight size={13} aria-hidden="true" />
                       </Link>
@@ -248,13 +221,13 @@ export function MetalCaseStudyArticle({
               aria-label={study.video.title}
             >
               <p className={styles.eyebrow}>{t("video")}</p>
-              <h2 lang="en" dir="ltr">{study.video.title}</h2>
-              <CaseStudyVideoPlayer video={study.video} locale={locale} labels={videoLabels} />
+              <h2 {...bodyLanguage}>{study.video.title}</h2>
+              <CaseStudyVideoPlayer bodyLocale={bodyLocale} video={study.video} locale={locale} labels={videoLabels} />
             </section>
           )}
 
           {study.sections.map((section, index) => (
-            <section lang="en" dir="ltr" id={section.id} key={section.id} className={styles.projectSection}>
+            <section {...bodyLanguage} id={section.id} key={section.id} className={styles.projectSection}>
               <p className={styles.eyebrow}>
                 {String(index + 1).padStart(2, "0")} · {section.navLabel}
               </p>
@@ -262,9 +235,9 @@ export function MetalCaseStudyArticle({
               {section.paragraphs.map((paragraph, paragraphIndex) => (
                 <p key={paragraphIndex}>{paragraph}</p>
               ))}
-              <CaseStudyImageGallery locale={locale} images={getCaseSectionImages(section)} label={section.title} />
-              <CaseReadingNote slug={study.slug} sectionId={section.id} />
-              {section.video && <CaseStudyVideoPlayer video={section.video} locale={locale} labels={videoLabels} />}
+              <CaseStudyImageGallery bodyLocale={bodyLocale} locale={locale} images={getCaseSectionImages(section)} label={section.title} />
+              <CaseReadingNote locale={bodyLocale} slug={study.slug} sectionId={section.id} />
+              {section.video && <CaseStudyVideoPlayer bodyLocale={bodyLocale} video={section.video} locale={locale} labels={videoLabels} />}
               {section.points && (
                 <ul className={styles.points}>
                   {section.points.map((point, pointIndex) => (
@@ -276,7 +249,7 @@ export function MetalCaseStudyArticle({
                 </ul>
               )}
               {section.table && (
-                <div className={styles.tableWrap}>
+                <div className={styles.tableWrap} data-hint={t("scrollTable")}>
                   <table>
                     <caption>{section.table.caption}</caption>
                     <thead>
@@ -314,7 +287,7 @@ export function MetalCaseStudyArticle({
             <h2>
               {t("conclusionFirst")} <span className={styles.displayItalic}>{t("conclusionSecond")}</span>
             </h2>
-            <p lang="en" dir="ltr">{study.conclusion}</p>
+            <p {...bodyLanguage}>{study.conclusion}</p>
           </section>
         </div>
       </div>

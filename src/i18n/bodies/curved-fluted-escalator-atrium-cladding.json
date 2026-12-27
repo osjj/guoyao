@@ -1,0 +1,625 @@
+{
+  "conclusion": {
+    "en": "The photographs show why fluted escalator cladding needs to be reviewed from below as well as in elevation. On a similar atrium project, send the escalator supplier’s CAD or PDF envelope, the architectural sections and the proposed finish direction so the panel breaks, pod geometry and full-scale fit-up can be scoped together.",
+    "fr": "Les photographies montrent pourquoi il faut examiner un habillage cannelé d’escalier mécanique par-dessous autant qu’en élévation. Pour un projet d’atrium similaire, envoyez le gabarit CAD ou PDF du fournisseur, les coupes architecturales et l’orientation de finition proposée afin de définir ensemble les coupures de panneaux, la géométrie du capot et le montage grandeur nature.",
+    "es": "Las fotografías muestran por qué conviene revisar el revestimiento acanalado de una escalera mecánica tanto desde abajo como en alzado. Para un atrio similar, envíe el gálibo del proveedor de la escalera en CAD o PDF, las secciones arquitectónicas y el sentido del acabado propuesto. Así se podrán definir juntos el despiece de paneles, la geometría del carenado de extremo y el ajuste a escala real.",
+    "ar": "تبيّن الصور لماذا تحتاج كسوة السلم المتحرك المخددة إلى معاينة من الأسفل ومن الواجهة معًا. لمشروع بهو مماثل أرسل حدود حيز السلم من المورّد بصيغة CAD أو PDF والمقاطع المعمارية واتجاه التشطيب المقترح لتحديد نطاق تقسيم الألواح وهندسة غلاف النهاية والتجميع بالحجم الكامل معًا.",
+    "pt": "As fotos mostram por que é preciso avaliar o revestimento canelado de uma escada rolante tanto por baixo quanto em elevação. Para um átrio semelhante, envie o envelope dimensional da escada em CAD ou PDF fornecido pelo fabricante, os cortes de arquitetura e a direção proposta para o acabamento. Assim será possível definir em conjunto a divisão dos painéis, a geometria das extremidades e a montagem de teste em escala real."
+  },
+  "introduction": {
+    "en": "Paired escalators frame a multi-level retail atrium. Their champagne-bronze metal casings follow the incline and turn around rounded end pods, with flutes running across the double-curved undersides. This fabrication record covers the architectural casing. The photographs follow the work from bare formed panels through full-scale fit-up on steel rigs to the installed escalator runs.",
+    "fr": "Deux escaliers mécaniques encadrent un atrium commercial à plusieurs niveaux. Leurs capotages métalliques bronze champagne épousent la pente et contournent les extrémités arrondies. Des cannelures parcourent les sous-faces à double courbure. Ce dossier de fabrication concerne le capotage architectural. Les photos suivent le travail depuis les panneaux formés bruts jusqu’aux volées posées, en passant par l’ajustage grandeur nature sur bâtis acier.",
+    "es": "Dos escaleras mecánicas emparejadas enmarcan un atrio comercial de varios niveles. Sus carenados metálicos en bronce champán siguen la pendiente y envuelven los extremos redondeados, con acanaladuras a lo largo de los intradoses de doble curvatura. Este registro de fabricación abarca el carenado arquitectónico. Las fotos siguen el trabajo desde los paneles conformados sin acabado hasta los tramos instalados, pasando por el ajuste a escala real sobre bancos de acero.",
+    "ar": "يحيط سُلّمان متحركان ببهو تجاري متعدد المستويات. تتبع أغلفتهما المعدنية البرونزية بلون الشمبانيا الميل وتنعطف حول نهايات مستديرة، وتمتد الأخاديد عبر البواطن مزدوجة الانحناء. يغطي سجل التصنيع هذا الغلاف المعماري. تتبع الصور العمل من الألواح المشكّلة الخام إلى التجميع بالحجم الكامل على منصات فولاذية وصولًا إلى مسارات السلالم المركّبة.",
+    "pt": "Duas escadas rolantes emolduram o átrio de um centro comercial de vários pavimentos. Seus revestimentos metálicos em bronze champanhe acompanham a inclinação e contornam as extremidades arredondadas, com caneluras ao longo das faces inferiores de dupla curvatura. Este registro de fabricação trata do revestimento arquitetônico. As fotos acompanham o trabalho desde os painéis conformados, ainda sem acabamento, passando pelo ajuste em escala real em estruturas de aço até os lances instalados."
+  },
+  "relatedLinks.0.label": {
+    "en": "Double-curved stainless steel column cladding",
+    "fr": "Habillage de colonne en inox à double courbure",
+    "es": "Revestimiento de columnas de acero inoxidable de doble curvatura",
+    "ar": "كسوة أعمدة مزدوجة الانحناء من الفولاذ المقاوم للصدأ",
+    "pt": "Revestimento de coluna em aço inox de dupla curvatura"
+  },
+  "relatedLinks.1.label": {
+    "en": "Helical metal feature staircase",
+    "fr": "Escalier métallique hélicoïdal sculptural",
+    "es": "Escalera helicoidal metálica escultórica",
+    "ar": "سلم معدني حلزوني مميز",
+    "pt": "Escada helicoidal metálica de destaque"
+  },
+  "relatedLinks.2.label": {
+    "en": "Metalwork welding and quality control",
+    "fr": "Soudage et contrôle qualité en métallerie",
+    "es": "Soldadura y control de calidad en metalistería",
+    "ar": "لحام الأعمال المعدنية وضبط الجودة",
+    "pt": "Soldagem e controle de qualidade em metalurgia"
+  },
+  "relatedLinks.3.label": {
+    "en": "Metalwork assembly and fit-out",
+    "fr": "Assemblage et agencement métalliques",
+    "es": "Ensamblaje e instalación de metalistería",
+    "ar": "تجميع الأعمال المعدنية وتركيبها",
+    "pt": "Montagem e instalação de elementos metálicos"
+  },
+  "sections.0.navLabel": {
+    "en": "Project Scope",
+    "fr": "Périmètre du projet",
+    "es": "Alcance del proyecto",
+    "ar": "نطاق المشروع",
+    "pt": "Escopo do projeto"
+  },
+  "sections.0.paragraphs.0": {
+    "en": "The metal scope comprises the inclined underside skins, rounded end pods and surrounding smooth fascia. The mirrored escalator arrangement puts the slopes and fluting in the same sightline, so the main curves and edge transitions read as one architectural element from the atrium floor.",
+    "fr": "Le lot métal comprend les parements inclinés de sous-face, les capots d’extrémité arrondis et le bandeau lisse qui les entoure. La disposition symétrique des escaliers place pentes et cannelures dans le même axe de vue. Depuis le sol de l’atrium, les courbes principales et les transitions de rive se lisent comme un seul élément architectural.",
+    "es": "La metalistería incluye los revestimientos del intradós inclinado, los carenados de extremo redondeados y la fascia lisa perimetral. La disposición simétrica de las escaleras sitúa las pendientes y acanaladuras en una misma línea de visión. Desde el suelo del atrio, las curvas principales y las transiciones de los bordes se perciben como un único elemento arquitectónico.",
+    "ar": "يشمل نطاق المعادن كسوات الباطن المائل وأغلفة النهايات المستديرة والشريط الأملس المحيط. يضع الترتيب المتناظر للسلمين الميول والأخاديد في خط نظر واحد، فتبدو المنحنيات الرئيسية وانتقالات الحواف عنصرًا معماريًا واحدًا من أرضية البهو.",
+    "pt": "O trabalho em metal inclui os painéis inferiores inclinados, as extremidades arredondadas e a faixa lisa que os contorna. A disposição espelhada das escadas põe inclinações e caneluras no mesmo campo de visão. Vistas do piso do átrio, as curvas principais e as transições das bordas formam um único elemento arquitetônico."
+  },
+  "sections.0.table.caption": {
+    "en": "Case scope and photographic verification",
+    "fr": "Périmètre du projet et vérification photographique",
+    "es": "Alcance del caso y comprobación fotográfica",
+    "ar": "نطاق الحالة والتحقق بالصور",
+    "pt": "Escopo do caso e verificação fotográfica"
+  },
+  "sections.0.table.headings.0": {
+    "en": "Component",
+    "fr": "Composant",
+    "es": "Componente",
+    "ar": "المكوّن",
+    "pt": "Componente"
+  },
+  "sections.0.table.headings.1": {
+    "en": "Base Material & Finish",
+    "fr": "Matériau de base et finition",
+    "es": "Material base y acabado",
+    "ar": "المادة الأساسية والتشطيب",
+    "pt": "Material de base e acabamento"
+  },
+  "sections.0.table.headings.2": {
+    "en": "Key Control Focus",
+    "fr": "Point de contrôle principal",
+    "es": "Principal aspecto de control",
+    "ar": "محور الضبط الرئيسي",
+    "pt": "Principal ponto de controle"
+  },
+  "sections.0.table.headings.3": {
+    "en": "Verification Method",
+    "fr": "Méthode de vérification",
+    "es": "Método de verificación",
+    "ar": "طريقة التحقق",
+    "pt": "Método de verificação"
+  },
+  "sections.0.table.rows.0.0": {
+    "en": "Inclined underside skin",
+    "fr": "Parement de sous-face inclinée",
+    "es": "Revestimiento del intradós inclinado",
+    "ar": "كسوة الباطن المائل",
+    "pt": "Painel inferior inclinado"
+  },
+  "sections.0.table.rows.0.1": {
+    "en": "Formed metal, champagne-bronze finish",
+    "fr": "Métal formé, finition bronze champagne",
+    "es": "Metal conformado con acabado bronce champán",
+    "ar": "معدن مشكّل بتشطيب برونزي بلون الشمبانيا",
+    "pt": "Metal conformado, acabamento bronze champanhe"
+  },
+  "sections.0.table.rows.0.2": {
+    "en": "Flute alignment along the incline",
+    "fr": "Alignement des cannelures le long de la pente",
+    "es": "Alineación de las acanaladuras a lo largo de la pendiente",
+    "ar": "محاذاة الأخاديد على الميل",
+    "pt": "Alinhamento das caneluras ao longo da inclinação"
+  },
+  "sections.0.table.rows.0.3": {
+    "en": "Bare panel views and elevated 1:1 fit-up",
+    "fr": "Vues du panneau brut et montage surélevé 1:1",
+    "es": "Vistas del panel desnudo y ajuste 1:1 en posición elevada",
+    "ar": "مناظر اللوح الخام وتجميع مرفوع بمقياس 1:1",
+    "pt": "Fotos do painel sem acabamento e ajuste em altura na escala 1:1"
+  },
+  "sections.0.table.rows.1.0": {
+    "en": "Rounded end pod",
+    "fr": "Capot d’extrémité arrondi",
+    "es": "Carenado de extremo redondeado",
+    "ar": "غلاف النهاية المستدير",
+    "pt": "Extremidade arredondada"
+  },
+  "sections.0.table.rows.1.1": {
+    "en": "Double-curved fluted and smooth metal",
+    "fr": "Métal cannelé et lisse à double courbure",
+    "es": "Metal acanalado y liso de doble curvatura",
+    "ar": "معدن مزدوج الانحناء مخدد وأملس",
+    "pt": "Metal canelado e liso de dupla curvatura"
+  },
+  "sections.0.table.rows.1.2": {
+    "en": "Rib termination and seam placement at the nose",
+    "fr": "Arrêt des nervures et emplacement des joints au nez",
+    "es": "Terminación de nervios y posición de juntas en la nariz",
+    "ar": "نهايات الأضلاع ومواضع الوصلات عند المقدمة",
+    "pt": "Término das nervuras e posição das emendas na ponta"
+  },
+  "sections.0.table.rows.1.3": {
+    "en": "Unfinished and finished pod views on stands",
+    "fr": "Vues du capot brut et fini sur supports",
+    "es": "Vistas del extremo sobre soportes antes y después del acabado",
+    "ar": "مناظر غلاف النهاية على الحوامل قبل التشطيب وبعده",
+    "pt": "Fotos da extremidade sobre suportes, antes e depois do acabamento"
+  },
+  "sections.0.table.rows.2.0": {
+    "en": "Fit-up supports",
+    "fr": "Supports de montage d’essai",
+    "es": "Soportes de ajuste",
+    "ar": "دعامات التجميع",
+    "pt": "Apoios de montagem"
+  },
+  "sections.0.table.rows.2.1": {
+    "en": "Steel jig and workshop stands",
+    "fr": "Gabarit acier et supports d’atelier",
+    "es": "Útil de acero y caballetes de taller",
+    "ar": "قالب فولاذي وحوامل ورشة",
+    "pt": "Gabarito de aço e cavaletes de oficina"
+  },
+  "sections.0.table.rows.2.2": {
+    "en": "Full-scale relationship between pod and incline",
+    "fr": "Raccord grandeur nature entre capot et pente",
+    "es": "Relación a escala real entre el extremo y el tramo inclinado",
+    "ar": "العلاقة بالحجم الكامل بين غلاف النهاية والميل",
+    "pt": "Relação entre extremidade e trecho inclinado em escala real"
+  },
+  "sections.0.table.rows.2.3": {
+    "en": "Workshop overview and underside views",
+    "fr": "Vue générale en atelier et vues de dessous",
+    "es": "Vista general del taller y vistas inferiores",
+    "ar": "منظر عام للورشة ومناظر للباطن",
+    "pt": "Vista geral da oficina e vistas inferiores"
+  },
+  "sections.0.table.rows.3.0": {
+    "en": "Smooth fascia",
+    "fr": "Bandeau lisse",
+    "es": "Fascia lisa",
+    "ar": "شريط الواجهة الأملس",
+    "pt": "Faixa lateral lisa"
+  },
+  "sections.0.table.rows.3.1": {
+    "en": "Champagne-bronze finished metal",
+    "fr": "Métal fini bronze champagne",
+    "es": "Metal con acabado bronce champán",
+    "ar": "معدن مشطّب بالبرونزي بلون الشمبانيا",
+    "pt": "Metal com acabamento bronze champanhe"
+  },
+  "sections.0.table.rows.3.2": {
+    "en": "Transition from the fluted skin to the fascia",
+    "fr": "Transition du parement cannelé au bandeau",
+    "es": "Transición del revestimiento acanalado a la fascia",
+    "ar": "الانتقال من الكسوة المخددة إلى شريط الواجهة",
+    "pt": "Transição entre o painel canelado e a faixa lateral"
+  },
+  "sections.0.table.rows.3.3": {
+    "en": "Workshop side views and installed close-ups",
+    "fr": "Vues latérales en atelier et gros plans après pose",
+    "es": "Vistas laterales en taller y detalles instalados",
+    "ar": "مناظر جانبية بالورشة ولقطات قريبة بعد التركيب",
+    "pt": "Vistas laterais na oficina e detalhes após a instalação"
+  },
+  "sections.0.title": {
+    "en": "Architectural Casing for Paired Atrium Escalators",
+    "fr": "Capotage architectural de deux escaliers mécaniques d’atrium",
+    "es": "Carenado arquitectónico para escaleras mecánicas emparejadas en un atrio",
+    "ar": "الغلاف المعماري لسُلّمين متحركين متقابلين في البهو",
+    "pt": "Revestimento arquitetônico para um par de escadas rolantes no átrio"
+  },
+  "sections.1.navLabel": {
+    "en": "Engineering Challenges",
+    "fr": "Défis techniques",
+    "es": "Retos de ingeniería",
+    "ar": "التحديات الهندسية",
+    "pt": "Desafios de engenharia"
+  },
+  "sections.1.paragraphs.0": {
+    "en": "At the rounded pod, the ribs turn through a changing radius while terminating against a smooth band. From below, local ripples, stepped seams and changes in finish direction are easy to see because the underside catches long bands of reflected light.",
+    "fr": "Sur le capot arrondi, les nervures tournent selon un rayon variable et s’arrêtent contre une bande lisse. Les longs reflets que capte la sous-face révèlent facilement les ondulations locales, les ressauts aux joints et les changements de sens de finition vus du dessous.",
+    "es": "En el extremo redondeado, los nervios giran con radio variable y terminan contra una banda lisa. Desde abajo se distinguen fácilmente las ondulaciones locales, resaltos de juntas y cambios de sentido del acabado porque el intradós capta largas franjas de luz reflejada.",
+    "ar": "عند النهاية المستديرة تنعطف الأضلاع بنصف قطر متغير وتنتهي عند شريط أملس. يسهل من الأسفل رؤية التموجات الموضعية وفروق مناسيب الوصلات وتغيرات اتجاه التشطيب، إذ يلتقط الباطن أشرطة طويلة من الضوء المنعكس.",
+    "pt": "Na extremidade arredondada, as nervuras percorrem uma curva de raio variável e terminam junto a uma faixa lisa. Por baixo, é fácil perceber ondulações localizadas, desníveis nas emendas e mudanças na direção do acabamento, pois a face inferior reflete longas faixas de luz."
+  },
+  "sections.1.points.0.text": {
+    "en": "On a double curve, the rib geometry and the folded perimeter have to be developed together. A change at the return can shift where the visible rib ends land.",
+    "fr": "En double courbure, développer ensemble la géométrie des nervures et la périphérie pliée. Une modification du retour peut déplacer les extrémités visibles des nervures.",
+    "es": "En una doble curvatura, la geometría de los nervios y el perímetro plegado deben desarrollarse juntos. Un cambio en el retorno puede desplazar los extremos visibles de los nervios.",
+    "ar": "عند الانحناء المزدوج يلزم تطوير هندسة الأضلاع والمحيط المطوي معًا. قد يؤدي تغيير الردّة إلى إزاحة مواضع نهايات الأضلاع الظاهرة.",
+    "pt": "Em uma superfície de dupla curvatura, é preciso desenvolver em conjunto a geometria das nervuras e o perímetro dobrado. Uma alteração no retorno pode deslocar o ponto de término visível das nervuras."
+  },
+  "sections.1.points.0.title": {
+    "en": "Forming the rib field",
+    "fr": "Formage de la zone nervurée",
+    "es": "Conformado del paño nervado",
+    "ar": "تشكيل المساحة المضلعة",
+    "pt": "Conformação do conjunto de nervuras"
+  },
+  "sections.1.points.1.text": {
+    "en": "The rounded nose brings smooth metal and multiple flutes into one sightline. The break line should read continuously from both the side and the underside.",
+    "fr": "Le nez arrondi réunit métal lisse et cannelures dans un même axe de vue. La ligne de séparation doit rester continue de côté comme de dessous.",
+    "es": "La nariz redondeada reúne metal liso y varias acanaladuras en una misma línea de visión. La línea de transición debe percibirse continua tanto de lado como desde abajo.",
+    "ar": "تجمع المقدمة المستديرة المعدن الأملس وأخاديد متعددة في خط نظر واحد. يجب أن يبدو خط الفصل متصلًا من الجانب ومن الأسفل.",
+    "pt": "A ponta arredondada reúne o metal liso e diversas caneluras no mesmo campo de visão. A linha de transição deve parecer contínua tanto de lado quanto por baixo."
+  },
+  "sections.1.points.1.title": {
+    "en": "Rib-to-fascia alignment",
+    "fr": "Alignement des nervures et du bandeau",
+    "es": "Alineación de nervios y fascia",
+    "ar": "محاذاة الأضلاع مع شريط الواجهة",
+    "pt": "Alinhamento entre nervuras e faixa lateral"
+  },
+  "sections.1.points.2.text": {
+    "en": "Adjacent champagne-bronze panels must be assessed together under the intended viewing angles. Direction changes are most apparent where broad fluted faces pick up raking light.",
+    "fr": "Examiner ensemble les panneaux voisins bronze champagne sous les angles d’observation prévus. Les changements d’orientation ressortent surtout lorsque les larges faces cannelées captent une lumière rasante.",
+    "es": "Los paneles contiguos de bronce champán deben evaluarse juntos desde los ángulos de observación previstos. Los cambios de sentido se aprecian sobre todo donde las caras acanaladas anchas reciben luz rasante.",
+    "ar": "يجب تقييم الألواح البرونزية المتجاورة بلون الشمبانيا معًا من زوايا المشاهدة المقصودة. تبرز تغيرات الاتجاه أكثر عندما تلتقط الأوجه المخددة العريضة إضاءة مائلة.",
+    "pt": "Avalie em conjunto os painéis adjacentes em bronze champanhe, nos ângulos de observação previstos. As mudanças de direção ficam mais evidentes quando a luz rasante incide sobre grandes superfícies caneladas."
+  },
+  "sections.1.points.2.title": {
+    "en": "Finish direction",
+    "fr": "Sens de la finition",
+    "es": "Sentido del acabado",
+    "ar": "اتجاه التشطيب",
+    "pt": "Direção do acabamento"
+  },
+  "sections.1.title": {
+    "en": "Keeping the Flute Pattern Through a Double Curve",
+    "fr": "Préserver le rythme des cannelures en double courbure",
+    "es": "Continuidad del dibujo acanalado en una doble curvatura",
+    "ar": "الحفاظ على نمط الأخاديد عبر انحناء مزدوج",
+    "pt": "Como manter o padrão das caneluras numa superfície de dupla curvatura"
+  },
+  "sections.2.gallery.0.alt": {
+    "en": "Bare fluted metal escalator panel on a workshop bench",
+    "fr": "Panneau métallique cannelé brut d’escalier mécanique sur établi d’atelier",
+    "es": "Panel metálico acanalado sin acabado de escalera mecánica sobre una mesa de taller",
+    "ar": "لوح معدني مخدد خام لسلم متحرك على طاولة الورشة",
+    "pt": "Painel metálico canelado de escada rolante sem acabamento sobre uma bancada de oficina"
+  },
+  "sections.2.gallery.0.caption": {
+    "en": "The bare fluted panel is shown on a bench before the finish is applied. The ribs follow the changing section as the panel turns.",
+    "fr": "Le panneau cannelé brut est présenté sur établi avant finition. Les nervures suivent les variations de section au passage de la courbe.",
+    "es": "El panel acanalado se muestra en la mesa antes del acabado. Los nervios siguen la sección variable al girar el panel.",
+    "ar": "يظهر اللوح المخدد الخام على الطاولة قبل التشطيب. تتبع الأضلاع تغير المقطع عند انعطاف اللوح.",
+    "pt": "O painel canelado aparece na bancada antes da aplicação do acabamento. À medida que o painel se curva, as nervuras acompanham a variação da seção."
+  },
+  "sections.2.gallery.1.alt": {
+    "en": "Side view of the formed ribs and folded edge of an escalator panel",
+    "fr": "Vue latérale des nervures formées et de la rive pliée d’un panneau d’escalier mécanique",
+    "es": "Vista lateral de los nervios conformados y el borde plegado de un panel de escalera mecánica",
+    "ar": "منظر جانبي للأضلاع المشكّلة والحافة المطوية للوح سلم متحرك",
+    "pt": "Vista lateral das nervuras conformadas e da borda dobrada de um painel de escada rolante"
+  },
+  "sections.2.gallery.1.caption": {
+    "en": "At the edge of the panel, the fluted face transitions into a folded return that forms a clean boundary for the adjoining skin.",
+    "fr": "En rive, la face cannelée se prolonge par un retour plié qui marque une limite nette avec le parement voisin.",
+    "es": "En el borde del panel, la cara acanalada pasa a un retorno plegado que forma un límite limpio para el revestimiento contiguo.",
+    "ar": "عند حافة اللوح ينتقل الوجه المخدد إلى ردّة مطوية ترسم حدًا واضحًا للكسوة المجاورة.",
+    "pt": "Na borda do painel, a face canelada passa a um retorno dobrado que delimita com precisão o encontro com o painel vizinho."
+  },
+  "sections.2.gallery.2.alt": {
+    "en": "Unfinished double-curved end pod with exposed joints and uncoated flutes",
+    "fr": "Capot d’extrémité brut à double courbure, joints exposés et cannelures sans revêtement",
+    "es": "Carenado de extremo de doble curvatura sin acabar, con juntas a la vista y acanaladuras sin recubrir",
+    "ar": "غلاف نهاية مزدوج الانحناء غير مشطّب بوصلات مكشوفة وأخاديد غير مطلية",
+    "pt": "Extremidade de dupla curvatura sem acabamento, com juntas expostas e caneluras sem revestimento"
+  },
+  "sections.2.gallery.2.caption": {
+    "en": "The unfinished end pod exposes the transitions between the fluted fields and the surrounding smooth metal, along with seams that are dressed during fabrication.",
+    "fr": "Le capot brut révèle les transitions entre zones cannelées et métal lisse périphérique ainsi que les joints repris en cours de fabrication.",
+    "es": "Antes del acabado se ven las transiciones entre los paños acanalados y el metal liso circundante, así como las juntas que se repasan durante la fabricación.",
+    "ar": "يُظهر غلاف النهاية قبل التشطيب الانتقالات بين المساحات المخددة والمعدن الأملس المحيط والوصلات التي تُهذّب أثناء التصنيع.",
+    "pt": "Na extremidade inacabada, veem-se as transições entre as áreas caneladas e o metal liso do contorno, assim como as emendas que recebem acabamento durante a fabricação."
+  },
+  "sections.2.navLabel": {
+    "en": "Fabrication & Substructure",
+    "fr": "Fabrication et sous-structure",
+    "es": "Fabricación y subestructura",
+    "ar": "التصنيع والهيكل الفرعي",
+    "pt": "Fabricação e subestrutura"
+  },
+  "sections.2.paragraphs.0": {
+    "en": "At the bench, the bare fluted skin shows the relationship between its rib field and the continuous folded edge. The unfinished pod exposes the joints and the smooth areas that frame the curved ribs. These views make the panel geometry visible before the champagne-bronze finish draws the surfaces together.",
+    "fr": "Sur établi, le parement cannelé brut montre la relation entre la zone nervurée et la rive pliée continue. Le capot brut révèle les joints et les parties lisses qui encadrent les nervures courbes. Ces vues montrent la géométrie des panneaux avant que la finition bronze champagne n’unifie les surfaces.",
+    "es": "Sobre la mesa, la chapa acanalada desnuda muestra la relación entre los nervios y el borde plegado continuo. El extremo sin terminar deja ver las juntas y las zonas lisas que enmarcan los nervios curvos. Estas vistas muestran la geometría de los paneles antes de que el acabado bronce champán unifique visualmente las superficies.",
+    "ar": "على طاولة العمل تُظهر الكسوة المخددة الخام علاقة أضلاعها بالحافة المطوية المتصلة. ويكشف غلاف النهاية غير المشطّب الوصلات والمساحات الملساء المؤطرة للأضلاع المنحنية. تبرز هذه المناظر هندسة اللوح قبل أن يوحّد التشطيب البرونزي بلون الشمبانيا مظهر الأسطح.",
+    "pt": "Sobre a bancada, o painel canelado sem acabamento mostra a relação entre as nervuras e a borda dobrada contínua. A extremidade ainda sem acabamento deixa à vista as juntas e as áreas lisas que emolduram as nervuras curvas. Essas vistas permitem observar a geometria dos painéis antes que o acabamento bronze champanhe unifique visualmente as superfícies."
+  },
+  "sections.2.title": {
+    "en": "Forming the Fluted Skins and Pod Transitions",
+    "fr": "Formage des parements cannelés et des transitions du capot",
+    "es": "Conformado de las envolventes acanaladas y transiciones del extremo",
+    "ar": "تشكيل الكسوات المخددة وانتقالات غلاف النهاية",
+    "pt": "Conformação dos painéis canelados e das transições nas extremidades"
+  },
+  "sections.3.gallery.0.alt": {
+    "en": "Full-length escalator cladding suspended for workshop fit-up",
+    "fr": "Habillage d’escalier mécanique suspendu sur toute sa longueur pour ajustage en atelier",
+    "es": "Revestimiento de escalera mecánica de longitud completa suspendido para su ajuste en taller",
+    "ar": "كسوة سلم متحرك بكامل الطول معلقة للتجميع في الورشة",
+    "pt": "Revestimento de escada rolante suspenso em todo o comprimento para ajuste na oficina"
+  },
+  "sections.3.gallery.0.caption": {
+    "en": "The elevated workshop set-up reveals how the end pod, inclined run and fluted underside meet at full scale.",
+    "fr": "Le montage surélevé en atelier révèle à grandeur nature le raccord entre capot, volée inclinée et sous-face cannelée.",
+    "es": "La disposición elevada en taller revela el encuentro a escala real del extremo, el tramo inclinado y el intradós acanalado.",
+    "ar": "يوضح الإعداد المرفوع في الورشة كيفية التقاء غلاف النهاية والمسار المائل والباطن المخدد بالحجم الكامل.",
+    "pt": "A montagem elevada na oficina revela o encontro entre a extremidade, o lance inclinado e a face inferior canelada em escala real."
+  },
+  "sections.3.gallery.1.alt": {
+    "en": "Champagne-toned escalator shell and rounded end pod during full-scale fit-up",
+    "fr": "Coque champagne et capot arrondi d’escalier mécanique lors du montage grandeur nature",
+    "es": "Envolvente de escalera mecánica en tono champán y carenado de extremo redondeado durante el ajuste a escala real",
+    "ar": "غلاف سلم متحرك بلون الشمبانيا ونهايته المستديرة أثناء التجميع بالحجم الكامل",
+    "pt": "Revestimento em tom champanhe e extremidade arredondada de escada rolante durante o ajuste em escala real"
+  },
+  "sections.3.gallery.1.caption": {
+    "en": "The shell is viewed along the incline while the team works around the curved end and underside.",
+    "fr": "Vue de la coque dans l’axe de la pente pendant que l’équipe travaille autour de l’extrémité courbe et de la sous-face.",
+    "es": "La vista sigue la pendiente de la envolvente mientras el equipo trabaja alrededor del extremo curvo y el intradós.",
+    "ar": "يظهر الغلاف على امتداد الميل بينما يعمل الفريق حول النهاية المنحنية والباطن.",
+    "pt": "A vista acompanha a inclinação do revestimento enquanto a equipe trabalha na extremidade curva e na face inferior."
+  },
+  "sections.3.gallery.2.alt": {
+    "en": "Workshop team looking up at flutes along an elevated escalator underside",
+    "fr": "Équipe d’atelier observant par-dessous les cannelures d’une sous-face surélevée d’escalier mécanique",
+    "es": "Equipo de taller mirando hacia las acanaladuras del intradós elevado de una escalera mecánica",
+    "ar": "فريق الورشة ينظر إلى أعلى نحو الأخاديد الممتدة على باطن سلم متحرك مرفوع",
+    "pt": "Equipe da oficina observando de baixo as caneluras da face inferior elevada de uma escada rolante"
+  },
+  "sections.3.gallery.2.caption": {
+    "en": "Viewed from below, the full-scale fit-up makes it possible to compare the direction and alignment of the flutes across the underside.",
+    "fr": "La vue de dessous du montage grandeur nature permet de comparer le sens et l’alignement des cannelures sur toute la sous-face.",
+    "es": "Desde abajo, el ajuste a escala real permite comparar la dirección y alineación de las acanaladuras en todo el intradós.",
+    "ar": "من الأسفل يتيح التجميع بالحجم الكامل مقارنة اتجاه الأخاديد ومحاذاتها عبر الباطن.",
+    "pt": "Vista de baixo, a montagem em escala real permite comparar a direção e o alinhamento das caneluras ao longo da face inferior."
+  },
+  "sections.3.gallery.3.alt": {
+    "en": "Side profile of a champagne-bronze end pod on workshop stands",
+    "fr": "Profil latéral d’un capot d’extrémité bronze champagne sur supports d’atelier",
+    "es": "Perfil lateral de un extremo en bronce champán sobre caballetes de taller",
+    "ar": "قطاع جانبي لغلاف نهاية برونزي بلون الشمبانيا على حوامل الورشة",
+    "pt": "Perfil lateral de uma extremidade bronze champanhe sobre cavaletes na oficina"
+  },
+  "sections.3.gallery.3.caption": {
+    "en": "The end pod's side profile shows where the smooth fascia gives way to the fluted metal that wraps beneath the nose.",
+    "fr": "Le profil du capot montre où le bandeau lisse cède la place au métal cannelé qui enveloppe le dessous du nez.",
+    "es": "El perfil lateral muestra dónde la fascia lisa da paso al metal acanalado que rodea la cara inferior de la nariz.",
+    "ar": "يُظهر المنظر الجانبي لغلاف النهاية موضع انتقال شريط الواجهة الأملس إلى المعدن المخدد الملتف أسفل المقدمة.",
+    "pt": "O perfil lateral da extremidade mostra onde a faixa lisa dá lugar ao metal canelado que contorna a parte inferior da ponta."
+  },
+  "sections.3.gallery.4.alt": {
+    "en": "Three-quarter view of flutes wrapping around a double-curved end pod",
+    "fr": "Vue de trois quarts des cannelures enveloppant un capot à double courbure",
+    "es": "Vista en tres cuartos de las acanaladuras alrededor de un extremo de doble curvatura",
+    "ar": "منظر بزاوية ثلاثة أرباع للأخاديد الملتفة حول غلاف نهاية مزدوج الانحناء",
+    "pt": "Vista em três quartos das caneluras que envolvem uma extremidade de dupla curvatura"
+  },
+  "sections.3.gallery.4.caption": {
+    "en": "The reverse three-quarter view shows how the ribs travel across the curved nose and taper into the smooth fascia.",
+    "fr": "La vue opposée de trois quarts montre le parcours des nervures sur le nez courbe et leur effilement dans le bandeau lisse.",
+    "es": "La vista en tres cuartos desde el lado opuesto muestra cómo los nervios recorren la nariz curva y se estrechan al llegar a la fascia lisa.",
+    "ar": "يُظهر المنظر المعاكس بزاوية ثلاثة أرباع امتداد الأضلاع عبر المقدمة المنحنية وتضاؤلها تدريجيًا في شريط الواجهة الأملس.",
+    "pt": "A vista em três quartos pelo lado oposto mostra como as nervuras atravessam a ponta curva e se estreitam até encontrar a faixa lisa."
+  },
+  "sections.3.gallery.5.alt": {
+    "en": "Multiple escalator cladding modules supported on workshop rigs",
+    "fr": "Plusieurs modules d’habillage d’escalier mécanique sur bâtis d’atelier",
+    "es": "Varios módulos de revestimiento de escalera mecánica sobre bancos de taller",
+    "ar": "وحدات متعددة لكسوة السلم المتحرك مسنودة على منصات الورشة",
+    "pt": "Vários módulos de revestimento de escada rolante apoiados em estruturas na oficina"
+  },
+  "sections.3.gallery.5.caption": {
+    "en": "An elevated workshop view shows multiple casing modules arranged on support rigs for full-scale fit-up.",
+    "fr": "Une vue en hauteur de l’atelier montre plusieurs modules de capotage disposés sur bâtis pour l’ajustage grandeur nature.",
+    "es": "Una vista elevada del taller muestra varios módulos de carenado dispuestos sobre bancos de apoyo para el ajuste a escala real.",
+    "ar": "يُظهر منظر علوي للورشة عدة وحدات غلاف مرتبة على منصات إسناد للتجميع بالحجم الكامل.",
+    "pt": "Vista de cima da oficina com vários módulos de revestimento dispostos sobre estruturas de apoio para ajuste em escala real."
+  },
+  "sections.3.navLabel": {
+    "en": "1:1 Trial Assembly",
+    "fr": "Montage d’essai 1:1",
+    "es": "Montaje de prueba 1:1",
+    "ar": "تجميع تجريبي بمقياس 1:1",
+    "pt": "Pré-montagem 1:1"
+  },
+  "sections.3.paragraphs.0": {
+    "en": "The workshop rig raises the casing so the team can see the same underside that visitors will see from below. Viewed along the incline and at the nose, the fitted modules show how the flutes carry across long runs and converge at the end pods. Separate pods on stands provide a closer view of the side profile and nose transitions.",
+    "fr": "Le bâti d’atelier surélève le capotage pour que l’équipe voie la même sous-face que les visiteurs depuis le niveau inférieur. Dans l’axe de la pente et au nez, les modules ajustés montrent la continuité des cannelures sur de grandes longueurs et leur convergence aux capots. Des capots isolés sur supports offrent une vue rapprochée du profil latéral et des transitions du nez.",
+    "es": "El banco de taller eleva el carenado para que el equipo vea el mismo intradós que verán los visitantes desde abajo. Vistos a lo largo de la pendiente y desde la nariz, los módulos ajustados muestran cómo se prolongan las acanaladuras en tramos largos y convergen en los extremos. Los extremos independientes sobre caballetes permiten observar más de cerca el perfil lateral y las transiciones de la nariz.",
+    "ar": "ترفع منصة الورشة الغلاف ليرى الفريق الباطن كما سيراه الزوار من الأسفل. تُظهر الوحدات المجمعة عند النظر بمحاذاة الميل وعند المقدمة استمرارية الأخاديد على المسارات الطويلة وتقاربها عند أغلفة النهايات. وتتيح النهايات المنفصلة على حوامل رؤية أقرب للقطاع الجانبي وانتقالات المقدمة.",
+    "pt": "A estrutura de ensaio eleva o revestimento para que a equipe veja a mesma face inferior que os visitantes verão de baixo. Observados ao longo da inclinação e junto à ponta, os módulos ajustados mostram como as caneluras percorrem lances longos e convergem nas extremidades. Outras extremidades sobre cavaletes permitem examinar de perto o perfil lateral e as transições da ponta."
+  },
+  "sections.3.title": {
+    "en": "Full-Scale Fit-Up on Steel Rigs",
+    "fr": "Ajustage grandeur nature sur bâtis acier",
+    "es": "Ajuste a escala real sobre bancos de acero",
+    "ar": "التجميع بالحجم الكامل على منصات فولاذية",
+    "pt": "Ajuste em escala real sobre estruturas de aço"
+  },
+  "sections.4.gallery.0.alt": {
+    "en": "Matching champagne-bronze fluted escalator casings on either side of a retail atrium",
+    "fr": "Capotages cannelés bronze champagne assortis de part et d’autre d’un atrium commercial",
+    "es": "Carenados acanalados a juego en bronce champán a ambos lados de un atrio comercial",
+    "ar": "أغلفة متطابقة مخددة برونزية بلون الشمبانيا لسلمين متحركين على جانبي بهو تجاري",
+    "pt": "Revestimentos canelados idênticos em bronze champanhe nas escadas rolantes dos dois lados de um átrio comercial"
+  },
+  "sections.4.gallery.0.caption": {
+    "en": "The paired installations frame the atrium with matching fluted undersides and rounded transitions from the horizontal ceiling line into the inclined runs.",
+    "fr": "Les deux installations encadrent l’atrium de sous-faces cannelées assorties et de transitions arrondies qui relient la ligne horizontale du plafond aux volées inclinées.",
+    "es": "Las dos instalaciones enmarcan el atrio con intradoses acanalados a juego y transiciones redondeadas desde la línea horizontal del techo hasta los tramos inclinados.",
+    "ar": "يؤطر السلمان البهو بباطنين مخددين متطابقين وانتقالات مستديرة من خط السقف الأفقي إلى المسارات المائلة.",
+    "pt": "As duas instalações emolduram o átrio com faces inferiores caneladas iguais e transições arredondadas entre a linha horizontal do forro e os lances inclinados."
+  },
+  "sections.4.gallery.1.alt": {
+    "en": "Stacked escalator runs with fluted casings and glass balustrades in a multi-level atrium",
+    "fr": "Volées d’escaliers mécaniques superposées à capotages cannelés et garde-corps vitrés dans un atrium à plusieurs niveaux",
+    "es": "Tramos superpuestos de escaleras mecánicas con carenados acanalados y barandillas de vidrio en un atrio de varios niveles",
+    "ar": "مسارات سلالم متحركة متراكبة بأغلفة مخددة ودرابزين زجاجي في بهو متعدد المستويات",
+    "pt": "Lances sobrepostos de escadas rolantes com revestimentos canelados e guarda-corpos de vidro num átrio de vários pavimentos"
+  },
+  "sections.4.gallery.1.caption": {
+    "en": "The atrium elevation puts the stacked runs in context and shows the junction with the glass balustrades and floor edges.",
+    "fr": "L’élévation de l’atrium situe les volées superposées et montre leur raccord aux garde-corps vitrés et aux rives des planchers.",
+    "es": "El alzado del atrio sitúa los tramos superpuestos en su contexto y muestra los encuentros con las barandillas de vidrio y los bordes de forjado.",
+    "ar": "تُظهر واجهة البهو المسارات المتراكبة ضمن محيطها والتقاءها بالدرابزين الزجاجي وحواف الطوابق.",
+    "pt": "A elevação do átrio situa os lances sobrepostos e mostra os encontros com os guarda-corpos de vidro e as bordas dos pavimentos."
+  },
+  "sections.4.gallery.2.alt": {
+    "en": "Installed fluted end pod above the lower escalator run",
+    "fr": "Capot d’extrémité cannelé posé au-dessus de la volée inférieure",
+    "es": "Carenado de extremo acanalado instalado sobre el tramo inferior de escalera mecánica",
+    "ar": "غلاف نهاية مخدد مركّب فوق المسار السفلي للسلم المتحرك",
+    "pt": "Extremidade canelada instalada acima do lance inferior da escada rolante"
+  },
+  "sections.4.gallery.2.caption": {
+    "en": "Seen across the void, the rounded end pod shows the flutes folding upward into the smooth fascia below the curved glass guard.",
+    "fr": "Vu de l’autre côté du vide, le capot arrondi montre les cannelures qui remontent dans le bandeau lisse sous le garde-corps vitré cintré.",
+    "es": "Desde el otro lado del vacío, se ve cómo las acanaladuras del extremo redondeado se pliegan hacia arriba hasta la fascia lisa situada bajo la protección curva de vidrio.",
+    "ar": "من عبر الفراغ يُظهر غلاف النهاية المستدير انعطاف الأخاديد إلى أعلى نحو شريط الواجهة الأملس أسفل الحاجز الزجاجي المنحني.",
+    "pt": "Vista do outro lado do vão, a extremidade arredondada mostra as caneluras se curvando para cima até a faixa lisa abaixo do guarda-corpo de vidro curvo."
+  },
+  "sections.4.navLabel": {
+    "en": "Installed Outcome",
+    "fr": "Résultat après pose",
+    "es": "Resultado instalado",
+    "ar": "النتيجة بعد التركيب",
+    "pt": "Resultado após a instalação"
+  },
+  "sections.4.paragraphs.0": {
+    "en": "The installed views trace the cladding from the paired lower-level approach to the stacked runs above. The close view across the atrium void shows the curved nose from below, where the rib field turns into the smooth perimeter just beneath the glass guard.",
+    "fr": "Les vues après pose suivent l’habillage depuis l’approche des deux escaliers au niveau inférieur jusqu’aux volées superposées. Le gros plan pris à travers le vide de l’atrium montre par-dessous le nez courbe, où les nervures rejoignent la périphérie lisse juste sous le garde-corps vitré.",
+    "es": "Las vistas de la instalación recorren el revestimiento desde el acceso a las dos escaleras del nivel inferior hasta los tramos superpuestos superiores. El detalle tomado desde el otro lado del vacío del atrio muestra la nariz curva desde abajo, donde el paño nervado pasa al perímetro liso justo bajo la protección de vidrio.",
+    "ar": "تتبع مناظر التنفيذ الكسوة من الاقتراب من السلمين بالمستوى السفلي إلى المسارات المتراكبة أعلاه. وتُظهر لقطة قريبة عبر فراغ البهو المقدمة المنحنية من الأسفل حيث تلتقي المساحة المضلعة بالمحيط الأملس أسفل الحاجز الزجاجي مباشرةً.",
+    "pt": "As vistas da instalação acompanham o revestimento desde a aproximação ao par de escadas no piso inferior até os lances sobrepostos acima. A foto de detalhe, feita do outro lado do vão do átrio, mostra a ponta curva por baixo, onde as nervuras encontram o perímetro liso logo abaixo do guarda-corpo de vidro."
+  },
+  "sections.4.title": {
+    "en": "Installed Cladding in the Atrium",
+    "fr": "Habillage posé dans l’atrium",
+    "es": "Revestimiento instalado en el atrio",
+    "ar": "الكسوة المركّبة في البهو",
+    "pt": "Revestimento instalado no átrio"
+  },
+  "sections.5.navLabel": {
+    "en": "Specification Checklist",
+    "fr": "Points à préciser dans le cahier des charges",
+    "es": "Lista de comprobación de especificaciones",
+    "ar": "قائمة فحص المواصفات",
+    "pt": "Lista de verificação para especificação"
+  },
+  "sections.5.paragraphs.0": {
+    "en": "Coordinate the casing geometry with the escalator supplier’s envelope and the architect’s finished floor and ceiling lines before fixing module seams.",
+    "fr": "Coordonner la géométrie du capotage avec le gabarit du fournisseur de l’escalier et les niveaux finis de sol et plafond de l’architecte avant de fixer les joints de modules.",
+    "es": "Coordine la geometría del carenado con el gálibo del proveedor de la escalera y las líneas de suelo y techo terminados del arquitecto antes de fijar las juntas entre módulos.",
+    "ar": "نسّق هندسة الغلاف مع حدود حيز مورّد السلم المتحرك وخطوط تشطيب الأرضية والسقف لدى المعماري قبل تحديد وصلات الوحدات.",
+    "pt": "Antes de definir as emendas dos módulos, compatibilize a geometria do revestimento com o envelope do fornecedor da escada e com as linhas de piso e forro acabados do projeto arquitetônico."
+  },
+  "sections.5.points.0.text": {
+    "en": "Supply coordinated CAD or dimensioned PDFs with the escalator envelope, section datums, inclined run, end-pod geometry and required service clearances.",
+    "fr": "Fournir des plans CAD coordonnés ou des PDF cotés indiquant gabarit de l’escalier, références de coupe, volée inclinée, géométrie du capot et dégagements d’entretien nécessaires.",
+    "es": "Aporte archivos CAD coordinados o PDF acotados con el gálibo de la escalera, referencias de sección, tramo inclinado, geometría del extremo y holguras de mantenimiento necesarias.",
+    "ar": "قدّم رسومات CAD منسّقة أو ملفات PDF مبيّنة الأبعاد تشمل حيز السلم المتحرك ومراجع المقاطع والمسار المائل وهندسة غلاف النهاية وخلوصات الصيانة المطلوبة.",
+    "pt": "Forneça desenhos compatibilizados em CAD ou PDFs cotados com o envelope da escada, referências dos cortes, lance inclinado, geometria das extremidades e folgas necessárias para manutenção."
+  },
+  "sections.5.points.0.title": {
+    "en": "Drawings",
+    "fr": "Plans",
+    "es": "Planos",
+    "ar": "الرسومات",
+    "pt": "Desenhos"
+  },
+  "sections.5.points.1.text": {
+    "en": "Review a curved sample with the actual rib spacing, end transition and proposed champagne-bronze finish under representative lighting.",
+    "fr": "Examiner sous éclairage représentatif un témoin cintré avec pas réel des nervures, transition d’extrémité et finition bronze champagne proposée.",
+    "es": "Revise una muestra curva con la separación real de nervios, la transición de extremo y el acabado bronce champán propuesto bajo iluminación representativa.",
+    "ar": "راجع عينة منحنية بتباعد الأضلاع الفعلي والانتقال الطرفي والتشطيب البرونزي المقترح بلون الشمبانيا تحت إضاءة ممثلة للموقع.",
+    "pt": "Avalie sob iluminação representativa uma amostra curva com o espaçamento real das nervuras, a transição da extremidade e o acabamento bronze champanhe proposto."
+  },
+  "sections.5.points.1.title": {
+    "en": "Samples",
+    "fr": "Échantillons",
+    "es": "Muestras",
+    "ar": "العينات",
+    "pt": "Amostras"
+  },
+  "sections.5.points.2.text": {
+    "en": "Confirm the maximum shipping and site access envelope, lifting route and practical module split. Agree a numbering plan with the installer before packing.",
+    "fr": "Confirmer le gabarit maximal de transport et d’accès au site, le parcours de levage et le découpage réalisable des modules. Convenir d’un plan de numérotation avec le poseur avant emballage.",
+    "es": "Confirme las dimensiones máximas de transporte y acceso a obra, la ruta de izado y un despiece modular viable. Acuerde un plan de numeración con el instalador antes de embalar.",
+    "ar": "أكّد الحدود القصوى لأبعاد الشحن والدخول للموقع ومسار الرفع والتقسيم العملي للوحدات. اتفق على خطة ترقيم مع المركّب قبل التغليف.",
+    "pt": "Confirme as dimensões máximas para transporte e acesso à obra, o trajeto de içamento e uma divisão viável dos módulos. Combine o plano de numeração com o instalador antes de embalar."
+  },
+  "sections.5.points.2.title": {
+    "en": "Handling",
+    "fr": "Manutention",
+    "es": "Manipulación",
+    "ar": "المناولة",
+    "pt": "Manuseio"
+  },
+  "sections.5.title": {
+    "en": "What to Specify for a Fluted Escalator Casing",
+    "fr": "Prescriptions pour un capotage cannelé d’escalier mécanique",
+    "es": "Qué especificar para un carenado acanalado de escalera mecánica",
+    "ar": "ما الذي تحدّده في مواصفات غلاف سلم متحرك مخدد؟",
+    "pt": "O que especificar para um revestimento canelado de escada rolante"
+  },
+  "stats.0.label": {
+    "en": "Fluted casing geometry",
+    "fr": "Géométrie du capotage cannelé",
+    "es": "Geometría del carenado acanalado",
+    "ar": "هندسة الغلاف المخدد",
+    "pt": "Geometria do revestimento canelado"
+  },
+  "stats.0.value": {
+    "en": "Double-curved",
+    "fr": "Double courbure",
+    "es": "Doble curvatura",
+    "ar": "مزدوج الانحناء",
+    "pt": "Dupla curvatura"
+  },
+  "stats.1.label": {
+    "en": "Visible metal finish",
+    "fr": "Finition métallique apparente",
+    "es": "Acabado metálico visto",
+    "ar": "تشطيب المعدن الظاهر",
+    "pt": "Acabamento metálico visível"
+  },
+  "stats.1.value": {
+    "en": "Champagne bronze",
+    "fr": "Bronze champagne",
+    "es": "Bronce champán",
+    "ar": "برونزي بلون الشمبانيا",
+    "pt": "Bronze champanhe"
+  },
+  "stats.2.label": {
+    "en": "Workshop fit-up scale",
+    "fr": "Échelle de montage en atelier",
+    "es": "Escala de ajuste en taller",
+    "ar": "مقياس التجميع بالورشة",
+    "pt": "Escala de ajuste na oficina"
+  },
+  "stats.2.value": {
+    "en": "1:1",
+    "fr": "1:1",
+    "es": "1:1",
+    "ar": "1:1",
+    "pt": "1:1"
+  },
+  "stats.3.label": {
+    "en": "Installed application",
+    "fr": "Lieu de pose",
+    "es": "Aplicación instalada",
+    "ar": "مكان التركيب",
+    "pt": "Aplicação instalada"
+  },
+  "stats.3.value": {
+    "en": "Multi-level atrium",
+    "fr": "Atrium à plusieurs niveaux",
+    "es": "Atrio de varios niveles",
+    "ar": "بهو متعدد المستويات",
+    "pt": "Átrio de vários pavimentos"
+  }
+}

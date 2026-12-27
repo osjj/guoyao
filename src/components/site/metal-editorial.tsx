@@ -5,19 +5,7 @@ import type { ReactNode } from "react";
 import { InquiryButton } from "./inquiry-contact";
 import styles from "./metal-editorial.module.css";
 
-export async function loadEditorialContent<T>(request: Promise<T>): Promise<T> {
-  let deadline: ReturnType<typeof setTimeout> | undefined;
-  try {
-    return await Promise.race([
-      request,
-      new Promise<never>((_, reject) => {
-        deadline = setTimeout(() => reject(new Error("Editorial content request timed out")), 4000);
-      }),
-    ]);
-  } finally {
-    if (deadline) clearTimeout(deadline);
-  }
-}
+export { loadEditorialContent } from "@/lib/editorial-request";
 
 export function EditorialIntro({ label, title, description, note }: {
   label: string; title: ReactNode; description: string; note: string;

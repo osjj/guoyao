@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { localizeEditorial } from "@/i18n/editorial-content";
-import { localizedPath, resolveLocale } from "@/i18n/routing";
+import { localizedBody } from "@/i18n/editorial-body";
+import { localizedPath, resolveLocale, type Locale } from "@/i18n/routing";
+import { parseArticleEditorJson } from "@/lib/article-content";
+import { graphLocales } from "@/lib/seo";
 import Image from "next/image";
 import { SiteLink as Link } from "@/components/site/locale-provider";
 import { commonText } from "@/i18n/common";
@@ -8,9 +11,9 @@ import { editorial, editorialCategory, editorialDate } from "@/i18n/editorial";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { notFound } from "next/navigation";
 import { cache } from "react";
-import { ArticleContentRenderer, headingId } from "@/components/site/article-content-renderer";
+import { ArticleContentRenderer, articleHeadingIds } from "@/components/site/article-content-renderer";
 import { InquiryButton } from "@/components/site/inquiry-contact";
-import { loadEditorialContent } from "@/components/site/metal-editorial";
+import { createEditorialDetailLoader } from "@/lib/editorial-request";
 import { getPublishedBlogPostBySlug } from "@/lib/public-blog";
 import { plainTextFromEditorHtml, readStoredArticleContent } from "@/lib/article-content-server";
 import { getSiteUrl } from "@/lib/site-url";
@@ -21,26 +24,35 @@ import styles from "@/components/site/metal-editorial.module.css";
 
 export const dynamic = "force-dynamic";
 type Props = { params: Promise<{ slug: string; locale?: string }> };
-const getArticle = cache((slug: string) => loadEditorialContent(getPublishedBlogPostBySlug(slug)));
+const loadPost = createEditorialDetailLoader(getPublishedBlogPostBySlug);
+const getArticle = cache(async (slug: string, locale: Locale) => {
+  const source = await loadPost(slug);
+  if (!source) notFound();
+  const body = await localizedBody("blog", source, locale, parseArticleEditorJson(source.content));
+  const article = localizeEditorial(locale, source);
+  return {
+    source,
+    body,
+    article: body.translated && locale !== "en"
+      ? { ...article, content: JSON.stringify(body.translated) } : article,
+  };
+});
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, locale: language } = await params;
   const locale = resolveLocale(language);
-  const source = await getArticle(slug);
-  if (!source) notFound();
-  const article = localizeEditorial(locale, source);
+  const { article, body } = await getArticle(slug, locale);
   const seo = getEditorialSeo("blog", article);
   return {
     title: seo.absoluteTitle ? { absolute: seo.title } : seo.title,
     description: seo.description,
-    // The full CMS text remains English. Only its canonical article should be indexed.
-    ...(locale !== "en" && { robots: { index: false, follow: true } }),
-    alternates: { canonical: `/blog/${article.slug}` },
+    ...body.metadata,
     authors: [{ name: SITE_NAME, url: `${getSiteUrl()}/` }],
     openGraph: {
       type: "article",
       siteName: SITE_NAME,
-      url: `/blog/${article.slug}`,
+      url: body.metadata.alternates.canonical,
+      locale: graphLocales[body.bodyLocale],
       title: seo.title,
       description: seo.description,
       publishedTime: article.publishedAt,
@@ -60,23 +72,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function BlogPostPage({ params }: Props) {
   const { slug, locale: language } = await params;
   const locale = resolveLocale(language);
-  const source = await getArticle(slug);
-  if (!source) notFound();
-  const article = localizeEditorial(locale, source);
+  const { source, article, body } = await getArticle(slug, locale);
+  const bodyLanguage = { lang: body.bodyLocale, dir: body.bodyLocale === "ar" ? "rtl" : "ltr" };
 
   const t = editorial(locale);
   const category = editorialCategory(locale, article.category);
-  const usedIds = new Set<string>();
+  // Retain the original fragment targets for links and bookmarks in every language.
+  const ids = articleHeadingIds(readStoredArticleContent(source.content).blocks);
   const outline: { id: string; title: string }[] = [];
   readStoredArticleContent(article.content).blocks.forEach((block, index) => {
     if (block.type !== "header") return;
-    const base = headingId(String(block.data.text ?? ""), index);
-    let id = base;
-    let suffix = 2;
-    while (usedIds.has(id)) id = `${base}-${suffix++}`;
-    usedIds.add(id);
     if (Number(block.data.level) === 2) {
-      outline.push({ id, title: plainTextFromEditorHtml(block.data.text) });
+      outline.push({ id: ids[index], title: plainTextFromEditorHtml(block.data.text) });
     }
   });
 
@@ -88,12 +95,12 @@ export default async function BlogPostPage({ params }: Props) {
       {
         "@type": "Article",
         headline: article.title,
-        inLanguage: "en",
+        inLanguage: body.bodyLocale,
         description: article.excerpt,
         image: new URL(article.coverImage, siteUrl).href,
         datePublished: article.publishedAt,
         dateModified: article.updatedAt.toISOString(),
-        mainEntityOfPage: `${siteUrl}/blog/${article.slug}`,
+        mainEntityOfPage: siteUrl + body.metadata.alternates.canonical,
         articleSection: category,
         author: {
           "@type": "Organization",
@@ -156,7 +163,7 @@ export default async function BlogPostPage({ params }: Props) {
             </span>
             <span>{t("readTime", article.readTimeMinutes)}</span>
           </div>
-          {locale !== "en" && <p className={styles.languageNote}>{t("englishArticle")}</p>}
+          {locale !== body.bodyLocale && <p className={styles.languageNote}>{t("englishArticle")}</p>}
         </header>
 
         <div className={styles.container}>
@@ -184,7 +191,7 @@ export default async function BlogPostPage({ params }: Props) {
             {outline.length > 0 ? (
               <nav aria-label={t("contents")}>
                 <p className={styles.eyebrow}>{t("contents")}</p>
-                <ol lang="en" dir="ltr">
+                <ol {...bodyLanguage}>
                   {outline.map((item, idx) => (
                     <li key={item.id}>
                       <a href={`#${item.id}`}>
@@ -205,11 +212,12 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
         </aside>
 
-        <div className={styles.prose} lang="en" dir="ltr">
+        <div className={styles.prose} {...bodyLanguage}>
           <ArticleContentRenderer
             locale={locale}
+            headingIds={ids}
             content={article.content}
-            fallbackImageAlt={`Illustration for ${source.title}`}
+            fallbackImageAlt={body.bodyLocale === "en" ? `Illustration for ${source.title}` : article.title}
           />
         </div>
       </div>

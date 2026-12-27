@@ -1,0 +1,1059 @@
+{
+  "blocks.0.data.text": {
+    "en": "A boutique façade, a five-star lobby, a private residence, a museum hall: four different buildings, one shared truth. <b>Metal is the most unforgiving material in a luxury fit-out.</b> It cannot be repainted into forgiveness — every wave, weld and fingerprint is permanent, public and lit.",
+    "fr": "Une façade de boutique, un hall cinq étoiles, une résidence privée, une salle de musée. Quatre lieux, un même constat. <b>Dans un aménagement de luxe, le métal est la matière qui pardonne le moins.</b> Une couche de peinture ne rattrape rien. Chaque ondulation, soudure et empreinte reste en pleine lumière, à la vue de tous.",
+    "es": "La fachada de una boutique, el vestíbulo de un cinco estrellas, una residencia privada y la sala de un museo son cuatro espacios distintos con algo en común. <b>El metal es el material que menos errores perdona en un interior de lujo.</b> Una mano de pintura no basta para disimularlos. Cada ondulación, soldadura y huella queda a la vista, bajo la luz.",
+    "ar": "واجهة متجر راقٍ وبهو فندق خمس نجوم ومسكن خاص وقاعة متحف، أربعة مبانٍ مختلفة تجمعها حقيقة واحدة. <b>المعدن أقل مواد التجهيزات الفاخرة تسامحًا مع العيوب.</b> لا تكفي إعادة الطلاء لتداركها، فكل تموج ولحام وبصمة يبقى ظاهرًا للجميع وتكشفه الإضاءة.",
+    "pt": "A fachada de uma boutique, o saguão de um hotel cinco estrelas, uma residência particular e o salão de um museu têm algo em comum. <b>O metal é o material que menos tolera falhas nos interiores de luxo.</b> Uma nova demão de tinta não resolve o problema. Cada ondulação, solda ou impressão digital fica à vista, exposta à luz, e pode deixar uma marca permanente."
+  },
+  "blocks.1.data.text": {
+    "en": "This article sets out what designers actually specify, what owners actually suffer, and — in one extended three-way conversation — how a factory turns their sentences into a signed sample, a specification and delivered evidence.",
+    "fr": "Cet article expose ce que prescrivent les concepteurs, les difficultés que rencontrent les maîtres d’ouvrage et, à travers un long échange à trois, la manière dont un atelier traduit leurs mots en échantillon signé, cahier des charges et justificatifs remis à la livraison.",
+    "es": "Este artículo explica qué piden realmente los diseñadores y qué problemas afrontan los propietarios. Una conversación detallada entre tres partes muestra cómo convierte el taller sus palabras en una muestra firmada, una especificación y pruebas documentadas en la entrega.",
+    "ar": "يوضح المقال ما يحدده المصممون فعلًا وما يعانيه المالكون في الواقع، ويعرض في حوار ثلاثي مطوّل كيف يحوّل المصنع كلامهم إلى عينة موقّعة ومواصفات وأدلة ترافق التسليم.",
+    "pt": "Este artigo apresenta o que os projetistas realmente especificam, os problemas que os proprietários enfrentam e, numa conversa detalhada entre três partes, como a fábrica converte suas palavras em uma amostra assinada, uma especificação e evidências entregues com a obra."
+  },
+  "blocks.2.data.text": {
+    "en": "Key numbers behind the whole process:",
+    "fr": "Les chiffres clés de la démarche",
+    "es": "Cifras clave del proceso",
+    "ar": "الأرقام الأساسية للعملية بأكملها:",
+    "pt": "Os números centrais do processo"
+  },
+  "blocks.3.data.items.0.content": {
+    "en": "<b>4 venues</b> — Retail, hotel, residence and museum, each with a different definition of \"good\"",
+    "fr": "<b>4 lieux</b> — Boutique, hôtel, résidence et musée, chacun avec sa définition du travail réussi",
+    "es": "<b>4 espacios</b> — Comercio, hotel, vivienda y museo, cada uno con su propia definición de calidad",
+    "ar": "<b>4 أنواع من الأماكن</b> — متجر وفندق ومسكن ومتحف، ولكل منها تعريف مختلف للجودة",
+    "pt": "<b>4 ambientes</b> — Loja, hotel, residência e museu, cada qual com sua definição de qualidade"
+  },
+  "blocks.3.data.items.1.content": {
+    "en": "<b>3 voices</b> — Designer, owner and factory project manager at one table",
+    "fr": "<b>3 voix</b> — Le concepteur, le maître d’ouvrage et le chef de projet de l’atelier autour d’une table",
+    "es": "<b>3 voces</b> — Diseñador, propiedad y responsable de proyecto del taller en una misma mesa",
+    "ar": "<b>3 أصوات</b> — المصمم والمالك ومدير مشروع المصنع حول طاولة واحدة",
+    "pt": "<b>3 vozes</b> — Projetista, proprietária e gerente de projetos da fábrica à mesma mesa"
+  },
+  "blocks.3.data.items.2.content": {
+    "en": "<b>1 sample</b> — The signed coupon that becomes the contract",
+    "fr": "<b>1 échantillon</b> — Le témoin signé qui fait contrat",
+    "es": "<b>1 muestra</b> — La probeta firmada que se convierte en contrato",
+    "ar": "<b>1 عينة</b> — قطعة اختبار موقّعة تصبح مرجع العقد",
+    "pt": "<b>1 amostra</b> — O corpo de prova assinado que passa a fazer parte do contrato"
+  },
+  "blocks.3.data.items.3.content": {
+    "en": "<b>5 gates</b> — Where a requirement is written, tested, verified and evidenced",
+    "fr": "<b>5 étapes de contrôle</b> — Pour consigner, tester, vérifier et justifier une exigence",
+    "es": "<b>5 controles</b> — Donde se redacta, ensaya, verifica y documenta cada requisito",
+    "ar": "<b>5 مراحل ضبط</b> — يُدوّن فيها المطلب ويُختبر ويُتحقق منه ويُوثق بالدليل",
+    "pt": "<b>5 pontos de controle</b> — Onde se registra, testa, verifica e comprova um requisito"
+  },
+  "blocks.4.data.text": {
+    "en": "1. Four Venues, Four Definitions of \"Good\"",
+    "fr": "1. Quatre lieux, quatre définitions du travail réussi",
+    "es": "1. Cuatro espacios y cuatro definiciones de calidad",
+    "ar": "1. أربعة أماكن وأربعة تعريفات للجودة",
+    "pt": "1. Quatro ambientes, quatro definições de qualidade"
+  },
+  "blocks.5.data.text": {
+    "en": "The word \"quality\" is too vague to build from. Each venue type punishes a different failure. Before a single sheet is ordered, the question worth answering is: <b>what exactly will this metal be judged by, five years from now, by the person who has to live with it?</b>",
+    "fr": "Le terme « qualité » est trop vague pour guider la fabrication. Chaque type de lieu révèle un défaut différent. Avant de commander la moindre tôle, une question mérite réponse. <b>Dans cinq ans, sur quels critères précis la personne qui côtoie ce métal chaque jour le jugera-t-elle ?</b>",
+    "es": "La palabra «calidad» resulta demasiado vaga para fabricar a partir de ella. Cada espacio acusa un fallo distinto. Antes de encargar una sola chapa, merece la pena preguntarse <b>¿con qué criterio exacto juzgará este metal dentro de cinco años quien tenga que convivir con él?</b>",
+    "ar": "كلمة «الجودة» فضفاضة أكثر مما يلزم للبناء عليها. فلكل مكان عيب لا يحتمله. وقبل طلب أي صفيحة يستحق سؤال واحد أن نجيب عنه: <b>بعد خمس سنوات، بماذا تحديدًا سيحكم على هذا المعدن الشخص الذي يتعامل معه كل يوم؟</b>",
+    "pt": "A palavra “qualidade” é vaga demais para orientar a execução. Cada tipo de ambiente expõe uma falha diferente. Antes de encomendar a primeira chapa, vale perguntar <b>por quais critérios, daqui a cinco anos, a pessoa que convive com esse metal vai avaliá-lo?</b>"
+  },
+  "blocks.6.data.caption": {
+    "en": "Luxury jewellery boutique facade with backlit brushed metal panels at night",
+    "fr": "Façade nocturne d’une joaillerie de luxe en panneaux métalliques brossés rétroéclairés",
+    "es": "Fachada nocturna de una joyería de lujo con paneles de metal cepillado retroiluminados",
+    "ar": "واجهة متجر مجوهرات فاخر ليلًا بألواح معدنية مفرّشة ذات إضاءة خلفية",
+    "pt": "Fachada noturna de uma joalheria de luxo com painéis de metal escovado retroiluminados"
+  },
+  "blocks.7.data.text": {
+    "en": "Luxury Retail — The Façade Is the Brand",
+    "fr": "Boutiques de luxe — La façade incarne la marque",
+    "es": "Comercio de lujo — La fachada representa a la marca",
+    "ar": "المتاجر الفاخرة — الواجهة تجسّد العلامة",
+    "pt": "Varejo de luxo — A fachada representa a marca"
+  },
+  "blocks.8.data.text": {
+    "en": "In a flagship store, the metalwork <i>is</i> the logo. Customers stand one metre away, photograph it, and compare it with the store next door. The metal is judged at eye level, at night, under LED — the harshest lighting that exists.",
+    "fr": "Dans une boutique phare, la métallerie <i>est</i> le logo. À un mètre, les clients la photographient et la comparent à la boutique voisine. Ils jugent le métal à hauteur des yeux, la nuit, sous les LED, l’éclairage le plus impitoyable.",
+    "es": "En una tienda insignia, la metalistería <i>es</i> el logotipo. Los clientes se sitúan a un metro, la fotografían y la comparan con la tienda de al lado. La juzgan a la altura de los ojos, de noche y bajo LED, la iluminación más exigente.",
+    "ar": "في المتجر الرئيسي يصبح العمل المعدني <i>هو الشعار ذاته</i>. يقف العملاء على بُعد متر ويصورونه ويقارنونه بالمتجر المجاور. ويُحكم على المعدن بمستوى العين ليلًا تحت إضاءة LED، وهي أشد إضاءة تكشف عيوبه.",
+    "pt": "Numa loja principal, o metal <i>é</i> o logotipo. Clientes param a um metro, tiram fotos e comparam com a loja vizinha. O metal é avaliado à altura dos olhos, à noite, sob LED, a iluminação mais exigente possível."
+  },
+  "blocks.9.data.items.0.content": {
+    "en": "Reflection integrity — no ripples in the grain, ever",
+    "fr": "Fidélité du reflet – aucune ondulation du grain, à aucun moment",
+    "es": "Reflejo íntegro, sin ondulaciones en la veta en ningún momento",
+    "ar": "سلامة الانعكاس دون أي تموج في خطوط التشطيب",
+    "pt": "Integridade do reflexo, sem nenhuma ondulação no grão"
+  },
+  "blocks.9.data.items.1.content": {
+    "en": "Batch-to-batch colour identity across the whole façade",
+    "fr": "Identité des teintes d’un lot à l’autre sur toute la façade",
+    "es": "Color idéntico entre lotes en toda la fachada",
+    "ar": "تطابق لون الدفعات على كامل الواجهة",
+    "pt": "Correspondência da cor entre os lotes em toda a fachada"
+  },
+  "blocks.9.data.items.2.content": {
+    "en": "Backlit letters and fascia: perfectly even glow, zero visible hotspots",
+    "fr": "Lettres et bandeau rétroéclairés – lumière parfaitement uniforme, aucun point chaud visible",
+    "es": "Letras y fascia retroiluminadas con luminosidad perfectamente uniforme y sin puntos brillantes visibles",
+    "ar": "الحروف ولوحة الواجهة ذات الإضاءة الخلفية بتوهج منتظم تمامًا وبلا بقع ساطعة ظاهرة",
+    "pt": "Letras e testeira retroiluminadas com brilho perfeitamente uniforme e nenhum ponto de luz excessiva visível"
+  },
+  "blocks.10.data.caption": {
+    "en": "Hotel lobby with long brass bar counter and marble top under warm lighting",
+    "fr": "Hall d’hôtel avec long comptoir de bar en laiton et plateau de marbre sous éclairage chaud",
+    "es": "Vestíbulo de hotel con larga barra de latón y encimera de mármol bajo luz cálida",
+    "ar": "بهو فندق بمنضدة مشروبات طويلة من النحاس الأصفر وسطح رخامي تحت إضاءة دافئة",
+    "pt": "Saguão de hotel com longo balcão de bar em latão e tampo de mármore sob luz quente"
+  },
+  "blocks.11.data.text": {
+    "en": "Five-Star Hotels — Scale Meets Service",
+    "fr": "Hôtels cinq étoiles — Concilier envergure et service",
+    "es": "Hoteles de cinco estrellas — Escala y servicio",
+    "ar": "فنادق الخمس نجوم — المساحة الكبيرة ومتطلبات الخدمة",
+    "pt": "Hotéis cinco estrelas — Escala e operação"
+  },
+  "blocks.12.data.text": {
+    "en": "A hotel runs 24/7. Counters are wiped dozens of times a day; luggage trolleys find every corner. The metalwork must survive contact while looking untouched — and any repair means closing part of the lobby.",
+    "fr": "Un hôtel fonctionne 24/7. On essuie les comptoirs des dizaines de fois par jour et les chariots à bagages n’épargnent aucun angle. Le métal doit supporter ces contacts en gardant un aspect intact. Toute réparation impose de fermer une partie du hall.",
+    "es": "Un hotel funciona 24/7. Los mostradores se limpian decenas de veces al día y los carros de equipaje llegan a todas las esquinas. El metal debe soportar el contacto sin aparentar uso, pues cualquier reparación obliga a cerrar parte del vestíbulo.",
+    "ar": "يعمل الفندق 24/7. تُمسح المناضد عشرات المرات يوميًا وتصل عربات الأمتعة إلى كل ركن. يجب أن يتحمل المعدن الاحتكاك ويبدو كأن أحدًا لم يمسّه، فأي إصلاح يعني إغلاق جزء من البهو.",
+    "pt": "O hotel funciona 24/7. Os balcões são limpos dezenas de vezes por dia e os carrinhos de bagagem atingem todos os cantos. O metal precisa suportar o contato e continuar com aspecto de novo. Qualquer reparo exige interditar parte do saguão."
+  },
+  "blocks.13.data.items.0.content": {
+    "en": "Wear surfaces: anti-fingerprint finish, scratch-tolerant grain",
+    "fr": "Surfaces d’usure – finition anti-traces de doigts, grain qui tolère les rayures",
+    "es": "Superficies expuestas al desgaste con acabado antihuellas y veta que disimule arañazos",
+    "ar": "أسطح معرضة للاهتراء بتشطيب مضاد للبصمات وخطوط تتحمل الخدوش",
+    "pt": "Superfícies de desgaste com acabamento contra impressões digitais e grão que disfarce riscos"
+  },
+  "blocks.13.data.items.1.content": {
+    "en": "Large continuous runs: colour held across dozens of panels",
+    "fr": "Grandes longueurs continues – même teinte sur des dizaines de panneaux",
+    "es": "Paños continuos de gran longitud con color uniforme en decenas de paneles",
+    "ar": "مسارات طويلة مستمرة بلون ثابت عبر عشرات الألواح",
+    "pt": "Grandes trechos contínuos com cor uniforme em dezenas de painéis"
+  },
+  "blocks.13.data.items.2.content": {
+    "en": "Serviceable details: replaceable kick plates, no dead-end assemblies",
+    "fr": "Détails accessibles à l’entretien – plaques de protection basses remplaçables, aucun assemblage impossible à démonter",
+    "es": "Detalles que faciliten el mantenimiento, con placas de protección inferiores reemplazables y conjuntos accesibles",
+    "ar": "تفاصيل قابلة للصيانة، مع ألواح حماية سفلية قابلة للاستبدال وتجنّب التجميعات التي يتعذر الوصول إليها",
+    "pt": "Detalhes de manutenção com rodapés de proteção substituíveis e conjuntos que permitam desmontagem"
+  },
+  "blocks.14.data.caption": {
+    "en": "Tight seam between curved metal-clad columns in a luxury residential lobby",
+    "fr": "Joint serré entre habillages métalliques de colonnes cintrées dans un hall résidentiel de luxe",
+    "es": "Junta ajustada entre columnas curvas revestidas de metal en un vestíbulo residencial de lujo",
+    "ar": "فاصل محكم بين أعمدة منحنية مكسوة بالمعدن في بهو سكني فاخر",
+    "pt": "Junta estreita entre colunas curvas revestidas de metal no saguão de uma residência de luxo"
+  },
+  "blocks.15.data.text": {
+    "en": "Premium Residences — Touch Is Everything",
+    "fr": "Résidences haut de gamme — Le toucher avant tout",
+    "es": "Residencias de alta gama — El tacto lo es todo",
+    "ar": "المساكن الراقية — الملمس هو الفيصل",
+    "pt": "Residências de alto padrão — O toque é decisivo"
+  },
+  "blocks.16.data.text": {
+    "en": "Owners live one metre from the metalwork every day. What betrays poor work here is intimate: a seam you can feel with a fingertip, a handrail that hums, a panel that ticks as the building warms and cools.",
+    "fr": "Les propriétaires vivent chaque jour à un mètre du métal. Un détail intime trahit le travail médiocre – un raccord perceptible du bout du doigt, une main courante qui vibre, un panneau qui claque au gré des variations de température du bâtiment.",
+    "es": "Los propietarios viven a un metro de la metalistería cada día. Aquí los fallos se descubren de cerca, en una junta que se nota con la yema del dedo, un pasamanos que zumba o un panel que chasquea al calentarse y enfriarse el edificio.",
+    "ar": "يعيش المالكون يوميًا على بُعد متر من المعدن. وتكشف العيوب هنا تفاصيل شديدة القرب، كوصلة تحسّها بطرف إصبعك أو مسند يد يطنّ أو لوح يُصدر طقطقة حين يسخن المبنى ويبرد.",
+    "pt": "Os proprietários convivem diariamente a um metro das peças metálicas. Aqui, os defeitos se revelam de perto. Uma junta que se sente com a ponta do dedo, um corrimão que vibra ou um painel que estala quando o edifício aquece e esfria."
+  },
+  "blocks.17.data.items.0.content": {
+    "en": "Flush, silent joints — no rattles, no creaks, no shadow drift",
+    "fr": "Joints affleurants et silencieux – sans vibrations, grincements ni variation des lignes d’ombre",
+    "es": "Juntas enrasadas y silenciosas, sin traqueteos, crujidos ni cambios en la línea de sombra",
+    "ar": "وصلات مستوية وصامتة بلا خشخشة أو صرير أو تغيّر في خط الظل",
+    "pt": "Juntas niveladas e silenciosas, sem trepidação, rangido ou variação da linha de sombra"
+  },
+  "blocks.17.data.items.1.content": {
+    "en": "Tactile finishes that stay pleasant to the hand",
+    "fr": "Finitions qui restent agréables sous la main",
+    "es": "Acabados que siguen siendo agradables al tacto",
+    "ar": "تشطيبات تظل مريحة عند اللمس",
+    "pt": "Acabamentos que permaneçam agradáveis ao toque"
+  },
+  "blocks.17.data.items.2.content": {
+    "en": "Zero maintenance expectation for years, not months",
+    "fr": "Des années sans entretien attendues, bien au-delà des premiers mois",
+    "es": "Expectativa de años enteros sin mantenimiento, mucho más allá de unos meses",
+    "ar": "توقّع الاستغناء عن الصيانة لسنوات تتجاوز الأشهر الأولى",
+    "pt": "Expectativa de passar anos sem manutenção, muito além de alguns meses"
+  },
+  "blocks.18.data.caption": {
+    "en": "Museum atrium under a perforated steel and aluminium dome casting a rain of light",
+    "fr": "Atrium de musée sous une coupole perforée en acier et aluminium projetant une pluie de lumière",
+    "es": "Atrio de museo bajo una cúpula perforada de acero y aluminio que proyecta una lluvia de luz",
+    "ar": "بهو متحف تحت قبة من الفولاذ والألومنيوم المثقّب تنثر مطرًا من الضوء",
+    "pt": "Átrio de museu sob uma cúpula perfurada de aço e alumínio que projeta uma chuva de luz"
+  },
+  "blocks.19.data.text": {
+    "en": "Museums and Cultural — Accuracy as Art",
+    "fr": "Musées et lieux culturels — L’art de la précision",
+    "es": "Museos y espacios culturales — La precisión como arte",
+    "ar": "المتاحف والمنشآت الثقافية — الدقة فن",
+    "pt": "Museus e espaços culturais — A precisão como arte"
+  },
+  "blocks.20.data.text": {
+    "en": "In a museum, geometry is the exhibit. Tolerances that a shopfit would forgive — 3, 4, 5 millimetres — become visible errors on a 30-metre span. The work must also serve the art: controlled reflection, no glare, decades of stability.",
+    "fr": "Au musée, la géométrie s’expose. Les tolérances admises en boutique, 3, 4, 5 millimètres, deviennent des erreurs visibles sur une portée de 30 mètres. L’ouvrage doit aussi servir l’art, avec des reflets maîtrisés, sans éblouissement et avec une stabilité sur plusieurs décennies.",
+    "es": "En un museo, la geometría forma parte de la exposición. Las tolerancias que admitiría una tienda —3, 4, 5 milímetros— se convierten en errores visibles en una luz de 30 metros. La metalistería también debe estar al servicio del arte, con reflejos controlados, sin deslumbramiento y con décadas de estabilidad.",
+    "ar": "في المتحف تصبح الهندسة نفسها معروضًا فنيًا. فتفاوتات قد تُقبل عند تجهيز متجر، مثل 3 أو 4 أو 5 مليمترات، تتحول إلى أخطاء ظاهرة على بحر طوله 30 مترًا. ويجب أن يخدم العمل الفن أيضًا بانعكاس مضبوط ودون وهج وبثبات لعقود.",
+    "pt": "Num museu, a geometria faz parte da exposição. Tolerâncias que passariam despercebidas numa loja, de 3, 4 ou 5 milímetros, tornam-se erros visíveis num vão de 30 metros. O trabalho também deve servir à arte com reflexos controlados, ausência de ofuscamento e estabilidade por décadas."
+  },
+  "blocks.21.data.items.0.content": {
+    "en": "Survey-grade dimensional accuracy on every unit",
+    "fr": "Précision dimensionnelle de géomètre sur chaque module",
+    "es": "Precisión dimensional topográfica en cada unidad",
+    "ar": "دقة أبعاد بمستوى الرفع المساحي لكل وحدة",
+    "pt": "Precisão dimensional de levantamento topográfico em cada unidade"
+  },
+  "blocks.21.data.items.1.content": {
+    "en": "Reflection management: the metal serves the artwork, not itself",
+    "fr": "Maîtrise des reflets – le métal se met au service de l’œuvre et sait s’effacer",
+    "es": "Control de reflejos para que el metal realce la obra de arte sin acaparar la atención",
+    "ar": "ضبط الانعكاس بحيث يخدم المعدن العمل الفني دون أن يستأثر بالانتباه",
+    "pt": "Controle dos reflexos para que o metal valorize a obra de arte"
+  },
+  "blocks.21.data.items.2.content": {
+    "en": "50-year materials: certified alloys, marine-grade fasteners",
+    "fr": "Matériaux prévus pour 50 ans – alliages certifiés, fixations de qualité marine",
+    "es": "Materiales para 50 años con aleaciones certificadas y fijaciones de calidad marina",
+    "ar": "مواد لعمر 50 عامًا تشمل سبائك معتمدة ومثبتات من الدرجة البحرية",
+    "pt": "Materiais para 50 anos, com ligas certificadas e fixadores de grau naval"
+  },
+  "blocks.22.data.text": {
+    "en": "Two details from our own case files show what this means in practice. On a boutique portal, lettering and fascia are judged at one metre, where evenness is the entire specification. In a hotel lobby, a hammered brass vitrine is both a tactile object and a backlit surface that must survive daily wiping.",
+    "fr": "Deux détails de nos réalisations l’illustrent. Sur le portail d’une boutique, on juge le lettrage et le bandeau à un mètre, où tout repose sur l’uniformité. Dans un hall d’hôtel, une vitrine en laiton martelé est à la fois un objet que l’on touche et une surface rétroéclairée qui doit supporter les essuyages quotidiens.",
+    "es": "Dos detalles de nuestros proyectos muestran cómo se aplica este criterio. En el portal de una boutique, las letras y la fascia se juzgan a un metro, donde la uniformidad es toda la especificación. En un vestíbulo de hotel, una vitrina de latón martillado es a la vez un objeto que se toca y una superficie retroiluminada que debe resistir la limpieza diaria.",
+    "ar": "يوضح تفصيلان من ملفات مشاريعنا ما يعنيه ذلك عمليًا. عند بوابة متجر تُقيّم الحروف ولوحة الواجهة من مسافة متر ويكون الانتظام هو المعيار كله. وفي بهو فندق تُعدّ خزانة عرض من النحاس الأصفر المطروق قطعة تُلمس وسطحًا يُضاء من الخلف وعليه تحمّل المسح اليومي.",
+    "pt": "Dois detalhes dos nossos próprios projetos mostram o que isso significa na prática. No portal de uma boutique, avaliam-se letras e testeira a um metro, distância em que a uniformidade é o requisito central. No saguão de um hotel, uma vitrine de latão martelado é ao mesmo tempo um objeto de contato e uma superfície retroiluminada que deve resistir à limpeza diária."
+  },
+  "blocks.23.data.caption": {
+    "en": "Backlit lettering detail on a boutique entrance portal",
+    "fr": "Détail du lettrage rétroéclairé sur un portail d’entrée de boutique",
+    "es": "Detalle de letras retroiluminadas en el portal de entrada de una boutique",
+    "ar": "تفصيل حروف مضاءة خلفيًا على بوابة مدخل متجر راقٍ",
+    "pt": "Detalhe de letras retroiluminadas no portal de entrada de uma boutique"
+  },
+  "blocks.24.data.caption": {
+    "en": "Backlit hammered brass display vitrine glowing evenly in a hotel lobby",
+    "fr": "Vitrine en laiton martelé à rétroéclairage uniforme dans un hall d’hôtel",
+    "es": "Vitrina retroiluminada de latón martillado con brillo uniforme en el vestíbulo de un hotel",
+    "ar": "خزانة عرض من النحاس الأصفر المطروق بإضاءة خلفية تتوهج بانتظام في بهو فندق",
+    "pt": "Vitrine retroiluminada de latão martelado com brilho uniforme em saguão de hotel"
+  },
+  "blocks.25.data.text": {
+    "en": "2. What the Designer Is Actually Specifying",
+    "fr": "2. Ce que prescrit vraiment le concepteur",
+    "es": "2. Qué especifica realmente el diseñador",
+    "ar": "2. ما الذي يحدده المصمم فعلًا؟",
+    "pt": "2. O que o projetista realmente especifica"
+  },
+  "blocks.26.data.text": {
+    "en": "Designers rarely ask for \"good metalwork\". They describe effects — <i>a surface that disappears, a line that stays sharp, a glow that reads as one lamp</i> — and expect the factory to hear the geometry hiding inside the poetry. The eight requirements below are the ones that decide whether a design survives fabrication.",
+    "fr": "Les concepteurs demandent rarement de la « bonne métallerie ». Ils décrivent des effets – <i>une surface qui s’efface, une ligne qui reste nette, une lueur qui semble venir d’une seule lampe</i> – et attendent de l’atelier qu’il entende la géométrie derrière la poésie. Les huit exigences suivantes déterminent si le projet résiste à l’épreuve de la fabrication.",
+    "es": "Los diseñadores rara vez piden «buena metalistería». Describen efectos como <i>una superficie que desaparece, una línea que conserva su nitidez, un resplandor que parece proceder de una sola lámpara</i> y esperan que el taller reconozca la geometría que esconden esas imágenes. Los ocho requisitos siguientes determinan si el diseño sobrevivirá a la fabricación.",
+    "ar": "قلّما يطلب المصممون «معدنيات جيدة». إنهم يصفون تأثيرًا معينًا، <i>سطحًا يختفي وخطًا يحافظ على حدّته وتوهجًا يبدو صادرًا عن مصباح واحد</i>، ويتوقعون أن يلتقط المصنع الهندسة الكامنة خلف التعبير الأدبي. تحسم المتطلبات الثمانية التالية مدى احتفاظ التصميم بروحه عند التصنيع.",
+    "pt": "Projetistas raramente pedem “um bom trabalho em metal”. Descrevem efeitos como <i>uma superfície que desaparece, uma linha que permanece nítida, um brilho que parece vir de uma única lâmpada</i> e esperam que a fábrica reconheça a geometria por trás das palavras. Os oito requisitos abaixo decidem se o projeto resistirá à fabricação."
+  },
+  "blocks.27.data.caption": {
+    "en": "Interior designer Mr. Wang comparing two brushed stainless steel sample coupons in his studio",
+    "fr": "M. Wang, architecte d’intérieur, compare deux échantillons d’inox brossé dans son agence",
+    "es": "El interiorista Sr. Wang compara dos muestras de acero inoxidable cepillado en su estudio",
+    "ar": "المصمم الداخلي السيد Wang يقارن عينتين من الفولاذ المقاوم للصدأ المفرّش في مرسمه",
+    "pt": "O designer de interiores Sr. Wang compara duas amostras de aço inox escovado em seu estúdio"
+  },
+  "blocks.28.data.text": {
+    "en": "I can accept a 5% premium. I cannot accept a wavy reflection — it photographs, and photography is how our work gets judged. What I need from a metal factory is not enthusiasm, it is translation: turn my intent into numbers, prove the numbers on a sample, and keep the proof until handover. — Mr. Wang, interior designer, 20 years in luxury fit-out",
+    "fr": "J’accepte un surcoût de 5%. Je ne peux pas accepter un reflet ondulé. Il se voit sur les photos, et c’est sur elles qu’on juge notre travail. J’attends d’un métallier qu’il sache traduire mon intention en chiffres, les démontrer sur un échantillon et garder les preuves jusqu’à la remise. L’enthousiasme seul ne suffit pas. — M. Wang, architecte d’intérieur, 20 ans d’aménagement de luxe",
+    "es": "Puedo aceptar un sobreprecio del 5%. Lo que no puedo aceptar es un reflejo ondulado. Se ve en las fotos y por las fotos se juzga nuestro trabajo. Del taller espero algo más que entusiasmo. Necesito que traduzca mi intención en cifras, las demuestre con una muestra y conserve las pruebas hasta la entrega. — Sr. Wang, interiorista con 20 años de experiencia en interiores de lujo",
+    "ar": "أقبل زيادة سعرية قدرها 5%. لكنني لا أقبل انعكاسًا متموجًا، فهو يظهر في الصور وبالصور يُحكم على عملنا. أحتاج من مصنع المعادن إلى ما يتجاوز الحماس، أن يترجم قصدي إلى أرقام ويثبتها على عينة ويحتفظ بالدليل حتى التسليم. — السيد Wang، مصمم داخلي بخبرة 20 عامًا في التجهيزات الفاخرة",
+    "pt": "Posso aceitar um acréscimo de 5%. Não posso aceitar um reflexo ondulado. Ele aparece nas fotos, e é pelas fotos que avaliam nosso trabalho. Preciso de uma fábrica que saiba traduzir minha intenção em números, comprová-los numa amostra e guardar essa prova até a entrega. O entusiasmo por si só não basta. — Sr. Wang, designer de interiores com 20 anos de experiência em ambientes de luxo"
+  },
+  "blocks.29.data.items.0.content": {
+    "en": "<b>The sample is the contract</b> — Not a render, not a PDF. A physical, signed coupon that locks grain direction, gloss, colour and edge treatment — the reference every later batch is judged against.",
+    "fr": "<b>L’échantillon fait contrat</b> — Le témoin physique signé fixe le sens du grain, la brillance, la couleur et le traitement des chants. Il sert de référence à tous les lots ultérieurs, ce qu’un rendu ou un PDF ne peut faire.",
+    "es": "<b>La muestra es el contrato</b> — Frente a una imagen renderizada o un PDF, una probeta física firmada fija el sentido de la veta, el brillo, el color y el tratamiento de los bordes. Es la referencia para evaluar todos los lotes posteriores.",
+    "ar": "<b>العينة هي العقد</b> — قطعة فعلية موقّعة تثبّت اتجاه الخطوط واللمعان واللون ومعالجة الحواف وتصبح مرجعًا للحكم على كل دفعة لاحقة، ولا تغني عنها صورة محاكاة أو ملف PDF.",
+    "pt": "<b>A amostra é o contrato</b> — Uma amostra física assinada fixa a direção do grão, o brilho, a cor e o tratamento das bordas. É a referência para avaliar cada lote seguinte. Uma renderização ou um PDF não a substitui."
+  },
+  "blocks.29.data.items.1.content": {
+    "en": "<b>Reflection integrity</b> — Flatness within ±0.8 mm over 2 m so a linear light source rolls across the surface without breaking. Verified with a light-line photo, not adjectives.",
+    "fr": "<b>Fidélité du reflet</b> — Une planéité de ±0,8 mm sur 2 m permet à une source linéaire de parcourir la surface sans rupture du reflet. Une photo de la ligne lumineuse le démontre mieux que des adjectifs.",
+    "es": "<b>Integridad del reflejo</b> — Planitud dentro de ±0,8 mm en 2 m para que una fuente de luz lineal se desplace por la superficie sin interrupciones. Se comprueba con una fotografía de la línea de luz, sin depender de adjetivos.",
+    "ar": "<b>سلامة الانعكاس</b> — استواء ضمن ±0.8 mm على امتداد 2 m بحيث يمر انعكاس مصدر ضوء خطي على السطح بلا انقطاع. ويُتحقق منه بصورة لخط الضوء تتجاوز الوصف اللفظي.",
+    "pt": "<b>Integridade do reflexo</b> — Planicidade de ±0,8 mm em 2 m para que uma fonte linear de luz percorra a superfície sem interrupção. Comprove com uma foto da linha de luz, sem depender de adjetivos."
+  },
+  "blocks.29.data.items.2.content": {
+    "en": "<b>Joint discipline</b> — Joints are designed, not found. Shadow reveals of 3 mm stay 3 mm along the whole run; aligned seams read as intentional lines.",
+    "fr": "<b>Rigueur des joints</b> — Les joints se conçoivent dès l’étude. Un joint creux de 3 mm garde ses 3 mm sur toute la longueur. Les raccords alignés dessinent des lignes intentionnelles.",
+    "es": "<b>Rigor en las juntas</b> — Las juntas se definen en el diseño. Las entrecalles de sombra de 3 mm mantienen los 3 mm en todo el recorrido. Las juntas alineadas se perciben como líneas intencionadas.",
+    "ar": "<b>ضبط الفواصل</b> — تُصمم الفواصل مسبقًا. يبقى عرض فاصل الظل المحدد بـ3 mm ثابتًا عند 3 mm على كامل المسار، فتبدو الوصلات المتحاذية خطوطًا مقصودة.",
+    "pt": "<b>Rigor nas juntas</b> — As juntas exigem projeto. Juntas de sombra de 3 mm mantêm os 3 mm em toda a extensão. Emendas alinhadas formam linhas intencionais."
+  },
+  "blocks.29.data.items.3.content": {
+    "en": "<b>Batch identity</b> — Colour difference ΔE ≤ 1.0 between panels, checked against the master coupon in a light box — because a façade graded light-to-dark across its width is instantly \"cheap\".",
+    "fr": "<b>Uniformité des lots</b> — Écart de teinte ΔE ≤ 1,0 entre panneaux, vérifié en cabine lumineuse par rapport au témoin maître. Une façade qui passe du clair au foncé dans sa largeur paraît aussitôt bas de gamme.",
+    "es": "<b>Uniformidad entre lotes</b> — Diferencia de color ΔE ≤ 1,0 entre paneles, comprobada en cabina de luz con la muestra patrón. Una fachada que pasa de claro a oscuro de un extremo al otro transmite de inmediato una impresión de baja calidad.",
+    "ar": "<b>تطابق الدفعات</b> — فرق لون ΔE ≤ 1.0 بين الألواح، يُفحص مقابل العينة الرئيسية في صندوق إضاءة، لأن واجهة تتدرج من الفاتح إلى الداكن عبر عرضها تبدو «رخيصة» فورًا.",
+    "pt": "<b>Correspondência entre lotes</b> — Diferença de cor ΔE ≤ 1,0 entre painéis, conferida com a amostra padrão em cabine de luz. Uma fachada com gradação do claro ao escuro ao longo da largura passa de imediato uma impressão de baixo custo."
+  },
+  "blocks.29.data.items.4.content": {
+    "en": "<b>Nodes and terminations</b> — Corners, returns and reveals are where renders lie. The factory that details these on shop drawings before cutting is the factory that protects the design.",
+    "fr": "<b>Assemblages et extrémités</b> — Angles, retours et retraits sont les points où les rendus trompent. L’atelier qui les détaille sur les plans avant découpe préserve le projet.",
+    "es": "<b>Encuentros y remates</b> — Las imágenes renderizadas engañan sobre todo en esquinas, retornos y retranqueos. El taller protege el diseño cuando define estos detalles en los planos antes de cortar.",
+    "ar": "<b>نقاط الالتقاء والنهايات</b> — الأركان والردّات والفواصل الغائرة مواضع قد تضلل فيها صور المحاكاة. ويحمي المصنع التصميم حين يوضحها في رسومات الورشة قبل القص.",
+    "pt": "<b>Nós e arremates</b> — Cantos, retornos e rebaixos são os pontos em que as renderizações enganam. A fábrica que os detalha nos desenhos de fabricação antes de cortar preserva o projeto."
+  },
+  "blocks.29.data.items.5.content": {
+    "en": "<b>Interface with other trades</b> — Stone reveals, glass channels, LED coves: metal never stands alone. As-built site survey before fabrication beats any tolerance assumption on a drawing.",
+    "fr": "<b>Interfaces avec les autres corps d’état</b> — Tableaux en pierre, rails de vitrage, gorges LED, le métal ne travaille jamais seul. Un relevé de l’existant avant fabrication vaut mieux que toute hypothèse de tolérance sur plan.",
+    "es": "<b>Coordinación con otros oficios</b> — El metal siempre se encuentra con otros elementos, como jambas de piedra, canales de vidrio y foseados LED. Medir la obra ejecutada antes de fabricar resulta más fiable que asumir tolerancias sobre un plano.",
+    "ar": "<b>التنسيق مع التخصصات الأخرى</b> — ردّات الحجر وقنوات الزجاج وتجاويف LED، فالمعدن لا يُركب بمعزل عنها. ورفع واقع الموقع قبل التصنيع أدق من أي افتراض للتفاوت في الرسم.",
+    "pt": "<b>Encontros com outras especialidades</b> — Rebaixos em pedra, canais de vidro, sancas de LED. O metal sempre se relaciona com outros elementos. Levantar as condições reais da obra antes da fabricação é mais seguro do que presumir tolerâncias no desenho."
+  },
+  "blocks.29.data.items.6.content": {
+    "en": "<b>Maintainability by design</b> — Replaceable wear parts, accessible fixings, finishes the cleaning team can actually maintain. A design that cannot be cleaned will not stay a design for long.",
+    "fr": "<b>Entretien prévu dès la conception</b> — Pièces d’usure remplaçables, fixations accessibles et finitions que l’équipe de nettoyage peut réellement entretenir. Un aménagement impossible à nettoyer perd vite son caractère.",
+    "es": "<b>Mantenimiento previsto desde el diseño</b> — Piezas de desgaste reemplazables, fijaciones accesibles y acabados que el personal de limpieza pueda conservar. Un diseño imposible de limpiar pierde pronto su aspecto.",
+    "ar": "<b>تصميم يراعي الصيانة</b> — أجزاء قابلة للاستبدال عند الاهتراء ومثبتات يسهل الوصول إليها وتشطيبات يستطيع فريق النظافة العناية بها فعلًا. التصميم المتعذر تنظيفه يفقد مظهره سريعًا.",
+    "pt": "<b>Manutenção prevista no projeto</b> — Peças de desgaste substituíveis, fixações acessíveis e acabamentos que a equipe de limpeza possa conservar. Uma solução que não permite limpeza perde logo sua aparência."
+  },
+  "blocks.29.data.items.7.content": {
+    "en": "<b>Protection to handover</b> — Protective film staying on until final commissioning, foam-edged crates, numbered units — because a scratched panel in month five is a design failure, not a site accident.",
+    "fr": "<b>Protection jusqu’à la remise</b> — Film maintenu jusqu’à la mise en service finale, caisses bordées de mousse et modules numérotés. Un panneau rayé au cinquième mois signale un défaut de conception de la protection qui dépasse le simple incident de chantier.",
+    "es": "<b>Protección hasta la entrega</b> — Lámina protectora hasta la puesta en servicio final, cajones con espuma en los bordes y unidades numeradas. Que un panel se raye en el quinto mes también revela un fallo de diseño, más allá del incidente en obra.",
+    "ar": "<b>الحماية حتى التسليم</b> — إبقاء الغشاء الواقي حتى اختبارات التشغيل النهائية وصناديق مبطنة الحواف بالرغوة ووحدات مرقمة، فخدش لوح في الشهر الخامس إخفاق في تخطيط الحماية يتجاوز كونه حادثًا بالموقع.",
+    "pt": "<b>Proteção até a entrega</b> — Película mantida até o comissionamento final, caixotes com bordas de espuma, unidades numeradas. Um painel riscado no quinto mês revela uma falha de projeto que vai além do acidente na obra."
+  },
+  "blocks.30.data.text": {
+    "en": "3. What the Owner Actually Lives With",
+    "fr": "3. Le quotidien du maître d’ouvrage",
+    "es": "3. Con qué convive realmente la propiedad",
+    "ar": "3. ما الذي يعيشه المالك فعلًا؟",
+    "pt": "3. Com o que o proprietário convive na prática"
+  },
+  "blocks.31.data.text": {
+    "en": "The owner never reads the specification. They experience its consequences — usually in the first ninety days, when the fit-out team has left and the daily operation begins. Six complaints account for almost every metalwork dispute we have seen across our case projects.",
+    "fr": "Le maître d’ouvrage ne lit jamais les spécifications. Il en vit les conséquences, généralement dans les quatre-vingt-dix premiers jours, après le départ de l’équipe d’agencement et le début de l’exploitation courante. Six plaintes résument presque tous les litiges de métallerie que nous avons rencontrés sur nos projets.",
+    "es": "La propiedad rara vez lee las especificaciones. Vive sus consecuencias, por lo general en los primeros noventa días, cuando el equipo de obra se ha marchado y comienza la actividad diaria. Seis quejas explican casi todas las disputas de metalistería que hemos visto en nuestros proyectos.",
+    "ar": "لا يقرأ المالك المواصفات عادةً، لكنه يختبر نتائجها غالبًا خلال أول تسعين يومًا حين يغادر فريق التجهيز ويبدأ التشغيل اليومي. تختصر ست شكاوى معظم نزاعات الأعمال المعدنية التي شهدناها في مشاريعنا.",
+    "pt": "O proprietário raramente lê a especificação. Ele sente as consequências, em geral nos primeiros noventa dias, quando a equipe de instalação já saiu e a operação diária começa. Seis reclamações explicam quase todas as disputas sobre metal que vimos nos nossos projetos."
+  },
+  "blocks.32.data.caption": {
+    "en": "Hand touching brushed stainless steel sample coupons on a material board with brass, bronze and perforated finishes",
+    "fr": "Main touchant des échantillons d’inox brossé sur une planche de matériaux avec laiton, bronze et finitions perforées",
+    "es": "Una mano toca muestras de acero inoxidable cepillado en un tablero con latón, bronce y acabados perforados",
+    "ar": "يد تلمس عينات فولاذ مقاوم للصدأ مفرّش على لوحة مواد تشمل النحاس الأصفر والبرونز وتشطيبات مثقبة",
+    "pt": "Mão tocando amostras de inox escovado num painel de materiais com latão, bronze e acabamentos perfurados"
+  },
+  "blocks.33.data.items.0.content": {
+    "en": "<b>\"It shows every fingerprint.\"</b> Bare brushed finishes near door handles and counters become grey smudge maps within a week. The fix is specified, not hoped for: anti-fingerprint clear coats, verified by wipe testing.",
+    "fr": "<b>« On voit la moindre empreinte. »</b> En une semaine, les surfaces brossées sans protection près des poignées et des comptoirs se couvrent de traces grises. Prescrire un vernis transparent anti-traces de doigts et le vérifier par un essai d’essuyage.",
+    "es": "<b>«Se marca cada huella».</b> En una semana, los acabados cepillados sin protección junto a tiradores y mostradores se llenan de manchas grises. La solución debe especificarse expresamente mediante capas transparentes antihuellas verificadas con ensayos de limpieza.",
+    "ar": "<b>«تظهر عليه كل بصمة».</b> تتحول الأسطح المفرّشة غير المحمية قرب المقابض والمناضد إلى خريطة لطخات رمادية في أسبوع. الحل بند محدد في المواصفات، طلاء شفاف مضاد للبصمات يُتحقق منه باختبار المسح.",
+    "pt": "<b>“Cada dedo deixa uma marca.”</b> Acabamentos escovados sem proteção perto de puxadores e balcões ficam cobertos de manchas cinzentas em uma semana. Especifique a solução com uma camada transparente contra impressões digitais verificada por ensaio de limpeza."
+  },
+  "blocks.33.data.items.1.content": {
+    "en": "<b>\"The reflection wobbles.\"</b> A panel can be \"flat\" by tolerance and still wave in the light. Owners notice what lighting makes obvious — which is why flatness must be tested the way the space will light it.",
+    "fr": "<b>« Le reflet ondule. »</b> Un panneau peut respecter la tolérance de planéité et onduler sous la lumière. Les propriétaires voient ce que l’éclairage révèle. Tester la planéité sous l’éclairage réel du lieu.",
+    "es": "<b>«El reflejo se ondula».</b> Un panel puede ser «plano» dentro de tolerancia y seguir ondulándose bajo la luz. La propiedad ve lo que evidencia la iluminación, de ahí que deba probarse la planitud con la luz prevista para el espacio.",
+    "ar": "<b>«الانعكاس يتماوج».</b> قد يكون اللوح «مستويًا» ضمن التفاوت ويظل متموجًا تحت الضوء. يلاحظ المالك ما تبرزه الإضاءة، لذا يجب اختبار الاستواء بنفس طريقة إضاءة المكان.",
+    "pt": "<b>“O reflexo oscila.”</b> Um painel pode ser “plano” pela tolerância e ainda ondular sob a luz. Os proprietários percebem o que a iluminação destaca. Por isso, teste a planicidade reproduzindo a iluminação do ambiente."
+  },
+  "blocks.33.data.items.2.content": {
+    "en": "<b>\"The seam is loose.\"</b> A rattling fascia above a doorway is reported by every guest who waits under it. Joints need shims, and pre-assembly in the factory to prove the fit before the site sees them.",
+    "fr": "<b>« Le joint a du jeu. »</b> Tous les clients qui attendent sous un bandeau vibrant au-dessus d’une porte le signalent. Caler les joints et valider leur ajustement par prémontage en atelier avant expédition.",
+    "es": "<b>«La junta está suelta».</b> Cada huésped que espera bajo una fascia que traquetea sobre la puerta lo comunica. Las juntas necesitan calzos y un premontaje en taller que demuestre el ajuste antes de llegar a obra.",
+    "ar": "<b>«الوصلة مرتخية».</b> يشكو كل ضيف ينتظر تحت لوحة مدخل تصدر خشخشة. تحتاج الوصلات شرائح ضبط وتجميعًا مسبقًا في المصنع لإثبات التطابق قبل وصولها إلى الموقع.",
+    "pt": "<b>“A junta está solta.”</b> Todo hóspede que espera sob uma testeira que vibra acima da porta acaba reclamando. As juntas precisam de calços e de pré-montagem na fábrica para confirmar o encaixe antes de chegar à obra."
+  },
+  "blocks.33.data.items.3.content": {
+    "en": "<b>\"It looks cheap at night.\"</b> LED reveals magnify everything: uneven glow, hotspots, colour drift along a run. Night appearance must be commissioned at night, with photos, not assumed at noon.",
+    "fr": "<b>« La nuit, ça fait bon marché. »</b> Les joints lumineux à LED amplifient tout – lumière inégale, points chauds, dérive de teinte sur la longueur. Valider le rendu nocturne de nuit, photos à l’appui. Un examen à midi ne suffit pas.",
+    "es": "<b>«De noche parece barato».</b> Las entrecalles LED amplifican la luz desigual, los puntos brillantes y los cambios de color a lo largo de un tramo. El aspecto nocturno debe verificarse de noche con fotografías, sin darlo por hecho al mediodía.",
+    "ar": "<b>«يبدو رخيصًا ليلًا».</b> تُضخّم فواصل LED كل شيء، من تفاوت التوهج والبقع الساطعة إلى انحراف اللون على المسار. يجب اختبار المظهر الليلي وتوثيقه بالصور ليلًا، ولا تكفي تقديرات الظهيرة.",
+    "pt": "<b>“À noite parece barato.”</b> Rebaixos com LED ampliam tudo, desde brilho irregular e pontos de luz excessiva até variações de cor ao longo do trecho. Faça o comissionamento noturno à noite, com fotos. A avaliação ao meio-dia é insuficiente."
+  },
+  "blocks.33.data.items.4.content": {
+    "en": "<b>\"Cleaning is ruining it.\"</b> Wrong agents and abrasive cloths put a permanent haze into brushed grain in months. Owners need a finish matched to their actual cleaning regime — and a care card in the crate.",
+    "fr": "<b>« Le nettoyage l’abîme. »</b> En quelques mois, de mauvais produits et des chiffons abrasifs voilent durablement le grain brossé. Adapter la finition aux pratiques réelles de nettoyage et joindre une fiche d’entretien dans la caisse.",
+    "es": "<b>«La limpieza lo está estropeando».</b> En pocos meses, los productos inadecuados y los paños abrasivos dejan un velo permanente en la veta cepillada. La propiedad necesita un acabado adaptado a su rutina real de limpieza y una ficha de cuidados dentro del cajón.",
+    "ar": "<b>«التنظيف يُفسده».</b> تترك المنظفات الخاطئة والأقمشة الكاشطة غشاوة دائمة في خطوط التفريش خلال أشهر. يحتاج المالك تشطيبًا يلائم نظام تنظيفه الفعلي وبطاقة عناية داخل الصندوق.",
+    "pt": "<b>“A limpeza está estragando a superfície.”</b> Produtos inadequados e panos abrasivos deixam em meses um aspecto embaçado permanente no escovamento. O proprietário precisa de um acabamento compatível com a limpeza real e uma ficha de cuidados dentro do caixote."
+  },
+  "blocks.33.data.items.5.content": {
+    "en": "<b>\"It aged faster than the lease.\"</b> Rust bleeding from a weld seam, tea-staining near the coast, peeling coating — all bought years earlier as small savings. Life-cycle cost, not unit price, is the owner's real currency.",
+    "fr": "<b>« Il a vieilli avant la fin du bail. »</b> Coulures de rouille aux soudures, taches brunes en bord de mer, revêtement qui pèle – autant de conséquences de petites économies faites des années plus tôt. Pour le maître d’ouvrage, le coût sur le cycle de vie compte davantage que le prix unitaire.",
+    "es": "<b>«Envejeció antes de vencer el alquiler».</b> Óxido que escurre de una soldadura, manchas pardas cerca de la costa, recubrimientos que se desprenden. Son las consecuencias de pequeños ahorros de años atrás. Para la propiedad cuenta el coste del ciclo de vida por encima del precio unitario.",
+    "ar": "<b>«تقادم قبل انتهاء عقد الإيجار».</b> صدأ يسيل من درزة لحام أو بقع بنية قرب الساحل أو طلاء يتقشر، وكلها ثمن وفورات صغيرة تحققت قبل سنوات. المعيار الحقيقي للمالك تكلفة دورة الحياة كاملة بما يتجاوز سعر الوحدة.",
+    "pt": "<b>“Envelheceu antes de acabar o contrato de locação.”</b> Ferrugem escorrendo de uma solda, manchas amarronzadas perto do litoral e revestimento descascando são consequências de pequenas economias feitas anos antes. Para o proprietário, o custo do ciclo de vida pesa mais que o preço unitário."
+  },
+  "blocks.34.data.text": {
+    "en": "4. Where Design Intent Meets Operating Reality",
+    "fr": "4. Quand l’intention architecturale rencontre les contraintes d’exploitation",
+    "es": "4. El encuentro entre intención de diseño y realidad de uso",
+    "ar": "4. حين يلتقي قصد التصميم بواقع التشغيل",
+    "pt": "4. Onde a intenção do projeto encontra a realidade da operação"
+  },
+  "blocks.35.data.text": {
+    "en": "Most metalwork disputes are not quality disputes. They are <b>translation failures</b> — a design intent stated in adjectives, an operating need stated in complaints, and nobody who converts both into one testable sentence. These are the six recurring collisions and the specification that serves both sides.",
+    "fr": "La plupart des litiges de métallerie tiennent à une <b>mauvaise traduction des attentes</b>. Le concepteur décrit son intention par des adjectifs, l’exploitant exprime ses besoins par des plaintes et personne ne réunit les deux dans une exigence vérifiable. Voici les six tensions récurrentes et les prescriptions qui répondent aux deux parties.",
+    "es": "La mayoría de las disputas de metalistería se originan en <b>fallos de interpretación</b> antes que en problemas de calidad. El diseño se expresa con adjetivos y las necesidades de uso con quejas, sin que nadie las convierta en un requisito común verificable. Estos seis conflictos se repiten y cada uno tiene una especificación que atiende a ambas partes.",
+    "ar": "تعود معظم نزاعات الأعمال المعدنية إلى <b>قصور في ترجمة المتطلبات</b> أكثر من عيوب الجودة نفسها. يُعبّر عن قصد التصميم بصفات وعن احتياج التشغيل بشكاوى ولا يحوّل أحد الاثنين إلى عبارة قابلة للاختبار. فيما يلي ستة تعارضات متكررة والمواصفة التي تخدم الطرفين.",
+    "pt": "A maioria das disputas sobre elementos metálicos decorre de <b>falhas de interpretação</b>. O projeto expressa uma intenção em adjetivos e a operação traduz uma necessidade em reclamações, sem que alguém reúna ambas em um requisito verificável. Estes são os seis conflitos recorrentes e as especificações que atendem aos dois lados."
+  },
+  "blocks.36.data.items.0.content": {
+    "en": "<b>\"One continuous surface\" versus \"nothing may rattle or drift\"</b> — Factory-built units with 3 mm designed shadow reveals; shimmed, non-rattling joints proven by pre-assembly.",
+    "fr": "<b>« Une surface continue » et « rien ne doit vibrer ni bouger »</b> — Modules préfabriqués avec joints creux de 3 mm prévus au plan, calés et sans vibrations après vérification au prémontage.",
+    "es": "<b>«Una superficie continua» y «que nada traquetee ni se desplace»</b> — Módulos de taller con entrecalles de sombra de 3 mm previstas en el diseño y juntas calzadas y silenciosas verificadas en premontaje.",
+    "ar": "<b>«سطح واحد متصل» مقابل «لا خشخشة ولا انحراف»</b> — وحدات مصنّعة بفواصل ظل مدروسة 3 mm ووصلات مضبوطة بشرائح لا تصدر خشخشة، يثبتها التجميع المسبق.",
+    "pt": "<b>“Uma superfície contínua” e “nada pode vibrar ou sair de posição”</b> — Unidades fabricadas com juntas de sombra projetadas de 3 mm, calçadas e sem vibração, verificadas em pré-montagem."
+  },
+  "blocks.36.data.items.1.content": {
+    "en": "<b>\"Silk-smooth reflection\" versus \"guests photograph everything\"</b> — ±0.8 mm over 2 m flatness plus a light-line photo test under the venue's own lighting angle.",
+    "fr": "<b>« Un reflet soyeux » et « les clients photographient tout »</b> — Planéité de ±0,8 mm sur 2 m et essai photographique de ligne lumineuse sous l’angle d’éclairage réel du lieu.",
+    "es": "<b>«Un reflejo suave como la seda» y «los huéspedes lo fotografían todo»</b> — Planitud de ±0,8 mm en 2 m y prueba fotográfica de línea de luz con el ángulo de iluminación del propio espacio.",
+    "ar": "<b>«انعكاس بنعومة الحرير» مقابل «الضيوف يصورون كل شيء»</b> — استواء ±0.8 mm على امتداد 2 m واختبار تصوير خط ضوء بزاوية إضاءة المكان الفعلية.",
+    "pt": "<b>“Reflexo suave como seda” e “os hóspedes fotografam tudo”</b> — Planicidade de ±0,8 mm em 2 m e teste fotográfico da linha de luz com o ângulo de iluminação do local."
+  },
+  "blocks.36.data.items.2.content": {
+    "en": "<b>\"Warm, alive patina\" versus \"cleaning twice a day, forever\"</b> — A PVD or coated finish chosen for the actual cleaning regime, with a 500-wipe gloss-retention report.",
+    "fr": "<b>« Une patine chaude et vivante » et « deux nettoyages par jour, indéfiniment »</b> — Finition PVD ou revêtement adapté au nettoyage réel, avec rapport de conservation de la brillance après 500 essuyages.",
+    "es": "<b>«Pátina cálida y viva» y «limpieza dos veces al día, siempre»</b> — Acabado PVD u otro recubrimiento elegido para la limpieza real, con informe de conservación de brillo tras 500 pasadas.",
+    "ar": "<b>«عتق دافئ نابض بالحياة» مقابل «تنظيف مرتين يوميًا على الدوام»</b> — تشطيب PVD أو طلاء مختار لنظام التنظيف الفعلي مع تقرير احتفاظ باللمعان بعد 500 مسحة.",
+    "pt": "<b>“Pátina quente e viva” e “limpeza duas vezes por dia, sempre”</b> — PVD ou revestimento escolhido para a limpeza real com relatório de retenção de brilho após 500 passadas de pano."
+  },
+  "blocks.36.data.items.3.content": {
+    "en": "<b>\"Glow like a single lamp\" versus \"no call-outs at midnight\"</b> — Integrated LED with ±10% evenness, commissioned and photographed at night before handover.",
+    "fr": "<b>« Une seule source lumineuse » et « aucune intervention à minuit »</b> — LED intégrées d’uniformité ±10%, mises en service et photographiées de nuit avant la remise.",
+    "es": "<b>«Que brille como una sola lámpara» y «sin avisos a medianoche»</b> — LED integrado con uniformidad de ±10%, puesto en servicio y fotografiado de noche antes de la entrega.",
+    "ar": "<b>«توهج مصباح واحد» مقابل «لا استدعاءات صيانة عند منتصف الليل»</b> — إضاءة LED مدمجة بانتظام ±10% تُختبر وتُصوّر ليلًا قبل التسليم.",
+    "pt": "<b>“Brilhar como uma só lâmpada” e “sem chamados à meia-noite”</b> — LED integrado com uniformidade de ±10%, comissionado e fotografado à noite antes da entrega."
+  },
+  "blocks.36.data.items.4.content": {
+    "en": "<b>\"Timeless material\" versus \"coastal air, sun, four seasons\"</b> — Certified 316/316L or PVDF systems, 1000-hour salt-spray reports, marine-grade fixings.",
+    "fr": "<b>« Une matière intemporelle » et « air marin, soleil, quatre saisons »</b> — Systèmes certifiés 316/316L ou PVDF, rapports de brouillard salin de 1000 heures, fixations de qualité marine.",
+    "es": "<b>«Material atemporal» y «aire marino, sol y cuatro estaciones»</b> — Sistemas certificados de 316/316L o PVDF, informes de niebla salina de 1000 horas y fijaciones de calidad marina.",
+    "ar": "<b>«مادة تتحدى الزمن» مقابل «هواء ساحلي وشمس وأربعة فصول»</b> — فولاذ معتمد 316/316L أو أنظمة PVDF وتقارير رذاذ ملحي لمدة 1000 ساعة ومثبتات بحرية.",
+    "pt": "<b>“Material atemporal” e “maresia, sol e quatro estações”</b> — Aço 316/316L certificado ou sistemas PVDF, relatórios de 1000 horas de névoa salina e fixadores de grau naval."
+  },
+  "blocks.36.data.items.5.content": {
+    "en": "<b>\"Fits the drawing\" versus \"the site never matches the drawing\"</b> — An as-built survey of ±2 mm before cutting; units cut to site dimensions, not to CAD hope.",
+    "fr": "<b>« Conforme au plan » et « le site ne correspond jamais au plan »</b> — Relevé de l’existant à ±2 mm avant découpe, modules débités aux dimensions du site sans présumer de l’exactitude du fichier CAD.",
+    "es": "<b>«Que encaje en el plano» y «la obra nunca coincide con el plano»</b> — Levantamiento de obra ejecutada con precisión de ±2 mm antes de cortar. Cortar según las medidas reales y evitar suposiciones basadas en el CAD.",
+    "ar": "<b>«يطابق الرسم» مقابل «الموقع لا يطابق الرسم أبدًا»</b> — رفع فعلي بدقة ±2 mm قبل القص، وتُقص الوحدات بأبعاد الموقع دون التعويل على مثالية ملف CAD.",
+    "pt": "<b>“Conforme o desenho” e “a obra nunca coincide com o desenho”</b> — Levantamento da obra executada com precisão de ±2 mm antes do corte. As unidades são cortadas pelas medidas reais, sem depender de suposições do CAD."
+  },
+  "blocks.37.data.caption": {
+    "en": "Designer, client and factory project manager reviewing a full-size curved stainless steel mock-up under a raking inspection lamp",
+    "fr": "Concepteur, client et chef de projet de l’atelier examinent une maquette grandeur nature en inox cintré sous lampe de contrôle rasante",
+    "es": "El diseñador, el cliente y el responsable de proyecto del taller revisan un prototipo curvo de acero inoxidable a escala real bajo una lámpara de inspección rasante",
+    "ar": "المصمم والعميل ومدير مشروع المصنع يراجعون نموذجًا منحنيًا بالحجم الكامل من الفولاذ المقاوم للصدأ تحت مصباح فحص مائل",
+    "pt": "Projetista, cliente e gerente de projetos da fábrica avaliam um protótipo curvo de inox em escala real sob uma luminária de inspeção rasante"
+  },
+  "blocks.38.data.text": {
+    "en": "The collision gets resolved physically: a 1:1 mock-up under a raking lamp, with all three parties present. Every later dispute is settled by pointing at this panel.",
+    "fr": "Les trois parties résolvent ces tensions devant une maquette 1:1 sous lumière rasante. Ce panneau devient la référence physique pour trancher tout désaccord ultérieur.",
+    "es": "El conflicto se resuelve con una prueba física. Las tres partes examinan un prototipo 1:1 bajo luz rasante. Para resolver cualquier disputa posterior basta remitirse a este panel.",
+    "ar": "يُحسم التعارض عمليًا بنموذج 1:1 تحت مصباح مائل بحضور الأطراف الثلاثة. ويصبح هذا اللوح مرجعًا لحسم كل خلاف لاحق.",
+    "pt": "A divergência se resolve com um objeto físico, um protótipo 1:1 sob luz rasante na presença das três partes. Esse painel serve de referência em todas as discussões posteriores."
+  },
+  "blocks.39.data.text": {
+    "en": "5. The Dialogue: How a Sentence Becomes a Specification",
+    "fr": "5. Le dialogue qui transforme une phrase en prescription",
+    "es": "5. El diálogo que convierte una frase en especificación",
+    "ar": "5. الحوار — كيف تصبح العبارة مواصفة؟",
+    "pt": "5. O diálogo que transforma uma frase em especificação"
+  },
+  "blocks.40.data.text": {
+    "en": "The following conversation is a composite of dozens of real project kick-offs across our boutique, hotel, residence and museum work. Three people: <b>Mr. Wang</b>, the interior designer; <b>Ms. Chen</b>, the owner's development director; <b>Engineer Li</b>, the factory's project manager. Watch how each requirement gains a number, a test and an owner.",
+    "fr": "Cette conversation reconstitue des dizaines de réunions de lancement de nos projets de boutiques, hôtels, résidences et musées. Trois personnes y participent – <b>M. Wang</b>, architecte d’intérieur, <b>Mme Chen</b>, directrice du développement chez le maître d’ouvrage, et <b>l’ingénieur Li</b>, chef de projet de l’atelier. Voyons comment chaque exigence reçoit un chiffre, un test et un responsable.",
+    "es": "Esta conversación combina decenas de reuniones de inicio de proyectos reales de boutiques, hoteles, residencias y museos. Participan tres personas, el <b>Sr. Wang</b>, interiorista, la <b>Sra. Chen</b>, directora de desarrollo de la propiedad, y el <b>ingeniero Li</b>, responsable de proyecto del taller. Veamos cómo cada requisito adquiere una cifra, una prueba y un responsable.",
+    "ar": "يجمع الحوار التالي خلاصة عشرات اجتماعات بدء مشاريعنا الحقيقية في المتاجر والفنادق والمساكن والمتاحف. المشاركون ثلاثة، <b>السيد Wang</b> المصمم الداخلي، و<b>السيدة Chen</b> مديرة التطوير لدى المالك، و<b>المهندس Li</b> مدير مشروع المصنع. لاحظ كيف يُخصّص لكل مطلب رقم واختبار ومسؤول.",
+    "pt": "A conversa a seguir reúne dezenas de reuniões reais de início de projeto em boutiques, hotéis, residências e museus. Participam o <b>Sr. Wang</b>, designer de interiores, a <b>Sra. Chen</b>, diretora de desenvolvimento da proprietária, e o <b>engenheiro Li</b>, gerente de projetos da fábrica. Observe como cada requisito ganha um número, um teste e um responsável."
+  },
+  "blocks.41.data.text": {
+    "en": "Act I — The Brief",
+    "fr": "Acte I — La demande",
+    "es": "Acto I — El encargo",
+    "ar": "الفصل الأول — تحديد المطلوب",
+    "pt": "Ato I — O programa"
+  },
+  "blocks.42.data.text": {
+    "en": "The kick-off meeting in the design office: drawings and coupons on the table.",
+    "fr": "Réunion de lancement à l’agence de conception, plans et échantillons sur la table.",
+    "es": "Reunión inicial en el estudio de diseño, con planos y probetas sobre la mesa.",
+    "ar": "اجتماع البدء في مكتب التصميم، وعلى الطاولة رسومات وعينات.",
+    "pt": "Reunião inicial no escritório de projetos, com desenhos e amostras sobre a mesa."
+  },
+  "blocks.43.data.text": {
+    "en": "<b>Mr. Wang (Designer):</b> \"The reception wall has to disappear at night and come alive at dawn. One continuous brushed surface, no visible joints above 2.1 metres, and the reflection must not wobble when guests walk past. That reflection <i>is</i> the design — I would rather change the stone than compromise it.\"",
+    "fr": "<b>M. Wang (concepteur)</b> « Le mur de la réception doit disparaître la nuit et s’animer à l’aube. Une surface brossée continue, aucun joint visible au-dessus de 2,1 mètres, et un reflet qui ne doit pas onduler au passage des clients. Ce reflet, <i>c’est</i> le projet. Je préfère changer la pierre que faire une concession là-dessus. »",
+    "es": "<b>Sr. Wang (diseñador)</b> — «La pared de recepción tiene que desaparecer de noche y cobrar vida al amanecer. Una superficie cepillada continua, sin juntas visibles por encima de 2,1 metros, con un reflejo que no se ondule al pasar los huéspedes. Ese reflejo <i>es</i> el diseño. Antes cambiaría la piedra que renunciar a él».",
+    "ar": "<b>السيد Wang (المصمم):</b> «أريد أن يختفي جدار الاستقبال ليلًا ويدب فيه النشاط مع الفجر. سطح مفرّش متصل بلا وصلات ظاهرة فوق ارتفاع 2.1 متر، ولا يتماوج الانعكاس حين يمر الضيوف. هذا الانعكاس <i>هو التصميم نفسه</i>، وأفضّل تغيير الحجر على التفريط فيه».",
+    "pt": "<b>Sr. Wang (projetista)</b> — “A parede da recepção precisa desaparecer à noite e ganhar vida ao amanhecer. Uma superfície escovada contínua, sem juntas visíveis acima de 2,1 metros. O reflexo não pode oscilar quando os hóspedes passarem. Esse reflexo <i>é</i> o projeto. Prefiro mudar a pedra a comprometer o efeito.”"
+  },
+  "blocks.44.data.text": {
+    "en": "<b>Ms. Chen (Owner):</b> \"It sounds beautiful, but I run this lobby. If a housekeeper scratches it in month two, or the surface reads every fingerprint, I receive complaints — not compliments. And I will be honest: your quotation is about 30% above the other two. What am I paying for?\"",
+    "fr": "<b>Mme Chen (maître d’ouvrage)</b> « C’est séduisant, mais c’est moi qui exploite ce hall. Si un agent d’entretien le raye au deuxième mois ou si la moindre empreinte se voit, je recevrai des plaintes. Les compliments attendront. Et franchement, votre devis dépasse les deux autres d’environ 30%. Qu’est-ce que je paie ? »",
+    "es": "<b>Sra. Chen (propiedad)</b> — «Suena precioso, pero soy yo quien gestiona este vestíbulo. Si alguien de limpieza lo raya el segundo mes o se marca cada huella, recibiré quejas en lugar de elogios. Y, sinceramente, su oferta supera a las otras dos en cerca de un 30%. ¿Qué estoy pagando?».",
+    "ar": "<b>السيدة Chen (المالك):</b> «هذا جميل، لكنني أدير هذا البهو. إذا خدشه عامل نظافة في الشهر الثاني أو أظهر كل بصمة فسأتلقى شكاوى بدل المديح. وبصراحة عرضكم أعلى بنحو 30% من العرضين الآخرين. مقابل ماذا أدفع؟»",
+    "pt": "<b>Sra. Chen (proprietária)</b> — “Parece lindo, mas sou eu que administro este saguão. Se alguém da limpeza riscar a parede no segundo mês ou cada dedo deixar uma marca, receberei reclamações em vez de elogios. E vou ser franca. Sua cotação está cerca de 30% acima das outras duas. Pelo que estou pagando?”"
+  },
+  "blocks.45.data.text": {
+    "en": "<b>Engineer Li (Factory):</b> \"Both of you are describing the same panel. Before we talk about price, let me do my job: write down what your sentences mean in numbers, what we will each check, and what evidence you hold at the end. Then the price either makes sense or it doesn't.\"",
+    "fr": "<b>Ingénieur Li (atelier)</b> « Vous décrivez tous les deux le même panneau. Avant de parler prix, laissez-moi traduire vos phrases en chiffres, préciser ce que chacun vérifiera et les justificatifs dont vous disposerez à la fin. Ensuite, vous jugerez si le prix se justifie. »",
+    "es": "<b>Ingeniero Li (taller)</b> — «Los dos están describiendo el mismo panel. Antes de hablar de precio, déjenme hacer mi trabajo. Voy a poner por escrito lo que significan sus frases en números, qué comprobaremos cada uno y qué pruebas tendrán al final. Entonces veremos si el precio tiene sentido».",
+    "ar": "<b>المهندس Li (المصنع):</b> «كلاكما يصف اللوح نفسه. قبل أن نناقش السعر دعوني أقوم بعملي وأدوّن معنى كلامكما بالأرقام وما سيفحصه كل منا وما تحتفظان به من أدلة في النهاية. عندها سيتضح إن كان السعر مبررًا».",
+    "pt": "<b>Engenheiro Li (fábrica)</b> — “Vocês dois estão descrevendo o mesmo painel. Antes de falar de preço, deixem que eu faça meu trabalho. Vou colocar no papel o que essas frases significam em números, o que cada um de nós verificará e quais provas vocês terão no fim. Aí veremos se o preço faz sentido.”"
+  },
+  "blocks.46.data.text": {
+    "en": "Two adjectives — \"continuous\" and \"alive\" — were accepted as legitimate engineering requirements, and a third party was appointed to translate them. Nobody has discussed tolerance yet; both sides have only agreed that the intent is negotiable in <i>how</i>, never in <i>whether</i>.",
+    "fr": "Deux adjectifs, « continue » et « vivante », sont reconnus comme de vraies exigences techniques. Un tiers est chargé de les traduire. Personne n’a encore parlé de tolérances. Les parties s’accordent sur un point – elles peuvent discuter de la <i>manière</i> de réaliser l’intention, jamais de la <i>nécessité</i> de la respecter.",
+    "es": "Se aceptaron dos adjetivos, «continua» y «viva», como requisitos técnicos legítimos y se encargó a un tercero traducirlos. Todavía nadie ha hablado de tolerancias. Solo se ha acordado que se puede negociar <i>cómo</i> cumplir la intención, jamás <i>si se cumplirá</i>.",
+    "ar": "قُبل وصفان، «متصل» و«نابض بالحياة»، باعتبارهما مطلبين هندسيين مشروعين، وكُلّف طرف ثالث بترجمتهما. لم يناقش أحد التفاوت بعد، واكتفى الطرفان بالاتفاق على أن التفاوض يدور حول <i>كيفية</i> تحقيق القصد دون المساس <i>بوجوب</i> تحقيقه.",
+    "pt": "Dois adjetivos, “contínua” e “viva”, foram aceitos como requisitos legítimos de engenharia, e uma terceira parte ficou encarregada de interpretá-los. Ninguém falou em tolerâncias ainda. Os dois lados apenas concordaram em negociar <i>como</i> atingir o objetivo, nunca <i>se</i> ele será atingido."
+  },
+  "blocks.47.data.text": {
+    "en": "Act II — The Translation",
+    "fr": "Acte II — La traduction",
+    "es": "Acto II — La traducción",
+    "ar": "الفصل الثاني — ترجمة المطالب",
+    "pt": "Ato II — A interpretação"
+  },
+  "blocks.48.data.text": {
+    "en": "The same table, one week later: shop drawings, a steel rule and a light box.",
+    "fr": "À la même table, une semaine plus tard, avec les plans d’atelier, un réglet et une cabine lumineuse.",
+    "es": "La misma mesa una semana después, con planos de taller, una regla de acero y una cabina de luz.",
+    "ar": "الطاولة نفسها بعد أسبوع، وعليها رسومات ورشة ومسطرة فولاذية وصندوق إضاءة.",
+    "pt": "A mesma mesa uma semana depois, com desenhos de fabricação, régua de aço e cabine de luz."
+  },
+  "blocks.49.data.text": {
+    "en": "<b>Engineer Li (Factory):</b> \"'One continuous surface above 2.1 metres' — I will build the wall as four factory units, joined by a 3-millimetre shadow reveal. The joint exists, but the eye reads continuity. 'Reflection must not wobble' becomes flatness within 0.8 millimetres over two metres, verified two ways: a straightedge with feeler gauges, and a light-line test — we roll a linear LED across the panel and photograph the line. The photo goes into your approval set.\"",
+    "fr": "<b>Ingénieur Li (atelier)</b> « Pour la “surface continue au-dessus de 2,1 mètres”, je fabriquerai le mur en quatre modules d’atelier reliés par un joint creux de 3 millimètres. Le joint existe, mais l’œil perçoit la continuité. “Le reflet ne doit pas onduler” devient une planéité de 0,8 millimètre sur deux mètres. Nous la vérifierons à la règle et au jeu de cales, puis par une ligne lumineuse. Nous déplacerons une LED linéaire devant le panneau et photographierons la ligne. La photo rejoindra votre dossier de validation. »",
+    "es": "<b>Ingeniero Li (taller)</b> — «Para lograr “una superficie continua por encima de 2,1 metros”, fabricaré la pared en cuatro módulos unidos por una entrecalle de sombra de 3 milímetros. La junta existe, pero el ojo percibe continuidad. “Que el reflejo no se ondule” se traduce en una planitud dentro de 0,8 milímetros en dos metros. La verificamos de dos maneras, con regla y galgas de espesores y con una prueba de línea de luz. Desplazamos un LED lineal por el panel y fotografiamos la línea. La foto pasa a su expediente de aprobación».",
+    "ar": "<b>المهندس Li (المصنع):</b> «بالنسبة إلى عبارة سطح واحد متصل فوق 2.1 متر، سنصنع الجدار في أربع وحدات تفصلها فجوة ظل 3 مليمترات. الفاصل موجود والعين ترى استمرارية السطح. أما ثبات الانعكاس فيعني استواء ضمن 0.8 مليمتر على امتداد مترين، ونتحقق منه بطريقتين، مسطرة مع مقاييس خلوص واختبار خط ضوء. نمرر مصدر LED خطيًا فوق اللوح ونصوّر الخط ونضم الصورة إلى مستندات الاعتماد».",
+    "pt": "<b>Engenheiro Li (fábrica)</b> — “‘Uma superfície contínua acima de 2,1 metros’. Vou fazer a parede em quatro unidades de fábrica, ligadas por uma junta de sombra de 3 milímetros. A junta existe, mas o olho percebe continuidade. ‘O reflexo não pode oscilar’ vira planicidade dentro de 0,8 milímetro em dois metros, verificada de duas formas. Usamos régua com calibradores de folga e fazemos um teste de linha de luz. Passamos um LED linear sobre o painel e fotografamos a linha. A foto vai para o material de aprovação de vocês.”"
+  },
+  "blocks.50.data.text": {
+    "en": "<b>Mr. Wang (Designer):</b> \"Good. But I want the grain vertical on the wall and horizontal on the counter, and I want the third unit to look identical to the first — façades graded light-to-dark look like a discount store. How do you promise that?\"",
+    "fr": "<b>M. Wang (concepteur)</b> « Bien. Mais je veux un grain vertical sur le mur et horizontal sur le comptoir, et un troisième module identique au premier. Une façade qui passe du clair au foncé évoque un magasin discount. Comment le garantissez-vous ? »",
+    "es": "<b>Sr. Wang (diseñador)</b> — «Bien. Pero quiero la veta vertical en la pared y horizontal en el mostrador, y que el tercer módulo sea idéntico al primero. Una fachada que pasa de claro a oscuro parece una tienda de descuento. ¿Cómo lo garantizan?».",
+    "ar": "<b>السيد Wang (المصمم):</b> «جيد. لكن أريد الخطوط رأسية على الجدار وأفقية على المنضدة، وأن تبدو الوحدة الثالثة مطابقة للأولى. الواجهات المتدرجة من الفاتح للداكن تشبه متاجر التخفيضات. كيف تضمنون ذلك؟»",
+    "pt": "<b>Sr. Wang (projetista)</b> — “Ótimo. Mas quero o grão vertical na parede e horizontal no balcão, e quero que a terceira unidade pareça idêntica à primeira. Fachadas com gradação do claro ao escuro lembram uma loja de descontos. Como garantem isso?”"
+  },
+  "blocks.51.data.text": {
+    "en": "<b>Engineer Li (Factory):</b> \"Two mechanisms. First, a signed master coupon: grain, gloss units, colour — once you initial it, it becomes the standard, and it stays in our light box for the whole production run. Second, every batch is measured against it with a spectrophotometer. If ΔE exceeds 1.0, the batch does not ship. That number goes in the contract.\"",
+    "fr": "<b>Ingénieur Li (atelier)</b> « Par deux moyens. D’abord un témoin maître signé pour le grain, les unités de brillance et la couleur. Une fois paraphé, il fait foi et reste dans notre cabine lumineuse pendant toute la production. Ensuite, nous y comparons chaque lot au spectrophotomètre. Si ΔE dépasse 1,0, le lot ne part pas. Cette valeur figurera au contrat. »",
+    "es": "<b>Ingeniero Li (taller)</b> — «Con dos medidas. Primero, una muestra patrón firmada con la veta, las unidades de brillo y el color. Cuando la rubriquen, será la referencia y permanecerá en nuestra cabina de luz durante toda la producción. Después, mediremos cada lote respecto a ella con un espectrofotómetro. Si el ΔE supera 1,0, el lote no sale. Esa cifra figurará en el contrato».",
+    "ar": "<b>المهندس Li (المصنع):</b> «بآليتين. الأولى عينة رئيسية موقعة تحدد الخطوط ووحدات اللمعان واللون. بمجرد توقيعك المختصر تصبح المعيار وتبقى في صندوق الإضاءة طوال الإنتاج. والثانية قياس كل دفعة مقابلها بمقياس طيف ضوئي. إذا تجاوز ΔE قيمة 1.0 فلن تُشحن الدفعة، ويُدرج هذا الرقم في العقد».",
+    "pt": "<b>Engenheiro Li (fábrica)</b> — “Com dois mecanismos. Primeiro, uma amostra padrão assinada, com grão, unidades de brilho e cor. Depois de rubricada, vira o padrão e fica na nossa cabine de luz durante toda a produção. Segundo, comparamos cada lote com ela usando um espectrofotômetro. Se o ΔE passar de 1,0, o lote não sai. Esse número entra no contrato.”"
+  },
+  "blocks.52.data.text": {
+    "en": "<b>Ms. Chen (Owner):</b> \"And my fingerprints? My team wipes those counters down twice a day. In the last project the surface went hazy in four months.\"",
+    "fr": "<b>Mme Chen (maître d’ouvrage)</b> « Et mes empreintes ? Mon équipe essuie les comptoirs deux fois par jour. Sur le dernier projet, la surface s’est voilée en quatre mois. »",
+    "es": "<b>Sra. Chen (propiedad)</b> — «¿Y las huellas? Mi equipo limpia esos mostradores dos veces al día. En el último proyecto la superficie se veló en cuatro meses».",
+    "ar": "<b>السيدة Chen (المالك):</b> «وماذا عن البصمات؟ يمسح فريقي المناضد مرتين يوميًا. وفي المشروع السابق صار السطح ضبابيًا خلال أربعة أشهر».",
+    "pt": "<b>Sra. Chen (proprietária)</b> — “E as impressões digitais? Minha equipe limpa os balcões duas vezes por dia. No último projeto, a superfície ficou embaçada em quatro meses.”"
+  },
+  "blocks.53.data.text": {
+    "en": "<b>Engineer Li (Factory):</b> \"Then we change the final coat, not the look — an anti-fingerprint treatment over the same brushed finish. And we test it the way you will use it: 500 wipe cycles with a neutral cleaner, then measure gloss retention. You get that report with the crates, and a care card your housekeeping team can actually follow. That is part of what the 30% buys: the surface is guaranteed as an operating asset, not delivered as a hope.\"",
+    "fr": "<b>Ingénieur Li (atelier)</b> « Nous changerons la dernière couche en gardant le même aspect, avec un traitement anti-traces sur le même brossage. Nous reproduirons votre usage en testant 500 cycles d’essuyage au nettoyant neutre, puis mesurerons la brillance conservée. Avec les caisses, vous recevrez le rapport et une fiche d’entretien adaptée à votre équipe. Les 30% couvrent en partie cette garantie de tenue en exploitation, vérifiée dès la livraison. »",
+    "es": "<b>Ingeniero Li (taller)</b> — «Entonces cambiaremos la última capa conservando el aspecto, con un tratamiento antihuellas sobre el mismo cepillado. Lo ensayaremos en sus condiciones de uso, con 500 ciclos de limpieza con producto neutro y una medición posterior del brillo conservado. Recibirán el informe con los cajones y una ficha de cuidados que su equipo pueda seguir. Ese 30% cubre en parte la garantía del rendimiento de la superficie en uso, más allá de su aspecto en la entrega».",
+    "ar": "<b>المهندس Li (المصنع):</b> «نغير الطبقة الأخيرة مع الحفاظ على المظهر، بإضافة معالجة مضادة للبصمات فوق التفريش نفسه. ونختبرها كما ستستخدمونها، 500 دورة مسح بمنظف متعادل ثم نقيس الاحتفاظ باللمعان. تحصلون على التقرير مع الصناديق وبطاقة عناية يستطيع فريق النظافة اتباعها. وهذا جزء مما تشتريه زيادة الـ30%، فندعم أداء السطح أثناء التشغيل بضمان ملموس».",
+    "pt": "<b>Engenheiro Li (fábrica)</b> — “Então mudamos a camada final sem alterar a aparência. Aplicamos um tratamento contra impressões digitais sobre o mesmo escovamento. E simulamos o uso real com 500 ciclos de limpeza com produto neutro, seguidos da medição da retenção de brilho. Junto com os caixotes, vocês recebem o relatório e uma ficha de cuidados que a equipe de limpeza consiga seguir. Isso explica parte dos 30%. Garantimos o desempenho da superfície durante a operação em vez de simplesmente esperar que dê certo.”"
+  },
+  "blocks.54.data.text": {
+    "en": "Every sentence now has a number — 3 mm reveal, ±0.8 mm flatness, ΔE ≤ 1.0, 500 wipes — a test method, and a document that will exist after installation. The premium stopped being an opinion and became a line-item list of verifiable promises.",
+    "fr": "Chaque phrase a désormais un chiffre – joint creux de 3 mm, planéité ±0,8 mm, ΔE ≤ 1,0, 500 essuyages –, une méthode d’essai et un document conservé après pose. Le surcoût se décompose désormais en engagements vérifiables poste par poste.",
+    "es": "Cada frase tiene ahora una cifra —entrecalla de 3 mm, planitud ±0,8 mm, ΔE ≤ 1,0, 500 pasadas—, un método de ensayo y un documento que seguirá existiendo tras el montaje. El sobreprecio se convirtió en una lista desglosada de compromisos verificables.",
+    "ar": "بات لكل عبارة رقم، فاصل 3 mm واستواء ±0.8 mm وفرق لون ΔE ≤ 1.0 و500 مسحة، ولكل منها طريقة اختبار ووثيقة تبقى بعد التركيب. وتحولت الزيادة السعرية من مسألة رأي إلى بنود وعود قابلة للتحقق.",
+    "pt": "Cada frase agora tem um número, seja junta de 3 mm, planicidade de ±0,8 mm, ΔE ≤ 1,0 ou 500 passadas de pano, além de método de ensaio e documento que ficará disponível após a instalação. O acréscimo de preço se tornou uma lista de compromissos verificáveis, item por item."
+  },
+  "blocks.55.data.text": {
+    "en": "Act III — The Lock-In",
+    "fr": "Acte III — La validation définitive",
+    "es": "Acto III — El acuerdo definitivo",
+    "ar": "الفصل الثالث — تثبيت الاتفاق",
+    "pt": "Ato III — A confirmação"
+  },
+  "blocks.56.data.text": {
+    "en": "The factory assembly hall: the 1:1 mock-up under a raking inspection lamp.",
+    "fr": "Dans le hall d’assemblage de l’atelier, la maquette 1:1 sous une lampe de contrôle rasante.",
+    "es": "Nave de montaje del taller con el prototipo 1:1 bajo una lámpara de inspección rasante.",
+    "ar": "صالة التجميع في المصنع، والنموذج 1:1 تحت مصباح فحص مائل.",
+    "pt": "No salão de montagem da fábrica, o protótipo 1:1 está sob uma luminária de inspeção rasante."
+  },
+  "blocks.57.data.caption": {
+    "en": "Full-size factory mock-up corner joint under inspection",
+    "fr": "Contrôle du raccord d’angle de la maquette grandeur nature en atelier",
+    "es": "Inspección de la junta de esquina del prototipo a escala real en taller",
+    "ar": "فحص وصلة ركن في نموذج المصنع بالحجم الكامل",
+    "pt": "Inspeção da junta de canto de um protótipo em tamanho natural na fábrica"
+  },
+  "blocks.58.data.text": {
+    "en": "<b>Mr. Wang (Designer):</b> \"The mock-up corner is right. The reveal holds its 3 millimetres the whole way, and the light line doesn't break. One problem — our surveyor just found a 20-millimetre camber in the slab at the column. The drawing does not match the building.\"",
+    "fr": "<b>M. Wang (concepteur)</b> « L’angle de la maquette est bon. Le joint garde ses 3 millimètres sur toute la longueur et la ligne lumineuse ne se brise pas. Un problème cependant, notre géomètre vient de relever une contre-flèche de 20 millimètres dans la dalle au droit de la colonne. Le plan ne correspond pas au bâtiment. »",
+    "es": "<b>Sr. Wang (diseñador)</b> — «La esquina del prototipo está bien. La entrecalle mantiene sus 3 milímetros en todo el recorrido y la línea de luz no se interrumpe. Hay un problema. Nuestro topógrafo acaba de detectar una contraflecha de 20 milímetros en la losa junto a la columna. El plano no coincide con el edificio».",
+    "ar": "<b>السيد Wang (المصمم):</b> «ركن النموذج مضبوط. يحافظ الفاصل على عرضه البالغ 3 مليمترات طوال المسار ولا ينقطع خط الضوء. لكن هناك مشكلة، فقد اكتشف المسّاح للتو تحدبًا في البلاطة عند العمود بمقدار 20 مليمترًا. الرسم لا يطابق المبنى».",
+    "pt": "<b>Sr. Wang (projetista)</b> — “O canto do protótipo está correto. A junta mantém os 3 milímetros em toda a extensão, e a linha de luz não se quebra. Há um problema. Nosso topógrafo acaba de encontrar uma contraflecha de 20 milímetros na laje junto à coluna. O desenho não coincide com o edifício.”"
+  },
+  "blocks.59.data.text": {
+    "en": "<b>Engineer Li (Factory):</b> \"Expected — sites never match drawings. That is why our sequence is survey first, cut second. I will send the crew with a total station, capture as-built dimensions, and every unit is cut to the site, not to the CAD file. The mock-up stays standing here until the site is verified. Nobody loses money on a refit because we assumed.\"",
+    "fr": "<b>Ingénieur Li (atelier)</b> « C’était prévisible. Les sites ne correspondent jamais aux plans. Nous commençons donc par relever, puis nous coupons. J’enverrai une équipe avec une station totale relever les cotes réelles. Nous débiterons chaque module aux dimensions du site en écartant les hypothèses du fichier CAD. La maquette restera montée ici jusqu’à la vérification du site. Personne ne paiera une reprise pour une supposition. »",
+    "es": "<b>Ingeniero Li (taller)</b> — «Era de esperar. Las obras nunca coinciden con los planos. Por eso medimos antes de cortar. Enviaré al equipo con una estación total para registrar las medidas reales. Cada módulo se cortará según la obra, sin depender del archivo CAD. El prototipo seguirá aquí montado hasta verificar la obra. Así nadie pierde dinero reajustando piezas por una suposición».",
+    "ar": "<b>المهندس Li (المصنع):</b> «هذا متوقع، فالمواقع لا تطابق الرسومات تمامًا. لذلك نرفع الموقع أولًا ونقص ثانيًا. سأرسل الفريق بمحطة رصد متكاملة لأخذ الأبعاد الفعلية ونقص كل وحدة بحسب الموقع دون الاكتفاء بملف CAD. ويبقى النموذج قائمًا هنا حتى نتحقق من الموقع. لن يتحمل أحد خسائر إعادة التركيب بسبب افتراض منا».",
+    "pt": "<b>Engenheiro Li (fábrica)</b> — “Era esperado. As obras nunca coincidem com os desenhos. Por isso, primeiro medimos, depois cortamos. Vou enviar a equipe com uma estação total, levantar as medidas reais e cortar cada unidade de acordo com a obra, sem depender do arquivo CAD. O protótipo fica montado aqui até verificarmos o local. Ninguém perde dinheiro com reajustes por termos presumido uma medida.”"
+  },
+  "blocks.60.data.text": {
+    "en": "<b>Ms. Chen (Owner):</b> \"So let me confirm what I am signing. Not a picture — a physical panel I can touch, with a light-line photograph, a colour report, a wipe test and a survey behind it. And this exact panel ships inside the first crate as the site reference?\"",
+    "fr": "<b>Mme Chen (maître d’ouvrage)</b> « Je récapitule ce que je signe. Un panneau physique que je peux toucher, avec une photo de la ligne lumineuse, un rapport de couleur, un essai d’essuyage et un relevé pour documenter ce que montre l’image. Et ce panneau précis partira dans la première caisse comme référence du chantier ? »",
+    "es": "<b>Sra. Chen (propiedad)</b> — «Quiero confirmar qué voy a firmar. Será un panel físico que puedo tocar, respaldado por una fotografía de la línea de luz, un informe de color, un ensayo de limpieza y un levantamiento, más que una simple imagen. ¿Y ese mismo panel viajará en el primer cajón como referencia para la obra?».",
+    "ar": "<b>السيدة Chen (المالك):</b> «دعوني إذًا أتأكد مما أوقّعه. إنه لوح حقيقي ألمسه، ترافقه صورة خط الضوء وتقرير اللون واختبار المسح والرفع المساحي، لا مجرد صورة. وهل سيُشحن هذا اللوح بالذات في الصندوق الأول مرجعًا للموقع؟»",
+    "pt": "<b>Sra. Chen (proprietária)</b> — “Então, só para confirmar o que vou assinar. É um painel físico em que posso tocar, acompanhado de uma foto da linha de luz, um relatório de cor, um teste de limpeza e um levantamento, e não apenas uma imagem. E esse mesmo painel vai no primeiro caixote como referência para a obra?”"
+  },
+  "blocks.61.data.text": {
+    "en": "<b>Engineer Li (Factory):</b> \"Exactly. The sample is the contract. The report is the receipt. If anything on site ever looks wrong, we put the signed coupon and the production batch under the same light box — and the argument ends in minutes instead of months.\"",
+    "fr": "<b>Ingénieur Li (atelier)</b> « Exactement. L’échantillon fait contrat. Le rapport en est le reçu. Au moindre doute sur site, on place le témoin signé et le lot produit dans la même cabine lumineuse. Le désaccord se règle en quelques minutes au lieu de plusieurs mois. »",
+    "es": "<b>Ingeniero Li (taller)</b> — «Exactamente. La muestra es el contrato y el informe es el comprobante. Si algo se ve mal en obra, ponemos la probeta firmada y el lote de producción en la misma cabina de luz y la discusión dura minutos en lugar de meses».",
+    "ar": "<b>المهندس Li (المصنع):</b> «بالضبط. العينة هي العقد والتقرير إيصال الإثبات. إذا بدا أي شيء خاطئًا بالموقع وضعنا العينة الموقّعة ودفعة الإنتاج في صندوق الإضاءة نفسه، فينتهي الخلاف خلال دقائق عوضًا عن أشهر».",
+    "pt": "<b>Engenheiro Li (fábrica)</b> — “Exatamente. A amostra é o contrato. O relatório é o recibo. Se algo na obra parecer errado, colocamos a amostra assinada e o lote de produção na mesma cabine de luz. A discussão acaba em minutos em vez de meses.”"
+  },
+  "blocks.62.data.text": {
+    "en": "<b>Mr. Wang (Designer):</b> \"Then I can draw the rest of the building with confidence. Send me the mock-up photos — I want them in my handover set too.\"",
+    "fr": "<b>M. Wang (concepteur)</b> « Je peux alors dessiner le reste du bâtiment en confiance. Envoyez-moi les photos de la maquette, je les veux aussi dans mon dossier de remise. »",
+    "es": "<b>Sr. Wang (diseñador)</b> — «Entonces puedo diseñar el resto del edificio con tranquilidad. Envíeme las fotos del prototipo. También las quiero en mi expediente de entrega».",
+    "ar": "<b>السيد Wang (المصمم):</b> «إذًا أستطيع رسم بقية المبنى بثقة. أرسلوا لي صور النموذج، أريد ضمها أيضًا إلى ملف التسليم».",
+    "pt": "<b>Sr. Wang (projetista)</b> — “Então posso desenhar o resto do edifício com confiança. Envie as fotos do protótipo. Também quero incluí-las na documentação de entrega.”"
+  },
+  "blocks.63.data.text": {
+    "en": "The mock-up converted three opinions into one shared physical reference. Risk moved to the party best able to hold it: the factory surveys before cutting; the designer signs a surface, not a render; the owner receives evidence, not assurances.",
+    "fr": "La maquette a donné aux trois avis une référence physique commune. Chacun assume le risque qu’il maîtrise le mieux. L’atelier relève avant de couper, le concepteur signe la surface réelle plutôt que le rendu et le maître d’ouvrage reçoit les justificatifs des engagements.",
+    "es": "El prototipo convirtió tres opiniones en una referencia física común. Cada riesgo pasó a quien mejor podía gestionarlo. El taller mide antes de cortar, el diseñador firma una superficie real en lugar de una imagen y la propiedad recibe pruebas que respaldan los compromisos.",
+    "ar": "حوّل النموذج ثلاث وجهات نظر إلى مرجع فعلي مشترك. وانتقلت كل مخاطرة إلى الطرف الأقدر على إدارتها، فالمصنع يرفع الموقع قبل القص والمصمم يوقّع سطحًا حقيقيًا يتجاوز صورة المحاكاة والمالك يتلقى أدلة تدعم التعهدات.",
+    "pt": "O protótipo converteu três opiniões numa referência física comum. Cada risco passou à parte mais apta a administrá-lo. A fábrica mede antes de cortar, o projetista assina uma superfície real e o proprietário recebe provas concretas."
+  },
+  "blocks.64.data.caption": {
+    "en": "Signed finish sample coupon and approval tag in the factory light box",
+    "fr": "Échantillon de finition signé et étiquette d’approbation dans la cabine lumineuse de l’atelier",
+    "es": "Probeta de acabado firmada y etiqueta de aprobación en la cabina de luz del taller",
+    "ar": "عينة تشطيب موقّعة وبطاقة اعتماد في صندوق إضاءة المصنع",
+    "pt": "Amostra de acabamento assinada com etiqueta de aprovação na cabine de luz da fábrica"
+  },
+  "blocks.65.data.text": {
+    "en": "What Changed Across the Table",
+    "fr": "Ce qui a changé autour de la table",
+    "es": "Qué cambió durante la reunión",
+    "ar": "ما الذي تغيّر حول الطاولة؟",
+    "pt": "O que mudou durante a reunião"
+  },
+  "blocks.66.data.items.0.content": {
+    "en": "<b>\"No visible joints\"</b> became four factory-built units with a 3 mm ±0.5 designed shadow reveal above 2.1 m — verified by mock-up photos and a joint survey on the pre-assembly rig.",
+    "fr": "<b>« Aucun joint visible »</b> devient quatre modules préfabriqués avec joint creux prévu de 3 mm ±0,5 au-dessus de 2,1 m, contrôlé par photos de la maquette et relevé des joints sur bâti de prémontage.",
+    "es": "<b>«Sin juntas visibles»</b> se concretó en cuatro módulos de taller con entrecalle de sombra prevista de 3 mm ±0,5 por encima de 2,1 m, verificada con fotos del prototipo y medición de juntas en el banco de premontaje.",
+    "ar": "<b>«لا وصلات ظاهرة»</b> أصبحت أربع وحدات مصنّعة بفاصل ظل مدروس 3 mm ±0.5 فوق ارتفاع 2.1 m، يُتحقق منه بصور النموذج وقياس الفواصل على منصة التجميع المسبق.",
+    "pt": "<b>“Sem juntas visíveis”</b> virou quatro unidades de fábrica com uma junta de sombra projetada de 3 mm ±0,5 acima de 2,1 m, verificada por fotos do protótipo e medição das juntas na estrutura de pré-montagem."
+  },
+  "blocks.66.data.items.1.content": {
+    "en": "<b>\"Reflection must not wobble\"</b> became flatness ≤ 0.8 mm over 2 m with a grain direction map — verified by straightedge and feeler gauge plus a light-line photo set.",
+    "fr": "<b>« Le reflet ne doit pas onduler »</b> devient une planéité ≤ 0,8 mm sur 2 m avec plan du sens du grain, contrôlée à la règle et au jeu de cales et par photos de la ligne lumineuse.",
+    "es": "<b>«Que el reflejo no se ondule»</b> se concretó en planitud ≤ 0,8 mm en 2 m y plano de sentido de veta, verificados con regla, galga de espesores y fotografías de la línea de luz.",
+    "ar": "<b>«يجب ألا يتماوج الانعكاس»</b> أصبحت انحراف استواء ≤ 0.8 mm على امتداد 2 m مع خريطة اتجاه الخطوط، يُتحقق منه بمسطرة ومقياس خلوص ومجموعة صور لخط الضوء.",
+    "pt": "<b>“O reflexo não pode oscilar”</b> virou planicidade ≤ 0,8 mm em 2 m com mapa de direção do grão, conferida por régua, calibrador de folga e fotos da linha de luz."
+  },
+  "blocks.66.data.items.2.content": {
+    "en": "<b>\"Units must look identical\"</b> became a signed master coupon with ΔE ≤ 1.0 between batches — verified by spectrophotometer against the master in a light box, per batch.",
+    "fr": "<b>« Les modules doivent paraître identiques »</b> devient un témoin maître signé avec ΔE ≤ 1,0 entre lots, contrôlé au spectrophotomètre en cabine lumineuse par rapport au témoin pour chaque lot.",
+    "es": "<b>«Los módulos deben verse idénticos»</b> se concretó en una muestra patrón firmada y ΔE ≤ 1,0 entre lotes, verificado lote a lote con espectrofotómetro frente al patrón en cabina de luz.",
+    "ar": "<b>«يجب أن تتطابق الوحدات»</b> أصبحت عينة رئيسية موقعة وفرق لون بين الدفعات ΔE ≤ 1.0، يُتحقق منه لكل دفعة بمقياس طيف ضوئي مقابل العينة داخل صندوق إضاءة.",
+    "pt": "<b>“As unidades devem parecer idênticas”</b> virou uma amostra padrão assinada com ΔE ≤ 1,0 entre lotes, verificado por espectrofotômetro contra o padrão em cabine de luz a cada lote."
+  },
+  "blocks.66.data.items.3.content": {
+    "en": "<b>\"Cleaned twice a day\"</b> became an anti-fingerprint clear coat with 500-wipe durability — verified by a gloss-retention of 95% or better, reported in the crate.",
+    "fr": "<b>« Deux nettoyages par jour »</b> devient un vernis transparent anti-traces qui résiste à 500 essuyages. Le rapport joint en caisse confirme une conservation de brillance de 95% ou plus.",
+    "es": "<b>«Limpieza dos veces al día»</b> se concretó en una capa transparente antihuellas resistente a 500 pasadas y una conservación del brillo del 95% o superior, documentada en un informe dentro del cajón.",
+    "ar": "<b>«تنظيف مرتين يوميًا»</b> أصبحت طبقة شفافة مضادة للبصمات تتحمل 500 مسحة، ويُتحقق منها باحتفاظ باللمعان لا يقل عن 95% مع تقرير داخل الصندوق.",
+    "pt": "<b>“Limpeza duas vezes por dia”</b> virou uma camada transparente contra impressões digitais resistente a 500 passadas de pano, comprovada por retenção de brilho de 95% ou mais e relatório no caixote."
+  },
+  "blocks.66.data.items.4.content": {
+    "en": "<b>\"Site may not match drawing\"</b> became an as-built survey of ±2 mm before any cutting — verified by a survey report that locks the cutting list.",
+    "fr": "<b>« Le site peut différer du plan »</b> devient un relevé de l’existant à ±2 mm avant toute découpe, attesté par un rapport qui arrête la liste de débit.",
+    "es": "<b>«La obra puede diferir del plano»</b> se concretó en un levantamiento de obra ejecutada con precisión de ±2 mm antes de cualquier corte, verificado mediante el informe que fija la lista de corte.",
+    "ar": "<b>«قد يختلف الموقع عن الرسم»</b> أصبحت رفعًا فعليًا بدقة ±2 mm قبل أي قص، يُوثّق بتقرير مساحي تُعتمد به قائمة القص.",
+    "pt": "<b>“A obra pode divergir do desenho”</b> virou levantamento da obra executada com precisão de ±2 mm antes de qualquer corte, comprovado por um relatório que fixa a lista de corte."
+  },
+  "blocks.66.data.items.5.content": {
+    "en": "<b>\"Complaints, not compliments\"</b> became night commissioning with the LED scene at full — verified by evenness photos at ±10%, taken at night before handover.",
+    "fr": "<b>« Des plaintes au lieu de compliments »</b> devient une mise en service nocturne en configuration LED complète, avec photos attestant l’uniformité à ±10% prises de nuit avant remise.",
+    "es": "<b>«Quejas en lugar de elogios»</b> se concretó en una puesta en servicio nocturna con toda la escena LED encendida y fotos de la uniformidad de ±10% tomadas de noche antes de la entrega.",
+    "ar": "<b>«شكاوى بدل المديح»</b> أصبحت اختبار تشغيل ليلي بمشهد LED كامل الشدة، يُوثّق بصور انتظام الإضاءة ضمن ±10% ليلًا قبل التسليم.",
+    "pt": "<b>“Reclamações em vez de elogios”</b> virou comissionamento noturno com a cena de LED em plena potência, comprovado por fotos da uniformidade de ±10% feitas à noite antes da entrega."
+  },
+  "blocks.67.data.text": {
+    "en": "6. The Matrix We Sign Against",
+    "fr": "6. Le tableau de référence que nous signons",
+    "es": "6. La matriz que firmamos",
+    "ar": "6. مصفوفة المتطلبات التي نوقّع عليها",
+    "pt": "6. A matriz que usamos para o aceite"
+  },
+  "blocks.68.data.text": {
+    "en": "Luxury metalwork is bought twice: once as a specification, once as proof. This is the standing matrix we use across boutique, hotel, residence and museum packages — every requirement paired with its test and the physical evidence delivered at handover.",
+    "fr": "La métallerie de luxe s’achète deux fois, à la prescription puis sur preuves. Voici notre grille permanente pour les lots de boutiques, hôtels, résidences et musées. Chaque exigence y est associée à son essai et au justificatif matériel remis en fin de chantier.",
+    "es": "La compra de metalistería de lujo tiene dos momentos, la especificación y la demostración de su cumplimiento. Usamos esta matriz habitual en boutiques, hoteles, residencias y museos. Cada requisito va acompañado de su ensayo y de las pruebas físicas que se aportan en la entrega.",
+    "ar": "تُشترى المعدنيات الفاخرة مرتين، مرة كمواصفة ومرة كدليل على تحققها. هذه المصفوفة الثابتة التي نستخدمها في حزم أعمال المتاجر والفنادق والمساكن والمتاحف، وفيها كل مطلب مقرون باختباره ودليله المادي عند التسليم.",
+    "pt": "Na metalurgia de luxo, a compra tem dois momentos, o da especificação e o da comprovação. Usamos esta matriz em projetos de boutiques, hotéis, residências e museus, associando cada requisito ao ensaio e à evidência física fornecida na entrega."
+  },
+  "blocks.69.data.items.0.content": {
+    "en": "<b>Visual continuity</b> — ±0.8 mm flatness per 2 m and a grain direction map · tested by straightedge plus light-line photography · evidence: a signed light-line photo set.",
+    "fr": "<b>Continuité visuelle</b> — Planéité ±0,8 mm sur 2 m et plan du sens du grain · Règle et photographie de ligne lumineuse · Dossier signé de photos de la ligne lumineuse.",
+    "es": "<b>Continuidad visual</b> — Planitud ±0,8 mm por 2 m y plano de sentido de veta · Ensayo con regla y fotografía de línea de luz · Evidencia: serie firmada de fotos de la línea de luz.",
+    "ar": "<b>الاستمرارية البصرية</b> — استواء ±0.8 mm لكل 2 m وخريطة لاتجاه الخطوط · الاختبار: مسطرة وتصوير خط الضوء · الدليل: مجموعة صور موقعة لخط الضوء.",
+    "pt": "<b>Continuidade visual</b> — Planicidade de ±0,8 mm por 2 m e mapa de direção do grão · verificação com régua e fotos da linha de luz · conjunto assinado de fotos da linha de luz."
+  },
+  "blocks.69.data.items.1.content": {
+    "en": "<b>Colour and gloss identity</b> — ΔE ≤ 1.0 and gloss within ±3 GU of the master · tested by spectrophotometer against the signed coupon · evidence: a per-batch colour report.",
+    "fr": "<b>Identité de teinte et de brillance</b> — ΔE ≤ 1,0 et brillance à ±3 GU du témoin maître · Comparaison au témoin signé par spectrophotomètre · Rapport colorimétrique par lot.",
+    "es": "<b>Uniformidad de color y brillo</b> — ΔE ≤ 1,0 y brillo dentro de ±3 GU respecto al patrón · Ensayo con espectrofotómetro frente a la probeta firmada · Evidencia: informe de color por lote.",
+    "ar": "<b>تطابق اللون واللمعان</b> — ΔE ≤ 1.0 ولمعان ضمن ±3 GU من العينة الرئيسية · الاختبار: مقياس طيف ضوئي مقابل العينة الموقعة · الدليل: تقرير لون لكل دفعة.",
+    "pt": "<b>Correspondência de cor e brilho</b> — ΔE ≤ 1,0 e brilho dentro de ±3 GU do padrão · ensaio por espectrofotômetro em relação à amostra assinada · relatório de cor por lote."
+  },
+  "blocks.69.data.items.2.content": {
+    "en": "<b>Joint discipline</b> — 3 mm ±0.5 reveals, shimmed and rattle-free · tested by feeler gauge and shake check on the rig · evidence: factory pre-assembly photos.",
+    "fr": "<b>Rigueur des joints</b> — Joints creux de 3 mm ±0,5, calés et sans vibrations · Contrôle aux cales et essai de secousse sur bâti · Photos du prémontage en atelier.",
+    "es": "<b>Rigor en las juntas</b> — Entrecalles de 3 mm ±0,5 con calzos y sin traqueteos · Ensayo con galga de espesores y sacudida en el banco · Evidencia: fotos del premontaje en taller.",
+    "ar": "<b>ضبط الفواصل</b> — فواصل غائرة 3 mm ±0.5 مضبوطة بشرائح وبلا خشخشة · الاختبار: مقياس خلوص وفحص بالهز على المنصة · الدليل: صور التجميع المسبق في المصنع.",
+    "pt": "<b>Rigor nas juntas</b> — Juntas rebaixadas de 3 mm ±0,5, calçadas e sem ruído · calibrador de folga e teste de vibração no gabarito · fotos da pré-montagem na fábrica."
+  },
+  "blocks.69.data.items.3.content": {
+    "en": "<b>Night appearance</b> — LED integration with glow evenness of ±10% · tested by photometric mock-up and night commissioning · evidence: a signed night photo set.",
+    "fr": "<b>Aspect nocturne</b> — LED intégrées, uniformité lumineuse ±10% · Maquette photométrique et mise en service nocturne · Dossier signé de photos de nuit.",
+    "es": "<b>Aspecto nocturno</b> — Integración LED con uniformidad luminosa de ±10% · Prototipo fotométrico y puesta en servicio nocturna · Evidencia: serie firmada de fotos nocturnas.",
+    "ar": "<b>المظهر الليلي</b> — إضاءة LED مدمجة بانتظام توهج ±10% · الاختبار: نموذج للقياسات الضوئية وتجربة تشغيل ليلية · الدليل: مجموعة صور ليلية موقّعة.",
+    "pt": "<b>Aparência noturna</b> — LED integrado com uniformidade de brilho de ±10% · protótipo fotométrico e comissionamento noturno · conjunto assinado de fotos noturnas."
+  },
+  "blocks.69.data.items.4.content": {
+    "en": "<b>Maintainability</b> — anti-fingerprint or PVD finish · tested by 500-wipe cycles and gloss retention · evidence: lab report plus care card.",
+    "fr": "<b>Facilité d’entretien</b> — Finition anti-traces ou PVD · 500 cycles d’essuyage et mesure de conservation de la brillance · Rapport de laboratoire et fiche d’entretien.",
+    "es": "<b>Facilidad de mantenimiento</b> — Acabado antihuellas o PVD · Ensayo de 500 ciclos de limpieza y conservación del brillo · Evidencia: informe de laboratorio y ficha de cuidados.",
+    "ar": "<b>قابلية الصيانة</b> — تشطيب مضاد للبصمات أو PVD · الاختبار: 500 دورة مسح وقياس الاحتفاظ باللمعان · الدليل: تقرير مختبر وبطاقة عناية.",
+    "pt": "<b>Facilidade de manutenção</b> — Acabamento contra impressões digitais ou PVD · ensaio de 500 ciclos de limpeza e retenção de brilho · relatório de laboratório e ficha de cuidados."
+  },
+  "blocks.69.data.items.5.content": {
+    "en": "<b>Corrosion resistance</b> — 316/316L or a PVDF system · tested by 1000-hour neutral salt spray · evidence: a third-party test report.",
+    "fr": "<b>Résistance à la corrosion</b> — 316/316L ou système PVDF · 1000 heures de brouillard salin neutre · Rapport d’essai indépendant.",
+    "es": "<b>Resistencia a la corrosión</b> — 316/316L o sistema PVDF · Ensayo de niebla salina neutra durante 1000 horas · Evidencia: informe de ensayo independiente.",
+    "ar": "<b>مقاومة التآكل</b> — 316/316L أو نظام PVDF · الاختبار: رذاذ ملحي متعادل لمدة 1000 ساعة · الدليل: تقرير اختبار من طرف ثالث.",
+    "pt": "<b>Resistência à corrosão</b> — 316/316L ou sistema PVDF · ensaio de 1000 horas de névoa salina neutra · relatório de ensaio independente."
+  },
+  "blocks.69.data.items.6.content": {
+    "en": "<b>Interface accuracy</b> — as-built survey of ±2 mm before cutting · tested by total station site survey · evidence: survey report plus cutting list.",
+    "fr": "<b>Précision des interfaces</b> — Relevé de l’existant à ±2 mm avant découpe · Mesures sur site à la station totale · Rapport de relevé et liste de débit.",
+    "es": "<b>Precisión de encuentros</b> — Levantamiento de obra ejecutada con precisión de ±2 mm antes del corte · Medición en obra con estación total · Evidencia: informe de levantamiento y lista de corte.",
+    "ar": "<b>دقة نقاط الالتقاء</b> — رفع فعلي بدقة ±2 mm قبل القص · الاختبار: رفع الموقع بمحطة رصد متكاملة · الدليل: تقرير الرفع وقائمة القص.",
+    "pt": "<b>Precisão das interfaces</b> — Levantamento da obra com precisão de ±2 mm antes do corte · medição no local por estação total · relatório de levantamento e lista de corte."
+  },
+  "blocks.69.data.items.7.content": {
+    "en": "<b>Protection and delivery</b> — VCI film, foam edges, numbered crates, film on until commissioning · tested by a packing audit against checklist · evidence: photo set plus packing list per crate.",
+    "fr": "<b>Protection et livraison</b> — Film VCI, chants protégés de mousse, caisses numérotées, film maintenu jusqu’à la mise en service · Audit de l’emballage selon liste de contrôle · Photos et liste de colisage par caisse.",
+    "es": "<b>Protección y entrega</b> — Lámina VCI, bordes de espuma, cajones numerados y lámina hasta la puesta en servicio · Auditoría de embalaje mediante lista de control · Evidencia: fotos y lista de empaque por cajón.",
+    "ar": "<b>الحماية والتسليم</b> — غشاء VCI وحواف رغوية وصناديق مرقمة مع إبقاء الغشاء حتى اختبار التشغيل · الاختبار: تدقيق التغليف وفق قائمة فحص · الدليل: مجموعة صور وقائمة تعبئة لكل صندوق.",
+    "pt": "<b>Proteção e entrega</b> — Película VCI, bordas de espuma, caixotes numerados e película até o comissionamento · auditoria de embalagem com lista de verificação · fotos e lista de conteúdo de cada caixote."
+  },
+  "blocks.70.data.caption": {
+    "en": "Side-by-side comparison of a wavy cheap brushed panel and a premium flat panel",
+    "fr": "Comparaison côte à côte d’un panneau brossé économique ondulé et d’un panneau haut de gamme plan",
+    "es": "Comparación directa de un panel cepillado económico ondulado con un panel plano de alta gama",
+    "ar": "مقارنة متجاورة بين لوح مفرّش رخيص متموج ولوح فاخر مستوٍ",
+    "pt": "Comparação lado a lado entre um painel escovado barato e ondulado e um painel plano de alto padrão"
+  },
+  "blocks.71.data.text": {
+    "en": "What the light-line test protects you from: the left panel passes \"flat by tolerance\" and fails every camera and lobby at once.",
+    "fr": "L’essai de ligne lumineuse prévient ce défaut. À gauche, le panneau respecte la tolérance de planéité, mais le défaut saute aux yeux sur toutes les photos et dans tous les halls.",
+    "es": "Qué evita la prueba de línea de luz. El panel izquierdo cumple la tolerancia de planitud, pero sus defectos saltan a la vista en cualquier fotografía y en el vestíbulo.",
+    "ar": "ما يحميك منه اختبار خط الضوء، فاللوح الأيسر ينجح في «الاستواء ضمن التفاوت» ويخفق أمام كل كاميرا وفي كل بهو.",
+    "pt": "O teste da linha de luz protege contra este problema. O painel da esquerda passa na tolerância de planicidade, mas o defeito aparece em qualquer câmera e em qualquer saguão."
+  },
+  "blocks.72.data.caption": {
+    "en": "Materials testing laboratory with salt spray chamber, instruments and printed reports",
+    "fr": "Laboratoire d’essais des matériaux avec enceinte de brouillard salin, instruments et rapports imprimés",
+    "es": "Laboratorio de ensayos de materiales con cámara de niebla salina, instrumentos e informes impresos",
+    "ar": "مختبر اختبار مواد بحجرة رذاذ ملحي وأجهزة وتقارير مطبوعة",
+    "pt": "Laboratório de ensaios de materiais com câmara de névoa salina, instrumentos e relatórios impressos"
+  },
+  "blocks.73.data.text": {
+    "en": "Evidence is manufactured alongside the metal: salt-spray chambers, gloss meters and per-batch reports that travel with the crates.",
+    "fr": "Les preuves se construisent en parallèle du métal, avec les enceintes de brouillard salin, les brillancemètres et les rapports par lot qui accompagnent les caisses.",
+    "es": "Las pruebas se generan a la vez que las piezas metálicas mediante cámaras de niebla salina, brillómetros e informes por lote que acompañan a los cajones.",
+    "ar": "تُنتج الأدلة بالتوازي مع المعدن عبر حجرات الرذاذ الملحي ومقاييس اللمعان وتقارير كل دفعة التي تصاحب الصناديق.",
+    "pt": "As evidências são produzidas junto com o metal, com câmaras de névoa salina, medidores de brilho e relatórios de lote que acompanham os caixotes."
+  },
+  "blocks.74.data.caption": {
+    "en": "Macro comparison of a poor weld with spatter and heat tint versus a perfect cleaned weld",
+    "fr": "Comparaison en macro d’une mauvaise soudure avec projections et coloration thermique et d’une soudure parfaitement nettoyée",
+    "es": "Comparación en detalle de una soldadura deficiente con proyecciones y coloración térmica y otra perfectamente limpia",
+    "ar": "مقارنة مكبرة بين لحام رديء عليه رذاذ وتلون حراري ولحام متقن منظّف",
+    "pt": "Comparação em macro de uma solda ruim com respingos e coloração térmica e uma solda perfeitamente limpa"
+  },
+  "blocks.75.data.text": {
+    "en": "Joint discipline, made visible: the weld on the left is \"strong enough\" and instantly luxury-destroying; the right one is the only version that belongs in the matrix above.",
+    "fr": "La précision des assemblages se voit. À gauche, la soudure « assez résistante » ruine aussitôt le rendu de luxe. Seule celle de droite satisfait la grille ci-dessus.",
+    "es": "El rigor en las juntas se ve. La soldadura izquierda es «suficientemente resistente», pero arruina al instante el acabado de lujo. Solo la derecha cumple la matriz anterior.",
+    "ar": "ضبط الوصلات كما تراه العين، فاللحام الأيسر «متين بما يكفي» لكنه يُفسد الفخامة فورًا، والأيمن وحده يطابق المصفوفة أعلاه.",
+    "pt": "O rigor nas juntas fica visível. A solda à esquerda é “forte o suficiente” e compromete de imediato o aspecto de luxo. Só a da direita atende à matriz acima."
+  },
+  "blocks.76.data.text": {
+    "en": "7. Six Checks per Venue, Learned From Real Handovers",
+    "fr": "7. Six contrôles par lieu, tirés de réceptions réelles",
+    "es": "7. Seis comprobaciones por espacio aprendidas en entregas reales",
+    "ar": "7. ستة فحوص لكل مكان من واقع عمليات التسليم",
+    "pt": "7. Seis verificações por ambiente aprendidas em entregas reais"
+  },
+  "blocks.77.data.text": {
+    "en": "Condensed from our boutique, hotel, residence and museum case projects — the six checks that most often separate a smooth handover from a warranty argument.",
+    "fr": "Nos projets de boutiques, hôtels, résidences et musées ont fait ressortir les six contrôles qui évitent le plus souvent qu’une réception sereine tourne au litige de garantie.",
+    "es": "Nuestros proyectos de boutiques, hoteles, residencias y museos permiten resumir en seis comprobaciones lo que más suele distinguir una entrega fluida de una disputa de garantía.",
+    "ar": "خلاصة مشاريعنا في المتاجر والفنادق والمساكن والمتاحف، وهي الفحوص الستة التي تحسم غالبًا الفرق بين تسليم سلس ونزاع ضمان.",
+    "pt": "Dos nossos projetos de boutiques, hotéis, residências e museus, reunimos as seis verificações que mais frequentemente separam uma entrega tranquila de uma disputa de garantia."
+  },
+  "blocks.78.data.text": {
+    "en": "Luxury Retail — Judge It Like a Customer",
+    "fr": "Boutiques de luxe — Juger en client",
+    "es": "Comercio de lujo — Evaluar como un cliente",
+    "ar": "المتاجر الفاخرة — احكم بعين العميل",
+    "pt": "Varejo de luxo — Avalie como cliente"
+  },
+  "blocks.79.data.items.0.content": {
+    "en": "Photograph the façade at night — the camera reveals what the eye forgives",
+    "fr": "Photographier la façade de nuit. L’appareil révèle ce que l’œil pardonne",
+    "es": "Fotografiar la fachada de noche. La cámara revela lo que el ojo pasa por alto",
+    "ar": "صوّر الواجهة ليلًا، فالكاميرا تكشف ما تتساهل فيه العين",
+    "pt": "Fotografe a fachada à noite. A câmera revela o que os olhos perdoam"
+  },
+  "blocks.79.data.items.1.content": {
+    "en": "Check grain continuity across every panel at one-metre distance",
+    "fr": "Vérifier à un mètre la continuité du grain sur tous les panneaux",
+    "es": "Comprobar la continuidad de la veta en todos los paneles a un metro de distancia",
+    "ar": "افحص استمرارية الخطوط عبر كل الألواح من مسافة متر",
+    "pt": "Confira a continuidade do grão em todos os painéis a um metro de distância"
+  },
+  "blocks.79.data.items.2.content": {
+    "en": "Confirm backlit letters glow evenly, with no hotspots at the returns",
+    "fr": "Confirmer l’éclairage uniforme des lettres rétroéclairées, sans points chauds sur les retours",
+    "es": "Confirmar que las letras retroiluminadas brillan uniformemente y sin puntos intensos en los retornos",
+    "ar": "تأكد من انتظام توهج الحروف ذات الإضاءة الخلفية دون بقع ساطعة عند الردّات",
+    "pt": "Confirme o brilho uniforme das letras retroiluminadas, sem pontos excessivamente luminosos nos retornos"
+  },
+  "blocks.79.data.items.3.content": {
+    "en": "Verify the master coupon still matches the installed batch",
+    "fr": "Vérifier que le témoin maître correspond toujours au lot posé",
+    "es": "Verificar que la probeta patrón sigue coincidiendo con el lote instalado",
+    "ar": "تحقق من بقاء العينة الرئيسية مطابقة للدفعة المركبة",
+    "pt": "Verifique se a amostra padrão ainda corresponde ao lote instalado"
+  },
+  "blocks.79.data.items.4.content": {
+    "en": "Test door-handle zones for fingerprint visibility after one week of use",
+    "fr": "Après une semaine d’usage, examiner les empreintes près des poignées de porte",
+    "es": "Comprobar la visibilidad de huellas en las zonas de tiradores tras una semana de uso",
+    "ar": "اختبر ظهور البصمات في مناطق مقابض الأبواب بعد أسبوع من الاستخدام",
+    "pt": "Teste a visibilidade das impressões digitais nas áreas dos puxadores após uma semana de uso"
+  },
+  "blocks.79.data.items.5.content": {
+    "en": "Hold one spare finished panel per façade zone in the basement store",
+    "fr": "Garder au sous-sol un panneau fini de rechange par zone de façade",
+    "es": "Guardar en el almacén del sótano un panel acabado de repuesto por cada zona de fachada",
+    "ar": "احتفظ بلوح احتياطي مكتمل التشطيب لكل منطقة من الواجهة في مخزن القبو",
+    "pt": "Guarde no depósito do subsolo um painel acabado de reserva por zona da fachada"
+  },
+  "blocks.80.data.text": {
+    "en": "Five-Star Hotels — Run It Like a Shift",
+    "fr": "Hôtels cinq étoiles — Reproduire les conditions d’un service",
+    "es": "Hoteles de cinco estrellas — Simular un turno de trabajo",
+    "ar": "فنادق الخمس نجوم — اختبر كما لو كنت تدير وردية",
+    "pt": "Hotéis cinco estrelas — Simule um turno de trabalho"
+  },
+  "blocks.81.data.items.0.content": {
+    "en": "Wipe-test every counter surface with the hotel's actual cleaning agents",
+    "fr": "Essayer sur chaque surface de comptoir les produits de nettoyage habituels de l’hôtel",
+    "es": "Probar la limpieza de todos los mostradores con los productos reales del hotel",
+    "ar": "اختبر مسح كل سطح منضدة بمنظفات الفندق الفعلية",
+    "pt": "Teste a limpeza de todos os balcões com os produtos realmente usados pelo hotel"
+  },
+  "blocks.81.data.items.1.content": {
+    "en": "Push a loaded trolley past every corner — inspect the corners after",
+    "fr": "Pousser un chariot chargé devant chaque angle, puis inspecter les angles",
+    "es": "Pasar un carro cargado junto a cada esquina e inspeccionarlas después",
+    "ar": "مرّر عربة محملة بجوار كل ركن ثم افحص الأركان",
+    "pt": "Passe um carrinho carregado por todos os cantos e inspecione-os em seguida"
+  },
+  "blocks.81.data.items.2.content": {
+    "en": "Listen for rattles at doorways and fascia under HVAC on/off cycles",
+    "fr": "Écouter les vibrations aux portes et aux bandeaux lors des cycles marche/arrêt du système HVAC",
+    "es": "Escuchar si puertas y fascias traquetean al encender y apagar la climatización (HVAC)",
+    "ar": "استمع لأي خشخشة عند المداخل ولوحات الواجهة مع تشغيل وإيقاف أنظمة HVAC",
+    "pt": "Ouça se há vibrações nas portas e testeiras ao ligar e desligar a climatização"
+  },
+  "blocks.81.data.items.3.content": {
+    "en": "Confirm replaceable kick plates and serviceable fixings",
+    "fr": "Vérifier la possibilité de remplacer les plaques basses et d’accéder aux fixations pour l’entretien",
+    "es": "Confirmar que las placas de protección inferiores son reemplazables y las fijaciones accesibles para mantenimiento",
+    "ar": "تأكد من قابلية استبدال ألواح الحماية السفلية وصيانة المثبتات",
+    "pt": "Confirme que os rodapés de proteção são substituíveis e as fixações permitem manutenção"
+  },
+  "blocks.81.data.items.4.content": {
+    "en": "Check night lighting evenness during a full evening scene",
+    "fr": "Contrôler l’uniformité nocturne avec tout l’éclairage du soir en service",
+    "es": "Comprobar la uniformidad de la iluminación nocturna con la escena completa de la tarde-noche",
+    "ar": "افحص انتظام الإضاءة الليلية أثناء مشهد مسائي كامل",
+    "pt": "Confira a uniformidade da iluminação noturna com a cena completa da noite"
+  },
+  "blocks.81.data.items.5.content": {
+    "en": "Agree the maintenance schedule and products in writing at handover",
+    "fr": "Convenir par écrit du calendrier et des produits d’entretien à la remise",
+    "es": "Acordar por escrito el calendario y los productos de mantenimiento en la entrega",
+    "ar": "اتفق كتابيًا على جدول الصيانة والمنتجات عند التسليم",
+    "pt": "Formalize por escrito o cronograma de manutenção e os produtos na entrega"
+  },
+  "blocks.82.data.text": {
+    "en": "Premium Residences — Touch It Like an Owner",
+    "fr": "Résidences haut de gamme — Toucher en propriétaire",
+    "es": "Residencias de alta gama — Tocar como un propietario",
+    "ar": "المساكن الراقية — تحسّسها كما يفعل المالك",
+    "pt": "Residências de alto padrão — Toque como proprietário"
+  },
+  "blocks.83.data.items.0.content": {
+    "en": "Run a fingertip along every joint — no steps, no catching edges",
+    "fr": "Suivre chaque joint du bout du doigt, sans ressaut ni arête qui accroche",
+    "es": "Pasar la yema del dedo por cada junta para comprobar que no haya escalones ni bordes que enganchen",
+    "ar": "مرّر طرف الإصبع على كل فاصل دون تفاوت منسوب أو حواف تعلق به",
+    "pt": "Passe a ponta do dedo por todas as juntas. Não deve haver desníveis nem bordas que prendam o dedo"
+  },
+  "blocks.83.data.items.1.content": {
+    "en": "Close doors near metalwork and listen for hums or ticks",
+    "fr": "Fermer les portes près des ouvrages métalliques en écoutant les bourdonnements et claquements",
+    "es": "Cerrar las puertas próximas a elementos metálicos y escuchar si hay zumbidos o chasquidos",
+    "ar": "أغلق الأبواب قرب المعدن واستمع لأي طنين أو طقطقة",
+    "pt": "Feche as portas próximas ao metal e escute se há zumbidos ou estalos"
+  },
+  "blocks.83.data.items.2.content": {
+    "en": "Check shadow-gap reveals hold their width over long runs",
+    "fr": "Vérifier que les joints creux gardent leur largeur sur les grandes longueurs",
+    "es": "Verificar que las entrecalles de sombra conservan su anchura en recorridos largos",
+    "ar": "افحص ثبات عرض فواصل الظل على المسارات الطويلة",
+    "pt": "Verifique se as juntas de sombra mantêm a largura em trechos longos"
+  },
+  "blocks.83.data.items.3.content": {
+    "en": "Verify protective film stays on until final clean, then removed cleanly",
+    "fr": "Contrôler le maintien du film jusqu’au nettoyage final, puis son retrait sans résidus",
+    "es": "Comprobar que la lámina protectora permanece hasta la limpieza final y después se retira sin residuos",
+    "ar": "تحقق من بقاء الغشاء الواقي حتى التنظيف النهائي ثم نزعه دون أثر",
+    "pt": "Confirme que a película fica até a limpeza final e sai sem resíduos"
+  },
+  "blocks.83.data.items.4.content": {
+    "en": "Confirm handrail and touch surfaces feel right morning and evening",
+    "fr": "Confirmer le toucher des mains courantes et surfaces de contact matin et soir",
+    "es": "Confirmar que el tacto de pasamanos y superficies de contacto es agradable tanto por la mañana como por la noche",
+    "ar": "تأكد من راحة ملمس المسند والأسطح التي تُلمس صباحًا ومساءً",
+    "pt": "Verifique de manhã e à noite se o corrimão e as superfícies de contato são agradáveis ao toque"
+  },
+  "blocks.83.data.items.5.content": {
+    "en": "Keep the care card where housekeeping will actually see it",
+    "fr": "Laisser la fiche d’entretien bien en vue du personnel de ménage",
+    "es": "Guardar la ficha de cuidados donde el personal de limpieza pueda verla",
+    "ar": "ضع بطاقة العناية حيث يراها فريق النظافة فعلًا",
+    "pt": "Guarde a ficha de cuidados onde a equipe de limpeza realmente a veja"
+  },
+  "blocks.84.data.caption": {
+    "en": "Owner's representative and site engineer accepting completed metalwork in a residential lobby",
+    "fr": "Représentant du maître d’ouvrage et ingénieur de chantier réceptionnant la métallerie achevée d’un hall résidentiel",
+    "es": "El representante de la propiedad y el ingeniero de obra reciben la metalistería terminada de un vestíbulo residencial",
+    "ar": "ممثل المالك ومهندس الموقع يستلمان أعمالًا معدنية منجزة في بهو سكني",
+    "pt": "Representante do proprietário e engenheiro da obra aceitando os elementos metálicos concluídos num saguão residencial"
+  },
+  "blocks.85.data.text": {
+    "en": "Museums and Cultural — Measure It Like an Exhibit",
+    "fr": "Musées et lieux culturels — Mesurer comme une pièce d’exposition",
+    "es": "Museos y espacios culturales — Medir como una pieza expuesta",
+    "ar": "المتاحف والمنشآت الثقافية — قِس كما لو كانت قطعة معروضة",
+    "pt": "Museus e espaços culturais — Meça como uma peça de exposição"
+  },
+  "blocks.86.data.items.0.content": {
+    "en": "Review the dimensional report against the survey, unit by unit",
+    "fr": "Comparer le rapport dimensionnel au relevé, module par module",
+    "es": "Contrastar el informe dimensional con el levantamiento unidad por unidad",
+    "ar": "طابق تقرير الأبعاد مع الرفع المساحي وحدة بوحدة",
+    "pt": "Compare o relatório dimensional com o levantamento, unidade por unidade"
+  },
+  "blocks.86.data.items.1.content": {
+    "en": "Walk the space at all lighting scenes — metal must serve the art",
+    "fr": "Parcourir le lieu sous toutes les configurations d’éclairage, le métal doit servir les œuvres",
+    "es": "Recorrer el espacio con todas las escenas de iluminación. El metal debe estar al servicio del arte",
+    "ar": "تجوّل في المكان تحت كل مشاهد الإضاءة، فالمعدن يجب أن يخدم الفن",
+    "pt": "Percorra o ambiente em todas as cenas de iluminação. O metal deve valorizar a arte"
+  },
+  "blocks.86.data.items.2.content": {
+    "en": "Verify reflectivity near artworks against the conservation brief",
+    "fr": "Vérifier la réflectivité à proximité des œuvres selon les prescriptions de conservation",
+    "es": "Comprobar la reflectividad cerca de las obras según los requisitos de conservación",
+    "ar": "تحقق من الانعكاسية قرب الأعمال الفنية وفق متطلبات الحفظ",
+    "pt": "Verifique a refletividade junto às obras de arte conforme as exigências de conservação"
+  },
+  "blocks.86.data.items.3.content": {
+    "en": "Confirm alloy and fastener certificates match the 50-year spec",
+    "fr": "Vérifier les certificats des alliages et fixations au regard de l’exigence de 50 ans",
+    "es": "Confirmar que los certificados de aleaciones y fijaciones cumplen la especificación de 50 años",
+    "ar": "طابق شهادات السبائك والمثبتات مع مواصفة العمر البالغ 50 عامًا",
+    "pt": "Confirme a correspondência dos certificados de ligas e fixadores com a especificação de 50 anos"
+  },
+  "blocks.86.data.items.4.content": {
+    "en": "Inspect every weld finish under raking light before close-up",
+    "fr": "Examiner la finition de chaque soudure sous lumière rasante avant fermeture",
+    "es": "Inspeccionar el acabado de cada soldadura con luz rasante antes del cierre",
+    "ar": "افحص تشطيب كل لحام بإضاءة مائلة قبل إغلاق التفاصيل",
+    "pt": "Inspecione o acabamento de todas as soldas sob luz rasante antes do fechamento"
+  },
+  "blocks.86.data.items.5.content": {
+    "en": "Archive the full evidence set with the building's conservation file",
+    "fr": "Archiver tous les justificatifs dans le dossier de conservation du bâtiment",
+    "es": "Archivar todas las pruebas en el expediente de conservación del edificio",
+    "ar": "أرشف مجموعة الأدلة الكاملة في ملف حفظ المبنى",
+    "pt": "Arquive todas as evidências junto à documentação de conservação do edifício"
+  },
+  "blocks.87.data.caption": {
+    "en": "Client representative and engineer inspecting the light effect beneath a completed museum dome",
+    "fr": "Représentant du client et ingénieur examinant l’effet lumineux sous la coupole achevée d’un musée",
+    "es": "El representante del cliente y el ingeniero inspeccionan el efecto luminoso bajo la cúpula terminada de un museo",
+    "ar": "ممثل العميل والمهندس يفحصان تأثير الضوء تحت قبة متحف مكتملة",
+    "pt": "Representante do cliente e engenheiro inspecionam o efeito da luz sob a cúpula concluída de um museu"
+  },
+  "blocks.88.data.text": {
+    "en": "8. Luxury Is a Specification, Not a Vibe",
+    "fr": "8. Le luxe se définit par des exigences précises",
+    "es": "8. Cómo especificar la calidad de lujo",
+    "ar": "8. للفخامة مواصفات تتجاوز الانطباع",
+    "pt": "8. Como especificar o luxo além das impressões"
+  },
+  "blocks.89.data.text": {
+    "en": "Across Tiffany-class boutiques, five-star lobbies, private residences and museum halls, the pattern repeats: <b>the projects that feel effortless are the ones where somebody translated feelings into numbers early</b> — and proved each number on a physical sample before cutting production metal. Designers keep their intent. Owners keep their operations. Factories keep their promises. The signed sample is where those three contracts meet.",
+    "fr": "Des boutiques de standing comparable à Tiffany aux halls cinq étoiles, résidences privées et salles de musée, le même constat revient. <b>Les projets qui paraissent aller de soi sont ceux où quelqu’un a très tôt traduit des impressions en chiffres</b> puis démontré chaque valeur sur un échantillon réel avant toute découpe en série. Les concepteurs préservent leur intention, les maîtres d’ouvrage leur exploitation et les ateliers leurs engagements. L’échantillon signé réunit ces trois contrats.",
+    "es": "Desde boutiques del nivel de Tiffany hasta vestíbulos de cinco estrellas, residencias privadas y salas de museo, el patrón se repite. <b>En los proyectos que parecen resueltos sin esfuerzo, alguien convirtió las sensaciones en cifras desde el principio</b> y demostró cada cifra en una muestra física antes de cortar el metal de producción. Los diseñadores conservan su intención, la propiedad mantiene la operatividad y los talleres cumplen sus promesas. Los tres compromisos coinciden en la muestra firmada.",
+    "ar": "يتكرر النمط في المتاجر بمستوى Tiffany وأبهاء الخمس نجوم والمساكن الخاصة وقاعات المتاحف. <b>المشاريع التي تبدو في غاية السلاسة هي التي ترجم فيها أحدهم الأحاسيس إلى أرقام مبكرًا</b> وأثبت كل رقم على عينة فعلية قبل قص معدن الإنتاج. يحتفظ المصمم بقصده والمالك باستمرارية التشغيل والمصنع بوفائه لوعوده، وتجتمع هذه الالتزامات الثلاثة في العينة الموقّعة.",
+    "pt": "Em boutiques do nível da Tiffany, saguões cinco estrelas, residências particulares e salões de museus, o padrão se repete. <b>Nos projetos que parecem simples e naturais, alguém traduziu as sensações em números desde o início</b> e comprovou cada número numa amostra física antes de cortar o metal de produção. Os projetistas preservam a intenção. Os proprietários mantêm a operação. As fábricas cumprem as promessas. A amostra assinada reúne esses três compromissos."
+  },
+  "blocks.90.data.text": {
+    "en": "If you are preparing a boutique, hotel, residence or museum package, send us the intent in your own words — adjectives welcome. We will return the translation: numbers, mock-ups, tests and evidence, the way it happened at this table.",
+    "fr": "Vous préparez un lot de métallerie pour une boutique, un hôtel, une résidence ou un musée ? Décrivez-nous votre intention avec vos propres mots, les adjectifs sont les bienvenus. Nous vous enverrons sa traduction en chiffres, maquettes, essais et justificatifs, comme autour de cette table.",
+    "es": "Si prepara un proyecto de boutique, hotel, residencia o museo, cuéntenos con sus propias palabras el efecto que busca. Los adjetivos son bienvenidos. Le devolveremos esa intención traducida en cifras, prototipos, ensayos y pruebas, como en la conversación anterior.",
+    "ar": "إذا كنت تجهّز حزمة أعمال لمتجر أو فندق أو مسكن أو متحف، أرسل لنا ما تريده بكلماتك، ونرحب بالأوصاف. سنترجمه إلى أرقام ونماذج واختبارات وأدلة كما حدث حول هذه الطاولة.",
+    "pt": "Se está preparando um projeto de boutique, hotel, residência ou museu, envie a intenção com suas palavras. Adjetivos são bem-vindos. Vamos convertê-la em números, protótipos, testes e evidências, como aconteceu naquela reunião."
+  }
+}

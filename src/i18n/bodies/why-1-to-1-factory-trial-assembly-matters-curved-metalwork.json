@@ -1,0 +1,156 @@
+{
+  "blocks.0.data.text": {
+    "en": "A 1:1 factory trial assembly puts adjoining parts together at their intended size and orientation before they ship. Its value depends on the question it answers. A trial that shows how two panels meet under raking light serves a different purpose from one that checks whether a handrail and its end return follow a stair frame. Define those questions in the tender so each supplier prices the same checks.",
+    "fr": "Un montage d’essai 1:1 en atelier réunit les pièces voisines à leur taille et dans leur orientation définitives avant expédition. Sa valeur dépend de la question posée. Examiner la rencontre de deux panneaux en lumière rasante et vérifier si une main courante et son retour terminal suivent l’ossature d’escalier répondent à des besoins différents. Préciser ces questions dans la consultation pour que les fournisseurs chiffrent les mêmes contrôles.",
+    "es": "Un montaje de prueba 1:1 en taller reúne las piezas contiguas con su tamaño y orientación previstos antes del envío. Su valor depende de la pregunta que resuelva. Una prueba que muestra el encuentro de dos paneles bajo luz rasante tiene un propósito distinto de otra que verifica si un pasamanos y su retorno final siguen la estructura de una escalera. Defina esas preguntas en la licitación para que cada proveedor valore los mismos controles.",
+    "ar": "يجمع التركيب التجريبي في المصنع بمقياس 1:1 الأجزاء المتجاورة بمقاسها واتجاهها المقصودين قبل الشحن. تتوقف قيمته على السؤال الذي يجيب عنه. فتجربة تُظهر التقاء لوحين تحت ضوء مائل تختلف غايتها عن تجربة تتحقق من تتبّع مسند اليد وردّته الطرفية لهيكل السلم. حدّد هذه الأسئلة في المناقصة ليسعّر كل مورّد الفحوص نفسها.",
+    "pt": "Uma pré-montagem 1:1 na fábrica reúne peças adjacentes no tamanho e na orientação previstos antes do envio. Seu valor depende da pergunta a que responde. Ver como dois painéis se encontram sob luz rasante tem uma finalidade diferente de verificar se um corrimão e seu retorno acompanham a estrutura da escada. Defina essas questões na concorrência para que todos os fornecedores cotem as mesmas verificações."
+  },
+  "blocks.1.data.text": {
+    "en": "Decide how much of the assembly to trial",
+    "fr": "Définir l’étendue du montage d’essai",
+    "es": "Decida qué parte del conjunto probar",
+    "ar": "حدّد مقدار التجميعة التي ستخضع للتجربة",
+    "pt": "Decida quanto do conjunto testar"
+  },
+  "blocks.2.data.text": {
+    "en": "A full-size sample can cover a representative corner, transition or trade interface. A complete trial is more useful when alignment depends on a continuous run, such as a curved balustrade built from several sections or a set of tall panels sharing a recessed seam. Tell the fabricator where a mismatch would be costly to correct on site. Then ask them to propose which parts, adjoining surfaces and support conditions the trial needs.",
+    "fr": "Un échantillon grandeur nature peut couvrir un angle, une transition ou une interface entre lots représentatifs. Un essai complet est plus utile lorsque l’alignement dépend d’une ligne continue, par exemple un garde-corps cintré en plusieurs sections ou de hauts panneaux partageant un joint en retrait. Indiquer au métallier les endroits où un défaut d’ajustement coûterait cher à corriger sur site. Lui demander ensuite de proposer les pièces, surfaces voisines et conditions d’appui à reproduire.",
+    "es": "Una muestra a escala real puede abarcar una esquina, transición o encuentro entre oficios representativo. Un montaje completo resulta más útil cuando la alineación depende de un recorrido continuo, como una barandilla curva de varios tramos o paneles altos con una junta rehundida común. Indique al fabricante dónde sería costoso corregir un desajuste en obra. Pídale después que proponga qué piezas, superficies contiguas y condiciones de apoyo debe reproducir la prueba.",
+    "ar": "يمكن أن تشمل عينة بالحجم الكامل ركنًا أو انتقالًا أو التقاءً ممثّلًا بين تخصصين. تكون التجربة الكاملة أنفع حين تعتمد المحاذاة على مسار مستمر، كدرابزين منحنٍ من عدة قطاعات أو ألواح طويلة تشترك في وصلة غائرة. بيّن للمصنّع مواضع ارتفاع تكلفة تصحيح عدم التطابق موقعيًا، ثم اطلب منه اقتراح القطع والأسطح المجاورة وظروف الإسناد اللازمة للتجربة.",
+    "pt": "Uma amostra em tamanho natural pode abranger um canto, uma transição ou um encontro representativo entre especialidades. Um ensaio completo é mais útil quando o alinhamento depende de um trecho contínuo, como um guarda-corpo curvo feito de vários segmentos ou uma sequência de painéis altos com uma junta rebaixada comum. Diga ao fabricante onde seria caro corrigir uma incompatibilidade na obra. Depois, peça uma proposta das peças, superfícies adjacentes e condições de apoio necessárias ao ensaio."
+  },
+  "blocks.3.data.caption": {
+    "en": "Four curved handrail runs on a full-size workshop stair mock-up",
+    "fr": "Quatre tronçons courbes de main courante sur une maquette d’escalier grandeur nature en atelier",
+    "es": "Cuatro tramos curvos de pasamanos en un prototipo de escalera a escala real en taller",
+    "ar": "أربعة مسارات منحنية لمساند يد على نموذج سلم بالحجم الكامل في الورشة",
+    "pt": "Quatro trechos curvos de corrimão sobre um protótipo de escada em tamanho natural na oficina"
+  },
+  "blocks.4.data.text": {
+    "en": "When a rail follows both the stair plan and its rise, a flat outline captures only part of its shape. Trial-fit the handrail, terminal return and intermediate supports against the agreed stair geometry. Include the relationship to the nosing and landing where those interfaces affect the fit. Ask for a side view as well as a plan view so the handrail rise can be reviewed along the curve.",
+    "fr": "Lorsqu’une main courante suit à la fois le tracé en plan et la montée de l’escalier, un tracé à plat ne traduit qu’une partie de sa forme. Essayer main courante, retour terminal et supports intermédiaires selon la géométrie convenue. Inclure les relations au nez de marche et au palier si elles influent sur l’ajustage. Demander une vue latérale en plus du plan pour examiner la montée de la main courante le long de la courbe.",
+    "es": "Cuando un pasamanos sigue tanto la planta como el ascenso de la escalera, el contorno plano solo recoge parte de su forma. Pruebe el ajuste del pasamanos, el retorno terminal y los soportes intermedios respecto a la geometría acordada. Incluya la relación con el borde de los peldaños y el descansillo si afecta al ajuste. Pida tanto una vista lateral como una planta para revisar el ascenso del pasamanos a lo largo de la curva.",
+    "ar": "عندما يتبع المسند مسقط السلم وارتفاعه معًا لا يبيّن المخطط المسطح سوى جزء من شكله. جرّب تركيب المسند وردّته الطرفية والدعامات الوسيطة وفق هندسة السلم المتفق عليها. أدرج علاقته بأنف الدرجة والبسطة حين يؤثر الالتقاء بهما في التطابق. اطلب منظرًا جانبيًا ومسقطًا لمراجعة ارتفاع المسند على امتداد المنحنى.",
+    "pt": "Quando um corrimão acompanha a planta e a subida da escada, um contorno plano só representa parte da sua forma. Teste o ajuste do corrimão, retorno terminal e apoios intermediários na geometria acordada da escada. Inclua a relação com o focinho do degrau e o patamar quando esses encontros afetarem o ajuste. Peça uma vista lateral além da planta para avaliar a subida do corrimão ao longo da curva."
+  },
+  "blocks.5.data.text": {
+    "en": "Choose datums the workshop and site can both use",
+    "fr": "Choisir des références communes à l’atelier et au chantier",
+    "es": "Elija referencias válidas para el taller y la obra",
+    "ar": "اختر مراجع تصلح للورشة والموقع معًا",
+    "pt": "Escolha referências comuns à oficina e à obra"
+  },
+  "blocks.6.data.text": {
+    "en": "Mark the reference points in the fabrication drawings. For a stair, identify the landing levels and centreline, then trace where the geometry changes at the top and bottom. For a long balustrade, use a reference curve with agreed checking points across section breaks. For a curved column, carry a common vertical datum through the frame, panel locations and exposed seams. Give every trial component the same identifying mark it will have on the fitting drawings and packing list.",
+    "fr": "Repérer les références sur les plans de fabrication. Pour un escalier, identifier les niveaux des paliers et l’axe, puis tracer les changements de géométrie en haut et en bas. Pour un long garde-corps, utiliser une courbe de référence avec des points de contrôle convenus de part et d’autre des coupures. Pour une colonne cintrée, conserver une référence verticale commune à l’ossature, aux emplacements des panneaux et aux joints apparents. Donner à chaque composant de l’essai le repère prévu aux plans de pose et à la liste de colisage.",
+    "es": "Marque los puntos de referencia en los planos de fabricación. En una escalera, identifique las cotas de descansillos y el eje y trace los cambios geométricos en los extremos superior e inferior. En una barandilla larga, use una curva de referencia con puntos de control acordados a ambos lados de las divisiones entre tramos. En una columna curva, mantenga una referencia vertical común para el bastidor, la posición de paneles y las juntas vistas. Identifique cada componente de prueba con la misma marca que tendrá en los planos de montaje y la lista de empaque.",
+    "ar": "حدّد النقاط المرجعية في رسومات التصنيع. للسلم حدّد مناسيب البسطات وخط الوسط ثم تتبّع مواضع تغير الهندسة في الأعلى والأسفل. للدرابزين الطويل استخدم منحنى مرجعيًا بنقاط فحص متفق عليها عبر فواصل القطاعات. للعمود المنحني مدّ مرجعًا رأسيًا مشتركًا عبر الإطار ومواضع الألواح والوصلات المكشوفة. أعطِ كل مكوّن تجريبي علامة التعريف نفسها التي سيحملها في رسومات التركيب وقائمة التعبئة.",
+    "pt": "Marque os pontos de referência nos desenhos de fabricação. Para uma escada, identifique os níveis dos patamares e o eixo, depois trace as mudanças de geometria no topo e na base. Para um guarda-corpo longo, use uma curva de referência com pontos de verificação acordados nas divisões dos trechos. Para uma coluna curva, adote uma mesma referência vertical para estrutura, posição dos painéis e emendas aparentes. Dê a cada componente do ensaio a mesma identificação que terá nos desenhos de instalação e na lista de embalagem."
+  },
+  "blocks.7.data.caption": {
+    "en": "Curved balustrade sections checked on a floor jig before fitting",
+    "fr": "Sections de garde-corps cintrées contrôlées sur gabarit au sol avant ajustage",
+    "es": "Tramos curvos de barandilla comprobados sobre un útil de suelo antes de su montaje",
+    "ar": "فحص قطاعات درابزين منحنية على قالب أرضي قبل التركيب",
+    "pt": "Trechos de guarda-corpo curvo verificados num gabarito de piso antes da instalação"
+  },
+  "blocks.8.data.text": {
+    "en": "A continuous floor layout helps reveal a change in radius or a joint that breaks the finished line. Compare several adjoining sections against the same reference points before evaluating individual brackets. If the frame permits adjustment, record where the allowance is available and what must be fixed before trial assembly. This makes the setup reproducible when sections are erected after delivery.",
+    "fr": "Un tracé continu au sol révèle les changements de rayon ou un joint qui brise la ligne finie. Comparer plusieurs sections contiguës aux mêmes repères avant d’évaluer les consoles séparément. Si l’ossature est réglable, noter où se situe la marge disponible et ce qui doit être fixé avant l’essai. Le montage pourra ainsi être reproduit à la pose après livraison.",
+    "es": "Un trazado continuo sobre el suelo facilita detectar cambios de radio o juntas que interrumpen la línea acabada. Compare varios tramos contiguos con los mismos puntos de referencia antes de evaluar cada ménsula. Si el bastidor admite regulación, registre dónde existe margen y qué debe quedar fijo antes del montaje de prueba. Así podrá reproducirse la disposición al instalar los tramos tras la entrega.",
+    "ar": "يساعد التوزيع الأرضي المتصل في كشف تغير نصف القطر أو وصلة تقطع الخط النهائي. طابق عدة قطاعات متجاورة بالنقاط المرجعية نفسها قبل تقييم كل حامل. إذا أتاح الإطار الضبط فسجّل مواضع السماح وما يجب تثبيته قبل التجميع التجريبي. يتيح ذلك تكرار الإعداد عند نصب القطاعات بعد التسليم.",
+    "pt": "Um traçado contínuo no piso ajuda a revelar uma mudança de raio ou uma junta que interrompa a linha acabada. Compare vários segmentos adjacentes com os mesmos pontos de referência antes de avaliar suportes individuais. Se a estrutura permitir regulagem, registre onde há margem de ajuste e o que precisa estar fixado antes do ensaio. Isso permite reproduzir a configuração na montagem dos segmentos após a entrega."
+  },
+  "blocks.9.data.text": {
+    "en": "Check appearance in the installed orientation",
+    "fr": "Vérifier l’aspect dans l’orientation de pose",
+    "es": "Compruebe el aspecto en la orientación de montaje",
+    "ar": "افحص المظهر باتجاه التركيب",
+    "pt": "Verifique a aparência na orientação de instalação"
+  },
+  "blocks.10.data.text": {
+    "en": "Surface direction changes the way light reads across a double curve. Bring finished neighbours together at the trial and stand the parts in the orientation they will have at the project. Compare a formed reference sample with the adjacent sheets. Review the seam and grain from normal viewing positions, then use glancing light to show local waviness or a change in reflection.",
+    "fr": "L’orientation de la surface modifie la lecture de la lumière sur une double courbure. Réunir les pièces finies voisines à l’essai et les placer dans leur position de chantier. Comparer un témoin formé aux tôles voisines. Examiner le joint et le grain depuis les positions normales d’observation, puis révéler en lumière rasante les ondulations locales ou les changements de reflet.",
+    "es": "El sentido del acabado cambia la percepción de la luz en una superficie de doble curvatura. Reúna las piezas acabadas contiguas durante la prueba y colóquelas en la orientación que tendrán en el proyecto. Compare una muestra conformada de referencia con las chapas adyacentes. Revise la junta y la veta desde las posiciones habituales de observación y utilice después luz rasante para revelar ondulaciones locales o cambios de reflejo.",
+    "ar": "يغيّر اتجاه السطح كيفية ظهور الضوء عبر منحنى مزدوج. قرّب القطع المتجاورة المشطّبة في التجربة وأقِمها بالاتجاه المقرر في المشروع. قارن عينة مرجعية مشكّلة بالصفائح المجاورة. راجع الوصلة والخطوط من مواضع المشاهدة المعتادة ثم استخدم ضوءًا مماسيًا لكشف تموج موضعي أو تغير الانعكاس.",
+    "pt": "A direção do acabamento altera a percepção da luz numa dupla curvatura. Reúna os componentes vizinhos acabados no ensaio e coloque as peças na orientação que terão na obra. Compare uma amostra conformada de referência com as chapas vizinhas. Examine a emenda e o grão das posições normais de observação e depois use luz rasante para revelar ondulações locais ou mudanças no reflexo."
+  },
+  "blocks.11.data.caption": {
+    "en": "Full-height curved stainless steel shells beside vertical inspection lights in a workshop",
+    "fr": "Coques inox cintrées toute hauteur près de lampes verticales de contrôle en atelier",
+    "es": "Envolventes curvas de acero inoxidable a toda altura junto a luces de inspección verticales en un taller",
+    "ar": "أغلفة منحنية بكامل الارتفاع من الفولاذ المقاوم للصدأ بجوار أضواء فحص رأسية في ورشة",
+    "pt": "Revestimentos curvos de aço inox em altura total junto a luminárias verticais de inspeção na oficina"
+  },
+  "blocks.12.data.text": {
+    "en": "The <a>Murray Road column cladding trial</a> shows how upright shells, internal support and recessed joints can be reviewed together. On the <a>fluted atrium escalator cladding</a>, a suspended trial makes the transition between the inclined run and rounded end visible from below. For a similar project, agree where the trial will represent the equipment envelope and how the supplier will check access at the landing.",
+    "fr": "L’<a>essai d’habillage de colonne de Murray Road</a> montre comment examiner ensemble coques debout, support intérieur et joints en retrait. Sur l’<a>habillage cannelé d’escalier mécanique en atrium</a>, un montage suspendu révèle par-dessous la transition de la pente à l’extrémité arrondie. Sur un projet similaire, convenir des zones où l’essai reproduira le gabarit de l’équipement et de la manière dont le fournisseur vérifiera l’accès au palier.",
+    "es": "La <a>prueba de revestimiento de columnas de Murray Road</a> muestra cómo revisar conjuntamente envolventes verticales, soporte interior y juntas rehundidas. En el <a>revestimiento acanalado de escalera mecánica de atrio</a>, una prueba suspendida permite ver desde abajo la transición del tramo inclinado al extremo redondeado. Para un proyecto similar, acuerde dónde reproducirá la prueba el gálibo del equipo y cómo comprobará el proveedor el acceso en el desembarco.",
+    "ar": "تبيّن <a>تجربة كسوة أعمدة Murray Road</a> كيفية مراجعة الأغلفة القائمة والدعم الداخلي والفواصل الغائرة معًا. وفي <a>كسوة سلم البهو المتحرك المخددة</a> تتيح تجربة معلّقة رؤية الانتقال بين المسار المائل والنهاية المستديرة من الأسفل. لمشروع مماثل اتفق على مواضع تمثيل التجربة لحيز المعدات وكيفية فحص المورّد الوصول عند البسطة.",
+    "pt": "O <a>ensaio do revestimento de coluna da Murray Road</a> mostra como avaliar em conjunto os painéis em pé, o apoio interno e as juntas rebaixadas. No <a>revestimento canelado das escadas rolantes do átrio</a>, um ensaio suspenso permite ver de baixo a transição entre o lance inclinado e a extremidade arredondada. Em projeto semelhante, combine onde o ensaio reproduzirá o envelope do equipamento e como o fornecedor verificará o acesso no patamar."
+  },
+  "blocks.13.data.caption": {
+    "en": "Suspended escalator cladding exposing the rounded end and the fluted underside",
+    "fr": "Habillage suspendu d’escalier mécanique laissant voir l’extrémité arrondie et la sous-face cannelée",
+    "es": "Revestimiento de escalera mecánica suspendido que deja ver el extremo redondeado y el intradós acanalado",
+    "ar": "كسوة سلم متحرك معلّقة تُظهر النهاية المستديرة والباطن المخدد",
+    "pt": "Revestimento de escada rolante suspenso mostrando a extremidade arredondada e a face inferior canelada"
+  },
+  "blocks.14.data.text": {
+    "en": "Record what must be signed off before packing",
+    "fr": "Consigner les validations nécessaires avant emballage",
+    "es": "Registre qué debe aprobarse antes del embalaje",
+    "ar": "سجّل ما يلزم اعتماده قبل التغليف",
+    "pt": "Registre o que precisa de aprovação antes da embalagem"
+  },
+  "blocks.15.data.text": {
+    "en": "Use the trial to produce a short acceptance record tied to the project drawings. Make it possible for a reviewer to see the checking points and for the installation team to reconstruct the assembly.",
+    "fr": "Tirer de l’essai un bref procès-verbal de réception lié aux plans du projet. Le contrôleur doit pouvoir y repérer les points vérifiés et l’équipe de pose reconstituer l’assemblage.",
+    "es": "Utilice la prueba para elaborar un acta de aceptación breve vinculada a los planos del proyecto. Permita que el revisor identifique los puntos de control y que el instalador pueda reproducir el montaje.",
+    "ar": "استخدم التجربة لإعداد سجل استلام موجز مرتبط برسومات المشروع يتيح للمراجع رؤية نقاط الفحص ولفريق التركيب إعادة تكوين التجميعة.",
+    "pt": "Use o ensaio para produzir um registro breve de aceitação vinculado aos desenhos do projeto. Permita que o responsável pela análise identifique os pontos de verificação e que a equipe de instalação possa reproduzir a montagem."
+  },
+  "blocks.16.data.items.0": {
+    "en": "<b>Drawing basis.</b> List the drawing revision, surveyed dimensions used, workshop datum and any site dimensions still to be confirmed.",
+    "fr": "<b>Plans de référence.</b> Lister l’indice des plans, les cotes relevées utilisées, la référence d’atelier et les cotes du site restant à confirmer.",
+    "es": "<b>Base documental.</b> Indique la revisión de los planos, las cotas medidas utilizadas, la referencia del taller y las dimensiones de obra pendientes de confirmación.",
+    "ar": "<b>مرجع الرسومات.</b> اذكر مراجعة الرسم وأبعاد الرفع المستخدمة ومرجع الورشة وأي أبعاد موقع لا تزال بانتظار التأكيد.",
+    "pt": "<b>Base documental.</b> Liste a revisão dos desenhos, as medidas de levantamento usadas, a referência da oficina e eventuais medidas da obra ainda por confirmar."
+  },
+  "blocks.16.data.items.1": {
+    "en": "<b>Geometry.</b> Record the agreed checking points through the transition and the condition of each representative joint, closure and support.",
+    "fr": "<b>Géométrie.</b> Consigner les points de contrôle convenus sur la transition et l’état de chaque joint, raccord et support représentatif.",
+    "es": "<b>Geometría.</b> Registre los puntos de control acordados a lo largo de la transición y el estado de cada junta, remate y apoyo representativo.",
+    "ar": "<b>الهندسة.</b> سجّل نقاط الفحص المتفق عليها عبر الانتقال وحالة كل وصلة ونهاية ودعامة ممثلة للعمل.",
+    "pt": "<b>Geometria.</b> Registre os pontos de verificação acordados ao longo da transição e a condição de cada junta, fechamento e apoio representativo."
+  },
+  "blocks.16.data.items.2": {
+    "en": "<b>Finish.</b> Identify the approved formed sample, mark the grain direction and photograph adjoining surfaces under the agreed lighting.",
+    "fr": "<b>Finition.</b> Identifier le témoin formé approuvé, marquer le sens du grain et photographier les surfaces voisines sous l’éclairage convenu.",
+    "es": "<b>Acabado.</b> Identifique la muestra conformada aprobada, marque el sentido de la veta y fotografíe las superficies contiguas bajo la iluminación acordada.",
+    "ar": "<b>التشطيب.</b> عيّن العينة المشكّلة المعتمدة وحدّد اتجاه الخطوط وصوّر الأسطح المتجاورة تحت الإضاءة المتفق عليها.",
+    "pt": "<b>Acabamento.</b> Identifique a amostra conformada aprovada, marque a direção do grão e fotografe as superfícies adjacentes sob a iluminação acordada."
+  },
+  "blocks.16.data.items.3": {
+    "en": "<b>Access and sequence.</b> Demonstrate attachment access and the route for adding or removing the final panel. Record the sequence and any special handling or protection.",
+    "fr": "<b>Accès et ordre des opérations.</b> Démontrer l’accès aux attaches et le parcours de pose ou dépose du dernier panneau. Noter la séquence et les précautions particulières de manutention ou de protection.",
+    "es": "<b>Acceso y secuencia.</b> Demuestre cómo acceder a las fijaciones y colocar o retirar el último panel. Registre la secuencia y cualquier manipulación o protección especial.",
+    "ar": "<b>الوصول والتسلسل.</b> اعرض الوصول للمثبتات ومسار إضافة اللوح الأخير أو فكه. سجّل التسلسل وأي مناولة أو حماية خاصة.",
+    "pt": "<b>Acesso e sequência.</b> Demonstre o acesso às fixações e o caminho para colocar ou retirar o último painel. Registre a sequência e eventuais cuidados especiais de manuseio ou proteção."
+  },
+  "blocks.16.data.items.4": {
+    "en": "<b>Open items.</b> Define the remedy and reviewer for each change, what must be rechecked and who releases the assembly for packing.",
+    "fr": "<b>Points en suspens.</b> Définir la correction et le contrôleur de chaque modification, les éléments à revérifier et le responsable de l’autorisation d’emballage.",
+    "es": "<b>Asuntos pendientes.</b> Defina la solución y el revisor de cada cambio, qué debe volver a comprobarse y quién autoriza el embalaje del conjunto.",
+    "ar": "<b>البنود المعلقة.</b> حدّد المعالجة والمراجع لكل تغيير وما يلزم إعادة فحصه ومن يجيز تغليف التجميعة.",
+    "pt": "<b>Pendências.</b> Defina a correção e o responsável por analisar cada mudança, o que precisa de nova verificação e quem libera o conjunto para embalagem."
+  },
+  "blocks.17.data.text": {
+    "en": "Include the acceptance criteria, sample responsibilities and trial extent in the enquiry. A workshop record can settle questions about parts and fit under the agreed setup. The project team still needs to verify the surveyed building interfaces and confirm the site installation requirements. Compare the scope and evidence for <a>curved architectural cladding</a> and <a>custom stairs and balustrades</a> when deciding which interfaces your trial needs to represent.",
+    "fr": "Joindre à la consultation les critères de réception, les responsabilités d’échantillonnage et l’étendue de l’essai. Un relevé d’atelier peut régler les questions de pièces et d’ajustage dans les conditions convenues. L’équipe projet doit encore vérifier les interfaces du bâtiment relevées et confirmer les exigences de pose sur site. Comparer les prestations et justificatifs des <a>habillages architecturaux cintrés</a> et des <a>escaliers et garde-corps sur mesure</a> pour choisir les interfaces à reproduire à l’essai.",
+    "es": "Incluya en la consulta los criterios de aceptación, las responsabilidades sobre muestras y el alcance de la prueba. El registro del taller puede resolver dudas sobre piezas y ajuste en la configuración acordada. El equipo del proyecto aún debe verificar los encuentros medidos con el edificio y confirmar los requisitos de instalación en obra. Para decidir qué encuentros debe reproducir su prueba, compare el alcance y las pruebas documentales de <a>revestimientos arquitectónicos curvos</a> y <a>escaleras y barandillas a medida</a>.",
+    "ar": "أدرج معايير الاستلام ومسؤوليات العينات ونطاق التجربة في الاستفسار. يحسم سجل الورشة مسائل القطع والتطابق ضمن الإعداد المتفق عليه. ويظل على فريق المشروع التحقق من نقاط الالتقاء بالمبنى المرفوعة مساحيًا وتأكيد متطلبات التركيب الموقعي. قارن نطاق وأدلة <a>الكسوات المعمارية المنحنية</a> و<a>السلالم والدرابزين حسب الطلب</a> لتحديد نقاط الالتقاء الواجب تمثيلها في تجربتك.",
+    "pt": "Inclua na consulta os critérios de aceitação, as responsabilidades pelas amostras e a extensão do ensaio. O registro da oficina pode esclarecer questões sobre as peças e o encaixe na configuração acordada. A equipe de projeto ainda precisa verificar os encontros levantados no edifício e confirmar os requisitos de instalação na obra. Compare o escopo e as evidências de <a>revestimentos arquitetônicos curvos</a> e <a>escadas e guarda-corpos sob medida</a> ao decidir quais encontros seu ensaio deve representar."
+  }
+}

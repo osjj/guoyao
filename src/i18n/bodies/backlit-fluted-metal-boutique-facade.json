@@ -1,0 +1,674 @@
+{
+  "conclusion": {
+    "en": "Folded backing and prismatic facing can build a consistent vertical rhythm across a lit flagship elevation. The frame, light placement and facing edges need to be resolved as a single detail around doors, windows and corners. Send your CAD or PDF elevations, sections and lighting intent to define a workshop mock-up around the most visible junction.",
+    "fr": "Un fond plié et un parement prismatique créent un rythme vertical régulier sur la façade éclairée d’une boutique phare. Autour des portes, vitrines et angles, traiter ensemble l’ossature, la position des sources et les rives du parement. Envoyez vos élévations et coupes CAD ou PDF ainsi que l’intention lumineuse pour définir une maquette d’atelier centrée sur le raccord le plus visible.",
+    "es": "El respaldo plegado y el frente prismático pueden crear un ritmo vertical uniforme en la fachada iluminada de una tienda insignia. El bastidor, la ubicación de la luz y los bordes del frente deben resolverse como un solo detalle en puertas, ventanas y esquinas. Envíe sus alzados y secciones en CAD o PDF y la intención de iluminación para definir un prototipo de taller centrado en el encuentro más visible.",
+    "ar": "يمكن لبطانة مطوية ووجه منشوري إضفاء إيقاع رأسي متجانس على واجهة متجر رئيسي مضاءة. يلزم حسم الإطار ومواضع الإضاءة وحواف الوجه كتفصيل واحد حول الأبواب والنوافذ والأركان. أرسل الواجهات والمقاطع بصيغة CAD أو PDF وتصور الإضاءة لتحديد نموذج ورشة حول أبرز نقطة التقاء.",
+    "pt": "Uma base dobrada e um revestimento prismático podem criar um ritmo vertical uniforme na fachada iluminada de uma loja principal. Junto a portas, vitrines e cantos, é preciso detalhar em conjunto a estrutura, a posição das luzes e as bordas do revestimento. Envie elevações e cortes em CAD ou PDF, junto com a proposta de iluminação, para definir um protótipo de oficina que inclua o encontro mais visível."
+  },
+  "introduction": {
+    "en": "A high-end retail facade combined folded silver metal backing, clear prismatic facing and integrated lighting around large framed openings. Workshop images show the steel support frame, the folded backing and the corner mock-up as separate assemblies. On the lighting test bay, white and warm settings reveal how the repeated folds catch light. Installed views show how the illuminated treatment meets window heads, jambs and the exterior corner.",
+    "fr": "Une façade commerciale haut de gamme associe un fond métallique argenté plié, un parement prismatique transparent et un éclairage intégré autour de grandes baies encadrées. Les photos d’atelier montrent séparément le cadre porteur acier, le fond plié et la maquette d’angle. Sur la travée d’essai, les réglages blanc et chaud révèlent comment les plis répétés captent la lumière. Les vues après pose montrent le raccord du traitement lumineux aux traverses hautes, aux montants des baies et à l’angle extérieur.",
+    "es": "Una fachada comercial de alta gama combinó un respaldo de metal plateado plegado, un frente prismático transparente e iluminación integrada alrededor de grandes huecos enmarcados. Las imágenes de taller muestran por separado el bastidor de acero, el respaldo plegado y el prototipo de esquina. En el módulo de prueba de iluminación, las configuraciones de luz blanca y cálida revelan cómo captan la luz los pliegues repetidos. Las vistas de la obra instalada muestran el encuentro del acabado iluminado con dinteles, jambas y esquina exterior.",
+    "ar": "جمعت واجهة متجر راقٍ بين بطانة معدنية فضية مطوية ووجه منشوري شفاف وإضاءة مدمجة حول فتحات كبيرة مؤطرة. تُظهر صور الورشة إطار الدعم الفولاذي والبطانة المطوية ونموذج الركن كتجميعات منفصلة. في باكية اختبار الإضاءة تبيّن إعدادات الضوء الأبيض والدافئ كيفية التقاط الطيات المتكررة للضوء. وتُظهر مناظر التنفيذ التقاء التشطيب المضيء بأعتاب النوافذ وقوائمها والركن الخارجي.",
+    "pt": "A fachada de uma loja de alto padrão combinou uma base de metal prateado dobrado, revestimento prismático transparente e iluminação integrada ao redor de grandes vãos emoldurados. As fotos da oficina mostram, em conjuntos separados, a estrutura de suporte de aço, a base dobrada e o protótipo do canto. No módulo de ensaio, a luz branca e a luz quente revelam como as dobras sucessivas captam a luz. As vistas após a instalação mostram o encontro do revestimento iluminado com as travessas superiores, as ombreiras das vitrines e a quina externa."
+  },
+  "relatedLinks.0.label": {
+    "en": "Elliptical metal entrance pavilion trial assembly",
+    "fr": "Montage d’essai d’un pavillon d’entrée métallique elliptique",
+    "es": "Montaje de prueba de pabellón de entrada metálico elíptico",
+    "ar": "التجميع التجريبي لجناح مدخل معدني بيضاوي",
+    "pt": "Pré-montagem do pavilhão de entrada metálico elíptico"
+  },
+  "relatedLinks.1.label": {
+    "en": "Metalwork requirements for designers and owners",
+    "fr": "Exigences de métallerie des concepteurs et maîtres d’ouvrage",
+    "es": "Requisitos de metalistería para diseñadores y propietarios",
+    "ar": "متطلبات الأعمال المعدنية للمصممين والمالكين",
+    "pt": "Requisitos da metalurgia arquitetônica para projetistas e proprietários"
+  },
+  "relatedLinks.2.label": {
+    "en": "Architectural metalwork welding and quality control",
+    "fr": "Soudage et contrôle qualité en métallerie architecturale",
+    "es": "Soldadura y control de calidad en metalistería arquitectónica",
+    "ar": "لحام الأعمال المعدنية المعمارية وضبط الجودة",
+    "pt": "Soldagem e controle de qualidade em metalurgia arquitetônica"
+  },
+  "relatedLinks.3.label": {
+    "en": "Metalwork assembly and fit-out",
+    "fr": "Assemblage et agencement métalliques",
+    "es": "Ensamblaje e instalación de metalistería",
+    "ar": "تجميع الأعمال المعدنية وتركيبها",
+    "pt": "Montagem e instalação de elementos metálicos"
+  },
+  "sections.0.navLabel": {
+    "en": "Project Scope",
+    "fr": "Périmètre du projet",
+    "es": "Alcance del proyecto",
+    "ar": "نطاق المشروع",
+    "pt": "Escopo do projeto"
+  },
+  "sections.0.paragraphs.0": {
+    "en": "The visible system brings the folded backing, prismatic outer elements and lights together within a framed panel. The architectural metalwork also defines the edges where these panels meet openings, corner returns and darker vertical trims.",
+    "fr": "Le système apparent réunit le fond plié, les éléments prismatiques extérieurs et les sources lumineuses dans un panneau encadré. La métallerie architecturale définit également les rives où ces panneaux rejoignent les baies, les retours d’angle et les profils verticaux plus sombres.",
+    "es": "El sistema visto reúne el respaldo plegado, los elementos prismáticos exteriores y las luces en un panel enmarcado. La metalistería arquitectónica también define los bordes de encuentro con huecos, retornos de esquina y remates verticales más oscuros.",
+    "ar": "يجمع النظام الظاهر البطانة المطوية والعناصر المنشورية الخارجية والمصابيح في لوح مؤطر. وتحدد الأعمال المعدنية المعمارية أيضًا حواف التقاء هذه الألواح بالفتحات وردّات الأركان والحليات الرأسية الأغمق.",
+    "pt": "Na parte visível do sistema, um painel emoldurado reúne a base dobrada, os elementos prismáticos externos e as luminárias. As peças metálicas também definem os arremates no encontro dos painéis com os vãos, os retornos de canto e os perfis verticais mais escuros."
+  },
+  "sections.0.table.caption": {
+    "en": "Storefront facade components and verification views",
+    "fr": "Composants de devanture et vues de contrôle",
+    "es": "Componentes de la fachada comercial y vistas de comprobación",
+    "ar": "مكونات واجهة المتجر ومناظر التحقق",
+    "pt": "Componentes da fachada da loja e formas de verificação"
+  },
+  "sections.0.table.headings.0": {
+    "en": "Component",
+    "fr": "Composant",
+    "es": "Componente",
+    "ar": "المكوّن",
+    "pt": "Componente"
+  },
+  "sections.0.table.headings.1": {
+    "en": "Base Material & Finish",
+    "fr": "Matériau de base et finition",
+    "es": "Material base y acabado",
+    "ar": "المادة الأساسية والتشطيب",
+    "pt": "Material de base e acabamento"
+  },
+  "sections.0.table.headings.2": {
+    "en": "Key Control Focus",
+    "fr": "Point de contrôle principal",
+    "es": "Principal aspecto de control",
+    "ar": "محور الضبط الرئيسي",
+    "pt": "Principal ponto de controle"
+  },
+  "sections.0.table.headings.3": {
+    "en": "Verification Method",
+    "fr": "Méthode de vérification",
+    "es": "Método de verificación",
+    "ar": "طريقة التحقق",
+    "pt": "Método de verificação"
+  },
+  "sections.0.table.rows.0.0": {
+    "en": "Subframe and opening rails",
+    "fr": "Ossature secondaire et traverses de baies",
+    "es": "Subestructura y travesaños de huecos",
+    "ar": "الإطار الفرعي وعوارض الفتحات",
+    "pt": "Subestrutura e travessas dos vãos"
+  },
+  "sections.0.table.rows.0.1": {
+    "en": "Steel framing with finished metal trims",
+    "fr": "Ossature acier et profils métalliques finis",
+    "es": "Bastidor de acero con remates metálicos acabados",
+    "ar": "إطار فولاذي بحليات معدنية مشطّبة",
+    "pt": "Estrutura de aço com perfis metálicos acabados"
+  },
+  "sections.0.table.rows.0.2": {
+    "en": "Alignment of heads, jambs and opening lines",
+    "fr": "Alignement des traverses hautes, montants et contours des baies",
+    "es": "Alineación de dinteles, jambas y líneas de huecos",
+    "ar": "محاذاة الأعتاب والقوائم وخطوط الفتحات",
+    "pt": "Alinhamento das travessas superiores, ombreiras e linhas dos vãos"
+  },
+  "sections.0.table.rows.0.3": {
+    "en": "Upright workshop dry fit",
+    "fr": "Montage à blanc vertical en atelier",
+    "es": "Montaje en seco en vertical en taller",
+    "ar": "تجميع جاف رأسي بالورشة",
+    "pt": "Montagem a seco na vertical em oficina"
+  },
+  "sections.0.table.rows.1.0": {
+    "en": "Fluted backing",
+    "fr": "Fond cannelé",
+    "es": "Respaldo acanalado",
+    "ar": "البطانة المخددة",
+    "pt": "Base canelada"
+  },
+  "sections.0.table.rows.1.1": {
+    "en": "Folded silver metal",
+    "fr": "Métal argenté plié",
+    "es": "Metal plateado plegado",
+    "ar": "معدن فضي مطوي",
+    "pt": "Metal prateado dobrado"
+  },
+  "sections.0.table.rows.1.2": {
+    "en": "Spacing and direction of repeated folds",
+    "fr": "Pas et orientation des plis répétés",
+    "es": "Separación y sentido de los pliegues repetidos",
+    "ar": "تباعد الطيات المتكررة واتجاهها",
+    "pt": "Espaçamento e direção das dobras sucessivas"
+  },
+  "sections.0.table.rows.1.3": {
+    "en": "Bench layout and assembled test bay",
+    "fr": "Disposition sur établi et travée d’essai montée",
+    "es": "Disposición en mesa y módulo de prueba montado",
+    "ar": "توزيع على الطاولة وباكية اختبار مجمّعة",
+    "pt": "Disposição na bancada e módulo de ensaio montado"
+  },
+  "sections.0.table.rows.2.0": {
+    "en": "Optical facing",
+    "fr": "Parement optique",
+    "es": "Frente óptico",
+    "ar": "الوجه البصري",
+    "pt": "Revestimento óptico"
+  },
+  "sections.0.table.rows.2.1": {
+    "en": "Clear prismatic elements with metal perimeter trims",
+    "fr": "Éléments prismatiques transparents et profils périphériques métalliques",
+    "es": "Elementos prismáticos transparentes con remates metálicos perimetrales",
+    "ar": "عناصر منشورية شفافة بحليات معدنية محيطية",
+    "pt": "Elementos prismáticos transparentes com perfis metálicos perimetrais"
+  },
+  "sections.0.table.rows.2.2": {
+    "en": "Continuity and fit at edges and returns",
+    "fr": "Continuité et ajustement aux rives et retours",
+    "es": "Continuidad y ajuste en bordes y retornos",
+    "ar": "الاستمرارية والتطابق عند الحواف والردّات",
+    "pt": "Continuidade e encaixe nas bordas e nos retornos"
+  },
+  "sections.0.table.rows.2.3": {
+    "en": "Two-sided corner mock-up",
+    "fr": "Maquette d’angle à deux faces",
+    "es": "Prototipo de esquina de dos caras",
+    "ar": "نموذج ركن ثنائي الجوانب",
+    "pt": "Protótipo de canto com duas faces"
+  },
+  "sections.0.table.rows.3.0": {
+    "en": "Integrated light sources",
+    "fr": "Sources lumineuses intégrées",
+    "es": "Fuentes de luz integradas",
+    "ar": "مصادر إضاءة مدمجة",
+    "pt": "Fontes de luz integradas"
+  },
+  "sections.0.table.rows.3.1": {
+    "en": "LED lighting behind the facing",
+    "fr": "Éclairage LED derrière le parement",
+    "es": "Iluminación LED detrás del frente",
+    "ar": "إضاءة LED خلف الوجه",
+    "pt": "Iluminação LED atrás do revestimento"
+  },
+  "sections.0.table.rows.3.2": {
+    "en": "Light distribution across flutes and around the perimeter",
+    "fr": "Répartition lumineuse sur les cannelures et en périphérie",
+    "es": "Distribución de luz sobre las acanaladuras y el perímetro",
+    "ar": "توزيع الضوء عبر الأخاديد وحول المحيط",
+    "pt": "Distribuição da luz pelas caneluras e ao longo do perímetro"
+  },
+  "sections.0.table.rows.3.3": {
+    "en": "White and warm light comparisons",
+    "fr": "Comparaison des lumières blanche et chaude",
+    "es": "Comparaciones de luz blanca y cálida",
+    "ar": "مقارنات الضوء الأبيض والدافئ",
+    "pt": "Comparação entre luz branca e quente"
+  },
+  "sections.0.title": {
+    "en": "An illuminated panel system for a framed retail elevation",
+    "fr": "Un système de panneaux lumineux pour une devanture commerciale à baies encadrées",
+    "es": "Sistema de paneles iluminados para una fachada comercial con huecos enmarcados",
+    "ar": "نظام ألواح مضاءة لواجهة متجر مؤطّرة",
+    "pt": "Um sistema de painéis iluminados para uma fachada comercial com vãos emoldurados"
+  },
+  "sections.1.navLabel": {
+    "en": "Engineering Challenges",
+    "fr": "Défis techniques",
+    "es": "Retos de ingeniería",
+    "ar": "التحديات الهندسية",
+    "pt": "Desafios de engenharia"
+  },
+  "sections.1.paragraphs.0": {
+    "en": "The facade is read by reflected and transmitted light. Regular fold spacing matters across the face, but breaks in the rhythm become most visible where two modules meet an opening or turn a corner.",
+    "fr": "La façade se lit par la lumière réfléchie et transmise. Le pas des plis doit rester régulier sur toute la surface. Les ruptures de rythme ressortent surtout à la rencontre de deux modules au droit d’une baie ou au passage d’un angle.",
+    "es": "La fachada se percibe mediante luz reflejada y transmitida. La separación regular de los pliegues importa en todo el paño, pero las interrupciones del ritmo se ven sobre todo donde dos módulos se encuentran con un hueco o doblan una esquina.",
+    "ar": "تظهر الواجهة بالضوء المنعكس والنافذ. انتظام تباعد الطيات مهم عبر الوجه، ويبرز انقطاع الإيقاع أكثر عند التقاء وحدتين بفتحة أو انعطافهما حول ركن.",
+    "pt": "A percepção da fachada depende da luz refletida e transmitida. O espaçamento regular das dobras é importante em toda a superfície, mas as quebras de ritmo ficam mais evidentes onde dois módulos encontram um vão ou contornam uma quina."
+  },
+  "sections.1.points.0.text": {
+    "en": "Small changes in fold pitch show as irregular bands of light when neighboring pieces are seen together.",
+    "fr": "De faibles variations du pas des plis se traduisent par des bandes lumineuses irrégulières lorsque les pièces voisines sont vues ensemble.",
+    "es": "Pequeñas variaciones del paso de los pliegues producen franjas de luz irregulares al ver juntas las piezas contiguas.",
+    "ar": "تبدو التغيرات الصغيرة في تباعد الطيات أشرطة ضوئية غير منتظمة عند رؤية القطع المتجاورة معًا.",
+    "pt": "Pequenas variações no passo das dobras aparecem como faixas irregulares de luz quando se observam peças vizinhas em conjunto."
+  },
+  "sections.1.points.0.title": {
+    "en": "Repeated fold geometry",
+    "fr": "Géométrie des plis répétés",
+    "es": "Geometría repetida de los pliegues",
+    "ar": "هندسة الطيات المتكررة",
+    "pt": "Geometria das dobras sucessivas"
+  },
+  "sections.1.points.1.text": {
+    "en": "Use a mock-up to review the distance between the light source, reflective backing and prismatic elements. The relationship changes how individual highlights combine across the face.",
+    "fr": "Examiner sur maquette la distance entre source lumineuse, fond réfléchissant et éléments prismatiques. Leur position relative modifie la façon dont les reflets se combinent sur la face.",
+    "es": "Utilice un prototipo para revisar la distancia entre la fuente de luz, el respaldo reflectante y los elementos prismáticos. Esta relación cambia la combinación de los reflejos individuales en todo el frente.",
+    "ar": "استخدم نموذجًا لمراجعة المسافة بين مصدر الضوء والبطانة العاكسة والعناصر المنشورية. تغيّر هذه العلاقة كيفية اندماج اللمعات المنفردة عبر الوجه.",
+    "pt": "Use um protótipo para avaliar a distância entre a fonte de luz, a base refletora e os elementos prismáticos. Essa relação altera a maneira como os reflexos individuais se combinam na superfície."
+  },
+  "sections.1.points.1.title": {
+    "en": "Optical layer and light placement",
+    "fr": "Couche optique et implantation des sources",
+    "es": "Capa óptica y ubicación de la luz",
+    "ar": "الطبقة البصرية وموضع الإضاءة",
+    "pt": "Camada óptica e posição das luzes"
+  },
+  "sections.1.points.2.text": {
+    "en": "The steel frame, finished trim and facing must meet in the same piece of geometry so the illuminated pattern can reach the edges cleanly.",
+    "fr": "Le cadre acier, le profil fini et le parement doivent s’inscrire dans une même géométrie pour que le motif lumineux atteigne nettement les rives.",
+    "es": "El bastidor de acero, el remate acabado y el frente deben coincidir geométricamente para que el dibujo iluminado llegue limpiamente hasta los bordes.",
+    "ar": "يجب أن يلتقي الإطار الفولاذي والحلية المشطّبة والوجه ضمن هندسة واحدة ليصل النمط المضيء إلى الحواف بوضوح.",
+    "pt": "A estrutura de aço, os perfis de acabamento e o revestimento devem seguir a mesma geometria para que o desenho luminoso chegue às bordas com precisão."
+  },
+  "sections.1.points.2.title": {
+    "en": "Perimeter and corner returns",
+    "fr": "Périphérie et retours d’angle",
+    "es": "Perímetro y retornos de esquina",
+    "ar": "المحيط وردّات الأركان",
+    "pt": "Perímetro e retornos de canto"
+  },
+  "sections.1.title": {
+    "en": "Keep the facade pattern continuous across changing conditions",
+    "fr": "Assurer la continuité du motif de façade aux changements de configuration",
+    "es": "Mantener la continuidad del dibujo de fachada al cambiar las condiciones",
+    "ar": "حافظ على استمرارية نمط الواجهة مع تغيّر الظروف",
+    "pt": "Manter a continuidade do padrão da fachada nas transições"
+  },
+  "sections.2.gallery.0.alt": {
+    "en": "Stack of silver folded metal profiles with repeated V-shaped cross sections",
+    "fr": "Pile de profilés métalliques argentés pliés à sections en V répétées",
+    "es": "Perfiles apilados de metal plateado plegado con secciones repetidas en V",
+    "ar": "رصة قطاعات معدنية فضية مطوية بمقاطع عرضية متكررة بشكل V",
+    "pt": "Pilha de perfis de metal prateado dobrado com seções em V repetidas"
+  },
+  "sections.2.gallery.0.caption": {
+    "en": "Repeated folds form the backing rhythm behind the illuminated facing.",
+    "fr": "Les plis répétés donnent son rythme au fond derrière le parement lumineux.",
+    "es": "Los pliegues repetidos marcan el ritmo del respaldo tras el frente iluminado.",
+    "ar": "تشكّل الطيات المتكررة إيقاع البطانة خلف الوجه المضاء.",
+    "pt": "As dobras sucessivas criam o ritmo da base por trás do revestimento iluminado."
+  },
+  "sections.2.gallery.1.alt": {
+    "en": "Fluted metal panels held in alignment with timber bars and clamps",
+    "fr": "Panneaux métalliques cannelés maintenus en ligne par des barres de bois et des serre-joints",
+    "es": "Paneles de metal acanalado alineados mediante listones de madera y mordazas",
+    "ar": "ألواح معدنية مخددة تضبط محاذاتها عوارض خشبية وملازم",
+    "pt": "Painéis metálicos canelados alinhados com sarrafos de madeira e grampos"
+  },
+  "sections.2.gallery.1.caption": {
+    "en": "Temporary bars and clamps hold the repeated profiles across the panel during bench assembly.",
+    "fr": "Pendant l’assemblage sur établi, des barres et serre-joints provisoires maintiennent les profilés répétés en ligne sur le panneau.",
+    "es": "Listones y mordazas provisionales mantienen alineados los perfiles repetidos en todo el panel durante el montaje en mesa.",
+    "ar": "تُبقي العوارض والملازم المؤقتة القطاعات المتكررة في موضعها عبر اللوح أثناء التجميع على الطاولة.",
+    "pt": "Durante a montagem na bancada, sarrafos provisórios e grampos mantêm os perfis alinhados ao longo do painel."
+  },
+  "sections.2.gallery.2.alt": {
+    "en": "Steel facade subframe laid flat on workshop trestles",
+    "fr": "Ossature secondaire acier de façade posée à plat sur des tréteaux d’atelier",
+    "es": "Subestructura de acero de fachada en horizontal sobre caballetes de taller",
+    "ar": "إطار واجهة فولاذي فرعي ممدّد أفقيًا على حوامل الورشة",
+    "pt": "Subestrutura de aço da fachada deitada sobre cavaletes na oficina"
+  },
+  "sections.2.gallery.2.caption": {
+    "en": "Long rails and transverse members establish the opening and panel lines before erection.",
+    "fr": "Longerons et traverses fixent les contours des baies et des panneaux avant levage.",
+    "es": "Los largueros y travesaños definen las líneas de huecos y paneles antes del montaje.",
+    "ar": "تحدّد العوارض الطويلة والعناصر العرضية خطوط الفتحات والألواح قبل النصب.",
+    "pt": "Longarinas e travessas definem as linhas dos vãos e painéis antes do içamento."
+  },
+  "sections.2.gallery.3.alt": {
+    "en": "Upright facade steel subframe spanning several workshop openings",
+    "fr": "Ossature secondaire acier de façade dressée sur plusieurs baies en atelier",
+    "es": "Subestructura de acero de fachada en vertical que abarca varios huecos del taller",
+    "ar": "إطار واجهة فولاذي فرعي قائم يمتد عبر عدة فتحات في الورشة",
+    "pt": "Subestrutura de aço da fachada na vertical, abrangendo vários vãos na oficina"
+  },
+  "sections.2.gallery.3.caption": {
+    "en": "The upright steel frame shows the relationship between the fascia, structural uprights and window openings.",
+    "fr": "L’ossature acier debout montre la relation entre bandeau, montants structurels et baies de vitrines.",
+    "es": "El bastidor de acero en vertical muestra la relación entre la fascia, los montantes estructurales y los huecos de ventana.",
+    "ar": "يُظهر الإطار الفولاذي القائم العلاقة بين شريط الواجهة والقوائم الإنشائية وفتحات النوافذ.",
+    "pt": "A estrutura de aço em pé mostra a relação entre a testeira, os montantes estruturais e os vãos das vitrines."
+  },
+  "sections.2.gallery.4.alt": {
+    "en": "Workshop detail of a steel head, jamb and bolted brackets",
+    "fr": "Détail d’atelier d’une traverse haute, d’un montant et de consoles boulonnées en acier",
+    "es": "Detalle de taller de un dintel y una jamba de acero y de ménsulas atornilladas",
+    "ar": "تفصيل في الورشة لعتب وقائم فولاذيين وحوامل مربوطة بمسامير",
+    "pt": "Detalhe de oficina da travessa superior de aço, da ombreira e dos suportes aparafusados"
+  },
+  "sections.2.gallery.4.caption": {
+    "en": "The head and jamb detail shows where the facade trim meets the bolted steel substructure.",
+    "fr": "Le détail de traverse haute et de montant montre le raccord entre profil de façade et sous-structure acier boulonnée.",
+    "es": "El detalle de dintel y jamba muestra el encuentro del remate de fachada con la subestructura de acero atornillada.",
+    "ar": "يُظهر تفصيل العتب والقائم التقاء حلية الواجهة بالهيكل الفولاذي الفرعي المربوط بمسامير.",
+    "pt": "O detalhe da travessa superior e da ombreira mostra onde o arremate da fachada encontra a subestrutura de aço aparafusada."
+  },
+  "sections.2.navLabel": {
+    "en": "Fabrication & Substructure",
+    "fr": "Fabrication et sous-structure",
+    "es": "Fabricación y subestructura",
+    "ar": "التصنيع والهيكل الفرعي",
+    "pt": "Fabricação e subestrutura"
+  },
+  "sections.2.paragraphs.0": {
+    "en": "The fabrication photographs show silver profiles grouped by their folded section. On the bench, timber bars and clamps hold the repeated folds in line across a panel.",
+    "fr": "Les photos de fabrication montrent les profilés argentés regroupés selon leur section pliée. Sur l’établi, barres de bois et serre-joints maintiennent les plis répétés dans l’alignement sur toute la largeur du panneau.",
+    "es": "Las fotografías de fabricación muestran los perfiles plateados agrupados según su sección plegada. En la mesa, listones de madera y mordazas mantienen alineados los pliegues repetidos en todo el panel.",
+    "ar": "تُظهر صور التصنيع القطاعات الفضية مجمّعة حسب مقطعها المطوي. تضبط العوارض الخشبية والملازم على الطاولة محاذاة الطيات المتكررة عبر اللوح.",
+    "pt": "As fotos de fabricação mostram os perfis prateados agrupados conforme a seção dobrada. Na bancada, sarrafos de madeira e grampos mantêm as dobras sucessivas alinhadas ao longo do painel."
+  },
+  "sections.2.paragraphs.1": {
+    "en": "The steel frames were laid out in the workshop and stood upright to bring the window openings and head rails into alignment. Detail views show the bolted brackets and the transition between the frame and finished trim.",
+    "fr": "Les cadres acier ont été disposés en atelier puis redressés pour aligner les baies et traverses hautes. Les vues de détail montrent les consoles boulonnées et la transition du cadre au profil fini.",
+    "es": "Los bastidores de acero se distribuyeron en el taller y se pusieron en vertical para alinear los huecos de ventana y los travesaños superiores. Los detalles muestran las ménsulas atornilladas y la transición entre bastidor y remate acabado.",
+    "ar": "وُزّعت الإطارات الفولاذية في الورشة ثم نُصبت رأسيًا لمحاذاة فتحات النوافذ والعوارض العلوية. تبيّن التفاصيل الحوامل المربوطة بمسامير والانتقال بين الإطار والحلية المشطّبة.",
+    "pt": "A equipe dispôs as estruturas de aço na oficina e as colocou de pé para alinhar os vãos das vitrines e as travessas superiores. As fotos de detalhe mostram os suportes aparafusados e a transição entre a estrutura e o perfil de acabamento."
+  },
+  "sections.2.title": {
+    "en": "Folded backing panels and steel frames for the openings",
+    "fr": "Panneaux de fond pliés et cadres acier pour les baies",
+    "es": "Paneles de respaldo plegado y bastidores de acero de los huecos",
+    "ar": "ألواح البطانة المطوية والإطارات الفولاذية للفتحات",
+    "pt": "Painéis de base dobrados e estruturas de aço para os vãos"
+  },
+  "sections.3.gallery.0.alt": {
+    "en": "Workshop workers fitting folded metal panels to an upright storefront mock-up",
+    "fr": "Opérateurs ajustant des panneaux métalliques pliés sur une maquette de devanture debout en atelier",
+    "es": "Operarios ajustando paneles de metal plegado a un prototipo vertical de fachada comercial en taller",
+    "ar": "عمال الورشة يركّبون ألواحًا معدنية مطوية على نموذج قائم لواجهة متجر",
+    "pt": "Profissionais da oficina ajustam painéis metálicos dobrados a um protótipo vertical da fachada"
+  },
+  "sections.3.gallery.0.caption": {
+    "en": "The full-height dry fit brings the fluted panels and framed openings together on an upright trial elevation.",
+    "fr": "Le montage à blanc toute hauteur réunit panneaux cannelés et baies encadrées sur une façade d’essai verticale.",
+    "es": "El montaje en seco a toda altura reúne los paneles acanalados y los huecos enmarcados en un alzado de prueba vertical.",
+    "ar": "يجمع التركيب الجاف كامل الارتفاع الألواح المخددة والفتحات المؤطرة في واجهة تجريبية قائمة.",
+    "pt": "A montagem a seco em altura total reúne os painéis canelados e os vãos emoldurados numa fachada de ensaio em posição vertical."
+  },
+  "sections.3.gallery.1.alt": {
+    "en": "Close view of two finished facade frame returns at a corner",
+    "fr": "Gros plan des retours de deux cadres de façade finis à un angle",
+    "es": "Detalle de dos retornos acabados del marco de fachada en una esquina",
+    "ar": "لقطة قريبة لردّتين مشطّبتين لإطار الواجهة عند ركن",
+    "pt": "Vista de perto dos retornos de duas molduras acabadas num canto da fachada"
+  },
+  "sections.3.gallery.1.caption": {
+    "en": "The dry-fit view makes the meeting lines of the corner trims and dark reveals visible.",
+    "fr": "La vue de montage à blanc révèle les lignes de rencontre des profils d’angle et des joints creux sombres.",
+    "es": "La vista del montaje en seco permite ver las líneas de encuentro de los remates de esquina y las entrecalles oscuras.",
+    "ar": "يكشف منظر التجميع الجاف خطوط التقاء حليات الركن والفواصل الغائرة الداكنة.",
+    "pt": "A montagem a seco permite ver as linhas de encontro dos arremates de canto e das juntas rebaixadas escuras."
+  },
+  "sections.3.gallery.2.alt": {
+    "en": "Folded metal test bay with light running down the panel edges",
+    "fr": "Travée d’essai en métal plié éclairée le long des rives du panneau",
+    "es": "Módulo de prueba de metal plegado con luz a lo largo de los bordes del panel",
+    "ar": "باكية اختبار معدنية مطوية يمتد الضوء على حواف ألواحها",
+    "pt": "Módulo de ensaio de metal dobrado com luz ao longo das bordas do painel"
+  },
+  "sections.3.gallery.2.caption": {
+    "en": "White edge illumination shows the interaction between the light source and repeated folds before the final facing is fitted.",
+    "fr": "L’éclairage blanc en rive montre l’interaction de la source et des plis répétés avant pose du parement définitif.",
+    "es": "La iluminación blanca de borde muestra la interacción entre la fuente de luz y los pliegues repetidos antes de montar el frente definitivo.",
+    "ar": "توضح إضاءة الحواف البيضاء تفاعل مصدر الضوء والطيات المتكررة قبل تركيب الوجه النهائي.",
+    "pt": "A luz branca nas bordas mostra a interação entre a fonte luminosa e as dobras sucessivas antes da instalação do revestimento definitivo."
+  },
+  "sections.3.gallery.3.alt": {
+    "en": "The same folded metal test bay with warm edge lighting",
+    "fr": "Même travée d’essai en métal plié sous éclairage chaud en rive",
+    "es": "El mismo módulo de prueba de metal plegado con iluminación cálida en los bordes",
+    "ar": "باكية الاختبار المعدنية المطوية نفسها بإضاءة حواف دافئة",
+    "pt": "O mesmo módulo de metal dobrado com iluminação quente nas bordas"
+  },
+  "sections.3.gallery.3.caption": {
+    "en": "A warm-light configuration provides a direct comparison using the same panel geometry.",
+    "fr": "Le réglage en lumière chaude permet une comparaison directe sur la même géométrie de panneau.",
+    "es": "La configuración de luz cálida permite comparar directamente sobre la misma geometría de panel.",
+    "ar": "يتيح إعداد الضوء الدافئ مقارنة مباشرة باستخدام هندسة اللوح نفسها.",
+    "pt": "A configuração de luz quente permite uma comparação direta com a mesma geometria de painel."
+  },
+  "sections.3.gallery.4.alt": {
+    "en": "Hand pointing to a clear faceted facing piece in a workshop frame",
+    "fr": "Main désignant un élément transparent à facettes dans un cadre d’atelier",
+    "es": "Una mano señala una pieza transparente facetada del frente en un bastidor de taller",
+    "ar": "يد تشير إلى قطعة وجه شفافة متعددة الأوجه داخل إطار بالورشة",
+    "pt": "Mão apontando para uma peça transparente facetada do revestimento numa moldura na oficina"
+  },
+  "sections.3.gallery.4.caption": {
+    "en": "The clear faceted element sits in front of the reflective vertical layer to break up the light.",
+    "fr": "L’élément transparent à facettes se place devant la couche verticale réfléchissante pour fractionner la lumière.",
+    "es": "El elemento transparente facetado se sitúa delante de la capa reflectante vertical para repartir la luz.",
+    "ar": "يقع العنصر الشفاف متعدد الأوجه أمام الطبقة الرأسية العاكسة لتفريق الضوء.",
+    "pt": "O elemento transparente facetado fica à frente da camada vertical refletora para dispersar a luz."
+  },
+  "sections.3.gallery.5.alt": {
+    "en": "Workshop corner mock-up with clear prismatic facing on two sides",
+    "fr": "Maquette d’angle en atelier avec parement prismatique transparent sur deux côtés",
+    "es": "Prototipo de esquina en taller con frente prismático transparente en dos caras",
+    "ar": "نموذج ركن بالورشة بوجه منشوري شفاف على جانبين",
+    "pt": "Protótipo de canto na oficina com revestimento prismático transparente em duas faces"
+  },
+  "sections.3.gallery.5.caption": {
+    "en": "The two-sided mock-up shows how the facing modules and their metal trims meet around a return.",
+    "fr": "La maquette à deux faces montre le raccord des modules de parement et de leurs profils métalliques autour du retour.",
+    "es": "El prototipo de dos caras muestra el encuentro de los módulos de frente y sus remates metálicos alrededor de un retorno.",
+    "ar": "يبيّن النموذج ثنائي الجوانب كيفية التقاء وحدات الوجه وحلياتها المعدنية حول ردّة.",
+    "pt": "O protótipo de duas faces mostra como os módulos de revestimento e seus perfis metálicos se encontram no retorno."
+  },
+  "sections.3.navLabel": {
+    "en": "1:1 Trial Assembly",
+    "fr": "Montage d’essai 1:1",
+    "es": "Montaje de prueba 1:1",
+    "ar": "تجميع تجريبي بمقياس 1:1",
+    "pt": "Pré-montagem 1:1"
+  },
+  "sections.3.paragraphs.0": {
+    "en": "The upright workshop trial brought the folded panels, opening frames and corner trims together at full height. Close-ups show how the trim ends and dark reveals meet at an inside corner.",
+    "fr": "L’essai vertical en atelier a réuni panneaux pliés, cadres de baie et profils d’angle sur toute la hauteur. Les gros plans montrent la rencontre des extrémités des profils et des joints creux sombres en angle rentrant.",
+    "es": "La prueba en vertical en taller reunió a toda altura los paneles plegados, los marcos de huecos y los remates de esquina. Los detalles muestran cómo confluyen los extremos de remate y las entrecalles oscuras en un rincón interior.",
+    "ar": "جمعت تجربة الورشة الرأسية الألواح المطوية وإطارات الفتحات وحليات الأركان بكامل الارتفاع. تبيّن اللقطات القريبة التقاء أطراف الحليات والفواصل الغائرة الداكنة عند ركن داخلي.",
+    "pt": "O ensaio vertical na oficina reuniu os painéis dobrados, as molduras dos vãos e os arremates de canto em altura total. As fotos de perto mostram como as extremidades dos arremates e as juntas rebaixadas escuras se encontram num canto interno."
+  },
+  "sections.3.paragraphs.1": {
+    "en": "In the lighting trial, the same backing geometry was photographed with white and warm light at the edges. A separate two-sided mock-up shows the clear faceted facing where it turns around a corner.",
+    "fr": "Lors de l’essai lumineux, le même fond a été photographié sous éclairage blanc puis chaud en rive. Une maquette à deux faces distincte montre le parement transparent à facettes au passage d’un angle.",
+    "es": "En la prueba lumínica se fotografió la misma geometría de respaldo con luz blanca y cálida en los bordes. Otro prototipo de dos caras muestra el frente transparente facetado al doblar una esquina.",
+    "ar": "في تجربة الإضاءة صُوّرت هندسة البطانة نفسها بإضاءة حواف بيضاء ودافئة. ويُظهر نموذج آخر ثنائي الجوانب الوجه الشفاف متعدد الأوجه عند انعطافه حول ركن.",
+    "pt": "No ensaio de iluminação, a equipe fotografou a mesma geometria da base com luz branca e quente nas bordas. Outro protótipo de duas faces mostra a passagem do revestimento transparente facetado pela quina."
+  },
+  "sections.3.title": {
+    "en": "Dry-fit the elevation and compare light in the same test bay",
+    "fr": "Monter la façade à blanc et comparer les éclairages dans une même travée d’essai",
+    "es": "Montaje en seco del alzado y comparación de luz en el mismo módulo de prueba",
+    "ar": "جمّع الواجهة جافًا وقارن الضوء في باكية الاختبار نفسها",
+    "pt": "Montar a fachada a seco e comparar a iluminação no mesmo módulo de ensaio"
+  },
+  "sections.4.gallery.0.alt": {
+    "en": "Illuminated two-story retail facade with fluted sections seen around a corner",
+    "fr": "Façade commerciale éclairée sur deux niveaux avec sections cannelées visibles à l’angle",
+    "es": "Fachada comercial iluminada de dos plantas con tramos acanalados visibles a ambos lados de una esquina",
+    "ar": "واجهة متجر مضاءة من طابقين بأجزاء مخددة تظهر حول ركن",
+    "pt": "Fachada comercial iluminada de dois pavimentos com trechos canelados vistos de ambos os lados da quina"
+  },
+  "sections.4.gallery.0.caption": {
+    "en": "At dusk, the illuminated panels read around the corner as a continuous vertical rhythm between the darker framing lines.",
+    "fr": "Au crépuscule, les panneaux éclairés forment autour de l’angle un rythme vertical continu entre les lignes plus sombres des cadres.",
+    "es": "Al anochecer, los paneles iluminados se perciben como un ritmo vertical continuo que dobla la esquina entre las líneas más oscuras del bastidor.",
+    "ar": "عند الغسق تبدو الألواح المضاءة حول الركن بإيقاع رأسي متصل بين خطوط الإطارات الأغمق.",
+    "pt": "Ao anoitecer, os painéis iluminados formam um ritmo vertical contínuo ao redor da quina, entre as linhas mais escuras da estrutura."
+  },
+  "sections.4.gallery.1.alt": {
+    "en": "Close exterior view of illuminated faceted window surrounds",
+    "fr": "Gros plan extérieur des encadrements lumineux à facettes des vitrines",
+    "es": "Vista exterior cercana de recercados de ventana facetados e iluminados",
+    "ar": "منظر خارجي قريب لحليات نوافذ مضاءة متعددة الأوجه",
+    "pt": "Vista externa de perto das molduras facetadas e iluminadas das vitrines"
+  },
+  "sections.4.gallery.1.caption": {
+    "en": "The cropped exterior view shows the light returning around both openings and meeting the horizontal division between floors.",
+    "fr": "La vue extérieure resserrée montre le retour de lumière autour des deux baies et son raccord à la division horizontale des étages.",
+    "es": "El encuadre exterior muestra cómo la luz envuelve ambos huecos y se encuentra con la división horizontal entre plantas.",
+    "ar": "يُظهر المنظر الخارجي المقتطع ارتداد الضوء حول الفتحتين والتقاءه بالتقسيم الأفقي بين الطابقين.",
+    "pt": "O recorte da fachada mostra como a luz contorna os dois vãos e encontra a divisão horizontal entre os pavimentos."
+  },
+  "sections.4.gallery.2.alt": {
+    "en": "Lit prismatic cladding at the jamb of an installed display window",
+    "fr": "Parement prismatique éclairé au montant d’une vitrine posée",
+    "es": "Revestimiento prismático iluminado en la jamba de un escaparate instalado",
+    "ar": "كسوة منشورية مضاءة عند قائم نافذة عرض مركّبة",
+    "pt": "Revestimento prismático iluminado na ombreira de uma vitrine instalada"
+  },
+  "sections.4.gallery.2.caption": {
+    "en": "The vertical joint separates the illuminated facing from the darker frame at the edge of the display opening.",
+    "fr": "Le joint vertical sépare la face lumineuse du cadre plus sombre en bord de vitrine.",
+    "es": "La junta vertical separa el frente iluminado del marco más oscuro en el borde del escaparate.",
+    "ar": "يفصل الفاصل الرأسي الوجه المضاء عن الإطار الأغمق عند حافة فتحة العرض.",
+    "pt": "A junta vertical separa o revestimento iluminado da moldura mais escura na borda do vão da vitrine."
+  },
+  "sections.4.navLabel": {
+    "en": "Installed Outcome",
+    "fr": "Résultat après pose",
+    "es": "Resultado instalado",
+    "ar": "النتيجة بعد التركيب",
+    "pt": "Resultado após a instalação"
+  },
+  "sections.4.paragraphs.0": {
+    "en": "The dusk exterior shows the vertical prismatic pattern around successive display windows and across two adjoining elevations. The darker steel-and-metal framing between the illuminated sections makes the rhythm of the bays legible at building scale.",
+    "fr": "Les vues extérieures au crépuscule montrent le motif prismatique vertical autour des vitrines successives et sur deux façades contiguës. La structure plus sombre en acier et métal entre les zones éclairées rend le rythme des travées lisible à l’échelle du bâtiment.",
+    "es": "La vista exterior al anochecer muestra el dibujo prismático vertical alrededor de escaparates sucesivos y a lo largo de dos alzados contiguos. El bastidor más oscuro de acero y metal entre los tramos iluminados permite percibir el ritmo modular a escala del edificio.",
+    "ar": "يُظهر المنظر الخارجي عند الغسق النمط المنشوري الرأسي حول نوافذ عرض متتالية وعبر واجهتين متجاورتين. وتُبرز الإطارات الفولاذية والمعدنية الداكنة بين الأجزاء المضاءة إيقاع الباكيات على مستوى المبنى.",
+    "pt": "A vista externa ao anoitecer mostra o padrão prismático vertical ao redor de vitrines sucessivas em duas fachadas adjacentes. A estrutura mais escura de aço e perfis metálicos entre as seções iluminadas destaca o ritmo dos módulos na escala do edifício."
+  },
+  "sections.4.paragraphs.1": {
+    "en": "A separate display edge close-up shows the detail at a dark jamb. These installed views give designers both the approach distance and a close reference for how a facing meets a surrounding profile.",
+    "fr": "Un gros plan distinct du bord de vitrine montre le détail au montant sombre. Ces vues après pose donnent aux concepteurs le recul d’approche et une référence rapprochée du raccord entre parement et profil d’encadrement.",
+    "es": "Otro primer plano del borde del escaparate muestra el detalle de una jamba oscura. Estas vistas instaladas ofrecen a los diseñadores tanto la perspectiva de aproximación como una referencia cercana del encuentro entre el frente y el perfil circundante.",
+    "ar": "تُظهر لقطة مستقلة قريبة لحافة العرض التفصيل عند قائم داكن. تتيح مناظر التنفيذ للمصممين رؤية من مسافة الاقتراب ومرجعًا قريبًا لكيفية التقاء الوجه بقطاع محيط.",
+    "pt": "Outra foto de perto da borda da vitrine mostra o detalhe de uma ombreira escura. Essas vistas após a instalação permitem ao projetista avaliar o conjunto à distância de aproximação e observar de perto como o revestimento encontra o perfil que o circunda."
+  },
+  "sections.4.title": {
+    "en": "Illuminated exterior corners and display surrounds",
+    "fr": "Angles extérieurs et encadrements de vitrines éclairés",
+    "es": "Esquinas exteriores y recercados de escaparates iluminados",
+    "ar": "أركان خارجية وحليات عرض مضاءة",
+    "pt": "Quinas externas e molduras de vitrines iluminadas"
+  },
+  "sections.5.navLabel": {
+    "en": "Specification Checklist",
+    "fr": "Points à préciser dans le cahier des charges",
+    "es": "Lista de comprobación de especificaciones",
+    "ar": "قائمة فحص المواصفات",
+    "pt": "Lista de verificação para especificação"
+  },
+  "sections.5.paragraphs.0": {
+    "en": "Include a straight bay, one opening edge and a return in the design brief so the lighting review covers the junctions that visitors will see.",
+    "fr": "Inclure une travée droite, un bord de baie et un retour pour que l’examen de l’éclairage couvre les raccords visibles des visiteurs.",
+    "es": "Incluya en el encargo de diseño un módulo recto, un borde de hueco y un retorno para que la revisión de iluminación abarque los encuentros visibles a los visitantes.",
+    "ar": "أدرج باكية مستقيمة وحافة فتحة وردّة في موجز التصميم لتشمل مراجعة الإضاءة نقاط الالتقاء التي يراها الزوار.",
+    "pt": "Inclua no programa de projeto um módulo reto, uma borda de vão e um retorno para que a avaliação da iluminação abranja os encontros que os visitantes vão ver."
+  },
+  "sections.5.points.0.text": {
+    "en": "Submit CAD or PDF elevations with head, jamb and corner sections. Show allowable build-up, driver and cable locations, drainage requirements, and maintenance access.",
+    "fr": "Transmettre les élévations CAD ou PDF et les coupes de tête, montant et angle. Indiquer encombrement disponible, emplacements des alimentations et câbles, exigences de drainage et accès d’entretien.",
+    "es": "Envíe alzados en CAD o PDF con secciones de dintel, jamba y esquina. Muestre el espesor total admisible, la ubicación del controlador y los cables, los requisitos de drenaje y el acceso de mantenimiento.",
+    "ar": "قدّم واجهات CAD أو PDF مع مقاطع العتب والقائم والركن. بيّن السماكة الإجمالية المسموحة ومواضع المشغّلات والكابلات ومتطلبات الصرف والوصول للصيانة.",
+    "pt": "Envie elevações em CAD ou PDF com cortes pelas travessas superiores, ombreiras e cantos. Indique a espessura total disponível, a posição dos drivers e cabos, as necessidades de drenagem e o acesso para manutenção."
+  },
+  "sections.5.points.0.title": {
+    "en": "Drawings and services",
+    "fr": "Plans et réseaux",
+    "es": "Planos e instalaciones",
+    "ar": "الرسومات والخدمات",
+    "pt": "Desenhos e instalações"
+  },
+  "sections.5.points.1.text": {
+    "en": "Define the fold profile, facing finish, lighting target and intended viewing distance. Review the same mock-up under each intended lighting setting and ambient condition.",
+    "fr": "Définir profil des plis, finition de parement, objectif lumineux et distance de vue. Examiner la même maquette sous chaque réglage d’éclairage et dans chaque ambiance prévus.",
+    "es": "Defina el perfil del pliegue, el acabado del frente, el objetivo de iluminación y la distancia de observación prevista. Revise el mismo prototipo con cada configuración lumínica y condición ambiental prevista.",
+    "ar": "حدّد قطاع الطية وتشطيب الوجه وهدف الإضاءة ومسافة المشاهدة المقصودة. راجع النموذج نفسه في كل إعداد إضاءة وحالة محيطة مقررة.",
+    "pt": "Defina o perfil das dobras, o acabamento do revestimento, o efeito luminoso desejado e a distância prevista de observação. Avalie o mesmo protótipo em cada configuração de iluminação e condição ambiente prevista."
+  },
+  "sections.5.points.1.title": {
+    "en": "Sample and viewing conditions",
+    "fr": "Échantillon et conditions d’observation",
+    "es": "Muestra y condiciones de observación",
+    "ar": "العينة وظروف المشاهدة",
+    "pt": "Amostra e condições de observação"
+  },
+  "sections.5.points.2.text": {
+    "en": "Confirm module handling dimensions, the erection route, access to connections and movement joints at neighboring construction.",
+    "fr": "Confirmer le gabarit de manutention des modules, le parcours de montage, l’accès aux connexions et les joints de mouvement aux ouvrages voisins.",
+    "es": "Confirme las dimensiones de manipulación de módulos, la ruta de montaje, el acceso a las conexiones y las juntas de movimiento con la construcción contigua.",
+    "ar": "أكّد أبعاد مناولة الوحدات ومسار التركيب والوصول للوصلات وفواصل الحركة عند المنشآت المجاورة.",
+    "pt": "Confirme as dimensões dos módulos para manuseio, o trajeto de montagem, o acesso às conexões e as juntas de movimentação junto aos elementos vizinhos."
+  },
+  "sections.5.points.2.title": {
+    "en": "Access and movement",
+    "fr": "Accès et mouvements",
+    "es": "Acceso y movimiento",
+    "ar": "الوصول والحركة",
+    "pt": "Acesso e movimentação"
+  },
+  "sections.5.title": {
+    "en": "Scope an illuminated facade mock-up around a real junction",
+    "fr": "Définir une maquette de façade éclairée autour d’un raccord réel",
+    "es": "Definir un prototipo de fachada iluminada en torno a un encuentro real",
+    "ar": "حدّد نطاق نموذج واجهة مضاءة حول نقطة التقاء حقيقية",
+    "pt": "Definir um protótipo de fachada iluminada a partir de um encontro real"
+  },
+  "stats.0.label": {
+    "en": "Reflective backing",
+    "fr": "Fond réfléchissant",
+    "es": "Respaldo reflectante",
+    "ar": "البطانة العاكسة",
+    "pt": "Base refletora"
+  },
+  "stats.0.value": {
+    "en": "Folded silver metal",
+    "fr": "Métal argenté plié",
+    "es": "Metal plateado plegado",
+    "ar": "معدن فضي مطوي",
+    "pt": "Metal prateado dobrado"
+  },
+  "stats.1.label": {
+    "en": "Exposed optical layer",
+    "fr": "Couche optique apparente",
+    "es": "Capa óptica vista",
+    "ar": "الطبقة البصرية المكشوفة",
+    "pt": "Camada óptica exposta"
+  },
+  "stats.1.value": {
+    "en": "Prismatic facing",
+    "fr": "Parement prismatique",
+    "es": "Frente prismático",
+    "ar": "وجه منشوري",
+    "pt": "Revestimento prismático"
+  },
+  "stats.2.label": {
+    "en": "Structural support",
+    "fr": "Support structurel",
+    "es": "Soporte estructural",
+    "ar": "الدعم الإنشائي",
+    "pt": "Suporte estrutural"
+  },
+  "stats.2.value": {
+    "en": "Steel subframe",
+    "fr": "Ossature secondaire acier",
+    "es": "Subestructura de acero",
+    "ar": "إطار فولاذي فرعي",
+    "pt": "Subestrutura de aço"
+  },
+  "stats.3.label": {
+    "en": "Workshop lighting comparisons",
+    "fr": "Comparaisons d’éclairage en atelier",
+    "es": "Comparaciones de iluminación en taller",
+    "ar": "مقارنات الإضاءة في الورشة",
+    "pt": "Comparação de luzes na oficina"
+  },
+  "stats.3.value": {
+    "en": "White and warm light",
+    "fr": "Lumière blanche et chaude",
+    "es": "Luz blanca y cálida",
+    "ar": "ضوء أبيض ودافئ",
+    "pt": "Luz branca e quente"
+  }
+}

@@ -1,0 +1,583 @@
+{
+  "conclusion": {
+    "en": "The workshop record shows the vitrine’s lighting and moving parts alongside the finish details of the assembled back bar and furniture. For a luxury hospitality package, submit CAD or PDF elevations, the material and equipment schedules, and the intended lighting so the interfaces and sample checks can be scoped from the same information.",
+    "fr": "Le dossier d’atelier montre l’éclairage et les éléments mobiles de la vitrine ainsi que les finitions de l’arrière-bar assemblé et du mobilier. Pour un lot hôtelier de luxe, envoyez élévations CAD ou PDF, tableaux des matériaux et équipements et éclairage prévu pour définir les interfaces et contrôles d’échantillons à partir des mêmes données.",
+    "es": "El registro de taller muestra la iluminación y las piezas móviles de la vitrina junto con los detalles de acabado del mueble trasbarra y el mobiliario montados. Para un proyecto de hostelería de lujo, envíe alzados en CAD o PDF, cuadros de materiales y equipos y la iluminación prevista. Así se podrán definir los encuentros y controles de muestras a partir de la misma información.",
+    "ar": "يوضح سجل الورشة إضاءة خزانة العرض وأجزاءها المتحركة إلى جانب تفاصيل تشطيب وحدة المشروبات الخلفية والأثاث بعد التجميع. لحزمة ضيافة فاخرة قدّم واجهات بصيغة CAD أو PDF وجدولي المواد والمعدات وتصور الإضاءة لتحديد نطاق نقاط الالتقاء وفحوص العينات استنادًا إلى المعلومات نفسها.",
+    "pt": "O registro de oficina mostra a iluminação e as partes móveis da vitrine junto aos detalhes de acabamento do móvel de apoio do bar e do mobiliário montado. Para um projeto de hotelaria de luxo, envie as elevações em CAD ou PDF, as listas de materiais e equipamentos e a proposta de iluminação. Com essas informações, será possível definir os encontros entre componentes e as verificações das amostras."
+  },
+  "introduction": {
+    "en": "A luxury hotel lobby furniture package combines hammered brass display vitrines with green lacquered back-bar joinery, a marble-top service station and coordinating round tables. The photographs document workshop fabrication, dry-fit and lighting verification. They show the glazed displays before and during trial illumination, the assembled back bar, and the joints and finish interfaces of the individual pieces.",
+    "fr": "Le mobilier d’un hall d’hôtel de luxe réunit vitrines en laiton martelé, arrière-bar en menuiserie laquée verte, desserte à plateau de marbre et tables rondes assorties. Les photos documentent fabrication, montage à blanc et contrôle de l’éclairage en atelier. Elles montrent les vitrines avant et pendant la mise en lumière d’essai, l’arrière-bar assemblé et les joints et raccords de finition de chaque meuble.",
+    "es": "El mobiliario para el vestíbulo de un hotel de lujo combina vitrinas de latón martillado con un mueble trasbarra lacado en verde, una estación de servicio con encimera de mármol y mesas redondas a juego. Las fotografías documentan la fabricación, el montaje en seco y la comprobación de la iluminación en taller. Muestran las vitrinas acristaladas antes y durante la prueba de luz, el mueble trasbarra montado y las juntas y encuentros de acabados de cada pieza.",
+    "ar": "تجمع حزمة أثاث بهو فندق فاخر خزائن عرض من النحاس الأصفر المطروق مع أعمال نجارة مطلية باللاكيه الأخضر لوحدة المشروبات الخلفية ومحطة خدمة بسطح رخامي وطاولات مستديرة متناسقة. توثّق الصور التصنيع والتجميع الجاف والتحقق من الإضاءة في الورشة. وتُظهر خزائن العرض الزجاجية قبل تجربة الإضاءة وأثناءها ووحدة المشروبات الخلفية المجمّعة والوصلات ونقاط التقاء التشطيبات لكل قطعة.",
+    "pt": "O mobiliário do saguão de um hotel de luxo combina vitrines de latão martelado, marcenaria laqueada em verde atrás do bar, uma estação de serviço com tampo de mármore e mesas redondas do mesmo conjunto. As fotos documentam a fabricação, a montagem a seco e a verificação da iluminação na oficina. Mostram as vitrines envidraçadas antes e durante o ensaio de iluminação, o móvel de apoio do bar montado e as juntas e transições de acabamento de cada peça."
+  },
+  "relatedLinks.0.label": {
+    "en": "Backlit metal storefront and integrated lighting",
+    "fr": "Devanture métallique rétroéclairée et éclairage intégré",
+    "es": "Fachada comercial metálica retroiluminada e iluminación integrada",
+    "ar": "واجهة متجر معدنية مضاءة خلفيًا وإضاءة مدمجة",
+    "pt": "Fachada metálica retroiluminada de loja com iluminação integrada"
+  },
+  "relatedLinks.1.label": {
+    "en": "Architectural metalwork requirements for designers and owners",
+    "fr": "Exigences de métallerie architecturale des concepteurs et maîtres d’ouvrage",
+    "es": "Requisitos de metalistería arquitectónica para diseñadores y propietarios",
+    "ar": "متطلبات الأعمال المعدنية المعمارية للمصممين والمالكين",
+    "pt": "Requisitos da metalurgia arquitetônica para projetistas e proprietários"
+  },
+  "relatedLinks.2.label": {
+    "en": "Metalwork material selection and quality control",
+    "fr": "Choix des matériaux et contrôle qualité en métallerie",
+    "es": "Selección de materiales y control de calidad de metalistería",
+    "ar": "اختيار مواد الأعمال المعدنية وضبط الجودة",
+    "pt": "Seleção de materiais metálicos e controle de qualidade"
+  },
+  "relatedLinks.3.label": {
+    "en": "Metalwork assembly and fit-out",
+    "fr": "Assemblage et agencement métalliques",
+    "es": "Ensamblaje e instalación de metalistería",
+    "ar": "تجميع الأعمال المعدنية وتركيبها",
+    "pt": "Montagem e instalação de elementos metálicos"
+  },
+  "sections.0.navLabel": {
+    "en": "Project Scope",
+    "fr": "Périmètre du projet",
+    "es": "Alcance del proyecto",
+    "ar": "نطاق المشروع",
+    "pt": "Escopo do projeto"
+  },
+  "sections.0.paragraphs.0": {
+    "en": "The display units pair textured brass frames and glazing with a lit drawer. The lobby package also includes lacquered tall cabinets, a back bar with brass shelf framing, and separate marble-topped pieces. The case records the fabricated units and how their materials and interfaces were reviewed in the workshop.",
+    "fr": "Les vitrines associent cadres en laiton texturé et vitrage à un tiroir éclairé. Le lot du hall comprend aussi des colonnes de rangement laquées, un arrière-bar à ossature d’étagères en laiton et des meubles indépendants à plateau de marbre. Le dossier présente les éléments fabriqués et l’examen en atelier des matériaux et de leurs raccords.",
+    "es": "Las vitrinas combinan marcos de latón texturizado y vidrio con un cajón iluminado. El mobiliario del vestíbulo incluye también armarios altos lacados, un mueble trasbarra con estructura de estantes de latón y piezas independientes con tapas de mármol. El caso documenta los muebles fabricados y la revisión en taller de sus materiales y encuentros.",
+    "ar": "تجمع وحدات العرض إطارات من النحاس الأصفر ذي النسيج البارز وزجاجًا مع درج مضاء. وتشمل حزمة البهو أيضًا خزائن طويلة مطلية باللاكيه ووحدة مشروبات خلفية بإطارات رفوف من النحاس الأصفر وقطعًا منفصلة بأسطح رخامية. توثّق الحالة الوحدات المصنّعة وكيفية مراجعة موادها ونقاط التقائها في الورشة.",
+    "pt": "As vitrines combinam molduras de latão texturizado e vidro com uma gaveta iluminada. O mobiliário do saguão também inclui armários altos laqueados, um móvel de apoio do bar com estrutura de prateleiras de latão e peças independentes com tampos de mármore. O caso registra as unidades fabricadas e a avaliação de seus materiais e encontros na oficina."
+  },
+  "sections.0.table.caption": {
+    "en": "Lobby components and workshop verification",
+    "fr": "Éléments du hall et vérification en atelier",
+    "es": "Componentes del vestíbulo y verificación en taller",
+    "ar": "مكونات البهو والتحقق بالورشة",
+    "pt": "Componentes do saguão e verificação na oficina"
+  },
+  "sections.0.table.headings.0": {
+    "en": "Component",
+    "fr": "Composant",
+    "es": "Componente",
+    "ar": "المكوّن",
+    "pt": "Componente"
+  },
+  "sections.0.table.headings.1": {
+    "en": "Base Material & Finish",
+    "fr": "Matériau de base et finition",
+    "es": "Material base y acabado",
+    "ar": "المادة الأساسية والتشطيب",
+    "pt": "Material de base e acabamento"
+  },
+  "sections.0.table.headings.2": {
+    "en": "Key Control Focus",
+    "fr": "Point de contrôle principal",
+    "es": "Principal aspecto de control",
+    "ar": "محور الضبط الرئيسي",
+    "pt": "Principal ponto de controle"
+  },
+  "sections.0.table.headings.3": {
+    "en": "Verification Method",
+    "fr": "Méthode de vérification",
+    "es": "Método de verificación",
+    "ar": "طريقة التحقق",
+    "pt": "Método de verificação"
+  },
+  "sections.0.table.rows.0.0": {
+    "en": "Display vitrines",
+    "fr": "Vitrines d’exposition",
+    "es": "Vitrinas de exposición",
+    "ar": "خزائن العرض",
+    "pt": "Vitrines de exposição"
+  },
+  "sections.0.table.rows.0.1": {
+    "en": "Hammered brass and clear glazing",
+    "fr": "Laiton martelé et vitrage transparent",
+    "es": "Latón martillado y vidrio transparente",
+    "ar": "نحاس أصفر مطروق وزجاج شفاف",
+    "pt": "Latão martelado e vidro transparente"
+  },
+  "sections.0.table.rows.0.2": {
+    "en": "Mitred frame, glazing recess and drawer alignment",
+    "fr": "Cadre en onglet, feuillure du vitrage et alignement du tiroir",
+    "es": "Marco a inglete, galce del vidrio y alineación del cajón",
+    "ar": "محاذاة الإطار المشطوف وتجويف الزجاج والدرج",
+    "pt": "Moldura em meia-esquadria, rebaixo do vidro e alinhamento da gaveta"
+  },
+  "sections.0.table.rows.0.3": {
+    "en": "Unlit and illuminated workshop photographs",
+    "fr": "Photos d’atelier éclairage éteint puis allumé",
+    "es": "Fotografías en taller con la luz apagada y encendida",
+    "ar": "صور بالورشة مع إطفاء الإضاءة وتشغيلها",
+    "pt": "Fotos na oficina com a iluminação apagada e acesa"
+  },
+  "sections.0.table.rows.1.0": {
+    "en": "Back bar and tall cabinets",
+    "fr": "Arrière-bar et armoires hautes",
+    "es": "Mueble trasbarra y armarios altos",
+    "ar": "وحدة المشروبات الخلفية والخزائن الطويلة",
+    "pt": "Móvel de apoio do bar e armários altos"
+  },
+  "sections.0.table.rows.1.1": {
+    "en": "Green lacquer, brass trim and stone worktop",
+    "fr": "Laque verte, profils en laiton et plan de travail en pierre",
+    "es": "Laca verde, remates de latón y encimera de piedra",
+    "ar": "لاكيه أخضر وحلية نحاس أصفر وسطح عمل حجري",
+    "pt": "Laca verde, arremates de latão e bancada de pedra"
+  },
+  "sections.0.table.rows.1.2": {
+    "en": "Shelf divisions, cabinet alignment and worktop cutouts",
+    "fr": "Divisions des étagères, alignement des meubles et découpes du plateau",
+    "es": "Divisiones de estantes, alineación de armarios y recortes de encimera",
+    "ar": "تقسيمات الرفوف ومحاذاة الخزائن وفتحات سطح العمل",
+    "pt": "Divisões das prateleiras, alinhamento dos armários e recortes da bancada"
+  },
+  "sections.0.table.rows.1.3": {
+    "en": "Dry-fit elevations in the workshop",
+    "fr": "Élévations du montage à blanc en atelier",
+    "es": "Alzados del montaje en seco en taller",
+    "ar": "واجهات التجميع الجاف في الورشة",
+    "pt": "Vistas frontais da montagem a seco na oficina"
+  },
+  "sections.0.table.rows.2.0": {
+    "en": "Service station",
+    "fr": "Desserte",
+    "es": "Estación de servicio",
+    "ar": "محطة الخدمة",
+    "pt": "Estação de serviço"
+  },
+  "sections.0.table.rows.2.1": {
+    "en": "Marble top, brass-tone frame and woven metal screen",
+    "fr": "Plateau en marbre, cadre ton laiton et écran en métal tissé",
+    "es": "Encimera de mármol, bastidor tono latón y pantalla de tejido metálico",
+    "ar": "سطح رخامي وإطار بلون النحاس الأصفر وحاجز معدني منسوج",
+    "pt": "Tampo de mármore, estrutura em tom de latão e tela metálica tecida"
+  },
+  "sections.0.table.rows.2.2": {
+    "en": "Stone seating, screen junction and door arrangement",
+    "fr": "Assise de la pierre, raccord de l’écran et disposition des portes",
+    "es": "Asiento de la piedra, encuentro de la pantalla y disposición de puertas",
+    "ar": "استقرار الحجر ووصلة الحاجز وترتيب الأبواب",
+    "pt": "Assentamento da pedra, encontro da tela e disposição das portas"
+  },
+  "sections.0.table.rows.2.3": {
+    "en": "Workshop view of the assembled station",
+    "fr": "Vue d’atelier de la desserte assemblée",
+    "es": "Vista en taller de la estación montada",
+    "ar": "منظر للمحطة المجمّعة في الورشة",
+    "pt": "Vista da estação montada na oficina"
+  },
+  "sections.0.table.rows.3.0": {
+    "en": "Round occasional tables",
+    "fr": "Tables d’appoint rondes",
+    "es": "Mesas auxiliares redondas",
+    "ar": "طاولات جانبية مستديرة",
+    "pt": "Mesas redondas de apoio"
+  },
+  "sections.0.table.rows.3.1": {
+    "en": "Marble tops, metal edging and painted turnings",
+    "fr": "Plateaux en marbre, chants métalliques et éléments tournés peints",
+    "es": "Tapas de mármol, cantos metálicos y piezas torneadas pintadas",
+    "ar": "أسطح رخامية وحواف معدنية وقطع مخروطة مدهونة",
+    "pt": "Tampos de mármore, bordas metálicas e peças torneadas pintadas"
+  },
+  "sections.0.table.rows.3.2": {
+    "en": "Edge band and alignment with turned bases",
+    "fr": "Bande de chant et alignement sur les piétements tournés",
+    "es": "Banda de canto y alineación con las bases torneadas",
+    "ar": "شريط الحافة والمحاذاة مع القواعد المخروطة",
+    "pt": "Cinta de borda e alinhamento com as bases torneadas"
+  },
+  "sections.0.table.rows.3.3": {
+    "en": "Workshop view of the paired tables",
+    "fr": "Vue des deux tables en atelier",
+    "es": "Vista en taller de las dos mesas",
+    "ar": "منظر للطاولتين في الورشة",
+    "pt": "Vista do par de mesas na oficina"
+  },
+  "sections.0.title": {
+    "en": "Display Vitrines, Back-Bar Joinery and Coordinating Furniture",
+    "fr": "Vitrines, menuiserie d’arrière-bar et mobilier assorti",
+    "es": "Vitrinas, carpintería de trasbarra y mobiliario a juego",
+    "ar": "خزائن العرض ونجارة وحدة المشروبات الخلفية والأثاث المتناسق",
+    "pt": "Vitrines, marcenaria de apoio do bar e móveis do mesmo conjunto"
+  },
+  "sections.1.navLabel": {
+    "en": "Engineering Challenges",
+    "fr": "Défis techniques",
+    "es": "Retos de ingeniería",
+    "ar": "التحديات الهندسية",
+    "pt": "Desafios de engenharia"
+  },
+  "sections.1.paragraphs.0": {
+    "en": "Under the display light, the mitred brass corners and the line around the glazing remain visible at close range. The glazed drawer also introduces an extra perimeter where the fixed frame has to align with a moving part.",
+    "fr": "Sous l’éclairage d’exposition, les onglets du laiton et le pourtour du vitrage restent visibles de près. Le tiroir vitré ajoute un périmètre où le cadre fixe doit s’aligner avec une pièce mobile.",
+    "es": "Con la iluminación de exposición se distinguen de cerca las esquinas a inglete del latón y la línea que rodea el vidrio. El cajón acristalado añade otro perímetro donde el marco fijo debe alinearse con una pieza móvil.",
+    "ar": "تظل أركان النحاس الأصفر المشطوفة والخط المحيط بالزجاج ظاهرين عن قرب تحت إضاءة العرض. ويضيف الدرج الزجاجي محيطًا آخر يتعيّن فيه محاذاة الإطار الثابت بجزء متحرك.",
+    "pt": "Sob a iluminação da vitrine, os cantos de latão em meia-esquadria e a linha ao redor do vidro ficam visíveis de perto. A gaveta envidraçada acrescenta outro perímetro em que a moldura fixa precisa se alinhar a uma peça móvel."
+  },
+  "sections.1.points.0.text": {
+    "en": "The change in plane at the corner creates a bright edge. Reviewing the joint close up shows whether the hammered surface and the visible frame meet cleanly on both faces.",
+    "fr": "Le changement de plan à l’angle produit une arête lumineuse. L’examen rapproché du joint révèle si la surface martelée et le cadre apparent se raccordent nettement sur les deux faces.",
+    "es": "El cambio de plano en la esquina crea una arista brillante. Revisar la junta de cerca muestra si la superficie martillada y el marco visto se encuentran limpiamente en ambas caras.",
+    "ar": "يولّد تغير المستوى عند الركن حافة ساطعة. تكشف مراجعة الوصلة عن قرب مدى دقة التقاء السطح المطروق والإطار الظاهر على الوجهين.",
+    "pt": "A mudança de plano no canto cria uma aresta luminosa. Examinar a junta de perto permite avaliar o encontro da superfície martelada com a moldura aparente em ambas as faces."
+  },
+  "sections.1.points.0.title": {
+    "en": "Hammered finish at the mitre",
+    "fr": "Finition martelée à l’onglet",
+    "es": "Acabado martillado en el inglete",
+    "ar": "التشطيب المطروق عند الشطف",
+    "pt": "Acabamento martelado na meia-esquadria"
+  },
+  "sections.1.points.1.text": {
+    "en": "The open and closed drawer views make the fit between the glazed frame and lit display surface legible. Both positions matter when reviewing the appearance.",
+    "fr": "Les vues tiroir ouvert et fermé montrent l’ajustement du cadre vitré et de la surface d’exposition éclairée. Les deux positions comptent pour juger l’aspect.",
+    "es": "Las vistas del cajón abierto y cerrado permiten apreciar el ajuste entre el marco acristalado y la superficie de exposición iluminada. Ambas posiciones importan para revisar el aspecto.",
+    "ar": "توضح مناظر الدرج مفتوحًا ومغلقًا تطابق الإطار الزجاجي مع سطح العرض المضاء. تهم الوضعيتان في مراجعة المظهر.",
+    "pt": "As vistas da gaveta aberta e fechada mostram o ajuste entre a moldura envidraçada e a superfície de exposição iluminada. As duas posições importam na avaliação visual."
+  },
+  "sections.1.points.1.title": {
+    "en": "Lit drawer and glazing",
+    "fr": "Tiroir éclairé et vitrage",
+    "es": "Cajón iluminado y acristalamiento",
+    "ar": "الدرج المضاء والزجاج",
+    "pt": "Gaveta iluminada e vidro"
+  },
+  "sections.1.points.2.text": {
+    "en": "Brass framing crosses lacquered faces, shelving and stone worktop surfaces. The assembled view exposes where these lines meet and where cutouts interrupt the worktop.",
+    "fr": "L’ossature en laiton traverse les faces laquées, les étagères et le plan de travail en pierre. La vue assemblée révèle les intersections et les découpes qui interrompent le plateau.",
+    "es": "La estructura de latón cruza caras lacadas, estantes y superficies de encimera de piedra. La vista montada revela dónde se encuentran estas líneas y dónde interrumpen la encimera los recortes.",
+    "ar": "تعبر إطارات النحاس الأصفر الأوجه المطلية باللاكيه والرفوف وأسطح العمل الحجرية. يكشف منظر التجميع مواضع التقاء هذه الخطوط ومواضع قطع الفتحات لسطح العمل.",
+    "pt": "A estrutura de latão atravessa faces laqueadas, prateleiras e superfícies da bancada de pedra. A vista do conjunto montado revela onde essas linhas se encontram e onde os recortes interrompem a bancada."
+  },
+  "sections.1.points.2.title": {
+    "en": "Back-bar material junctions",
+    "fr": "Raccords de matériaux de l’arrière-bar",
+    "es": "Encuentros de materiales del mueble trasbarra",
+    "ar": "نقاط التقاء مواد وحدة المشروبات الخلفية",
+    "pt": "Encontros de materiais no móvel de apoio do bar"
+  },
+  "sections.1.title": {
+    "en": "Aligning Glazing, Hammered Brass and Lighting",
+    "fr": "Aligner vitrage, laiton martelé et éclairage",
+    "es": "Alineación del vidrio, el latón martillado y la iluminación",
+    "ar": "محاذاة الزجاج والنحاس الأصفر المطروق والإضاءة",
+    "pt": "Alinhamento do vidro, do latão martelado e da iluminação"
+  },
+  "sections.2.gallery.0.alt": {
+    "en": "Unlit hammered-brass display vitrine photographed in the workshop",
+    "fr": "Vitrine en laiton martelé photographiée éteinte en atelier",
+    "es": "Vitrina de latón martillado fotografiada en taller con la luz apagada",
+    "ar": "خزانة عرض من النحاس الأصفر المطروق مصوّرة في الورشة بإضاءة مطفأة",
+    "pt": "Vitrine de latão martelado fotografada na oficina com a luz apagada"
+  },
+  "sections.2.gallery.0.caption": {
+    "en": "The unlit vitrine shows the relation of the tabletop display frame to its legs and the glazed end panel before a lighting check.",
+    "fr": "La vitrine éteinte montre le rapport du cadre d’exposition supérieur aux pieds et au panneau d’extrémité vitré avant contrôle lumineux.",
+    "es": "Antes de comprobar la iluminación, la vitrina apagada muestra la relación del marco superior de exposición con las patas y el panel de extremo acristalado.",
+    "ar": "تُظهر الخزانة غير المضاءة علاقة إطار العرض العلوي بأرجله واللوح الزجاجي الطرفي قبل فحص الإضاءة.",
+    "pt": "Antes da verificação da iluminação, a vitrine apagada mostra a relação entre a moldura de exposição sobre o tampo, os pés e o painel envidraçado da extremidade."
+  },
+  "sections.2.gallery.1.alt": {
+    "en": "Curved-end lacquered display cabinet with brass trim and vertical supports",
+    "fr": "Meuble d’exposition laqué à extrémité arrondie avec profils en laiton et montants verticaux",
+    "es": "Mueble expositor lacado de extremo curvo con remate de latón y soportes verticales",
+    "ar": "خزانة عرض مطلية باللاكيه بنهاية منحنية وحلية من النحاس الأصفر ودعامات رأسية",
+    "pt": "Expositor laqueado de ponta curva com arremates de latão e apoios verticais"
+  },
+  "sections.2.gallery.1.caption": {
+    "en": "The workshop view shows how the shelf ends and plinth turn around the same rounded profile while the metal uprights continue vertically.",
+    "fr": "La vue d’atelier montre les extrémités d’étagères et le socle épousant le même arrondi tandis que les montants métalliques se prolongent verticalement.",
+    "es": "La vista de taller muestra cómo giran los extremos de los estantes y el zócalo siguiendo el mismo perfil redondeado mientras los montantes metálicos continúan en vertical.",
+    "ar": "يُظهر منظر الورشة التفاف نهايات الرفوف والقاعدة حول الشكل المستدير نفسه مع استمرار القوائم المعدنية رأسيًا.",
+    "pt": "A foto de oficina mostra como as pontas das prateleiras e o rodapé acompanham o mesmo perfil arredondado enquanto os montantes metálicos seguem na vertical."
+  },
+  "sections.2.navLabel": {
+    "en": "Fabrication & Substructure",
+    "fr": "Fabrication et sous-structure",
+    "es": "Fabricación y subestructura",
+    "ar": "التصنيع والهيكل الفرعي",
+    "pt": "Fabricação e subestrutura"
+  },
+  "sections.2.paragraphs.0": {
+    "en": "The unlit workshop view makes the vitrine’s top frame, glazed sides and supporting legs easy to read. On the curved-end cabinet, the shelf ends and plinth share a rounded line, while the metal uprights continue past each shelf to form the taller assembly.",
+    "fr": "La vue d’atelier sans éclairage distingue le cadre supérieur de la vitrine, ses flancs vitrés et ses pieds. Sur le meuble à bout arrondi, les extrémités des étagères et le socle suivent la même courbe, tandis que les montants métalliques dépassent chaque étagère pour constituer l’ensemble haut.",
+    "es": "La vista de taller con la luz apagada permite distinguir el marco superior, los laterales acristalados y las patas de apoyo de la vitrina. En el mueble de extremo curvo, los extremos de los estantes y el zócalo comparten una línea redondeada, mientras los montantes metálicos rebasan cada estante para formar el conjunto de mayor altura.",
+    "ar": "يسهّل منظر الورشة دون إضاءة العرض تمييز الإطار العلوي للخزانة وجوانبها الزجاجية وأرجلها الداعمة. في الخزانة ذات النهاية المنحنية تشترك نهايات الرفوف والقاعدة في خط مستدير بينما تستمر القوائم المعدنية متجاوزة كل رف لتشكّل التجميعة الأطول.",
+    "pt": "A vista da vitrine apagada na oficina permite distinguir a moldura superior, as laterais de vidro e os pés de apoio. No armário de ponta curva, as extremidades das prateleiras e o rodapé seguem a mesma linha arredondada, enquanto os montantes metálicos passam por cada prateleira e formam o conjunto mais alto."
+  },
+  "sections.2.title": {
+    "en": "Vitrine Frames and Curved-End Cabinetry",
+    "fr": "Cadres de vitrines et meubles à extrémité arrondie",
+    "es": "Marcos de vitrina y muebles de extremo curvo",
+    "ar": "إطارات خزائن العرض والخزائن ذات النهايات المنحنية",
+    "pt": "Molduras de vitrines e armários de ponta curva"
+  },
+  "sections.3.gallery.0.alt": {
+    "en": "Hammered-brass and glass display vitrine during a workshop lighting check",
+    "fr": "Vitrine en laiton martelé et verre pendant un essai d’éclairage en atelier",
+    "es": "Vitrina de latón martillado y vidrio durante una comprobación de iluminación en taller",
+    "ar": "خزانة عرض من النحاس الأصفر المطروق والزجاج أثناء فحص الإضاءة في الورشة",
+    "pt": "Vitrine de latão martelado e vidro durante a verificação da iluminação na oficina"
+  },
+  "sections.3.gallery.0.caption": {
+    "en": "A front view of the powered vitrine shows warm light beneath the glazing and the textured brass frame around the display opening.",
+    "fr": "La vue de face de la vitrine allumée montre la lumière chaude sous le verre et le cadre en laiton texturé autour de l’ouverture d’exposition.",
+    "es": "La vista frontal de la vitrina encendida muestra la luz cálida bajo el vidrio y el marco de latón texturizado alrededor del hueco de exposición.",
+    "ar": "يُظهر منظر أمامي للخزانة بعد توصيل الطاقة ضوءًا دافئًا تحت الزجاج وإطار النحاس الأصفر المنسّج حول فتحة العرض.",
+    "pt": "A vista frontal da vitrine ligada mostra luz quente sob o vidro e a moldura de latão texturizado em torno do vão de exposição."
+  },
+  "sections.3.gallery.1.alt": {
+    "en": "Extended display drawer lit from inside a hammered-brass vitrine",
+    "fr": "Tiroir d’exposition ouvert et éclairé de l’intérieur d’une vitrine en laiton martelé",
+    "es": "Cajón expositor extendido e iluminado desde el interior de una vitrina de latón martillado",
+    "ar": "درج عرض مسحوب ومضاء من داخل خزانة نحاس أصفر مطروق",
+    "pt": "Gaveta de exposição aberta e iluminada por dentro da vitrine de latão martelado"
+  },
+  "sections.3.gallery.1.caption": {
+    "en": "The open drawer makes its illuminated display surface and its interface with the surrounding brass frame visible.",
+    "fr": "Le tiroir ouvert révèle sa surface d’exposition éclairée et son raccord au cadre en laiton périphérique.",
+    "es": "El cajón abierto deja ver su superficie iluminada de exposición y el encuentro con el marco de latón circundante.",
+    "ar": "يكشف الدرج المفتوح سطح العرض المضاء ونقطة التقائه بالإطار النحاسي المحيط.",
+    "pt": "Com a gaveta aberta, veem-se a superfície de exposição iluminada e o encontro com a moldura de latão ao redor."
+  },
+  "sections.3.gallery.2.alt": {
+    "en": "Dark green lacquered back-bar assembly with brass shelving and a stone worktop",
+    "fr": "Arrière-bar laqué vert foncé, étagères en laiton et plan de travail en pierre",
+    "es": "Mueble trasbarra lacado en verde oscuro con estantería de latón y encimera de piedra",
+    "ar": "وحدة مشروبات خلفية مطلية بلاكيه أخضر داكن برفوف نحاسية وسطح عمل حجري",
+    "pt": "Móvel de apoio do bar laqueado em verde-escuro com prateleiras de latão e bancada de pedra"
+  },
+  "sections.3.gallery.2.caption": {
+    "en": "The workshop dry-fit shows the full-width back bar, including the relationship between the shelf framing, the central drawers and the worktop cutouts.",
+    "fr": "Le montage à blanc montre toute la largeur de l’arrière-bar et le rapport entre l’ossature des étagères, les tiroirs centraux et les découpes du plateau.",
+    "es": "El montaje en seco en taller muestra todo el ancho de la trasbarra y la relación entre estructura de estantes, cajones centrales y recortes de la encimera.",
+    "ar": "يُظهر التجميع الجاف بالورشة وحدة المشروبات الخلفية بكامل عرضها والعلاقة بين إطارات الرفوف والأدراج الوسطى وفتحات سطح العمل.",
+    "pt": "A montagem a seco na oficina mostra toda a largura do móvel, incluindo a relação entre a estrutura das prateleiras, as gavetas centrais e os recortes da bancada."
+  },
+  "sections.3.navLabel": {
+    "en": "1:1 Trial Assembly",
+    "fr": "Montage d’essai 1:1",
+    "es": "Montaje de prueba 1:1",
+    "ar": "تجميع تجريبي بمقياس 1:1",
+    "pt": "Pré-montagem 1:1"
+  },
+  "sections.3.paragraphs.0": {
+    "en": "The full-size vitrine appears with the drawer open and closed under warm trial lighting. The opening view reveals the illuminated display surface and the surrounding frame. The assembled back bar was also photographed as a complete workshop elevation with its worktop cutouts and shelf frame visible.",
+    "fr": "La vitrine grandeur nature apparaît tiroir ouvert puis fermé sous l’éclairage chaud d’essai. La vue ouverte révèle la surface éclairée et le cadre périphérique. L’arrière-bar assemblé a aussi été photographié en élévation complète en atelier avec les découpes du plateau et le cadre des étagères visibles.",
+    "es": "La vitrina a escala real aparece con el cajón abierto y cerrado bajo iluminación cálida de prueba. La vista abierta revela la superficie iluminada de exposición y el marco circundante. También se fotografió el mueble trasbarra completo en alzado en el taller, con recortes de encimera y estructura de estantes visibles.",
+    "ar": "تظهر خزانة العرض بالحجم الكامل ودرجها مفتوح ومغلق تحت إضاءة تجريبية دافئة. يكشف منظر الفتح سطح العرض المضاء والإطار المحيط. صُوّرت أيضًا وحدة المشروبات الخلفية المجمّعة كواجهة كاملة بالورشة تظهر فيها فتحات سطح العمل وإطار الرفوف.",
+    "pt": "A vitrine em tamanho natural aparece com a gaveta aberta e fechada sob luz quente de ensaio. A vista aberta revela a superfície de exposição iluminada e a moldura ao redor. A equipe também fotografou de frente o móvel de apoio do bar montado por inteiro na oficina, com os recortes da bancada e a estrutura das prateleiras à vista."
+  },
+  "sections.3.title": {
+    "en": "Workshop Dry-Fit and Powered Display Check",
+    "fr": "Montage à blanc en atelier et contrôle de la vitrine sous tension",
+    "es": "Montaje en seco en taller y comprobación de la vitrina encendida",
+    "ar": "التجميع الجاف بالورشة وفحص العرض بعد توصيل الطاقة",
+    "pt": "Montagem a seco na oficina e verificação da vitrine ligada"
+  },
+  "sections.4.gallery.0.alt": {
+    "en": "Mitred corner of a hammered-brass frame surrounding the glazing of a display case",
+    "fr": "Angle en onglet du cadre en laiton martelé entourant le verre d’une vitrine",
+    "es": "Esquina a inglete de un marco de latón martillado alrededor del vidrio de una vitrina",
+    "ar": "ركن مشطوف لإطار من النحاس الأصفر المطروق يحيط بزجاج خزانة عرض",
+    "pt": "Canto em meia-esquadria de uma moldura de latão martelado ao redor do vidro da vitrine"
+  },
+  "sections.4.gallery.0.caption": {
+    "en": "The close-up shows the 45-degree meeting of the brass faces at the glazed cabinet corner and the texture on either side of the joint.",
+    "fr": "Le gros plan montre le raccord à 45 degrés des faces en laiton à l’angle vitré du meuble et la texture de chaque côté du joint.",
+    "es": "El detalle muestra el encuentro a 45 grados de las caras de latón en la esquina acristalada y la textura a ambos lados de la junta.",
+    "ar": "تكشف اللقطة القريبة التقاء وجهي النحاس الأصفر بزاوية 45 درجة عند ركن الخزانة الزجاجية والنسيج على جانبي الوصلة.",
+    "pt": "A foto de perto mostra o encontro a 45 graus das faces de latão no canto envidraçado do móvel e a textura dos dois lados da junta."
+  },
+  "sections.4.gallery.1.alt": {
+    "en": "Front view of a dark green lacquered cabinet with brass-framed compartments",
+    "fr": "Vue de face d’un meuble laqué vert foncé à compartiments encadrés de laiton",
+    "es": "Vista frontal de un armario lacado en verde oscuro con compartimentos enmarcados en latón",
+    "ar": "منظر أمامي لخزانة مطلية بلاكيه أخضر داكن بخانات مؤطرة بالنحاس الأصفر",
+    "pt": "Vista frontal de armário laqueado em verde-escuro com compartimentos emoldurados em latão"
+  },
+  "sections.4.gallery.1.caption": {
+    "en": "The straight-on workshop view reveals the alignment of the brass dividers with the green cabinet and its horizontal shelves.",
+    "fr": "La vue frontale d’atelier révèle l’alignement des séparations en laiton avec le meuble vert et ses étagères horizontales.",
+    "es": "La vista frontal en taller revela la alineación de los separadores de latón con el mueble verde y sus estantes horizontales.",
+    "ar": "يكشف منظر الورشة الأمامي المباشر محاذاة الفواصل النحاسية مع الخزانة الخضراء ورفوفها الأفقية.",
+    "pt": "A vista frontal na oficina revela o alinhamento das divisórias de latão com o armário verde e suas prateleiras horizontais."
+  },
+  "sections.4.gallery.2.alt": {
+    "en": "Marble-top service station with brass framing, a metal screen and waste-sorting doors",
+    "fr": "Desserte à plateau en marbre avec cadre en laiton, écran métallique et portes de tri des déchets",
+    "es": "Estación de servicio con encimera de mármol, bastidor de latón, pantalla metálica y puertas de clasificación de residuos",
+    "ar": "محطة خدمة بسطح رخامي وإطار نحاسي وحاجز معدني وأبواب لفرز النفايات",
+    "pt": "Estação de serviço com tampo de mármore, estrutura de latão, tela metálica e portas para separação de resíduos"
+  },
+  "sections.4.gallery.2.caption": {
+    "en": "The service station brings a marble top, a woven metal screen and a two-door waste-sorting cabinet into the same brass framing system.",
+    "fr": "La desserte réunit plateau en marbre, écran en métal tissé et meuble de tri à deux portes dans la même ossature en laiton.",
+    "es": "La estación de servicio reúne en un mismo bastidor de latón una encimera de mármol, una pantalla de tejido metálico y un armario de dos puertas para clasificar residuos.",
+    "ar": "تجمع محطة الخدمة سطحًا رخاميًا وحاجزًا معدنيًا منسوجًا وخزانة ببابين لفرز النفايات في نظام إطارات واحد من النحاس الأصفر.",
+    "pt": "A estação de serviço reúne numa mesma estrutura de latão um tampo de mármore, uma tela metálica tecida e um armário de duas portas para separação de resíduos."
+  },
+  "sections.4.gallery.3.alt": {
+    "en": "Round marble-topped tables with turned two-tone bases and brass-colored trim",
+    "fr": "Tables rondes à plateaux de marbre, piétements tournés bicolores et profils ton laiton",
+    "es": "Mesas redondas con tapas de mármol, bases torneadas bicolores y remate color latón",
+    "ar": "طاولات مستديرة بأسطح رخامية وقواعد مخروطة بلونين وحليات بلون النحاس الأصفر",
+    "pt": "Mesas redondas com tampo de mármore, bases torneadas bicolores e arremates em tom de latão"
+  },
+  "sections.4.gallery.3.caption": {
+    "en": "A workshop view shows the circular tops, metal edge bands and two-tone turned bases of the coordinating tables.",
+    "fr": "Une vue d’atelier montre les plateaux circulaires, les bandes de chant métalliques et les piétements tournés bicolores des tables assorties.",
+    "es": "Una vista de taller muestra las tapas circulares, las bandas metálicas de canto y las bases torneadas bicolores de las mesas a juego.",
+    "ar": "يُظهر منظر الورشة الأسطح الدائرية وشرائط الحواف المعدنية والقواعد المخروطة ثنائية اللون للطاولات المتناسقة.",
+    "pt": "A vista de oficina mostra os tampos circulares, as cintas metálicas de borda e as bases torneadas bicolores das mesas do conjunto."
+  },
+  "sections.4.navLabel": {
+    "en": "Finish & Detail Verification",
+    "fr": "Vérification des finitions et des détails",
+    "es": "Verificación de acabados y detalles",
+    "ar": "التحقق من التشطيب والتفاصيل",
+    "pt": "Verificação dos acabamentos e detalhes"
+  },
+  "sections.4.paragraphs.0": {
+    "en": "Detail photographs record the texture across the mitred brass corner, the green lacquer meeting brass cabinet dividers, and the service station’s stone top and woven screen. The paired occasional tables show the relationship between the marble tops, their thin metal edges and the contrasting finishes of the turned bases.",
+    "fr": "Les photos de détail montrent la texture à l’onglet du laiton, le raccord de la laque verte aux séparations en laiton du meuble et le plateau en pierre et l’écran tissé de la desserte. Les deux tables d’appoint illustrent la relation entre plateaux de marbre, fines rives métalliques et finitions contrastées des piétements tournés.",
+    "es": "Las fotografías de detalle documentan la textura a través de la esquina de latón a inglete, el encuentro de la laca verde con los separadores de latón del armario y la encimera de piedra y pantalla tejida de la estación de servicio. Las dos mesas auxiliares muestran la relación entre las tapas de mármol, sus finos cantos metálicos y los acabados contrastados de las bases torneadas.",
+    "ar": "توثّق صور التفاصيل النسيج عبر ركن النحاس الأصفر المشطوف والتقاء اللاكيه الأخضر بفواصل الخزانة النحاسية والسطح الحجري والحاجز المنسوج لمحطة الخدمة. وتُظهر الطاولتان الجانبيتان العلاقة بين الأسطح الرخامية وحوافها المعدنية الرفيعة والتشطيبات المتباينة للقواعد المخروطة.",
+    "pt": "As fotos de detalhe registram a textura no canto de latão em meia-esquadria, o encontro da laca verde com as divisórias de latão do armário e o tampo de pedra e a tela tecida da estação de serviço. O par de mesas de apoio mostra a relação entre os tampos de mármore, suas finas bordas metálicas e os acabamentos contrastantes das bases torneadas."
+  },
+  "sections.4.title": {
+    "en": "Surface Finishes and Furniture Interfaces",
+    "fr": "Finitions de surface et interfaces du mobilier",
+    "es": "Acabados superficiales y encuentros de mobiliario",
+    "ar": "تشطيبات الأسطح ونقاط التقاء الأثاث",
+    "pt": "Acabamentos de superfície e encontros entre componentes do mobiliário"
+  },
+  "sections.5.navLabel": {
+    "en": "Specification Checklist",
+    "fr": "Points à préciser dans le cahier des charges",
+    "es": "Lista de comprobación de especificaciones",
+    "ar": "قائمة فحص المواصفات",
+    "pt": "Lista de verificação para especificação"
+  },
+  "sections.5.paragraphs.0": {
+    "en": "The furniture schedule should show how the display, joinery and stone packages meet. Provide handling and building-services requirements alongside the finish details.",
+    "fr": "Le tableau du mobilier doit préciser les raccords entre les lots vitrines, menuiserie et pierre. Joindre aux détails de finition les exigences de manutention et de réseaux techniques du bâtiment.",
+    "es": "El cuadro de mobiliario debe mostrar los encuentros entre exposición, carpintería y piedra. Incluya los requisitos de manipulación e instalaciones del edificio junto con los detalles de acabado.",
+    "ar": "ينبغي أن يوضح جدول الأثاث كيفية التقاء حزم العرض والنجارة والحجر. قدّم متطلبات المناولة وخدمات المبنى إلى جانب تفاصيل التشطيب.",
+    "pt": "A relação de móveis deve mostrar os encontros entre vitrines, marcenaria e pedras. Inclua os requisitos de manuseio e das instalações prediais junto aos detalhes de acabamento."
+  },
+  "sections.5.points.0.text": {
+    "en": "Send CAD or PDF drawings identifying display clearances, drawer travel, glazing, joinery, worktop cutouts and the stone-to-metal interfaces.",
+    "fr": "Envoyer des plans CAD ou PDF indiquant dégagements des vitrines, course des tiroirs, vitrage, menuiserie, découpes du plateau et interfaces pierre-métal.",
+    "es": "Envíe planos en CAD o PDF que identifiquen holguras de exposición, recorrido del cajón, acristalamiento, carpintería, recortes de encimera y encuentros piedra-metal.",
+    "ar": "أرسل رسومات CAD أو PDF تحدد خلوصات العرض ومدى حركة الدرج والزجاج والنجارة وفتحات سطح العمل ونقاط التقاء الحجر بالمعدن.",
+    "pt": "Envie desenhos em CAD ou PDF identificando as folgas de exposição, o curso da gaveta, os vidros, a marcenaria, os recortes da bancada e os encontros entre pedra e metal."
+  },
+  "sections.5.points.0.title": {
+    "en": "Drawings and schedules",
+    "fr": "Plans et nomenclatures",
+    "es": "Planos y cuadros",
+    "ar": "الرسومات والجداول",
+    "pt": "Desenhos e listas de especificação"
+  },
+  "sections.5.points.1.text": {
+    "en": "Review a mitred hammered-brass sample, a lacquer sample and the specified stone together. Confirm the intended lighting tone and appearance with the drawer open and closed.",
+    "fr": "Examiner ensemble un onglet témoin en laiton martelé, un échantillon de laque et la pierre prescrite. Confirmer la teinte lumineuse et l’aspect prévus tiroir ouvert et fermé.",
+    "es": "Revise juntos una muestra de latón martillado a inglete, una de laca y la piedra especificada. Confirme el tono de iluminación previsto y el aspecto con el cajón abierto y cerrado.",
+    "ar": "راجع عينة نحاس أصفر مطروق مشطوفة وعينة لاكيه والحجر المحدد معًا. أكّد درجة الإضاءة المقصودة والمظهر والدرج مفتوح ومغلق.",
+    "pt": "Avalie em conjunto uma amostra de latão martelado em meia-esquadria, uma de laca e a pedra especificada. Confirme o tom de iluminação desejado e o aspecto da gaveta aberta e fechada."
+  },
+  "sections.5.points.1.title": {
+    "en": "Samples and powered views",
+    "fr": "Échantillons et vues sous tension",
+    "es": "Muestras y vistas con iluminación encendida",
+    "ar": "العينات والمناظر بعد توصيل الطاقة",
+    "pt": "Amostras e vistas com a iluminação ligada"
+  },
+  "sections.5.points.2.text": {
+    "en": "Show service access for lighting, outlet and driver locations, the site delivery route and any piece-size limits for glazed units or stone tops.",
+    "fr": "Montrer l’accès d’entretien de l’éclairage, les positions des prises et alimentations, l’itinéraire de livraison sur site et les limites dimensionnelles des vitrines et plateaux de pierre.",
+    "es": "Muestre el acceso de mantenimiento de la iluminación, la ubicación de tomas y controladores, la ruta de entrega en obra y los límites dimensionales de las piezas acristaladas o las tapas de piedra.",
+    "ar": "أظهر الوصول لصيانة الإضاءة ومواضع المخارج والمشغّلات ومسار التوريد للموقع وأي حدود لمقاسات الوحدات الزجاجية أو الأسطح الحجرية.",
+    "pt": "Indique o acesso para manutenção da iluminação, as posições de tomadas e drivers, o trajeto de entrega na obra e eventuais limites de tamanho das peças envidraçadas ou dos tampos de pedra."
+  },
+  "sections.5.points.2.title": {
+    "en": "Access and servicing",
+    "fr": "Accès et entretien",
+    "es": "Acceso y mantenimiento",
+    "ar": "الوصول والصيانة",
+    "pt": "Acesso e manutenção"
+  },
+  "sections.5.title": {
+    "en": "What to Specify for Hotel Vitrines and Lobby Joinery",
+    "fr": "Prescriptions pour les vitrines et les menuiseries de hall d’hôtel",
+    "es": "Qué especificar para vitrinas de hotel y carpintería de vestíbulo",
+    "ar": "ما الذي تحدّده في مواصفات خزائن عرض الفنادق ونجارة البهو؟",
+    "pt": "O que especificar para vitrines de hotel e marcenaria do saguão"
+  },
+  "stats.0.label": {
+    "en": "Vitrine frame finish",
+    "fr": "Finition du cadre de vitrine",
+    "es": "Acabado del marco de vitrina",
+    "ar": "تشطيب إطار خزانة العرض",
+    "pt": "Acabamento da moldura da vitrine"
+  },
+  "stats.0.value": {
+    "en": "Hammered brass",
+    "fr": "Laiton martelé",
+    "es": "Latón martillado",
+    "ar": "نحاس أصفر مطروق",
+    "pt": "Latão martelado"
+  },
+  "stats.1.label": {
+    "en": "Display verification",
+    "fr": "Vérification de l’exposition",
+    "es": "Verificación de la vitrina",
+    "ar": "التحقق من العرض",
+    "pt": "Verificação da vitrine"
+  },
+  "stats.1.value": {
+    "en": "Powered trial lighting",
+    "fr": "Éclairage d’essai sous tension",
+    "es": "Prueba con iluminación conectada",
+    "ar": "تجربة إضاءة بعد توصيل الطاقة",
+    "pt": "Ensaio com a iluminação ligada"
+  },
+  "stats.2.label": {
+    "en": "Back-bar joinery finish",
+    "fr": "Finition de la menuiserie d’arrière-bar",
+    "es": "Acabado de carpintería de trasbarra",
+    "ar": "تشطيب نجارة وحدة المشروبات الخلفية",
+    "pt": "Acabamento da marcenaria de apoio do bar"
+  },
+  "stats.2.value": {
+    "en": "Dark green lacquer",
+    "fr": "Laque vert foncé",
+    "es": "Laca verde oscuro",
+    "ar": "لاكيه أخضر داكن",
+    "pt": "Laca verde-escura"
+  },
+  "stats.3.label": {
+    "en": "Recorded assembly stage",
+    "fr": "Étape d’assemblage documentée",
+    "es": "Etapa de montaje documentada",
+    "ar": "مرحلة التجميع الموثقة",
+    "pt": "Etapa de montagem registrada"
+  },
+  "stats.3.value": {
+    "en": "Workshop dry-fit",
+    "fr": "Montage à blanc en atelier",
+    "es": "Montaje en seco en taller",
+    "ar": "تجميع جاف بالورشة",
+    "pt": "Montagem a seco na oficina"
+  }
+}

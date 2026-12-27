@@ -220,6 +220,8 @@
 }
 
 .stats > div {
+  overflow-wrap: anywhere;
+  hyphens: auto;
   display: flex;
   flex-direction: column-reverse;
   justify-content: flex-end;
@@ -263,10 +265,20 @@
 }
 
 .contentsCard {
+  overflow-wrap: anywhere;
   padding: 22px;
   border-radius: 18px;
   border: 1px solid var(--line);
   background: var(--surface);
+}
+
+@media (min-width: 821px) {
+  .contentsCard {
+    max-height: calc(100dvh - var(--navigation-height, 73px) - 56px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-strong) transparent;
+  }
 }
 
 .contents ol {
@@ -377,7 +389,7 @@
 
 .prose ul,
 .prose ol {
-  padding-left: 22px;
+  padding-inline-start: 22px;
   margin: 0 0 26px;
 }
 
@@ -390,7 +402,7 @@
 }
 
 .prose li {
-  padding-left: 6px;
+  padding-inline-start: 6px;
   margin-bottom: 10px;
 }
 
@@ -463,9 +475,10 @@
 .prose blockquote {
   padding: 20px 24px;
   margin: 34px 0;
-  border-radius: 0 16px 16px 0;
+  border-start-end-radius: 16px;
+  border-end-end-radius: 16px;
   border: 1px solid var(--line);
-  border-left: 3px solid var(--gold);
+  border-inline-start: 3px solid var(--gold);
   background: var(--surface);
 }
 
@@ -559,7 +572,7 @@
   padding: 20px 22px;
   border-radius: 16px;
   border: 1px solid var(--line);
-  border-left: 3px solid var(--gold);
+  border-inline-start: 3px solid var(--gold);
   background: var(--surface);
   margin: 0;
 }
@@ -598,7 +611,7 @@
 
 .tableWrap caption {
   padding: 16px 20px 12px;
-  text-align: left;
+  text-align: start;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -611,13 +624,14 @@
 .tableWrap td {
   padding: 14px 18px;
   border-bottom: 1px solid var(--line);
-  text-align: left;
+  text-align: start;
   vertical-align: top;
 }
 
 .tableWrap th:first-child,
 .tableWrap td:first-child {
-  white-space: nowrap;
+  max-width: 15em;
+  hyphens: auto;
 }
 
 .tableWrap thead {
@@ -976,6 +990,17 @@
   .tableWrap th,
   .tableWrap td {
     padding: 11px 12px;
+  }
+
+  .tableWrap[data-hint]::before {
+    content: "↔  " attr(data-hint);
+    display: block;
+    position: sticky;
+    inset-inline-start: 0;
+    padding: 8px 12px;
+    color: var(--muted);
+    font-size: 0.76rem;
+    border-bottom: 1px solid var(--line);
   }
 }
 

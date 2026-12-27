@@ -1,0 +1,779 @@
+{
+  "blocks.0.data.text": {
+    "en": "Release of an architectural storefront subframe shall be governed by three measured values: one agreed survey datum, a ±2 mm glazing rebate line and 20 mm of three-axis adjustment at each bracket. Fix these before cutting and the elevation remains buildable, glazable and surveyable; failures otherwise surface at the head joint or when the glazing contractor arrives.",
+    "fr": "Le lancement en fabrication de l’ossature secondaire d’une devanture dépend de trois données mesurées – une référence de relevé convenue, une ligne de feuillure de vitrage à ±2 mm et 20 mm de réglage sur trois axes à chaque console. Les arrêter avant découpe permet de réaliser, vitrer et contrôler la façade. À défaut, les problèmes apparaissent au joint de tête ou à l’arrivée du vitrier.",
+    "es": "La autorización para fabricar la subestructura de una fachada comercial debe regirse por tres valores medidos. Una referencia topográfica acordada, una línea de galce de acristalamiento con tolerancia de ±2 mm y 20 mm de ajuste en tres ejes en cada ménsula. Si se fijan antes del corte, la fachada podrá construirse, acristalarse y verificarse topográficamente. En caso contrario, los fallos aparecerán en la junta del dintel o al llegar el contratista de acristalamiento.",
+    "ar": "يُشترط لاعتماد الإطار الفرعي لواجهة المتجر المعمارية ضبط ثلاث قيم مقاسة، وهي مرجع مساحي واحد متفق عليه وخط مجرى الزجاج ضمن ±2 mm ومجال ضبط 20 mm على ثلاثة محاور عند كل حامل. بحسمها قبل القص تبقى الواجهة قابلة للتنفيذ وتركيب الزجاج والرفع المساحي، وإلا ظهرت المشكلات عند الوصلة العلوية أو عند وصول مقاول الزجاج.",
+    "pt": "A liberação da subestrutura metálica de uma fachada de loja depende de três dados de medição – uma referência de levantamento acordada, a linha de encaixe do vidro com tolerância de ±2 mm e 20 mm de ajuste em três eixos em cada suporte. Defina esses dados antes do corte para que seja possível executar a fachada, instalar os vidros e conferir as medidas. Caso contrário, os problemas costumam aparecer na junta da travessa superior ou quando a equipe de instalação dos vidros chega à obra."
+  },
+  "blocks.1.data.text": {
+    "en": "This specification governs approval of the subframe general arrangement (GA) prior to production cutting. It covers carbon-steel and stainless-steel support frames behind folded, fluted, prismatic and backlit metal storefront skins, entrance portals, window heads and jambs, and fascia bands. Scopes declined are stated below.",
+    "fr": "Cette spécification régit l’approbation du plan d’ensemble (GA) de l’ossature secondaire avant la découpe en série. Elle couvre les ossatures en acier au carbone et inox derrière les parements métalliques de devanture pliés, cannelés, prismatiques et rétroéclairés, les portails d’entrée, les traverses hautes et montants de baies et les bandeaux. Les prestations exclues sont précisées plus bas.",
+    "es": "Esta especificación regula la aprobación del plano de conjunto (GA) de la subestructura antes del corte de producción. Abarca bastidores de soporte de acero al carbono e inoxidable para fachadas comerciales con envolventes metálicas plegadas, acanaladas, prismáticas y retroiluminadas, portales de entrada, dinteles y jambas de ventanas y franjas de fascia. Más adelante se indican los trabajos que no aceptamos.",
+    "ar": "تحكم هذه المواصفة اعتماد مخطط الترتيب العام (GA) للإطار الفرعي قبل قص الإنتاج. وتشمل إطارات الدعم من الفولاذ الكربوني والمقاوم للصدأ خلف كسوات واجهات المتاجر المعدنية المطوية والمخددة والمنشورية والمضاءة خلفيًا وبوابات المداخل وأعتاب النوافذ وقوائمها وأشرطة الواجهة. وترد أدناه الأعمال التي نعتذر عن قبولها.",
+    "pt": "Esta especificação rege a aprovação do desenho de arranjo geral (GA) da subestrutura antes do corte em série. Abrange as estruturas de apoio em aço carbono e aço inoxidável atrás de revestimentos metálicos dobrados, canelados, prismáticos e retroiluminados de fachadas de lojas, portais de entrada, travessas superiores e ombreiras de vitrines e faixas de testeira. Os serviços que não aceitamos estão descritos a seguir."
+  },
+  "blocks.2.data.text": {
+    "en": "Key numbers behind the whole page:",
+    "fr": "Chiffres clés de cette page",
+    "es": "Cifras clave de esta guía",
+    "ar": "الأرقام الأساسية للصفحة:",
+    "pt": "Principais valores desta página"
+  },
+  "blocks.3.data.items.0.content": {
+    "en": "<b>Datum</b> — one primary datum from the as-built survey; A (finished floor), B (structural grid line), C (facade plane); every GA dimension traced to A/B/C",
+    "fr": "<b>Référence</b> — Une référence principale issue du relevé de l’existant, A (sol fini), B (axe de la trame structurelle), C (plan de façade). Toute cote du GA se rattache à A/B/C",
+    "es": "<b>Referencia</b> — Una referencia principal del levantamiento de obra ejecutada. A (pavimento terminado), B (eje estructural), C (plano de fachada). Cada cota del GA se vincula a A/B/C",
+    "ar": "<b>المرجع</b> — مرجع رئيسي واحد من الرفع الفعلي، A (الأرضية النهائية) وB (محور الشبكة الإنشائية) وC (مستوى الواجهة)، مع إرجاع كل بُعد في GA إلى A/B/C",
+    "pt": "<b>Referência</b> — Uma referência principal do levantamento do executado, A (piso acabado), B (eixo da malha estrutural), C (plano da fachada). Todas as cotas do GA vinculadas a A/B/C"
+  },
+  "blocks.3.data.items.1.content": {
+    "en": "<b>Glazing rebate</b> — ±2 mm over a 3 m bay; ≥ 6 mm edge clearance; 12 mm nominal bite on 10 mm glass; no wet sealant on a service joint",
+    "fr": "<b>Feuillure de vitrage</b> — ±2 mm sur une travée de 3 m, jeu périphérique ≥ 6 mm, prise nominale de 12 mm sur vitrage de 10 mm, aucun mastic appliqué en place sur les joints démontables",
+    "es": "<b>Galce de acristalamiento</b> — ±2 mm en un módulo de 3 m, holgura de borde ≥ 6 mm, entrega nominal de 12 mm para vidrio de 10 mm. Sin sellador húmedo en juntas de mantenimiento",
+    "ar": "<b>مجرى الزجاج</b> — ±2 mm على باكية 3 m وخلوص حافة ≥ 6 mm وتعشيق اسمي 12 mm لزجاج بسماكة 10 mm، ويُمنع مانع التسرب الرطب في وصلة الصيانة",
+    "pt": "<b>Encaixe do vidro</b> — ±2 mm em um vão de 3 m, folga de borda ≥ 6 mm, embutimento nominal de 12 mm para vidro de 10 mm, sem selante aplicado em obra nas juntas de manutenção"
+  },
+  "blocks.3.data.items.2.content": {
+    "en": "<b>Site adjustment</b> — ±20 mm in three axes per bracket; 300 mm fixing centres; shims ≤ 3 mm per pack; slotted holes in the secondary direction only",
+    "fr": "<b>Réglage sur site</b> — ±20 mm sur trois axes par console, entraxe des fixations 300 mm, cales ≤ 3 mm par paquet, trous oblongs uniquement dans la direction secondaire",
+    "es": "<b>Ajuste en obra</b> — ±20 mm en tres ejes por ménsula, fijaciones cada 300 mm entre ejes, calzos ≤ 3 mm por paquete y orificios rasgados solo en la dirección secundaria",
+    "ar": "<b>الضبط الموقعي</b> — ±20 mm على ثلاثة محاور لكل حامل وتباعد محاور التثبيت 300 mm وشرائح ضبط ≤ 3 mm لكل حزمة، والثقوب الطولية في الاتجاه الثانوي فقط",
+    "pt": "<b>Ajuste em obra</b> — ±20 mm em três eixos por suporte, fixações a cada 300 mm entre centros, calços ≤ 3 mm por conjunto, furos oblongos apenas na direção secundária"
+  },
+  "blocks.3.data.items.3.content": {
+    "en": "<b>Fabrication</b> — ±0.5 mm on cut parts; ±1.0 mm on a welded bay; visible seam step ≤ 0.5 mm; weldment tolerance class stated on the GA per <a>ISO 13920:2023</a>",
+    "fr": "<b>Fabrication</b> — ±0,5 mm sur pièces découpées, ±1,0 mm sur travée soudée, désaffleurement visible ≤ 0,5 mm, classe de tolérance des ensembles soudés portée au GA selon <a>ISO 13920:2023</a>",
+    "es": "<b>Fabricación</b> — ±0,5 mm en piezas cortadas, ±1,0 mm en un módulo soldado, resalto de junta vista ≤ 0,5 mm y clase de tolerancia de conjuntos soldados indicada en el GA según <a>ISO 13920:2023</a>",
+    "ar": "<b>التصنيع</b> — ±0.5 mm للقطع المقصوصة و±1.0 mm للباكية الملحومة وفرق منسوب الوصلة الظاهرة ≤ 0.5 mm، وتُذكر فئة تفاوت التجميعات الملحومة في GA وفق <a>ISO 13920:2023</a>",
+    "pt": "<b>Fabricação</b> — ±0,5 mm nas peças cortadas, ±1,0 mm no vão soldado, ressalto na junta aparente ≤ 0,5 mm, classe de tolerância dos conjuntos soldados indicada no GA conforme a <a>ISO 13920:2023</a>"
+  },
+  "blocks.3.data.items.4.content": {
+    "en": "<b>Survey and mock-up</b> — 1:1 full-height trial assembly comprising one straight bay, one opening jamb and one corner return",
+    "fr": "<b>Relevé et maquette</b> — Montage d’essai 1:1 sur toute la hauteur comprenant une travée droite, un montant de baie et un retour d’angle",
+    "es": "<b>Levantamiento y prototipo</b> — Montaje de prueba 1:1 a toda altura con un módulo recto, una jamba de hueco y un retorno de esquina",
+    "ar": "<b>الرفع والنموذج</b> — تجميع تجريبي كامل الارتفاع بمقياس 1:1 يشمل باكية مستقيمة وقائم فتحة وردّة ركن واحدة",
+    "pt": "<b>Levantamento e protótipo</b> — Montagem de teste 1:1 em toda a altura, com um vão reto, uma ombreira de abertura e um retorno de canto"
+  },
+  "blocks.3.data.items.5.content": {
+    "en": "<b>Evidence</b> — signed as-built survey, datum transfer sheet, per-bay dimension report, bracket and part-code map, handover file with a 2024–2026 revision record",
+    "fr": "<b>Justificatifs</b> — Relevé de l’existant signé, fiche de report des références, rapport dimensionnel par travée, plan de repérage des consoles et codes de pièces, dossier de remise avec historique des révisions 2024–2026",
+    "es": "<b>Documentación</b> — Levantamiento firmado de obra ejecutada, ficha de traslado de referencias, informe dimensional por módulo, plano de ménsulas y códigos de pieza y expediente de entrega con historial de revisiones de 2024–2026",
+    "ar": "<b>الأدلة</b> — رفع فعلي موقّع وورقة نقل المراجع وتقرير أبعاد لكل باكية وخريطة الحوامل ورموز القطع وملف تسليم بسجل مراجعات 2024–2026",
+    "pt": "<b>Comprovação</b> — Levantamento do executado assinado, ficha de transferência das referências, relatório dimensional por vão, mapa dos suportes e códigos de peças e documentação de entrega com histórico de revisões de 2024–2026"
+  },
+  "blocks.4.data.text": {
+    "en": "What decision governs release of a subframe GA?",
+    "fr": "Quelle décision autorise la diffusion du GA de l’ossature secondaire pour fabrication ?",
+    "es": "¿Qué decisión permite autorizar la fabricación según el GA de la subestructura?",
+    "ar": "ما القرار الذي يجيز إصدار مخطط GA للإطار الفرعي؟",
+    "pt": "Qual decisão libera o GA da subestrutura?"
+  },
+  "blocks.5.data.text": {
+    "en": "One decision is required: approval of the subframe GA and its datum sheet. Approval fixes the setting-out points, the glazing rebate line, the bracket adjustment range and the acceptance measurements for every bay; any subsequent change requires a re-cut frame and a re-survey. Compliance is therefore an evidence problem before it is a fabrication problem.",
+    "fr": "Une seule décision est requise, l’approbation du GA et de sa fiche de références. Elle fixe les points d’implantation, la ligne de feuillure du vitrage, la plage de réglage des consoles et les mesures de réception de chaque travée. Toute modification ultérieure impose une nouvelle découpe du cadre et un nouveau relevé. La conformité dépend donc des justificatifs bien avant de dépendre de la fabrication.",
+    "es": "Se requiere una única decisión, la aprobación del GA de la subestructura y su ficha de referencias. La aprobación fija los puntos de replanteo, la línea de galce, el recorrido de ajuste de las ménsulas y las mediciones de recepción de cada módulo. Todo cambio posterior obliga a cortar de nuevo el bastidor y repetir el levantamiento. Por eso, demostrar la conformidad es primero una cuestión documental y después de fabricación.",
+    "ar": "يلزم قرار واحد هو اعتماد مخطط GA للإطار الفرعي وورقة مراجعه. يثبّت الاعتماد نقاط التوقيع المساحي وخط مجرى الزجاج ومجال ضبط الحوامل وقياسات الاستلام لكل باكية، وأي تعديل لاحق يقتضي إعادة قص الإطار والرفع المساحي. لذا يتطلب إثبات المطابقة توثيقًا قبل أن يصبح مسألة تصنيع.",
+    "pt": "É necessária uma única decisão, a aprovação do GA da subestrutura e da ficha de referências. Ela fixa os pontos de locação, a linha de encaixe do vidro, a faixa de ajuste dos suportes e as medidas de aceitação de cada vão. Qualquer alteração posterior exige novo corte da estrutura e novo levantamento. A comprovação da conformidade começa, portanto, na documentação, antes da fabricação."
+  },
+  "blocks.6.data.text": {
+    "en": "GUOYAO METAL operates a 4,500 m² workshop in Foshan, Guangdong, with 80+ craftsmen and engineers under an <a>ISO 9001</a>-certified production system since 2014; the <a>record of requirements for designers and owners</a> sets out the documentation discipline behind the datum sheet.",
+    "fr": "GUOYAO METAL exploite un atelier de 4 500 m² à Foshan, Guangdong, avec 80+ artisans et ingénieurs dans un système de production certifié <a>ISO 9001</a> depuis 2014. Le <a>relevé des exigences des concepteurs et maîtres d’ouvrage</a> présente les règles documentaires qui sous-tendent la fiche de références.",
+    "es": "GUOYAO METAL dispone en Foshan, Guangdong, de un taller de 4 500 m² con 80+ artesanos e ingenieros y un sistema de producción certificado conforme a <a>ISO 9001</a> desde 2014. El <a>registro de requisitos para diseñadores y propietarios</a> describe el método de documentación en que se basa la ficha de referencias.",
+    "ar": "تدير GUOYAO METAL ورشة بمساحة 4,500 m² في Foshan بمقاطعة Guangdong، يعمل فيها 80+ حرفيًا ومهندسًا ضمن نظام إنتاج معتمد وفق <a>ISO 9001</a> منذ 2014. يوضح <a>سجل متطلبات المصممين والمالكين</a> منهج التوثيق الذي تستند إليه ورقة المراجع.",
+    "pt": "A GUOYAO METAL opera uma oficina de 4 500 m² em Foshan, Guangdong, com 80+ profissionais especializados e engenheiros sob um sistema de produção certificado pela <a>ISO 9001</a> desde 2014. O <a>registro de requisitos para projetistas e proprietários</a> detalha os procedimentos de documentação que dão suporte à ficha de referências."
+  },
+  "blocks.7.data.text": {
+    "en": "Scope shall be stated precisely. GUOYAO METAL is a metal fabricator, not a glazing contractor, main contractor or structural engineer. Our scope comprises the steel subframe, brackets, folded skin, cavity, drainage, cable routes and the defined interface line at the glazing rebate; glass supply, glass design, primary structure verification and the wet-seal warranty remain with their respective parties.",
+    "fr": "Délimiter précisément les prestations. GUOYAO METAL intervient comme métallier. Les fonctions de vitrier, d’entreprise générale et d’ingénieur structure restent distinctes. Nous prenons en charge l’ossature secondaire acier, les consoles, le parement plié, la lame d’air, le drainage, les cheminements de câbles et la ligne d’interface définie à la feuillure du vitrage. Fourniture et conception du vitrage, vérification de la structure principale et garantie d’étanchéité au mastic relèvent de leurs intervenants respectifs.",
+    "es": "El alcance debe quedar definido con precisión. GUOYAO METAL fabrica elementos metálicos. Las funciones de contratista de acristalamiento, contratista principal e ingeniero de estructuras corresponden a otros agentes. Nuestro alcance comprende la subestructura de acero, las ménsulas, la envolvente plegada, la cámara, el drenaje, los recorridos de cables y el límite definido en el galce. El suministro y diseño del vidrio, la verificación de la estructura principal y la garantía del sellado húmedo corresponden a sus respectivos responsables.",
+    "ar": "يجب تحديد نطاق العمل بدقة. تختص GUOYAO METAL بتصنيع المعادن، ولا تتولى أدوار مقاول الزجاج أو المقاول الرئيسي أو المهندس الإنشائي. يشمل نطاقنا الإطار الفولاذي الفرعي والحوامل والكسوة المطوية والتجويف والصرف ومسارات الكابلات وخط الالتقاء المحدد عند مجرى الزجاج. وتبقى مسؤوليات توريد الزجاج وتصميمه والتحقق من الهيكل الرئيسي وضمان الإحكام الرطب على الجهات المختصة بكل منها.",
+    "pt": "É essencial delimitar o escopo. A GUOYAO METAL fabrica estruturas e componentes metálicos. A instalação dos vidros, a empreitada geral e o projeto estrutural cabem aos respectivos especialistas. Nosso escopo inclui subestrutura de aço, suportes, revestimento dobrado, cavidade, drenagem, trajetos dos cabos e a linha de interface definida no encaixe do vidro. O fornecimento e dimensionamento do vidro, a verificação da estrutura principal e a garantia da vedação com selante ficam com seus respectivos responsáveis."
+  },
+  "blocks.8.data.text": {
+    "en": "Which documents are required before a GA can be quoted?",
+    "fr": "Quels documents fournir avant le chiffrage d’un GA ?",
+    "es": "¿Qué documentos se necesitan para presupuestar un GA?",
+    "ar": "ما المستندات المطلوبة قبل تسعير مخطط GA؟",
+    "pt": "Quais documentos são necessários para orçar um GA?"
+  },
+  "blocks.9.data.text": {
+    "en": "Four documents shall be submitted before a subframe GA is quoted; the completeness review requires 45–60 minutes. Each constrains the others: the as-built survey sets the datum, the glazing schedule sets the rebate, and the erection route sets the bracket and bay split. Two or more incomplete documents result in a design-assist scope rather than a GA quotation.",
+    "fr": "Fournir quatre documents avant le chiffrage d’un GA d’ossature secondaire. La vérification de leur complétude demande 45–60 minutes. Ils se conditionnent mutuellement. Le relevé de l’existant détermine la référence, le tableau des vitrages la feuillure et le parcours de montage les consoles et le découpage en travées. À partir de deux documents incomplets, la prestation relève de l’assistance à la conception plutôt que du chiffrage du GA.",
+    "es": "Antes de presupuestar el GA deben presentarse cuatro documentos. La revisión de integridad requiere 45–60 minutos. Cada uno condiciona a los demás. El levantamiento de obra ejecutada fija la referencia, el cuadro de acristalamiento determina el galce y la ruta de montaje define las ménsulas y la modulación. Si dos o más documentos están incompletos, la oferta se limita a asistencia de diseño en lugar de presupuestar el GA.",
+    "ar": "يجب تقديم أربع وثائق قبل تسعير مخطط GA للإطار الفرعي، وتستغرق مراجعة اكتمالها 45–60 دقيقة. ترتبط الوثائق ببعضها، فالرفع الفعلي يحدد المرجع وجدول الزجاج يحدد المجرى ومسار التركيب يحدد الحوامل وتقسيم الباكيات. إذا نقصت وثيقتان أو أكثر اقتصر النطاق على دعم التصميم وتعذر تقديم عرض سعر لمخطط GA.",
+    "pt": "Envie quatro documentos antes de solicitar o orçamento do GA da subestrutura. A conferência da documentação leva 45–60 minutos. Os dados são interdependentes. O levantamento do executado determina a referência, o quadro de vidros define o encaixe e a rota de montagem define os suportes e a divisão dos vãos. Com dois ou mais documentos incompletos, o serviço passa a ser de apoio ao projeto em vez de orçamento do GA."
+  },
+  "blocks.10.data.items.0.content": {
+    "en": "<b>As-built survey and setting-out points</b> — measured widths, heads, jambs, floor and soffit levels, grid lines, out-of-plumb and out-of-square readings, with survey date, instrument and named surveyor; a design drawing is not an as-built survey",
+    "fr": "<b>Relevé de l’existant et points d’implantation</b> — Largeurs, traverses hautes, montants, niveaux des sols et sous-faces, axes de trame, écarts d’aplomb et d’équerrage mesurés, avec date, instrument et nom du géomètre. Un plan de conception ne remplace pas le relevé",
+    "es": "<b>Levantamiento de obra ejecutada y puntos de replanteo</b> — Anchuras, dinteles, jambas, cotas de suelo e intradós, ejes, desplomes y descuadres medidos, con fecha, instrumento y nombre del topógrafo. Un plano de diseño no sustituye al levantamiento",
+    "ar": "<b>الرفع الفعلي ونقاط التوقيع المساحي</b> — قياسات العرض والأعتاب والقوائم ومناسيب الأرضية وباطن السقف ومحاور الشبكة وقراءات الانحراف عن الشاقول والتعامد، مع تاريخ الرفع والجهاز واسم المسّاح. ولا يحل رسم التصميم محل الرفع الفعلي",
+    "pt": "<b>Levantamento do executado e pontos de locação</b> — Larguras, travessas superiores, ombreiras, níveis de piso e de face inferior, eixos, desvios de prumo e de esquadro medidos, com data, instrumento e identificação do responsável pelo levantamento. Um desenho de projeto não substitui a medição do executado"
+  },
+  "blocks.10.data.items.1.content": {
+    "en": "<b>Glazing and interface schedule</b> — glass type and thickness, bite, edge clearance, gasket or wet-seal system, sill and head details, movement joints, drainage path, weep holes, and the party owning the glass-to-metal joint",
+    "fr": "<b>Tableau des vitrages et interfaces</b> — Type et épaisseur du vitrage, prise, jeu périphérique, joint préformé ou mastic en place, détails d’appui et de tête, joints de mouvement, parcours de drainage, orifices d’évacuation et responsable du joint verre-métal",
+    "es": "<b>Cuadro de acristalamiento y encuentros</b> — Tipo y espesor del vidrio, entrega, holgura de borde, sistema de juntas o sellado húmedo, detalles de antepecho y dintel, juntas de movimiento, recorrido de drenaje, orificios de desagüe y responsable de la junta vidrio-metal",
+    "ar": "<b>جدول الزجاج ونقاط الالتقاء</b> — نوع الزجاج وسماكته وعمق التعشيق وخلوص الحافة ونظام الحشيات أو الإحكام الرطب وتفاصيل الجلسة والعتب وفواصل الحركة ومسار الصرف وفتحات النزح والجهة المسؤولة عن وصلة الزجاج بالمعدن",
+    "pt": "<b>Quadro de vidros e interfaces</b> — Tipo e espessura do vidro, embutimento, folga de borda, sistema de gaxeta ou vedação com selante, detalhes do peitoril e da travessa superior, juntas de movimentação, percurso de drenagem, furos de escoamento e responsável pela junta entre vidro e metal"
+  },
+  "blocks.10.data.items.2.content": {
+    "en": "<b>Tolerance budget and adjustment strategy</b> — allowable build-up, three-axis adjustment, shim and slot ranges, thermal movement, supporting-structure deflection, and acceptance thresholds per dimension",
+    "fr": "<b>Bilan des tolérances et stratégie de réglage</b> — Encombrement admissible, réglage sur trois axes, plages des cales et trous oblongs, mouvements thermiques, flèche de la structure porteuse et seuils de réception par cote",
+    "es": "<b>Presupuesto de tolerancias y estrategia de ajuste</b> — Espesor total admisible, ajuste en tres ejes, límites de calzos y ranuras, movimiento térmico, flecha de la estructura de apoyo y umbrales de aceptación por cota",
+    "ar": "<b>ميزانية التفاوتات واستراتيجية الضبط</b> — السماكة التراكمية المسموحة والضبط ثلاثي المحاور ونطاقات شرائح الضبط والثقوب الطولية والحركة الحرارية وترخيم الهيكل الداعم وحدود قبول كل بُعد",
+    "pt": "<b>Balanço de tolerâncias e estratégia de ajuste</b> — Espessura total admissível, ajuste em três eixos, faixas dos calços e rasgos, movimentação térmica, flecha da estrutura de apoio e limites de aceitação de cada cota"
+  },
+  "blocks.10.data.items.3.content": {
+    "en": "<b>Erection route and access strategy</b> — delivery and lifting route, piece-size limits, trading-window constraints, fixing centres, landlord approvals, fire and thermal separation, and named signatories",
+    "fr": "<b>Parcours de montage et stratégie d’accès</b> — Itinéraire de livraison et levage, limites dimensionnelles des pièces, créneaux imposés par l’activité commerciale, entraxes des fixations, accords du bailleur, séparations coupe-feu et thermiques, signataires nommés",
+    "es": "<b>Ruta de montaje y estrategia de acceso</b> — Itinerario de entrega e izado, límites dimensionales de las piezas, restricciones de horario comercial, separación de fijaciones, permisos de la propiedad, compartimentación contra incendios y separación térmica, y nombres de firmantes",
+    "ar": "<b>مسار التركيب وخطة الوصول</b> — مسار التوريد والرفع والحدود القصوى لمقاس القطع وقيود أوقات عمل المتجر وتباعد المثبتات وموافقات المالك والفصل الحراري والوقاية من الحريق وأسماء المخولين بالتوقيع",
+    "pt": "<b>Rota de montagem e estratégia de acesso</b> — Percurso de entrega e içamento, limites dimensionais das peças, restrições de horário comercial, espaçamento entre fixações, aprovações do locador, compartimentação contra incêndio, separação térmica e identificação dos signatários"
+  },
+  "blocks.11.data.text": {
+    "en": "Where <a>EN 1090-2</a> is invoked for execution and geometrical tolerances of structural steelwork, the execution class is nominated by the designer; it is a reference framework, not a claim of certification. Welded-bay tolerances are nominated under <a>ISO 13920:2023</a> and written on the drawing.",
+    "fr": "Si la norme <a>EN 1090-2</a> est citée pour l’exécution et les tolérances géométriques de la charpente métallique, le concepteur fixe la classe d’exécution. Elle sert de cadre de référence sans valoir revendication de certification. Définir les tolérances des travées soudées selon <a>ISO 13920:2023</a> et les porter au plan.",
+    "es": "Cuando se aplique <a>EN 1090-2</a> a la ejecución y las tolerancias geométricas de estructuras de acero, el proyectista designará la clase de ejecución. Se cita como marco de referencia, sin afirmar certificación. Las tolerancias de los módulos soldados se designan según <a>ISO 13920:2023</a> y se consignan en el plano.",
+    "ar": "عند الاستناد إلى <a>EN 1090-2</a> للتنفيذ والتفاوتات الهندسية للمنشآت الفولاذية يحدد المصمم فئة التنفيذ، واستخدامه إطارًا مرجعيًا لا يعني ادعاء الحصول على شهادة. تُحدد تفاوتات الباكيات الملحومة بموجب <a>ISO 13920:2023</a> وتُدوّن على الرسم.",
+    "pt": "Quando a <a>EN 1090-2</a> é adotada para a execução e as tolerâncias geométricas da estrutura de aço, o projetista indica a classe de execução. A norma serve de referência, sem implicar declaração de certificação. Defina as tolerâncias dos vãos soldados conforme a <a>ISO 13920:2023</a> e registre-as no desenho."
+  },
+  "blocks.12.data.caption": {
+    "en": "Record 01 — An as-built survey of a retail opening. Width, head, jamb and floor level are taken before the datum is chosen",
+    "fr": "Relevé 01 — Baie commerciale existante. Mesurer largeur, traverse haute, montant et niveau du sol avant de choisir la référence",
+    "es": "Registro 01 — Levantamiento de un hueco comercial ejecutado. Se miden anchura, dintel, jamba y cota de suelo antes de elegir la referencia",
+    "ar": "السجل 01 — رفع فعلي لفتحة متجر، تُقاس أبعاد العرض والعتب والقائم ومنسوب الأرضية قبل اختيار المرجع",
+    "pt": "Registro 01 — Levantamento de uma abertura comercial existente. A largura, a travessa superior, a ombreira e o nível do piso são medidos antes da escolha da referência"
+  },
+  "blocks.13.data.text": {
+    "en": "Which datum governs the elevation, and how is it transferred?",
+    "fr": "Quelle référence régit la façade et comment la reporter ?",
+    "es": "¿Qué referencia rige el alzado y cómo se traslada?",
+    "ar": "ما المرجع الذي يحكم الواجهة وكيف يُنقل؟",
+    "pt": "Qual referência rege a elevação e como transferi-la?"
+  },
+  "blocks.14.data.text": {
+    "en": "One primary datum shall govern the elevation; the working hierarchy is A (finished floor level), B (structural grid line) and C (facade plane). Every dimension on the GA shall be traceable to A/B/C and transferred by survey, not by cumulative tape measures. Acceptance is a ±2 mm rebate line over a 3 m bay and a datum sheet signed by both parties.",
+    "fr": "Une référence principale régit la façade. La hiérarchie de travail comprend A (niveau du sol fini), B (axe de la trame structurelle) et C (plan de façade). Rattacher chaque cote du GA à A/B/C et la reporter par relevé topographique, sans chaînage au mètre ruban. La réception exige une ligne de feuillure à ±2 mm sur une travée de 3 m et une fiche de références signée des deux parties.",
+    "es": "El alzado debe regirse por una referencia principal. La jerarquía de trabajo es A (cota de pavimento terminado), B (eje estructural) y C (plano de fachada). Cada cota del GA debe poder rastrearse hasta A/B/C y trasladarse por topografía, evitando mediciones acumuladas con cinta. Para la aceptación se exige una línea de galce de ±2 mm en un módulo de 3 m y una ficha de referencias firmada por ambas partes.",
+    "ar": "يجب أن يحكم الواجهة مرجع رئيسي واحد وفق التسلسل A (منسوب الأرضية النهائية) وB (محور الشبكة الإنشائية) وC (مستوى الواجهة). يجب أن يعود كل بُعد في GA إلى A/B/C ويُنقل مساحيًا دون تراكم قياسات الشريط. يشترط الاستلام خط مجرى ضمن ±2 mm على باكية 3 m وورقة مراجع يوقعها الطرفان.",
+    "pt": "Uma referência principal deve reger a elevação. A hierarquia de trabalho é A (nível do piso acabado), B (eixo da malha estrutural) e C (plano da fachada). Cada cota do GA deve ser rastreável a A/B/C e transferida por levantamento topográfico, sem acumular medidas de trena. A aceitação exige linha de encaixe com tolerância de ±2 mm em um vão de 3 m e ficha de referências assinada pelas duas partes."
+  },
+  "blocks.15.data.text": {
+    "en": "A is the finished floor level at the opening, not the structural slab; B is the grid line fixing the bay split in plan; C is the outer face of the metal skin projected from B. Three independent planes are required because floor level, grid squareness and facade plumb can deviate simultaneously. Under <a>ISO 8015:2011</a>, size and geometrical deviations are independent specifications; a \"±2 mm overall\" note cannot govern flatness, plumb and position at once.",
+    "fr": "A correspond au sol fini de la baie et se distingue de la dalle structurelle. B est l’axe de trame qui fixe la division des travées en plan. C est la face extérieure du parement métallique projetée depuis B. Trois plans indépendants sont nécessaires car le niveau du sol, l’équerrage de la trame et l’aplomb de la façade peuvent diverger simultanément. Selon <a>ISO 8015:2011</a>, dimensions et écarts géométriques font l’objet de prescriptions indépendantes. Une note « ±2 mm hors tout » ne peut régir à la fois planéité, aplomb et position.",
+    "es": "A corresponde al pavimento terminado del hueco, por encima de la losa estructural. B es el eje que fija la distribución de módulos en planta. C es la cara exterior de la envolvente metálica proyectada desde B. Se necesitan tres planos independientes porque la cota de suelo, la escuadra de la retícula y el aplomado de la fachada pueden desviarse simultáneamente. Según <a>ISO 8015:2011</a>, las desviaciones dimensionales y geométricas se especifican por separado. Una nota de «±2 mm en general» no puede regir a la vez planitud, aplomado y posición.",
+    "ar": "يمثل A منسوب الأرضية النهائية عند الفتحة دون منسوب البلاطة الإنشائية، وB محور الشبكة الذي يحدد تقسيم الباكيات في المسقط، وC الوجه الخارجي للكسوة المعدنية المسقط من B. تلزم ثلاثة مستويات مستقلة لأن منسوب الأرضية وتعامد الشبكة وشاقولية الواجهة قد تنحرف معًا. وفق <a>ISO 8015:2011</a> تُحدد انحرافات المقاس والهندسة بصورة مستقلة، فلا تكفي ملاحظة «±2 mm إجمالًا» لضبط الاستواء والشاقولية والموضع معًا.",
+    "pt": "A corresponde ao nível do piso acabado na abertura, distinto da laje estrutural. B é o eixo que fixa a divisão dos vãos em planta. C é a face externa do revestimento metálico projetada a partir de B. São necessários três planos independentes porque o nível do piso, o esquadro da malha e o prumo da fachada podem apresentar desvios ao mesmo tempo. Conforme a <a>ISO 8015:2011</a>, as especificações dimensionais e geométricas são independentes. Uma nota de “±2 mm no conjunto” não pode reger simultaneamente a planeza, o prumo e a posição."
+  },
+  "blocks.16.data.text": {
+    "en": "Datum strategies, for submittal:",
+    "fr": "Stratégies de référence à soumettre",
+    "es": "Estrategias de referencia para presentar a aprobación",
+    "ar": "استراتيجيات المراجع المطلوب تقديمها:",
+    "pt": "Estratégias de referência para a documentação de aprovação"
+  },
+  "blocks.17.data.items.0.content": {
+    "en": "<b>Single survey datum, A/B/C hierarchy</b> — every dimension traced to one source · ±2 mm rebate line over 3 m · signed datum transfer sheet required · default for multi-bay storefronts",
+    "fr": "<b>Référence de relevé unique, hiérarchie A/B/C</b> — Chaque cote remonte à la même origine · Ligne de feuillure à ±2 mm sur 3 m · Fiche de report signée obligatoire · Solution par défaut des devantures à plusieurs travées",
+    "es": "<b>Referencia topográfica única con jerarquía A/B/C</b> — Cada cota remite a un solo origen · línea de galce ±2 mm en 3 m · se exige ficha firmada de traslado de referencias · opción habitual en fachadas de varios módulos",
+    "ar": "<b>مرجع مساحي واحد بتسلسل A/B/C</b> — إرجاع كل الأبعاد لمصدر واحد · خط مجرى ±2 mm على 3 m · تلزم ورقة نقل مراجع موقعة · الخيار الافتراضي للواجهات متعددة الباكيات",
+    "pt": "<b>Referência única de levantamento, hierarquia A/B/C</b> — Todas as cotas remetem à mesma origem · Linha de encaixe a ±2 mm em 3 m · Ficha de transferência assinada obrigatória · Padrão para fachadas de loja com vários vãos"
+  },
+  "blocks.17.data.items.1.content": {
+    "en": "<b>Finished floor only, no grid line</b> — simplest to survey · bay split drifts with the opening width · rejected where panels are pre-cut to a fixed module · common cause of a tapered reveal",
+    "fr": "<b>Sol fini seul, sans axe de trame</b> — Relevé le plus simple · Découpage des travées variable avec la largeur de baie · Refusé si les panneaux sont prédécoupés selon un module fixe · Cause fréquente de joints en sifflet",
+    "es": "<b>Solo pavimento terminado, sin eje estructural</b> — Levantamiento más sencillo · la modulación deriva con la anchura del hueco · se rechaza con paneles precortados a módulo fijo · causa habitual de entrecalles de anchura variable",
+    "ar": "<b>الأرضية النهائية فقط دون محور الشبكة</b> — الأبسط للرفع · ينحرف تقسيم الباكيات مع عرض الفتحة · مرفوض للألواح المقصوصة مسبقًا بوحدة ثابتة · سبب شائع لفاصل متدرج العرض",
+    "pt": "<b>Apenas piso acabado, sem eixo da malha</b> — Levantamento mais simples · Divisão dos vãos varia com a largura da abertura · Rejeitada para painéis pré-cortados em módulo fixo · Causa frequente de junta rebaixada com largura variável"
+  },
+  "blocks.17.data.items.2.content": {
+    "en": "<b>Structural grid line only, no floor datum</b> — holds plan geometry · head and sill levels become site-cut decisions · rejected where stone or terrazzo is set after the frame",
+    "fr": "<b>Axe de trame seul, sans niveau de sol</b> — Géométrie en plan préservée · Niveaux de tête et d’appui déterminés par découpe sur site · Refusé si la pierre ou le terrazzo se pose après le cadre",
+    "es": "<b>Solo eje estructural, sin referencia de suelo</b> — Mantiene la geometría en planta · las cotas de dintel y antepecho se deciden al cortar en obra · se rechaza cuando la piedra o el terrazo se colocan después del bastidor",
+    "ar": "<b>محور الشبكة الإنشائية فقط دون مرجع أرضية</b> — يحافظ على هندسة المسقط · تصبح مناسيب العتب والجلسة قرارات قص موقعي · مرفوض عند تركيب الحجر أو التيرازو بعد الإطار",
+    "pt": "<b>Apenas eixo estrutural, sem referência de piso</b> — Preserva a geometria em planta · Níveis de travessa superior e peitoril passam a depender do corte em obra · Rejeitada quando o revestimento de pedra ou de granilite é assentado após a estrutura"
+  },
+  "blocks.17.data.items.3.content": {
+    "en": "<b>Cumulative dimensions from the first bay</b> — fastest to draw · error accumulates by bay count · at ±1.0 mm per bay, five bays can exceed 5 mm · declined above two bays",
+    "fr": "<b>Cotes cumulées depuis la première travée</b> — Dessin le plus rapide · Erreur cumulée au fil des travées · À ±1,0 mm par travée, cinq travées peuvent dépasser 5 mm · Refusé au-delà de deux travées",
+    "es": "<b>Cotas acumuladas desde el primer módulo</b> — El dibujo más rápido · el error crece con el número de módulos · a ±1,0 mm por módulo, cinco módulos pueden superar 5 mm · no se acepta para más de dos módulos",
+    "ar": "<b>أبعاد تراكمية من الباكية الأولى</b> — الأسرع رسمًا · يتراكم الخطأ بعدد الباكيات · عند ±1.0 mm لكل باكية قد تتجاوز خمس باكيات 5 mm · لا نقبله لأكثر من باكيتين",
+    "pt": "<b>Cotas acumuladas a partir do primeiro vão</b> — Desenho mais rápido · Erro acumulado conforme o número de vãos · A ±1,0 mm por vão, cinco vãos podem superar 5 mm · Recusada acima de dois vãos"
+  },
+  "blocks.17.data.items.4.content": {
+    "en": "<b>Facade plane measured from the shopfront line</b> — useful for alignment with neighbours · depends on a line other trades may move · secondary reference only",
+    "fr": "<b>Plan de façade relevé depuis l’alignement des devantures</b> — Utile pour s’aligner avec les voisins · Dépend d’une ligne que d’autres corps d’état peuvent déplacer · Référence secondaire uniquement",
+    "es": "<b>Plano de fachada medido desde la línea de escaparates</b> — Útil para alinearse con locales contiguos · depende de una línea que otros oficios pueden desplazar · solo como referencia secundaria",
+    "ar": "<b>مستوى واجهة مقاس من خط واجهات المتاجر</b> — مفيد لمحاذاة المتاجر المجاورة · يعتمد على خط قد تحركه فرق أخرى · مرجع ثانوي فقط",
+    "pt": "<b>Plano da fachada medido a partir do alinhamento da loja</b> — Útil para alinhar com os vizinhos · Depende de uma linha que outras equipes podem deslocar · Apenas referência secundária"
+  },
+  "blocks.18.data.text": {
+    "en": "Transfer shall be made with a total station or laser tracker on fixed, protected setting-out stations, with a dimension report per bay and a photographic record of each station. Curved geometry is scanned and compared with the GA; the <a>elliptical curved metal entrance pavilion case</a> records why upper and lower curves must resolve to the same post positions, and its ±0.8 mm ring-beam arc target and two-night installation window require one shared origin for plan, elevation and node sections. On a straight elevation, each numbered station is a fixed reference, not a measurement from its neighbour.",
+    "fr": "Effectuer le report à la station totale ou au laser de poursuite depuis des stations d’implantation fixes et protégées, avec rapport dimensionnel par travée et photo de chaque station. Numériser les géométries courbes et les comparer au GA. Le <a>projet de pavillon d’entrée métallique à courbe elliptique</a> illustre pourquoi les courbes haute et basse doivent aboutir aux mêmes positions de poteaux. Son objectif de ±0,8 mm sur l’arc de la poutre annulaire et ses deux nuits de pose exigent une origine commune au plan, à l’élévation et aux coupes d’assemblage. Sur une façade droite, chaque station numérotée constitue une référence fixe, indépendante de la précédente.",
+    "es": "El traslado se realizará mediante estación total o rastreador láser desde bases de replanteo fijas y protegidas, con un informe dimensional por módulo y fotografías de cada base. Las geometrías curvas se escanean y comparan con el GA. El <a>caso del pabellón de entrada metálico de curva elíptica</a> explica por qué las curvas superior e inferior deben coincidir en la ubicación de los postes. Su objetivo de ±0,8 mm en el arco de la viga anular y el plazo de montaje de dos noches exigen un origen común para planta, alzado y secciones de nudos. En alzados rectos, cada base numerada es una referencia fija independiente de la contigua.",
+    "ar": "يُنفّذ النقل بمحطة رصد متكاملة أو جهاز تتبع ليزري من محطات توقيع ثابتة ومحمية، مع تقرير أبعاد لكل باكية وسجل صور لكل محطة. تُمسح الهندسة المنحنية وتُطابق مع GA. توضح <a>حالة جناح المدخل المعدني المنحني البيضاوي</a> ضرورة تطابق المنحنيات العلوية والسفلية عند مواضع القوائم نفسها، فهدف دقة قوس الكمرة الحلقية ±0.8 mm ومهلة تركيب ليلتين يستلزمان أصل إحداثيات مشتركًا للمسقط والواجهة ومقاطع الوصلات. في الواجهة المستقيمة تمثل كل محطة مرقمة مرجعًا ثابتًا مستقلًا عن القياس من جارتها.",
+    "pt": "Transfira as referências com estação total ou rastreador a laser a partir de estações de locação fixas e protegidas, com relatório dimensional por vão e fotos de cada estação. Digitalize as geometrias curvas e compare com o GA. O <a>caso do pavilhão metálico de entrada elíptica</a> mostra por que as curvas superior e inferior devem coincidir nas mesmas posições de montantes. A meta de ±0,8 mm no arco da viga anelar e o prazo de duas noites de montagem exigem uma origem comum para planta, elevação e cortes dos nós. Em uma elevação reta, cada estação numerada é uma referência fixa, independente da medição da estação vizinha."
+  },
+  "blocks.19.data.caption": {
+    "en": "Record 02 — Geometry scanned against the GA. Curved members are verified by comparison with the model, not by a tape",
+    "fr": "Relevé 02 — Géométrie numérisée et comparée au GA. Vérifier les éléments cintrés sur le modèle, sans se limiter au mètre ruban",
+    "es": "Registro 02 — Geometría escaneada y contrastada con el GA. Los elementos curvos se verifican comparándolos con el modelo, sin recurrir a una cinta",
+    "ar": "السجل 02 — مسح الهندسة ومطابقتها مع GA. يُتحقق من العناصر المنحنية بمقارنتها بالنموذج دون الاكتفاء بشريط القياس",
+    "pt": "Registro 02 — Geometria digitalizada e comparada ao GA. Verifique os elementos curvos por comparação com o modelo, sem depender da trena"
+  },
+  "blocks.20.data.caption": {
+    "en": "Record 03 — Numbered setting-out stations along a long fin run. Each station is an independent reference",
+    "fr": "Relevé 03 — Stations d’implantation numérotées sur un long alignement d’ailettes. Chaque station est une référence indépendante",
+    "es": "Registro 03 — Bases de replanteo numeradas a lo largo de un tramo extenso de aletas. Cada base es una referencia independiente",
+    "ar": "السجل 03 — محطات توقيع مرقمة على امتداد صف طويل من الزعانف، كل محطة مرجع مستقل",
+    "pt": "Registro 03 — Estações de locação numeradas ao longo de uma sequência extensa de aletas. Cada estação é uma referência independente"
+  },
+  "blocks.21.data.text": {
+    "en": "The <a>1:1 trial assembly article</a> sets out the full-size requirement behind gate 5; the <a>cutting and fabrication process</a> documents how ±0.5 mm parts are produced before welding.",
+    "fr": "L’<a>article sur le montage d’essai 1:1</a> détaille l’exigence grandeur nature du contrôle 5. Le <a>processus de découpe et de fabrication</a> explique comment produire des pièces à ±0,5 mm avant soudage.",
+    "es": "El <a>artículo sobre montaje de prueba 1:1</a> expone el requisito de escala real del control 5. El <a>proceso de corte y fabricación</a> documenta cómo se obtienen piezas de ±0,5 mm antes de soldar.",
+    "ar": "يبين <a>مقال التجميع التجريبي بمقياس 1:1</a> متطلبات الحجم الكامل للمرحلة 5، وتوثق <a>عملية القص والتصنيع</a> كيفية إنتاج قطع بتفاوت ±0.5 mm قبل اللحام.",
+    "pt": "O <a>artigo sobre montagem de teste 1:1</a> detalha a exigência de escala real da etapa 5. O <a>processo de corte e fabricação</a> documenta como se produzem peças a ±0,5 mm antes da soldagem."
+  },
+  "blocks.22.data.text": {
+    "en": "How is the glazing interface dimensioned, and who owns it?",
+    "fr": "Comment coter l’interface du vitrage et qui en répond ?",
+    "es": "¿Cómo se acota el encuentro con el acristalamiento y quién responde de él?",
+    "ar": "كيف تُحدّد أبعاد نقطة التقاء الزجاج ومن يتحمل مسؤوليتها؟",
+    "pt": "Como dimensionar a interface do vidro e quem responde por ela?"
+  },
+  "blocks.23.data.text": {
+    "en": "The interface shall be dimensioned as one line on one drawing, with a named owner. Acceptance is ±2 mm on the rebate line over a 3 m bay, ≥ 6 mm edge clearance and a 12 mm nominal bite on 10 mm glass, subject to the glass supplier's written confirmation. The metal fabricator holds the rebate and the drained cavity; the glazing contractor holds the glass and the seal.",
+    "fr": "Coter l’interface par une ligne unique sur un seul plan et désigner un responsable. La réception exige ±2 mm sur la ligne de feuillure d’une travée de 3 m, un jeu périphérique ≥ 6 mm et une prise nominale de 12 mm sur un verre de 10 mm, sous réserve de confirmation écrite du verrier. Le métallier répond de la feuillure et de la cavité drainée, le vitrier du vitrage et de l’étanchéité.",
+    "es": "El encuentro debe acotarse mediante una única línea en un solo plano, con un responsable identificado. Se acepta ±2 mm en la línea de galce de un módulo de 3 m, holgura de borde ≥ 6 mm y entrega nominal de 12 mm para vidrio de 10 mm, previa confirmación escrita del proveedor del vidrio. El fabricante metálico responde del galce y de la cámara drenada. El contratista de acristalamiento responde del vidrio y del sellado.",
+    "ar": "تُحدّد أبعاد الالتقاء بخط واحد على رسم واحد مع تسمية المسؤول. يُشترط للقبول خط مجرى بتفاوت ±2 mm على باكية 3 m وخلوص حافة ≥ 6 mm وتعشيق اسمي 12 mm لزجاج بسماكة 10 mm، رهنًا بتأكيد مورّد الزجاج خطيًا. يتولى مصنّع المعادن المجرى والتجويف المصرّف ويتولى مقاول الزجاج الزجاج والإحكام.",
+    "pt": "Cote a interface como uma única linha em um único desenho, com indicação do responsável. A aceitação exige ±2 mm na linha de encaixe em um vão de 3 m, folga de borda ≥ 6 mm e embutimento nominal de 12 mm para vidro de 10 mm, sujeitos à confirmação por escrito do fornecedor do vidro. O fabricante da estrutura metálica responde pelo encaixe e pela cavidade drenada. A empresa de instalação de vidros responde pelo vidro e pela vedação."
+  },
+  "blocks.24.data.text": {
+    "en": "Most storefront disputes are ownership disputes, not tolerance disputes. The GA shall show in section: rebate depth, edge clearance, gasket compression, setting blocks, weep path, drainage fall and the exact point at which the metal scope ends. A 10 mm fall and bottom weep holes are fabrication requirements; a sealed cavity behind a wet seal is a condensation defect.",
+    "fr": "La plupart des litiges de devanture portent sur le partage des responsabilités, bien plus que sur les tolérances. Le GA doit montrer en coupe la profondeur de feuillure, le jeu périphérique, la compression du joint, les cales d’assise, le trajet d’évacuation, le dénivelé de drainage et la limite exacte du lot métallerie. Prévoir en fabrication un dénivelé de 10 mm et des orifices d’évacuation bas. Une cavité close derrière un joint de mastic crée un problème de condensation.",
+    "es": "En la mayoría de las disputas de fachadas comerciales se discuten responsabilidades más que tolerancias. El GA debe mostrar en sección la profundidad de galce, holgura de borde, compresión de juntas, calzos de apoyo, recorrido del agua, desnivel de drenaje y punto exacto donde termina la metalistería. Un desnivel de 10 mm y orificios inferiores de desagüe son requisitos de fabricación. Una cámara cerrada detrás de un sellado húmedo provoca problemas de condensación.",
+    "ar": "تدور معظم نزاعات واجهات المتاجر حول المسؤوليات قبل التفاوتات. يجب إظهار عمق المجرى وخلوص الحافة وانضغاط الحشية وكتل إسناد الزجاج ومسار النزح وانحدار الصرف ونقطة نهاية نطاق المعدن بدقة في مقطع GA. فرق منسوب صرف 10 mm وفتحات نزح سفلية من متطلبات التصنيع، أما إغلاق التجويف خلف مانع تسرب رطب فيسبب عيب تكاثف.",
+    "pt": "A maioria das divergências em fachadas de lojas decorre da divisão de responsabilidades, mais que das tolerâncias. O GA deve mostrar em corte a profundidade do encaixe, a folga de borda, a compressão da gaxeta, os calços de apoio, o caminho de escoamento, o desnível de drenagem e o ponto exato em que termina o escopo metálico. Preveja na fabricação um desnível de 10 mm e furos de escoamento inferiores. Uma cavidade fechada atrás da vedação com selante gera problemas de condensação."
+  },
+  "blocks.25.data.text": {
+    "en": "Interface responsibility, for submittal:",
+    "fr": "Répartition des responsabilités d’interface à soumettre",
+    "es": "Responsabilidades en los encuentros para presentar a aprobación",
+    "ar": "مسؤوليات نقاط الالتقاء المطلوب تقديمها:",
+    "pt": "Responsabilidades pelas interfaces para a documentação de aprovação"
+  },
+  "blocks.26.data.items.0.content": {
+    "en": "<b>Metal rebate line (±2 mm over 3 m)</b> — owned by the metal fabricator · measured on the 1:1 mock-up and re-checked per bay · the line to which the glazing contractor sets out",
+    "fr": "<b>Ligne de feuillure métallique (±2 mm sur 3 m)</b> — Responsabilité du métallier · Mesure sur maquette 1:1 et nouvelle vérification par travée · Ligne d’implantation du vitrier",
+    "es": "<b>Línea de galce metálico (±2 mm en 3 m)</b> — Responsable: fabricante metálico · medición en prototipo 1:1 y comprobación por módulo · línea que usa el contratista de acristalamiento para el replanteo",
+    "ar": "<b>خط مجرى المعدن (±2 mm على 3 m)</b> — مسؤولية مصنّع المعادن · يُقاس على نموذج 1:1 ويُعاد فحصه لكل باكية · الخط المرجعي لتوقيع مقاول الزجاج",
+    "pt": "<b>Linha de encaixe metálico (±2 mm em 3 m)</b> — Responsabilidade do fabricante da estrutura metálica · Medida no protótipo 1:1 e conferida novamente por vão · Linha de locação usada pelo instalador do vidro"
+  },
+  "blocks.26.data.items.1.content": {
+    "en": "<b>Glass bite, edge clearance and setting blocks</b> — owned by the glazing contractor · 12 mm nominal bite on 10 mm glass, ≥ 6 mm clearance · written confirmation required before gate 3",
+    "fr": "<b>Prise du vitrage, jeu périphérique et cales d’assise</b> — Responsabilité du vitrier · Prise nominale 12 mm sur verre de 10 mm, jeu ≥ 6 mm · Confirmation écrite requise avant le contrôle 3",
+    "es": "<b>Entrega del vidrio, holgura de borde y calzos de apoyo</b> — Responsable: contratista de acristalamiento · entrega nominal de 12 mm en vidrio de 10 mm y holgura ≥ 6 mm · confirmación escrita antes del control 3",
+    "ar": "<b>تعشيق الزجاج وخلوص الحافة وكتل الإسناد</b> — مسؤولية مقاول الزجاج · تعشيق اسمي 12 mm لزجاج بسماكة 10 mm وخلوص ≥ 6 mm · يلزم تأكيد كتابي قبل المرحلة 3",
+    "pt": "<b>Embutimento do vidro, folga de borda e calços de apoio</b> — Responsabilidade da empresa de instalação de vidros · Embutimento nominal de 12 mm para vidro de 10 mm, folga ≥ 6 mm · Confirmação por escrito antes da etapa 3"
+  },
+  "blocks.26.data.items.2.content": {
+    "en": "<b>Gasket or wet-seal joint</b> — owned by the glazing contractor · sealant specified by class under <a>ASTM C920</a> · no wet sealant on a service joint",
+    "fr": "<b>Joint préformé ou mastic en place</b> — Responsabilité du vitrier · Classe du mastic prescrite selon <a>ASTM C920</a> · Aucun mastic en place sur un joint démontable",
+    "es": "<b>Junta de estanqueidad o sellado húmedo</b> — Responsable: contratista de acristalamiento · clase de sellador especificada según <a>ASTM C920</a> · sin sellador húmedo en juntas de mantenimiento",
+    "ar": "<b>وصلة بحشية أو إحكام رطب</b> — مسؤولية مقاول الزجاج · تُحدد فئة مانع التسرب وفق <a>ASTM C920</a> · لا يُستخدم مانع تسرب رطب على وصلة صيانة",
+    "pt": "<b>Junta com gaxeta ou selante aplicado em obra</b> — Responsabilidade da empresa de instalação de vidros · Classe do selante conforme a <a>ASTM C920</a> · Não aplicar selante em juntas de manutenção"
+  },
+  "blocks.26.data.items.3.content": {
+    "en": "<b>Sill drainage, weep path and cavity ventilation</b> — owned by the metal fabricator · 10 mm fall, bottom weep holes, IP-rated cable entries · a drained cavity is not a sealed one",
+    "fr": "<b>Drainage de l’appui, trajet d’évacuation et ventilation de la cavité</b> — Responsabilité du métallier · Dénivelé de 10 mm, orifices bas, entrées de câbles d’indice IP spécifié · La cavité drainée doit rester ouverte à l’évacuation",
+    "es": "<b>Drenaje del antepecho, recorrido del agua y ventilación de la cámara</b> — Responsable: fabricante metálico · desnivel de 10 mm, desagües inferiores y entradas de cables con clasificación IP · mantener abierta la salida de agua de la cámara",
+    "ar": "<b>صرف الجلسة ومسار النزح وتهوية التجويف</b> — مسؤولية مصنّع المعادن · فرق منسوب 10 mm وفتحات نزح سفلية ومداخل كابلات بتصنيف IP · يجب بقاء التجويف المصرّف مفتوح المسار",
+    "pt": "<b>Drenagem do peitoril, caminho de escoamento e ventilação da cavidade</b> — Responsabilidade do fabricante da estrutura metálica · Desnível de 10 mm, furos de escoamento inferiores, entradas de cabos com grau de proteção IP definido · A cavidade drenada deve permitir a saída da água"
+  },
+  "blocks.26.data.items.4.content": {
+    "en": "<b>Structural deflection of the supporting slab or beam</b> — owned by the main contractor or engineer · stated as a load case before bracket design · a frame cannot absorb an unknown movement",
+    "fr": "<b>Flèche structurelle de la dalle ou de la poutre porteuse</b> — Responsabilité de l’entreprise générale ou de l’ingénieur · Cas de charge précisé avant conception des consoles · Un cadre ne peut reprendre un mouvement inconnu",
+    "es": "<b>Flecha estructural de la losa o viga de apoyo</b> — Responsable: contratista principal o ingeniero · indicar la hipótesis de carga antes de diseñar las ménsulas · un bastidor no puede absorber un movimiento desconocido",
+    "ar": "<b>الترخيم الإنشائي للبلاطة أو الكمرة الداعمة</b> — مسؤولية المقاول الرئيسي أو المهندس · يُذكر كحالة تحميل قبل تصميم الحوامل · لا يمكن لإطار استيعاب حركة مجهولة",
+    "pt": "<b>Flecha estrutural da laje ou viga de apoio</b> — Responsabilidade da empreiteira geral ou do engenheiro · Indicada como caso de carga antes do projeto dos suportes · Uma estrutura não pode absorver uma movimentação desconhecida"
+  },
+  "blocks.27.data.text": {
+    "en": "Field verification shall be specified by test method, not by \"watertight\". <a>ASTM E1105</a> describes a field water-penetration test under uniform or cyclic static air pressure difference; <a>AAMA 501.2</a> is published by FGIA as a diagnostic water-leakage field check for installed storefronts, explicitly not a rated water-performance test — FGIA nominates AAMA 503 for that purpose. Standards are cited by designation and the publisher's official page; test reports are requested from the responsible party and are not issued by us. A hose check that finds a leak is a diagnostic, not a certificate.",
+    "fr": "Préciser la méthode d’essai sur site. La mention « étanche » ne suffit pas. <a>ASTM E1105</a> décrit un essai d’infiltration d’eau sur site sous différence de pression d’air statique uniforme ou cyclique. La FGIA publie <a>AAMA 501.2</a> pour diagnostiquer les fuites sur les devantures posées, en excluant expressément l’évaluation classée de la performance à l’eau, pour laquelle la FGIA désigne AAMA 503. Les normes sont citées par référence avec la page officielle de l’éditeur. Les rapports d’essai sont demandés à l’intervenant responsable, sans être émis par nos soins. Un arrosage au tuyau qui révèle une fuite constitue un diagnostic sans valeur de certificat.",
+    "es": "La verificación en obra debe especificar el método de ensayo. Indicar «estanco» resulta insuficiente. <a>ASTM E1105</a> describe un ensayo en obra de penetración de agua bajo diferencia de presión estática de aire uniforme o cíclica. FGIA publica <a>AAMA 501.2</a> para diagnosticar filtraciones en fachadas comerciales instaladas y excluye expresamente su uso como ensayo de clasificación de estanqueidad, para el que indica AAMA 503. Las normas se citan por su designación y la página oficial del editor. Los informes de ensayo se solicitan al responsable y quedan fuera de nuestra emisión. Una prueba con manguera que localiza una fuga ofrece un diagnóstico, sin valor de certificado.",
+    "ar": "يُحدد التحقق الميداني بطريقة اختبار واضحة تتجاوز عبارة «مانع لتسرب المياه». يصف <a>ASTM E1105</a> اختبارًا موقعيًا لنفاذ الماء تحت فرق ضغط هواء ساكن منتظم أو دوري. وتنشر FGIA معيار <a>AAMA 501.2</a> لفحص ميداني تشخيصي لتسرب المياه في واجهات المتاجر المركبة وتصرّح بأنه لا يصنّف أداء مقاومة المياه، وتحدد FGIA معيار AAMA 503 لذلك الغرض. يُستشهد بالمعايير برمزها وصفحة الناشر الرسمية، وتُطلب تقارير الاختبار من الجهة المسؤولة ولا نصدرها نحن. يقدّم فحص الخرطوم الكاشف للتسرب تشخيصًا دون منح شهادة.",
+    "pt": "Especifique o método de ensaio em campo. A indicação “estanque” é insuficiente. A <a>ASTM E1105</a> descreve um ensaio de penetração de água em campo sob diferença de pressão estática do ar uniforme ou cíclica. A FGIA publica a <a>AAMA 501.2</a> para diagnóstico de vazamentos em fachadas de lojas instaladas, excluindo expressamente a classificação de desempenho quanto à estanqueidade, para a qual a FGIA indica a AAMA 503. As normas são citadas pela designação e pela página oficial da entidade editora. Os relatórios de ensaio são solicitados ao responsável e não são emitidos por nós. A verificação com mangueira que encontra um vazamento fornece um diagnóstico, sem valor de certificado."
+  },
+  "blocks.28.data.text": {
+    "en": "The <a>backlit fluted metal storefront facade case</a> shows the same relationship at full height: folded backing and opening frames are separate assemblies, dark reveals meet at an inside corner, and the illuminated treatment meets window heads, jambs and the exterior corner. Scoping those three conditions into one 1:1 mock-up settles the glazing line in the workshop. The <a>V-grooving article</a> and the <a>finish specification guide</a> define the fold-geometry and surface sides of the reveal.",
+    "fr": "Le <a>projet de devanture métallique cannelée rétroéclairée</a> montre cette même articulation sur toute la hauteur. Le fond plié et les cadres de baies forment des ensembles distincts, les joints sombres se rejoignent en angle rentrant et le traitement lumineux rejoint les traverses hautes, les montants et l’angle extérieur. Réunir ces trois configurations sur une seule maquette 1:1 fixe la ligne de vitrage en atelier. L’<a>article sur le rainurage en V</a> et le <a>guide de prescription des finitions</a> définissent la géométrie de pliage et la surface du retrait.",
+    "es": "El <a>caso de fachada comercial metálica acanalada y retroiluminada</a> muestra la misma relación a toda altura. El respaldo plegado y los marcos de huecos son conjuntos independientes, las entrecalles oscuras confluyen en una esquina interior y el acabado iluminado se encuentra con dinteles de ventana, jambas y esquina exterior. Reunir estas tres condiciones en un prototipo 1:1 permite resolver la línea de acristalamiento en taller. El <a>artículo sobre ranurado en V</a> y la <a>guía de especificación de acabados</a> definen la geometría de pliegue y la superficie de la entrecalle.",
+    "ar": "تُظهر <a>حالة واجهة المتجر المعدنية المخددة المضاءة خلفيًا</a> العلاقة نفسها بكامل الارتفاع. فالبطانة المطوية وإطارات الفتحات تجميعات منفصلة، وتلتقي الفواصل الغائرة الداكنة في ركن داخلي، ويلتقي التشطيب المضيء بأعتاب النوافذ وقوائمها والركن الخارجي. يحسم جمع الحالات الثلاث في نموذج واحد بمقياس 1:1 خط الزجاج في الورشة. ويحدد <a>مقال التخديد بشكل V</a> و<a>دليل مواصفات التشطيب</a> هندسة الثني وسطح الردّة.",
+    "pt": "O <a>caso da fachada de loja em metal canelado retroiluminado</a> mostra a mesma relação em toda a altura. O fundo dobrado e os quadros das aberturas são conjuntos separados, as juntas rebaixadas escuras se encontram em um canto interno e o revestimento iluminado chega às travessas superiores, às ombreiras e ao canto externo. Reunir essas três condições em um único protótipo 1:1 define a linha de instalação do vidro na oficina. O <a>artigo sobre abertura de canais em V</a> e o <a>guia de especificação de acabamentos</a> definem a geometria de dobra e a superfície da junta rebaixada."
+  },
+  "blocks.29.data.caption": {
+    "en": "Record 06 — A full-height portal mock-up with glazed openings. Head, jamb and reveal are reviewed together before glass is ordered",
+    "fr": "Relevé 06 — Maquette de portail toute hauteur à baies vitrées. Examiner ensemble traverse haute, montant et tableau avant commande du verre",
+    "es": "Registro 06 — Prototipo de portal a toda altura con huecos acristalados. Se revisan conjuntamente dintel, jamba y retranqueo antes de encargar el vidrio",
+    "ar": "السجل 06 — نموذج بوابة كامل الارتفاع بفتحات زجاجية، يُراجع العتب والقائم والردّة معًا قبل طلب الزجاج",
+    "pt": "Registro 06 — Protótipo de portal em toda a altura com aberturas envidraçadas. Travessa superior, ombreira e junta rebaixada são avaliadas em conjunto antes da encomenda do vidro"
+  },
+  "blocks.30.data.caption": {
+    "en": "Record 08 — Joint preparation before sealant. A service joint stays mechanical and gasketed",
+    "fr": "Relevé 08 — Préparation avant application du mastic. Conserver une fixation mécanique avec joint préformé sur tout raccord démontable",
+    "es": "Registro 08 — Preparación de la junta antes del sellado. Las juntas de mantenimiento conservan la fijación mecánica y la junta de estanqueidad",
+    "ar": "السجل 08 — تجهيز الوصلة قبل وضع مانع التسرب. تبقى وصلة الصيانة ميكانيكية ومزودة بحشية",
+    "pt": "Registro 08 — Preparação da junta antes do selante. A junta de manutenção mantém a fixação mecânica com gaxeta"
+  },
+  "blocks.31.data.text": {
+    "en": "How much site tolerance shall the subframe absorb?",
+    "fr": "Quels écarts de chantier l’ossature secondaire doit-elle absorber ?",
+    "es": "¿Qué tolerancia de obra debe absorber la subestructura?",
+    "ar": "ما مقدار التفاوت الموقعي الواجب على الإطار الفرعي استيعابه؟",
+    "pt": "Que desvios de obra a subestrutura deve absorver?"
+  },
+  "blocks.32.data.text": {
+    "en": "The subframe shall absorb ±20 mm in three axes at each bracket, with 300 mm fixing centres and shims in ≤ 3 mm packs. Acceptance is a survey of the erected frame showing the A/B/C hierarchy restored after adjustment, with no more than three shim packs at any fixing. A frame requiring site cutting has already exceeded its budget.",
+    "fr": "L’ossature secondaire doit absorber ±20 mm sur trois axes à chaque console, avec entraxe des fixations de 300 mm et paquets de cales ≤ 3 mm. À réception, un relevé du cadre posé doit confirmer après réglage le rétablissement des références A/B/C, avec au plus trois paquets de cales par fixation. Une découpe nécessaire sur site signifie que le cadre dépasse déjà le bilan des tolérances.",
+    "es": "La subestructura debe absorber ±20 mm en tres ejes en cada ménsula, con fijaciones a 300 mm entre ejes y paquetes de calzos ≤ 3 mm. La recepción exige un levantamiento del bastidor instalado que confirme la recuperación de la jerarquía A/B/C tras el ajuste, con un máximo de tres paquetes de calzos en cada fijación. Un bastidor que necesita corte en obra ya ha agotado su margen.",
+    "ar": "يجب أن يستوعب الإطار الفرعي ±20 mm على ثلاثة محاور عند كل حامل، بتباعد مثبتات 300 mm وشرائح ضبط في حزم ≤ 3 mm. يشترط للاستلام رفع للإطار المركب يثبت استعادة تسلسل A/B/C بعد الضبط مع ثلاث حزم شرائح كحد أقصى عند أي نقطة تثبيت. والحاجة إلى قص الإطار موقعيًا تعني تجاوز ميزانية التفاوتات بالفعل.",
+    "pt": "A subestrutura deve absorver ±20 mm em três eixos em cada suporte, com fixações espaçadas a cada 300 mm entre centros e conjuntos de calços ≤ 3 mm. Para a aceitação, um levantamento da estrutura montada deve confirmar o restabelecimento da hierarquia A/B/C após o ajuste, com no máximo três conjuntos de calços por fixação. Se a estrutura exigir corte em obra, a margem de tolerância já foi excedida."
+  },
+  "blocks.33.data.text": {
+    "en": "Three movements shall be added, not averaged: survey error of the as-built opening, fabrication deviation of the welded bay, and thermal or load movement in service. Our 2024–2026 quotation and production records use ±0.5 mm on cut parts and ±1.0 mm on a welded bay, with a visible seam step ≤ 0.5 mm. Over 3 m and a 40 K swing, 304 stainless at approximately 17.2 × 10⁻⁶/K grows about 2.1 mm and carbon steel at 12 × 10⁻⁶/K about 1.4 mm — a 0.6 mm differential a mixed-metal fixing detail must accommodate. The <a>304 vs 316L comparison</a> covers material selection for coastal zones.",
+    "fr": "Additionner trois mouvements sans en faire la moyenne – erreur de relevé de la baie réelle, écart de fabrication de la travée soudée et mouvement thermique ou sous charge en service. Nos devis et dossiers de production 2024–2026 retiennent ±0,5 mm sur les pièces découpées et ±1,0 mm sur les travées soudées, avec désaffleurement visible ≤ 0,5 mm. Sur 3 m pour une variation de 40 K, l’inox 304 à environ 17,2 × 10⁻⁶/K s’allonge d’environ 2,1 mm et l’acier au carbone à 12 × 10⁻⁶/K d’environ 1,4 mm. Une fixation entre métaux différents doit absorber ce différentiel de 0,6 mm. Le <a>comparatif 304 et 316L</a> traite du choix des matériaux en zone côtière.",
+    "es": "Deben sumarse, sin promediarlas, tres variaciones. El error de levantamiento del hueco ejecutado, la desviación de fabricación del módulo soldado y el movimiento térmico o por carga en servicio. Nuestros registros de ofertas y producción de 2024–2026 emplean ±0,5 mm para piezas cortadas y ±1,0 mm para un módulo soldado, con resalto de junta vista ≤ 0,5 mm. En 3 m y con una variación de 40 K, el inoxidable 304, de aproximadamente 17,2 × 10⁻⁶/K, se alarga unos 2,1 mm y el acero al carbono, de 12 × 10⁻⁶/K, unos 1,4 mm. La fijación mixta debe admitir un diferencial de 0,6 mm. La <a>comparación entre 304 y 316L</a> aborda la elección de material para zonas costeras.",
+    "ar": "تُجمع ثلاث حركات دون أخذ متوسطها، خطأ رفع الفتحة الفعلية وانحراف تصنيع الباكية الملحومة والحركة الحرارية أو الناجمة عن الأحمال أثناء الخدمة. تعتمد سجلات عروض الأسعار والإنتاج لدينا للفترة 2024–2026 تفاوت ±0.5 mm للقطع المقصوصة و±1.0 mm للباكية الملحومة وفرق منسوب وصلة ظاهرة ≤ 0.5 mm. على طول 3 m وتغير 40 K يتمدد الفولاذ المقاوم للصدأ 304 بمعامل يقارب 17.2 × 10⁻⁶/K نحو 2.1 mm، والفولاذ الكربوني بمعامل 12 × 10⁻⁶/K نحو 1.4 mm، ما ينتج فرقًا قدره 0.6 mm يجب أن يستوعبه تفصيل التثبيت متعدد المعادن. تتناول <a>مقارنة 304 و316L</a> اختيار المواد للمناطق الساحلية.",
+    "pt": "Some os três deslocamentos sem tirar a média – erro de levantamento da abertura existente, desvio de fabricação do vão soldado e movimentação térmica ou sob carga em serviço. Nossos registros de orçamentos e produção de 2024–2026 adotam ±0,5 mm nas peças cortadas e ±1,0 mm no vão soldado, com ressalto visível na junta ≤ 0,5 mm. Em 3 m e com variação de 40 K, o inox 304, a aproximadamente 17,2 × 10⁻⁶/K, dilata cerca de 2,1 mm e o aço carbono, a 12 × 10⁻⁶/K, cerca de 1,4 mm. A fixação entre metais diferentes deve acomodar esse diferencial de 0,6 mm. A <a>comparação entre 304 e 316L</a> aborda a escolha de materiais para áreas litorâneas."
+  },
+  "blocks.34.data.text": {
+    "en": "Tolerance budget, for submittal:",
+    "fr": "Bilan des tolérances à soumettre",
+    "es": "Presupuesto de tolerancias para presentar a aprobación",
+    "ar": "ميزانية التفاوتات المطلوب تقديمها:",
+    "pt": "Balanço de tolerâncias para a documentação de aprovação"
+  },
+  "blocks.35.data.items.0.content": {
+    "en": "<b>As-built opening survey</b> — ±10 mm typical on an unprepared retail opening · absorbed by bracket travel, never by re-cutting the frame · survey dated before gate 1",
+    "fr": "<b>Relevé de la baie existante</b> — ±10 mm en général sur une baie commerciale brute · Compensation par la course des consoles, jamais par recoupe du cadre · Relevé daté avant le contrôle 1",
+    "es": "<b>Levantamiento del hueco ejecutado</b> — ±10 mm habituales en un hueco comercial sin preparar · absorber con el recorrido de las ménsulas, sin recortar el bastidor · levantamiento fechado antes del control 1",
+    "ar": "<b>رفع الفتحة الفعلية</b> — المعتاد ±10 mm في فتحة متجر غير مجهزة · تستوعبه حركة الحامل دون إعادة قص الإطار · تاريخ الرفع قبل المرحلة 1",
+    "pt": "<b>Levantamento da abertura existente</b> — ±10 mm é típico em uma abertura comercial sem preparo · Absorção pelo curso dos suportes, sem recortar a estrutura · Levantamento datado antes da etapa 1"
+  },
+  "blocks.35.data.items.1.content": {
+    "en": "<b>Bracket adjustment (±20 mm, three axes)</b> — shims ≤ 3 mm per pack, ≤ 3 packs per fixing · slotted holes only in the secondary direction · locked and marked after survey",
+    "fr": "<b>Réglage des consoles (±20 mm, trois axes)</b> — Cales ≤ 3 mm par paquet, ≤ 3 paquets par fixation · Trous oblongs uniquement dans la direction secondaire · Blocage et marquage après relevé",
+    "es": "<b>Ajuste de ménsulas (±20 mm, tres ejes)</b> — Calzos ≤ 3 mm por paquete y ≤ 3 paquetes por fijación · orificios rasgados solo en dirección secundaria · bloquear y marcar tras el levantamiento",
+    "ar": "<b>ضبط الحامل (±20 mm، ثلاثة محاور)</b> — شرائح ≤ 3 mm لكل حزمة و≤ 3 حزم لكل مثبت · الثقوب الطولية في الاتجاه الثانوي فقط · التثبيت النهائي ووضع العلامات بعد الرفع",
+    "pt": "<b>Ajuste dos suportes (±20 mm, três eixos)</b> — Calços ≤ 3 mm por conjunto, ≤ 3 conjuntos por fixação · Furos oblongos só na direção secundária · Travamento e marcação após o levantamento"
+  },
+  "blocks.35.data.items.2.content": {
+    "en": "<b>Welded bay fabrication (±1.0 mm)</b> — <a>ISO 13920:2023</a> class stated on the GA · measured in the jig before coating · visible seam step ≤ 0.5 mm",
+    "fr": "<b>Fabrication de la travée soudée (±1,0 mm)</b> — Classe <a>ISO 13920:2023</a> précisée au GA · Mesure sur gabarit avant revêtement · Désaffleurement visible ≤ 0,5 mm",
+    "es": "<b>Fabricación del módulo soldado (±1,0 mm)</b> — Clase según <a>ISO 13920:2023</a> indicada en el GA · medir en el útil antes del recubrimiento · resalto de junta vista ≤ 0,5 mm",
+    "ar": "<b>تصنيع الباكية الملحومة (±1.0 mm)</b> — تُذكر فئة <a>ISO 13920:2023</a> في GA · القياس في القالب قبل الطلاء · فرق منسوب الوصلة الظاهرة ≤ 0.5 mm",
+    "pt": "<b>Fabricação do vão soldado (±1,0 mm)</b> — Classe da <a>ISO 13920:2023</a> indicada no GA · Medição no gabarito antes do revestimento · Ressalto na junta aparente ≤ 0,5 mm"
+  },
+  "blocks.35.data.items.3.content": {
+    "en": "<b>Thermal and load movement</b> — 2.1 mm over 3 m at 40 K for 304 · movement joints at returns and between bays · deflection case supplied by the engineer before bracket design",
+    "fr": "<b>Mouvements thermiques et sous charge</b> — 2,1 mm sur 3 m à 40 K pour le 304 · Joints de mouvement aux retours et entre travées · Cas de flèche fourni par l’ingénieur avant étude des consoles",
+    "es": "<b>Movimiento térmico y por carga</b> — 2,1 mm en 3 m a 40 K para 304 · juntas de movimiento en retornos y entre módulos · el ingeniero aporta la hipótesis de flecha antes de diseñar las ménsulas",
+    "ar": "<b>الحركة الحرارية وحركة الأحمال</b> — 2.1 mm على 3 m عند 40 K للصنف 304 · فواصل حركة عند الردّات وبين الباكيات · يقدم المهندس حالة الترخيم قبل تصميم الحوامل",
+    "pt": "<b>Movimentação térmica e sob carga</b> — 2,1 mm em 3 m a 40 K para o 304 · Juntas de movimentação nos retornos e entre vãos · Caso de flecha fornecido pelo engenheiro antes do projeto dos suportes"
+  },
+  "blocks.35.data.items.4.content": {
+    "en": "<b>Finish and glazing stack</b> — 2–3 mm skin, 40–60 mm subframe, 20–30 mm levelling allowance, 10 mm drainage fall · approximately 180–250 mm from structural face to outer surface",
+    "fr": "<b>Épaisseurs de finition et de vitrage</b> — Parement 2–3 mm, ossature secondaire 40–60 mm, réserve de nivellement 20–30 mm, dénivelé de drainage 10 mm · Environ 180–250 mm du nu de structure à la surface extérieure",
+    "es": "<b>Espesores de acabado y acristalamiento</b> — Envolvente de 2–3 mm, subestructura de 40–60 mm, margen de nivelación de 20–30 mm, desnivel de drenaje de 10 mm · aproximadamente 180–250 mm desde la cara estructural hasta la superficie exterior",
+    "ar": "<b>طبقات التشطيب والزجاج</b> — كسوة 2–3 mm وإطار فرعي 40–60 mm وسماح تسوية 20–30 mm وفرق منسوب صرف 10 mm · نحو 180–250 mm من وجه الهيكل إلى السطح الخارجي",
+    "pt": "<b>Composição do acabamento e do envidraçamento</b> — Revestimento de 2–3 mm, subestrutura de 40–60 mm, margem de nivelamento de 20–30 mm, desnível de drenagem de 10 mm · Cerca de 180–250 mm entre a face estrutural e a superfície externa"
+  },
+  "blocks.36.data.text": {
+    "en": "Adjustment is a design feature, not a site improvisation. Brackets shall be three-axis adjustable, accessible and lockable; shim packs shall be recorded in the dimension report; slotted holes shall be in the secondary direction only so the primary datum cannot slip. The <a>Murray Road column cladding case</a> records the complementary rule: an internal steel ring frame set out behind the skin, a full-height 1:1 dry fit in the workshop, and zero site-cut segments across 16 documented stages and 42 project photographs. The <a>welding process standard</a>, the <a>assembly and installation process</a> and the <a>escalator cladding article</a> set out the workshop controls behind the ±1.0 mm bay.",
+    "fr": "Prévoir les réglages dès la conception. Les consoles doivent rester accessibles, réglables sur trois axes et verrouillables. Consigner les paquets de cales au rapport dimensionnel. Limiter les trous oblongs à la direction secondaire pour empêcher tout glissement de la référence principale. Le <a>projet d’habillage de colonnes de Murray Road</a> illustre la règle complémentaire – cadre annulaire acier implanté derrière le parement, montage à blanc 1:1 toute hauteur en atelier et aucun segment découpé sur site sur 16 étapes documentées et 42 photos du projet. La <a>norme de soudage</a>, le <a>processus d’assemblage et de pose</a> et l’<a>article sur l’habillage d’escaliers mécaniques</a> détaillent les contrôles en atelier assurant la tolérance de ±1,0 mm par travée.",
+    "es": "El ajuste debe preverse en el diseño sin improvisaciones en obra. Las ménsulas serán regulables en tres ejes, accesibles y bloqueables. Se registrarán los paquetes de calzos en el informe dimensional y se limitarán los orificios rasgados a la dirección secundaria para evitar desplazamientos de la referencia principal. El <a>caso de revestimiento de columnas de Murray Road</a> documenta la regla complementaria mediante un bastidor anular interior de acero replanteado tras la envolvente, un montaje en seco 1:1 a toda altura en taller y ningún segmento cortado en obra, con 16 etapas documentadas y 42 fotografías. La <a>norma de proceso de soldadura</a>, el <a>proceso de ensamblaje e instalación</a> y el <a>artículo sobre revestimiento de escaleras mecánicas</a> detallan los controles de taller para lograr ±1,0 mm por módulo.",
+    "ar": "الضبط خاصية تُصمّم مسبقًا ولا تُرتجل في الموقع. يجب أن تتيح الحوامل الضبط ثلاثي المحاور والوصول إليها وقفلها، وتُسجّل حزم الشرائح في تقرير الأبعاد وتقتصر الثقوب الطولية على الاتجاه الثانوي لمنع انزلاق المرجع الرئيسي. توثق <a>حالة كسوة أعمدة Murray Road</a> القاعدة المكملة، وهي توقيع إطار حلقي فولاذي داخلي خلف الكسوة وتجميع جاف كامل الارتفاع بمقياس 1:1 في الورشة دون قص أي قطاع موقعيًا عبر 16 مرحلة موثقة و42 صورة للمشروع. تعرض <a>مواصفة عملية اللحام</a> و<a>عملية التجميع والتركيب</a> و<a>مقال كسوة السلم المتحرك</a> ضوابط الورشة لتحقيق تفاوت الباكية ±1.0 mm.",
+    "pt": "Preveja os ajustes no projeto para evitar improvisações em obra. Os suportes devem ser acessíveis, ajustáveis em três eixos e passíveis de travamento. Registre os conjuntos de calços no relatório dimensional. Restrinja os furos oblongos à direção secundária para evitar o deslocamento da referência principal. O <a>caso do revestimento de colunas da Murray Road</a> documenta a regra complementar – estrutura anelar interna de aço locada atrás do revestimento, montagem a seco 1:1 em toda a altura na oficina e nenhum segmento cortado em obra nas 16 etapas documentadas e 42 fotografias do projeto. A <a>norma do processo de soldagem</a>, o <a>processo de montagem e instalação</a> e o <a>artigo sobre revestimento de escadas rolantes</a> explicam os controles de oficina que permitem obter ±1,0 mm por vão."
+  },
+  "blocks.37.data.caption": {
+    "en": "Record 04 — Subframe bays in a jig. Cavity depth, fixing centres, drainage and adjustment are fixed here",
+    "fr": "Relevé 04 — Travées de l’ossature secondaire sur gabarit. On y fixe profondeur de cavité, entraxe des fixations, drainage et réglage",
+    "es": "Registro 04 — Módulos de subestructura en un útil. Aquí se fijan la profundidad de cámara, la separación de fijaciones, el drenaje y el ajuste",
+    "ar": "السجل 04 — باكيات الإطار الفرعي في قالب. هنا يُثبّت عمق التجويف وتباعد المثبتات والصرف والضبط",
+    "pt": "Registro 04 — Vãos da subestrutura no gabarito. Aqui se definem a profundidade da cavidade, o espaçamento entre fixações, a drenagem e o ajuste"
+  },
+  "blocks.38.data.caption": {
+    "en": "Record 05 — A frame GA checked against the skin before coating. The rebate line is visible on the open frame",
+    "fr": "Relevé 05 — Vérification du GA du cadre par rapport au parement avant revêtement. La ligne de feuillure se voit sur le cadre ouvert",
+    "es": "Registro 05 — GA del bastidor contrastado con la envolvente antes del recubrimiento. La línea de galce se ve en el bastidor abierto",
+    "ar": "السجل 05 — مطابقة مخطط GA للإطار بالكسوة قبل الطلاء. يظهر خط المجرى على الإطار المفتوح",
+    "pt": "Registro 05 — GA da estrutura conferido com o revestimento antes da aplicação do acabamento. A linha de encaixe é visível na estrutura aberta"
+  },
+  "blocks.39.data.caption": {
+    "en": "Record 07 — Levelling a portal jamb on site with a laser level. The datum is restored after adjustment, not assumed",
+    "fr": "Relevé 07 — Mise à niveau d’un montant de portail au laser sur site. Vérifier le rétablissement de la référence après réglage",
+    "es": "Registro 07 — Nivelación de la jamba de un portal en obra con nivel láser. Tras ajustar, se restablece la referencia y se comprueba",
+    "ar": "السجل 07 — تسوية قائم بوابة موقعيًا بميزان ليزر. يُستعاد المرجع بعد الضبط ويُتحقق منه فعليًا",
+    "pt": "Registro 07 — Nivelamento de uma ombreira do portal em obra com nível a laser. Após o ajuste, confira o restabelecimento da referência"
+  },
+  "blocks.40.data.text": {
+    "en": "What shall the seven approval gates prove?",
+    "fr": "Que doivent démontrer les sept étapes de validation ?",
+    "es": "¿Qué deben demostrar los siete controles de aprobación?",
+    "ar": "ما الذي يجب إثباته في مراحل الاعتماد السبع؟",
+    "pt": "O que as sete etapas de aprovação devem comprovar?"
+  },
+  "blocks.41.data.text": {
+    "en": "Seven gates, each producing a document consumed by the next, move datum, interface and adjustment decisions into the workshop while the GA remains changeable. Gates 1–4 are surveys, schedules and drawings; gate 5 is steel and glass line; gates 6–7 are records. Gate 5 is most frequently omitted and detects most defects.",
+    "fr": "Sept contrôles, chacun produisant le document nécessaire au suivant, permettent de trancher en atelier les questions de références, d’interfaces et de réglages tant que le GA reste modifiable. Les contrôles 1–4 portent sur les relevés, tableaux et plans, le contrôle 5 sur l’acier et la ligne de vitrage et les contrôles 6–7 sur les dossiers. Le contrôle 5, le plus souvent omis, détecte le plus de défauts.",
+    "es": "Siete controles, cada uno con un documento que utiliza el siguiente, permiten resolver en taller las referencias, los encuentros y los ajustes mientras el GA aún admite cambios. Los controles 1–4 abarcan levantamientos, cuadros y planos. El control 5 comprueba el acero y la línea del vidrio. Los controles 6–7 recopilan registros. El control 5 es el que más se omite y el que más defectos detecta.",
+    "ar": "تنتج كل مرحلة من المراحل السبع وثيقة تستخدمها المرحلة التالية، فتُنقل قرارات المراجع والالتقاء والضبط إلى الورشة بينما لا يزال مخطط GA قابلًا للتعديل. تشمل المراحل 1–4 الرفع والجداول والرسومات، والمرحلة 5 الفولاذ وخط الزجاج، والمرحلتان 6–7 السجلات. والمرحلة 5 أكثر المراحل إغفالًا وأكثرها كشفًا للعيوب.",
+    "pt": "Sete etapas, cada uma gerando um documento para a etapa seguinte, trazem à oficina as decisões sobre referências, interfaces e ajustes enquanto o GA ainda pode mudar. As etapas 1–4 tratam de levantamentos, quadros e desenhos. A etapa 5 trata do aço e da linha do vidro e as etapas 6–7, dos registros. A etapa 5 é a que mais se omite e a que mais detecta defeitos."
+  },
+  "blocks.42.data.items.0.content": {
+    "en": "<b>Freeze the as-built survey and datum</b> — deliverable: signed survey, A/B/C datum sheet, out-of-plumb and out-of-square readings; gate: every GA dimension traceable to A/B/C; common delay: a landlord grid line issued after the bay schedule.",
+    "fr": "<b>Arrêter le relevé de l’existant et les références</b> — Livrables – relevé signé, fiche A/B/C, écarts d’aplomb et d’équerrage. Critère – toute cote du GA se rattache à A/B/C. Retard fréquent – axe de trame fourni par le bailleur après le tableau des travées.",
+    "es": "<b>Fijar el levantamiento de obra ejecutada y la referencia</b> — Entregables: levantamiento firmado, ficha A/B/C y mediciones de desplome y descuadre · Control: cada cota del GA debe remitirse a A/B/C · Demora habitual: la propiedad comunica un eje después del cuadro de módulos.",
+    "ar": "<b>تثبيت الرفع الفعلي والمرجع</b> — المخرجات: رفع موقّع وورقة مراجع A/B/C وقراءات الانحراف عن الشاقول والتعامد. شرط الاجتياز: إمكانية إرجاع كل بُعد في GA إلى A/B/C. سبب التأخير الشائع: إصدار المالك محور الشبكة بعد جدول الباكيات.",
+    "pt": "<b>Consolidar o levantamento do executado e as referências</b> — Entregas – levantamento assinado, ficha A/B/C e medições dos desvios de prumo e esquadro. Critério – todas as cotas do GA rastreáveis a A/B/C. Atraso frequente – eixo da malha fornecido pelo locador após o quadro de vãos."
+  },
+  "blocks.42.data.items.1.content": {
+    "en": "<b>Agree the interface and tolerance budget</b> — deliverable: section through head, jamb and sill with rebate line, bite, clearance, adjustment range and movement joints; gate: ±20 mm bracket travel and ±2 mm rebate line both fit the allowable build-up; common delay: \"glass by others\" without a schedule.",
+    "fr": "<b>Convenir de l’interface et du bilan des tolérances</b> — Livrables – coupes en tête, au montant et à l’appui avec ligne de feuillure, prise, jeu, plage de réglage et joints de mouvement. Critère – course de console de ±20 mm et ligne de feuillure à ±2 mm compatibles avec l’encombrement admissible. Retard fréquent – « vitrage hors lot » sans tableau.",
+    "es": "<b>Acordar el encuentro y el presupuesto de tolerancias</b> — Entregables: secciones de dintel, jamba y antepecho con línea de galce, entrega, holgura, rango de ajuste y juntas de movimiento · Control: el recorrido de ±20 mm de las ménsulas y la línea de galce de ±2 mm caben en el espesor admisible · Demora habitual: «vidrio por terceros» sin cuadro de especificaciones.",
+    "ar": "<b>الاتفاق على الالتقاء وميزانية التفاوتات</b> — المخرجات: مقطع عبر العتب والقائم والجلسة يوضح خط المجرى والتعشيق والخلوص ومجال الضبط وفواصل الحركة. شرط الاجتياز: استيعاب السماكة المتاحة لحركة الحامل ±20 mm وخط المجرى ±2 mm معًا. سبب التأخير الشائع: عبارة «الزجاج على عاتق آخرين» دون جدول.",
+    "pt": "<b>Acordar a interface e o balanço de tolerâncias</b> — Entrega – corte pela travessa superior, ombreira e peitoril com linha de encaixe, embutimento, folga, faixa de ajuste e juntas de movimentação. Critério – o curso de ±20 mm do suporte e a linha de encaixe a ±2 mm cabem na espessura admissível. Atraso frequente – indicação “vidro por terceiros” sem quadro de vidros."
+  },
+  "blocks.42.data.items.2.content": {
+    "en": "<b>Fix the subframe GA and bracket design</b> — deliverable: bay split, 300 mm fixing centres, three-axis brackets, shim and slot ranges, drainage fall, weep holes, cable routes and the glazing contractor's written confirmation; gate: a dimension report template with acceptance thresholds; common delay: a nominated proprietary glazing system without a section.",
+    "fr": "<b>Arrêter le GA de l’ossature et l’étude des consoles</b> — Livrables – découpage des travées, entraxe des fixations de 300 mm, consoles réglables sur trois axes, plages des cales et lumières, pente de drainage, orifices d’évacuation, cheminements de câbles et confirmation écrite du vitrier. Critère – modèle de rapport dimensionnel avec seuils de réception. Retard fréquent – système de vitrage propriétaire désigné sans coupe.",
+    "es": "<b>Fijar el GA de la subestructura y el diseño de ménsulas</b> — Entregables: modulación, fijaciones a 300 mm entre ejes, ménsulas de tres ejes, límites de calzos y ranuras, desnivel de drenaje, desagües, recorridos de cables y confirmación escrita del contratista de acristalamiento · Control: plantilla de informe dimensional con umbrales de aceptación · Demora habitual: se designa un sistema de acristalamiento patentado sin aportar sección.",
+    "ar": "<b>تثبيت مخطط GA للإطار الفرعي وتصميم الحوامل</b> — المخرجات: تقسيم الباكيات وتباعد المثبتات 300 mm وحوامل ثلاثية المحاور ونطاقات شرائح الضبط والثقوب الطولية وانحدار الصرف وفتحات النزح ومسارات الكابلات وتأكيد مقاول الزجاج خطيًا. شرط الاجتياز: نموذج تقرير أبعاد بحدود القبول. سبب التأخير الشائع: تحديد نظام زجاج خاص دون مقطع.",
+    "pt": "<b>Definir o GA da subestrutura e o projeto dos suportes</b> — Entregas – divisão dos vãos, fixações a cada 300 mm entre centros, suportes em três eixos, faixas dos calços e rasgos, desnível de drenagem, furos de escoamento, trajetos dos cabos e confirmação escrita do instalador dos vidros. Critério – modelo de relatório dimensional com limites de aceitação. Atraso frequente – sistema proprietário de envidraçamento especificado sem corte."
+  },
+  "blocks.42.data.items.3.content": {
+    "en": "<b>Design the erection route and access</b> — deliverable: piece sizes, lifting and delivery route, night window, landlord approvals, fire and thermal separation, and named signatories; gate: no site cutting required to place any bay; common delay: another trade claims the rear service zone.",
+    "fr": "<b>Étudier le parcours de montage et l’accès</b> — Livrables – dimensions des pièces, parcours de levage et livraison, créneau nocturne, accords du bailleur, séparations coupe-feu et thermiques et signataires désignés. Critère – aucune travée à recouper sur site pour la poser. Retard fréquent – un autre corps d’état revendique la zone technique arrière.",
+    "es": "<b>Diseñar la ruta de montaje y el acceso</b> — Entregables: dimensiones de piezas, ruta de izado y entrega, horario nocturno disponible, permisos de la propiedad, compartimentación contra incendios y separación térmica y firmantes identificados · Control: todos los módulos pueden colocarse sin cortes en obra · Demora habitual: otro oficio reclama la zona posterior de mantenimiento.",
+    "ar": "<b>تصميم مسار التركيب والوصول</b> — المخرجات: مقاسات القطع ومسار الرفع والتوريد والفترة الليلية وموافقات المالك والفصل الحراري والوقاية من الحريق وأسماء المخولين بالتوقيع. شرط الاجتياز: إمكان تركيب كل باكية دون قص موقعي. سبب التأخير الشائع: حجز فريق آخر منطقة الصيانة الخلفية.",
+    "pt": "<b>Projetar a rota de montagem e o acesso</b> — Entregas – dimensões das peças, percurso de içamento e entrega, janela noturna, aprovações do locador, compartimentação contra incêndio, separação térmica e nomes dos signatários. Critério – nenhum vão exige corte em obra para instalação. Atraso frequente – outra equipe reivindica a área técnica traseira."
+  },
+  "blocks.42.data.items.4.content": {
+    "en": "<b>Build the 1:1 full-height trial assembly</b> — deliverable: one straight bay, one opening jamb and one corner return, with real brackets, skins, cable routes and the glazing rebate line; gate: ±2 mm rebate over 3 m, ≤ 0.5 mm visible seam step and a timed bracket adjustment; common delay: a single flat panel substituted for cost.",
+    "fr": "<b>Réaliser le montage d’essai 1:1 toute hauteur</b> — Livrables – une travée droite, un montant de baie et un retour d’angle avec consoles, parements, passages de câbles et ligne de feuillure réels. Critère – feuillure à ±2 mm sur 3 m, désaffleurement visible ≤ 0,5 mm et réglage chronométré des consoles. Retard fréquent – remplacement par un panneau plat unique par économie.",
+    "es": "<b>Construir el montaje de prueba 1:1 a toda altura</b> — Entregables: un módulo recto, una jamba de hueco y un retorno de esquina con las ménsulas, envolventes, recorridos de cables y línea de galce reales · Control: galce de ±2 mm en 3 m, resalto de junta vista ≤ 0,5 mm y ajuste de ménsula cronometrado · Demora habitual: para ahorrar se sustituye el conjunto por un solo panel plano.",
+    "ar": "<b>تنفيذ التجميع التجريبي كامل الارتفاع بمقياس 1:1</b> — المخرجات: باكية مستقيمة وقائم فتحة وردّة ركن بالحوامل والكسوات ومسارات الكابلات وخط مجرى الزجاج الفعلية. شرط الاجتياز: مجرى ±2 mm على 3 m وفرق منسوب وصلة ظاهرة ≤ 0.5 mm وقياس زمن ضبط الحامل. سبب التأخير الشائع: الاكتفاء بلوح مسطح واحد لتوفير التكلفة.",
+    "pt": "<b>Executar a montagem de teste 1:1 em toda a altura</b> — Entregas – um vão reto, uma ombreira de abertura e um retorno de canto com suportes, revestimentos, percursos dos cabos e linha de encaixe do vidro reais. Critério – encaixe a ±2 mm em 3 m, ressalto visível na junta ≤ 0,5 mm e ajuste cronometrado dos suportes. Atraso frequente – substituição por um único painel plano para economizar."
+  },
+  "blocks.42.data.items.5.content": {
+    "en": "<b>Approve the master and the datum transfer</b> — deliverable: signed GA, per-bay dimension report, setting-out station photographs, raking-light photographs at 1 m and 10 m, and retained rejected samples; gate: the signer is the site acceptance authority; common delay: a design change signed by someone else.",
+    "fr": "<b>Valider le modèle de référence et le report des repères</b> — Livrables – GA signé, rapport dimensionnel par travée, photos des stations d’implantation, photos en lumière rasante à 1 m et 10 m et échantillons refusés conservés. Critère – le signataire a autorité pour la réception sur site. Retard fréquent – modification du projet signée par un tiers.",
+    "es": "<b>Aprobar el patrón y el traslado de referencias</b> — Entregables: GA firmado, informe dimensional por módulo, fotos de las bases de replanteo, fotos con luz rasante a 1 m y 10 m y muestras rechazadas conservadas · Control: firma la persona autorizada para recibir la obra · Demora habitual: un cambio de diseño firmado por otra persona.",
+    "ar": "<b>اعتماد النموذج المرجعي ونقل المراجع</b> — المخرجات: مخطط GA موقّع وتقرير أبعاد لكل باكية وصور محطات التوقيع وصور بإضاءة مائلة من 1 m و10 m وعينات مرفوضة محفوظة. شرط الاجتياز: أن يكون الموقّع صاحب صلاحية الاستلام موقعيًا. سبب التأخير الشائع: اعتماد تعديل التصميم بتوقيع شخص آخر.",
+    "pt": "<b>Aprovar a referência mestre e a transferência dos pontos de referência</b> — Entregas – GA assinado, relatório dimensional por vão, fotos das estações de locação, fotos sob luz rasante a 1 m e 10 m e amostras rejeitadas preservadas. Critério – o signatário tem autoridade para aceitar a obra no local. Atraso frequente – alteração de projeto assinada por outra pessoa."
+  },
+  "blocks.42.data.items.6.content": {
+    "en": "<b>Release production and handover</b> — deliverable: per-bay measurements repeated in production, coded crates, bracket and part-code map, shim records, spares, handover file and a site re-survey after erection; gate: every batch answers to the gate-6 signature; common delay: a design change after release, costing nine days and a re-cut frame here versus three to four weeks in a Western shop.",
+    "fr": "<b>Autoriser la production et la remise</b> — Livrables – mesures par travée répétées en série, caisses codées, plan de repérage des consoles et des codes de pièces, relevé des cales, pièces de rechange, dossier de remise et nouveau relevé après pose. Critère – chaque lot se réfère à la signature du contrôle 6. Retard fréquent – une modification après lancement coûte ici neuf jours et une nouvelle découpe du cadre, contre trois à quatre semaines dans un atelier occidental.",
+    "es": "<b>Autorizar producción y entrega</b> — Entregables: mediciones repetidas por módulo en producción, cajones codificados, plano de ménsulas y códigos de piezas, registro de calzos, repuestos, expediente de entrega y nuevo levantamiento tras el montaje · Control: cada lote responde a la firma del control 6 · Demora habitual: cambiar el diseño tras la autorización supone nueve días y cortar de nuevo el bastidor aquí, frente a tres o cuatro semanas en un taller occidental.",
+    "ar": "<b>إجازة الإنتاج والتسليم</b> — المخرجات: تكرار قياسات كل باكية في الإنتاج وصناديق مرمّزة وخريطة الحوامل ورموز القطع وسجلات الشرائح والقطع الاحتياطية وملف التسليم وإعادة الرفع بعد التركيب. شرط الاجتياز: مطابقة كل دفعة لتوقيع المرحلة 6. سبب التأخير الشائع: تعديل التصميم بعد الإجازة، وهو يستغرق هنا تسعة أيام مع إعادة قص الإطار مقابل ثلاثة إلى أربعة أسابيع في ورشة غربية.",
+    "pt": "<b>Liberar a produção e a entrega</b> — Entregas – medições por vão repetidas na produção, caixas codificadas, mapa de suportes e códigos de peças, registros dos calços, peças de reposição, documentação de entrega e novo levantamento após a montagem. Critério – todos os lotes seguem o que foi assinado na etapa 6. Atraso frequente – uma alteração após a liberação exige nove dias e novo corte da estrutura em nossa oficina, contra três a quatro semanas em uma oficina ocidental."
+  },
+  "blocks.43.data.text": {
+    "en": "A subframe GA is not a drawing approval. It is the only stage at which a ±2 mm rebate dispute can be resolved by survey rather than correspondence.",
+    "fr": "La validation du GA de l’ossature secondaire va au-delà du visa d’un plan. C’est le seul moment où un relevé peut trancher un désaccord de ±2 mm sur la feuillure et éviter un échange de courriers.",
+    "es": "La aprobación del GA de la subestructura va más allá de validar un plano. Es el único momento en que una discrepancia de ±2 mm en el galce puede resolverse tomando medidas, sin intercambiar correspondencia.",
+    "ar": "يتجاوز اعتماد مخطط GA للإطار الفرعي توقيع رسم، فهو المرحلة الوحيدة التي يمكن فيها حسم خلاف على مجرى بتفاوت ±2 mm بالرفع المساحي دون تبادل المراسلات.",
+    "pt": "A aprovação do GA da subestrutura vai além do visto em um desenho. É a única etapa em que uma divergência de ±2 mm no encaixe pode ser resolvida por levantamento, evitando uma troca de correspondências."
+  },
+  "blocks.44.data.text": {
+    "en": "Most decision cost sits between gates 2 and 6. The <a>backlit fluted storefront facade case</a> is the reference for scoping gate 5 around a real junction; the <a>raw material screening process</a> documents the upstream gates that make the ±0.5 mm part achievable. The <a>backlit facade specification</a> applies the same gate structure when lighting is integrated into the cavity, and the <a>case-study project records</a> hold the workshop photographs and rejected samples.",
+    "fr": "L’essentiel du coût des décisions se concentre entre les contrôles 2 et 6. Le <a>projet de devanture cannelée rétroéclairée</a> sert de référence pour définir le contrôle 5 autour d’un raccord réel. Le <a>processus de sélection des matières premières</a> décrit les contrôles amont permettant de réaliser une pièce à ±0,5 mm. La <a>spécification de façade rétroéclairée</a> reprend cette séquence lorsque l’éclairage est intégré à la cavité. Les <a>dossiers de réalisations</a> réunissent les photos d’atelier et les échantillons refusés.",
+    "es": "La mayor parte del coste de las decisiones se concentra entre los controles 2 y 6. El <a>caso de fachada comercial acanalada retroiluminada</a> sirve de referencia para centrar el control 5 en un encuentro real. El <a>proceso de selección de materias primas</a> documenta los controles previos que permiten obtener piezas de ±0,5 mm. La <a>especificación de fachadas retroiluminadas</a> aplica la misma secuencia de controles cuando la iluminación se integra en la cámara. Los <a>registros de proyectos de los casos de estudio</a> reúnen fotos del taller y muestras rechazadas.",
+    "ar": "تتركز معظم تكلفة القرارات بين المرحلتين 2 و6. تمثّل <a>حالة واجهة المتجر المخددة المضاءة خلفيًا</a> مرجعًا لتحديد نطاق المرحلة 5 حول التقاء فعلي، وتوثق <a>عملية فرز المواد الخام</a> المراحل السابقة التي تتيح إنتاج قطعة بتفاوت ±0.5 mm. وتطبق <a>مواصفة الواجهة المضاءة خلفيًا</a> المراحل نفسها عند دمج الإضاءة في التجويف، وتضم <a>سجلات مشاريع دراسات الحالة</a> صور الورشة والعينات المرفوضة.",
+    "pt": "A maior parte dos custos de decisão se concentra entre as etapas 2 e 6. O <a>caso da fachada de loja canelada retroiluminada</a> serve de referência para definir a etapa 5 em uma junção real. O <a>processo de seleção de matérias-primas</a> documenta os controles prévios que permitem fabricar peças a ±0,5 mm. A <a>especificação de fachadas retroiluminadas</a> aplica as mesmas etapas quando há iluminação integrada à cavidade. Os <a>registros dos projetos estudados</a> guardam as fotografias da oficina e as amostras rejeitadas."
+  },
+  "blocks.45.data.text": {
+    "en": "What fails first, and how is it diagnosed?",
+    "fr": "Quels défauts apparaissent en premier et comment les diagnostiquer ?",
+    "es": "¿Qué falla primero y cómo se diagnostica?",
+    "ar": "ما أول ما يتعطل وكيف يُشخّص؟",
+    "pt": "O que falha primeiro e como diagnosticar?"
+  },
+  "blocks.46.data.text": {
+    "en": "Six failure modes account for most storefront subframe call-backs; four are visible at gate 5. Datum failures are inexpensive to correct in the workshop; ownership failures cannot be retrofitted after glass is ordered. Each row states symptom, cause, separating test and remedy for transfer into a snag list.",
+    "fr": "Six défauts expliquent la plupart des retours sur chantier pour les ossatures de devanture. Quatre se voient au contrôle 5. Une erreur de référence coûte peu à corriger en atelier. Une responsabilité mal définie ne se rattrape plus après commande du vitrage. Chaque ligne précise le symptôme, la cause, le test discriminant et la correction à reporter sur la liste des réserves.",
+    "es": "Seis tipos de fallo explican la mayoría de las intervenciones posventa en subestructuras de fachadas comerciales. Cuatro se detectan en el control 5. Corregir referencias en taller es económico, pero una vez encargado el vidrio ya no se pueden subsanar las indefiniciones de responsabilidad. Cada fila presenta síntoma, causa, prueba de diagnóstico y solución para incorporarlos a una lista de repasos.",
+    "ar": "تتسبب ستة أنماط إخفاق في معظم استدعاءات إصلاح الإطارات الفرعية للمتاجر، أربعة منها تظهر في المرحلة 5. تصحيح أخطاء المراجع قليل التكلفة في الورشة، لكن لا يمكن تدارك غموض المسؤولية بعد طلب الزجاج. يورد كل بند العَرَض والسبب والاختبار الفاصل والعلاج لنقله إلى قائمة الملاحظات.",
+    "pt": "Seis falhas explicam a maioria dos retornos à obra para corrigir subestruturas de fachadas de lojas. Quatro são visíveis na etapa 5. Corrigir erros de referência na oficina custa pouco. Já falhas na definição das responsabilidades não se corrigem depois da encomenda do vidro. Cada linha apresenta sintoma, causa, teste de diagnóstico e solução para inclusão na lista de pendências."
+  },
+  "blocks.47.data.items.0.content": {
+    "en": "<b>Reveal tapers along the elevation</b> — cause: bay split set from the finished floor without a grid line · test: measure each bay from station B rather than from its neighbour · fix: restore B, re-survey and re-cut only the affected bays",
+    "fr": "<b>Retrait en sifflet le long de la façade</b> — Cause – découpage des travées depuis le sol fini sans axe de trame · Essai – mesurer chaque travée depuis la station B indépendamment de la voisine · Correction – rétablir B, refaire le relevé et recouper seulement les travées touchées",
+    "es": "<b>La entrecalle se estrecha a lo largo del alzado</b> — Causa: modulación definida desde el pavimento terminado sin eje estructural · Prueba: medir cada módulo desde la base B, sin partir del contiguo · Solución: restablecer B, repetir el levantamiento y recortar solo los módulos afectados",
+    "ar": "<b>تدرّج عرض الفاصل على الواجهة</b> — السبب: تقسيم الباكيات من الأرضية النهائية دون محور شبكة · الاختبار: قياس كل باكية من المحطة B باستقلال عن جارتها · العلاج: استعادة B وإعادة الرفع وإعادة قص الباكيات المتأثرة فقط",
+    "pt": "<b>A junta rebaixada se estreita ao longo da elevação</b> — Causa – divisão dos vãos a partir do piso acabado sem eixo de malha · Teste – medir cada vão a partir da estação B, independentemente do vizinho · Correção – restabelecer B, refazer o levantamento e recortar apenas os vãos afetados"
+  },
+  "blocks.47.data.items.1.content": {
+    "en": "<b>Glass will not enter the rebate on site</b> — cause: ±2 mm rebate line not transferred to the glazing contractor, or cumulative setting-out · test: compare the GA rebate line with the site dimension report at head, jamb and sill · fix: bracket adjustment within ±20 mm; beyond that, a re-cut trim, not a ground glass edge",
+    "fr": "<b>Vitrage impossible à insérer dans la feuillure sur site</b> — Cause – ligne de feuillure à ±2 mm non transmise au vitrier ou implantation cumulative · Essai – comparer le GA au rapport dimensionnel du site en tête, au montant et à l’appui · Correction – régler les consoles dans la limite de ±20 mm. Au-delà, recouper le profil sans meuler le chant du verre",
+    "es": "<b>El vidrio no entra en el galce en obra</b> — Causa: línea de galce de ±2 mm sin trasladar al contratista de acristalamiento o replanteo acumulativo · Prueba: comparar la línea del GA con el informe dimensional de obra en dintel, jamba y antepecho · Solución: ajustar las ménsulas dentro de ±20 mm. Si se supera el margen, recortar el remate sin desbastar el canto del vidrio",
+    "ar": "<b>تعذّر إدخال الزجاج في المجرى موقعيًا</b> — السبب: عدم نقل خط المجرى ±2 mm إلى مقاول الزجاج أو اعتماد توقيع تراكمي · الاختبار: مطابقة خط المجرى في GA بتقرير أبعاد الموقع عند العتب والقائم والجلسة · العلاج: ضبط الحامل ضمن ±20 mm وإعادة قص الحلية عند التجاوز دون جلخ حافة الزجاج",
+    "pt": "<b>O vidro não entra no encaixe em obra</b> — Causa – linha de encaixe a ±2 mm não transferida à empresa de vidros ou locação cumulativa · Teste – comparar a linha do GA com o relatório dimensional de obra na travessa superior, na ombreira e no peitoril · Correção – regular os suportes dentro de ±20 mm. Acima disso, recortar o perfil sem desbastar a borda do vidro"
+  },
+  "blocks.47.data.items.2.content": {
+    "en": "<b>Wet seal fails or the head joint leaks</b> — cause: metal and glass scopes meet on an undefined line, or the cavity has no drainage · test: <a>AAMA 501.2</a> diagnostic hose check and a borescope look at the weep path · fix: reinstate the 10 mm fall and weep holes, then re-seal under the glazing contractor's scope",
+    "fr": "<b>Défaut du mastic ou fuite au joint de tête</b> — Cause – limite indéfinie entre métallerie et vitrage ou cavité sans drainage · Essai – diagnostic par arrosage <a>AAMA 501.2</a> et inspection endoscopique du trajet d’évacuation · Correction – rétablir le dénivelé de 10 mm et les orifices, puis faire reprendre l’étanchéité par le vitrier",
+    "es": "<b>Falla el sellado húmedo o hay filtraciones en la junta del dintel</b> — Causa: límite indefinido entre trabajos de metal y vidrio o cámara sin drenaje · Prueba: diagnóstico con manguera según <a>AAMA 501.2</a> e inspección del desagüe con boroscopio · Solución: restablecer el desnivel de 10 mm y los desagües. El contratista de acristalamiento vuelve a sellar",
+    "ar": "<b>إخفاق الإحكام الرطب أو تسرب الوصلة العلوية</b> — السبب: التقاء نطاقَي المعدن والزجاج على خط غير محدد أو غياب صرف التجويف · الاختبار: فحص تشخيصي بالخرطوم وفق <a>AAMA 501.2</a> ومعاينة مسار النزح بمنظار داخلي · العلاج: إعادة فرق المنسوب 10 mm وفتحات النزح ثم إعادة الإحكام ضمن نطاق مقاول الزجاج",
+    "pt": "<b>Falha da vedação com selante ou vazamento na junta superior</b> — Causa – limite indefinido entre metal e vidro ou cavidade sem drenagem · Teste – diagnóstico com mangueira conforme a <a>AAMA 501.2</a> e inspeção do caminho de escoamento com boroscópio · Correção – restabelecer o desnível de 10 mm e os furos de escoamento e solicitar à empresa de vidros que refaça a vedação"
+  },
+  "blocks.47.data.items.3.content": {
+    "en": "<b>Visible seam step or a wave along a long run</b> — cause: ±1.0 mm welded-bay deviation accumulating, or a shim pack beyond three · test: straightedge and feeler gauge across three bays, with the jig report beside it · fix: correct in the jig; a site grind destroys the finish",
+    "fr": "<b>Désaffleurement visible ou ondulation sur une grande longueur</b> — Cause – cumul des écarts de ±1,0 mm des travées soudées ou plus de trois paquets de cales · Essai – règle et jeu de cales sur trois travées, rapport du gabarit à l’appui · Correction – corriger sur gabarit. Meuler sur site détruit la finition",
+    "es": "<b>Resalto visible en junta u ondulación en un tramo largo</b> — Causa: acumulación de desviaciones de ±1,0 mm en los módulos soldados o más de tres paquetes de calzos · Prueba: comprobar tres módulos con regla y galga de espesores, consultando el informe del útil · Solución: corregir en el útil. Desbastar en obra destruye el acabado",
+    "ar": "<b>فرق منسوب عند وصلة ظاهرة أو تموج على مسار طويل</b> — السبب: تراكم انحراف ±1.0 mm للباكية الملحومة أو تجاوز ثلاث حزم شرائح · الاختبار: مسطرة ومقياس خلوص عبر ثلاث باكيات مع مراجعة تقرير القالب · العلاج: التصحيح في القالب، فالجلخ الموقعي يتلف التشطيب",
+    "pt": "<b>Ressalto visível na junta ou ondulação em trecho longo</b> — Causa – acúmulo do desvio de ±1,0 mm dos vãos soldados ou mais de três conjuntos de calços · Teste – régua e calibrador de folgas ao longo de três vãos, com o relatório do gabarito em mãos · Correção – corrigir no gabarito. O desbaste em obra destrói o acabamento"
+  },
+  "blocks.47.data.items.4.content": {
+    "en": "<b>Brackets bottom out during erection</b> — cause: as-built opening outside the ±20 mm adjustment budget · test: compare the dated survey with the site re-survey before any bracket is locked · fix: an engineered bracket extension and a signed deviation, recorded before gate 6",
+    "fr": "<b>Consoles en butée pendant le montage</b> — Cause – baie existante hors plage de réglage de ±20 mm · Essai – comparer le relevé daté au nouveau relevé sur site avant de bloquer une console · Correction – prévoir une rallonge de console calculée et une dérogation signée, consignées avant le contrôle 6",
+    "es": "<b>Las ménsulas agotan su recorrido durante el montaje</b> — Causa: hueco ejecutado fuera del margen de ajuste de ±20 mm · Prueba: comparar el levantamiento fechado con el nuevo levantamiento de obra antes de bloquear las ménsulas · Solución: prolongación de ménsula calculada y desviación firmada, registradas antes del control 6",
+    "ar": "<b>بلوغ الحوامل نهاية مجال الضبط أثناء التركيب</b> — السبب: الفتحة الفعلية خارج ميزانية الضبط ±20 mm · الاختبار: مقارنة الرفع المؤرخ بإعادة الرفع الموقعي قبل قفل أي حامل · العلاج: وصلة إطالة مصممة هندسيًا للحامل واعتماد انحراف موقّع يُوثّقان قبل المرحلة 6",
+    "pt": "<b>Suportes chegam ao fim de curso durante a montagem</b> — Causa – abertura executada fora da faixa de ajuste de ±20 mm · Teste – comparar o levantamento datado com a nova medição em obra antes de travar os suportes · Correção – prolongamento de suporte dimensionado e desvio aprovado por assinatura, registrados antes da etapa 6"
+  },
+  "blocks.47.data.items.5.content": {
+    "en": "<b>Condensation bloom or green tint in the cavity</b> — cause: sealed cavity, no weep holes, 304 in marine air · test: borescope inspection and connector IP review · fix: drainage, weep holes, IP65 connectors and 316L in coastal zones",
+    "fr": "<b>Voile de condensation ou teinte verte dans la cavité</b> — Cause – cavité close, absence d’orifices, 304 en atmosphère marine · Essai – endoscopie et vérification des indices IP des connecteurs · Correction – drainage, orifices, connecteurs IP65 et 316L en zone côtière",
+    "es": "<b>Velo de condensación o tinte verde en la cámara</b> — Causa: cámara cerrada, falta de desagües, 304 en aire marino · Prueba: inspección con boroscopio y revisión del grado IP de conectores · Solución: drenaje, orificios de desagüe, conectores IP65 y 316L en zonas costeras",
+    "ar": "<b>غشاوة تكاثف أو مسحة خضراء في التجويف</b> — السبب: تجويف محكم الإغلاق أو غياب فتحات النزح أو استخدام 304 في هواء بحري · الاختبار: منظار داخلي ومراجعة تصنيف IP للموصلات · العلاج: صرف وفتحات نزح وموصلات IP65 وفولاذ 316L بالمناطق الساحلية",
+    "pt": "<b>Manchas de condensação ou tom esverdeado na cavidade</b> — Causa – cavidade selada, sem furos de escoamento, 304 em atmosfera marinha · Teste – inspeção com boroscópio e revisão do grau IP dos conectores · Correção – drenagem, furos de escoamento, conectores IP65 e 316L em áreas litorâneas"
+  },
+  "blocks.48.data.text": {
+    "en": "Four of the six are detected at gate 5; drainage and access are prevented at gate 3. Where a quotation contains no as-built survey, no 1:1 trial assembly and no dimension report, the priced failure rows shall be identified before award. An <a>ASTM E1105</a> hose check performed after the interior is finished is destructive where the same check at the mock-up is not.",
+    "fr": "Quatre des six défauts se détectent au contrôle 5. Les problèmes de drainage et d’accès se préviennent au contrôle 3. Si le devis ne prévoit ni relevé de l’existant, ni montage d’essai 1:1, ni rapport dimensionnel, identifier avant attribution les lignes de défaillance incluses dans le prix. Un essai d’arrosage <a>ASTM E1105</a> après finition intérieure peut causer des dommages que le même contrôle sur maquette évite.",
+    "es": "Cuatro de los seis fallos se detectan en el control 5. Los problemas de drenaje y acceso se previenen en el control 3. Si una oferta omite el levantamiento de obra ejecutada, el montaje de prueba 1:1 y el informe dimensional, antes de adjudicar se debe indicar qué fallos cubre el precio. Una prueba con manguera según <a>ASTM E1105</a> después de terminar los interiores puede causar daños que se evitan al realizarla en el prototipo.",
+    "ar": "تُكتشف أربع من الست في المرحلة 5، ويُتوقى قصور الصرف والوصول في المرحلة 3. إذا خلا العرض من الرفع الفعلي والتجميع التجريبي 1:1 وتقرير الأبعاد، وجب تحديد بنود الإخفاق المشمولة بالسعر قبل الترسية. قد يسبب فحص الخرطوم وفق <a>ASTM E1105</a> بعد اكتمال التشطيبات الداخلية تلفًا يمكن تفاديه بإجرائه على النموذج.",
+    "pt": "Quatro das seis falhas são detectadas na etapa 5. Problemas de drenagem e de acesso são prevenidos na etapa 3. Se o orçamento não incluir levantamento do executado, montagem de teste 1:1 nem relatório dimensional, identifique antes da contratação quais falhas estão cobertas pelo preço. Uma verificação com mangueira conforme a <a>ASTM E1105</a> após os acabamentos internos pode causar danos que o mesmo teste no protótipo não causaria."
+  },
+  "blocks.49.data.text": {
+    "en": "Frequently asked questions",
+    "fr": "Questions fréquentes",
+    "es": "Preguntas frecuentes",
+    "ar": "الأسئلة الشائعة",
+    "pt": "Perguntas frequentes"
+  },
+  "blocks.50.data.text": {
+    "en": "Answers follow the order of a first technical call. Each is standalone, carries its measurement condition and can be quoted without surrounding text or a reference to an earlier section.",
+    "fr": "Les réponses suivent l’ordre d’un premier échange technique. Chacune indique ses conditions de mesure et peut être citée seule, sans texte environnant ni renvoi à une section antérieure.",
+    "es": "Las respuestas siguen el orden de una primera consulta técnica. Cada una incluye las condiciones de medición y puede citarse por separado sin recurrir al contexto ni a secciones anteriores.",
+    "ar": "تتبع الإجابات ترتيب المكالمة الفنية الأولى. كل إجابة مستقلة وتتضمن شروط القياس ويمكن اقتباسها دون النص المحيط أو الإحالة إلى قسم سابق.",
+    "pt": "As respostas seguem a ordem de uma primeira conversa técnica. Cada uma é independente, indica as condições de medição e pode ser citada sem o texto ao redor ou a remissão a uma seção anterior."
+  },
+  "blocks.51.data.text": {
+    "en": "What is the correct datum for a storefront subframe?",
+    "fr": "Quelle référence adopter pour une ossature secondaire de devanture ?",
+    "es": "¿Cuál es la referencia correcta para una subestructura de fachada comercial?",
+    "ar": "ما المرجع الصحيح للإطار الفرعي لواجهة متجر؟",
+    "pt": "Qual é a referência correta para a subestrutura de uma fachada de loja?"
+  },
+  "blocks.52.data.text": {
+    "en": "One primary survey datum with a three-plane hierarchy: A is the finished floor level at the opening, B is the structural grid line in plan and C is the facade plane projected from B. Every GA dimension shall be traceable to A/B/C and transferred with a total station or laser tracker from fixed setting-out stations, not by cumulative tape measures. Acceptance is a ±2 mm rebate line over a 3 m bay and a signed datum transfer sheet.",
+    "fr": "Une référence de relevé principale avec trois plans hiérarchisés. A est le sol fini à la baie, B l’axe de trame structurelle en plan et C le plan de façade projeté depuis B. Rattacher toutes les cotes du GA à A/B/C et les reporter à la station totale ou au laser de poursuite depuis des stations d’implantation fixes, sans chaînage au ruban. La réception exige une ligne de feuillure à ±2 mm sur une travée de 3 m et une fiche de report signée.",
+    "es": "Una referencia topográfica principal con tres planos jerarquizados. A es la cota de pavimento terminado en el hueco, B el eje estructural en planta y C el plano de fachada proyectado desde B. Cada cota del GA debe remitir a A/B/C y trasladarse desde bases fijas de replanteo con estación total o rastreador láser, sin mediciones acumuladas con cinta. Se acepta una línea de galce de ±2 mm en un módulo de 3 m y una ficha firmada de traslado de referencias.",
+    "ar": "مرجع مساحي رئيسي واحد بتسلسل من ثلاثة مستويات، A منسوب الأرضية النهائية عند الفتحة وB محور الشبكة الإنشائية في المسقط وC مستوى الواجهة المسقط من B. يجب إرجاع كل بُعد في GA إلى A/B/C ونقله بمحطة رصد متكاملة أو جهاز تتبع ليزري من محطات توقيع ثابتة دون تراكم قياسات الشريط. يتطلب القبول خط مجرى ±2 mm على باكية 3 m وورقة نقل مراجع موقّعة.",
+    "pt": "Uma referência principal de levantamento com hierarquia de três planos. A é o nível do piso acabado na abertura, B é o eixo da malha estrutural em planta e C é o plano da fachada projetado a partir de B. Cada cota do GA deve ser rastreável a A/B/C e transferida por estação total ou rastreador a laser a partir de estações de locação fixas, sem acumular medidas de trena. A aceitação exige uma linha de encaixe a ±2 mm em um vão de 3 m e uma ficha de transferência das referências assinada."
+  },
+  "blocks.53.data.text": {
+    "en": "How much adjustment should a bracket provide?",
+    "fr": "Quelle course de réglage prévoir sur une console ?",
+    "es": "¿Cuánto ajuste debe permitir cada ménsula?",
+    "ar": "ما مجال الضبط اللازم للحامل؟",
+    "pt": "Qual deve ser a faixa de ajuste de cada suporte?"
+  },
+  "blocks.54.data.text": {
+    "en": "Specify ±20 mm in three axes at each bracket, with 300 mm fixing centres, shims in ≤ 3 mm packs and no more than three packs per fixing. Slotted holes shall be in the secondary direction only so the primary datum cannot slip. Brackets shall be accessible and lockable, and the shim record shall appear in the per-bay dimension report. An opening outside that range requires an engineered bracket extension, not site cutting.",
+    "fr": "Prévoir ±20 mm sur trois axes à chaque console, un entraxe des fixations de 300 mm, des paquets de cales ≤ 3 mm et au plus trois paquets par fixation. Limiter les trous oblongs à la direction secondaire pour éviter le glissement de la référence principale. Les consoles doivent rester accessibles et verrouillables. Inscrire le relevé des cales au rapport dimensionnel par travée. Une baie hors plage exige une rallonge de console calculée, sans découpe sur site.",
+    "es": "Especificar ±20 mm en tres ejes por ménsula, con fijaciones a 300 mm entre ejes y paquetes de calzos ≤ 3 mm, hasta un máximo de tres por fijación. Limitar los orificios rasgados a la dirección secundaria para evitar desplazamientos de la referencia principal. Las ménsulas serán accesibles y bloqueables y los calzos se registrarán en el informe dimensional de cada módulo. Si el hueco rebasa ese margen, se requiere una prolongación de ménsula calculada, sin cortar en obra.",
+    "ar": "اشترط ±20 mm على ثلاثة محاور لكل حامل مع تباعد مثبتات 300 mm وشرائح بحزم ≤ 3 mm وبحد أقصى ثلاث حزم لكل مثبت. تقتصر الثقوب الطولية على الاتجاه الثانوي لمنع انزلاق المرجع الرئيسي. يجب إتاحة الوصول إلى الحوامل وقفلها وإدراج سجل الشرائح في تقرير أبعاد كل باكية. تحتاج الفتحة الخارجة عن النطاق إطالة هندسية للحامل دون قص موقعي.",
+    "pt": "Especifique ±20 mm em três eixos por suporte, fixações a cada 300 mm entre centros, conjuntos de calços ≤ 3 mm e no máximo três conjuntos por fixação. Restrinja os furos oblongos à direção secundária para que a referência principal não se desloque. Os suportes devem ser acessíveis e permitir travamento. Registre os calços no relatório dimensional de cada vão. Uma abertura fora dessa faixa exige um prolongamento de suporte dimensionado pela engenharia, sem corte em obra."
+  },
+  "blocks.55.data.text": {
+    "en": "Who owns the glass-to-metal joint?",
+    "fr": "Qui répond du joint verre-métal ?",
+    "es": "¿Quién responde de la junta entre vidrio y metal?",
+    "ar": "من المسؤول عن وصلة الزجاج بالمعدن؟",
+    "pt": "Quem responde pela junta entre vidro e metal?"
+  },
+  "blocks.56.data.text": {
+    "en": "The metal fabricator owns the rebate line, ±2 mm over a 3 m bay, and the drained cavity behind it. The glazing contractor owns the glass, the bite, the edge clearance, the setting blocks and the gasket or wet seal, with the sealant class specified under <a>ASTM C920</a>. The main contractor or engineer owns the deflection case of the supporting structure. The GA shall name all three owners in section, with the exact point where the metal scope ends.",
+    "fr": "Le métallier répond de la ligne de feuillure à ±2 mm sur une travée de 3 m et de la cavité drainée à l’arrière. Le vitrier répond du verre, de la prise, du jeu périphérique, des cales d’assise et du joint préformé ou du mastic dont la classe est prescrite selon <a>ASTM C920</a>. L’entreprise générale ou l’ingénieur répond du cas de flèche de la structure porteuse. Nommer les trois responsables en coupe sur le GA et préciser la limite exacte de la métallerie.",
+    "es": "El fabricante metálico responde de la línea de galce, ±2 mm en un módulo de 3 m, y de la cámara drenada posterior. El contratista de acristalamiento responde del vidrio, la entrega, la holgura de borde, los calzos de apoyo y la junta de estanqueidad o sellado húmedo, con la clase de sellador especificada según <a>ASTM C920</a>. El contratista principal o el ingeniero responde de la hipótesis de flecha de la estructura de apoyo. El GA debe identificar en sección a los tres responsables y el punto exacto donde termina el alcance de metalistería.",
+    "ar": "يتولى مصنّع المعادن خط المجرى بتفاوت ±2 mm على باكية 3 m والتجويف المصرّف خلفه. ويتولى مقاول الزجاج الزجاج والتعشيق وخلوص الحافة وكتل الإسناد والحشية أو الإحكام الرطب، وتحدد فئة مانع التسرب وفق <a>ASTM C920</a>. ويتولى المقاول الرئيسي أو المهندس حالة ترخيم الهيكل الداعم. يجب تسمية المسؤولين الثلاثة في مقطع GA وتحديد نهاية نطاق المعدن بدقة.",
+    "pt": "O fabricante da estrutura metálica responde pela linha de encaixe a ±2 mm em um vão de 3 m e pela cavidade drenada atrás dela. A empresa de instalação dos vidros responde pelo vidro, pelo embutimento, pela folga de borda, pelos calços de apoio e pela gaxeta ou vedação com selante, cuja classe deve seguir a <a>ASTM C920</a>. O caso de flecha da estrutura de apoio cabe à empreiteira geral ou ao engenheiro. O corte do GA deve identificar os três responsáveis e o ponto exato em que termina o escopo metálico."
+  },
+  "blocks.57.data.text": {
+    "en": "What figures go into a glazing interface specification?",
+    "fr": "Quelles valeurs inscrire dans les spécifications de l’interface de vitrage ?",
+    "es": "¿Qué cifras debe incluir la especificación del encuentro con el acristalamiento?",
+    "ar": "ما الأرقام التي تتضمنها مواصفة التقاء الزجاج؟",
+    "pt": "Quais valores entram na especificação da interface do vidro?"
+  },
+  "blocks.58.data.text": {
+    "en": "Use ≥ 6 mm edge clearance between glass and metal, a 12 mm nominal bite on 10 mm glass and a ±2 mm rebate line over a 3 m bay, subject to the glass supplier's written confirmation. Add a 10 mm drainage fall, bottom weep holes and a ventilated cavity. These are specification targets with measurement conditions from our 2024–2026 quotation and production records, not glass design values; the glazing contractor confirms the glass-side figures before gate 3.",
+    "fr": "Prévoir un jeu périphérique verre-métal ≥ 6 mm, une prise nominale de 12 mm sur verre de 10 mm et une ligne de feuillure à ±2 mm sur une travée de 3 m, sous réserve de confirmation écrite du verrier. Ajouter un dénivelé de drainage de 10 mm, des orifices bas et une cavité ventilée. Ces objectifs avec conditions de mesure proviennent de nos devis et dossiers de production 2024–2026. Ils ne dimensionnent pas le vitrage. Le vitrier confirme les valeurs côté verre avant le contrôle 3.",
+    "es": "Usar una holgura de borde ≥ 6 mm entre vidrio y metal, una entrega nominal de 12 mm en vidrio de 10 mm y una línea de galce de ±2 mm en un módulo de 3 m, previa confirmación escrita del proveedor de vidrio. Añadir un desnivel de drenaje de 10 mm, desagües inferiores y cámara ventilada. Son objetivos de especificación con condiciones de medición de nuestros registros de ofertas y producción de 2024–2026, sin valor de cálculo del vidrio. El contratista de acristalamiento confirma los valores del vidrio antes del control 3.",
+    "ar": "اعتمد خلوص حافة ≥ 6 mm بين الزجاج والمعدن وتعشيقًا اسميًا 12 mm لزجاج بسماكة 10 mm وخط مجرى ±2 mm على باكية 3 m، رهنًا بتأكيد مورّد الزجاج كتابيًا. أضف فرق منسوب صرف 10 mm وفتحات نزح سفلية وتجويفًا مهوّى. هذه أهداف مواصفات بشروط قياس من سجلات عروض الأسعار والإنتاج لدينا للفترة 2024–2026، ولا تمثل قيم تصميم الزجاج. يؤكد مقاول الزجاج القيم الخاصة به قبل المرحلة 3.",
+    "pt": "Use folga de borda ≥ 6 mm entre vidro e metal, embutimento nominal de 12 mm em vidro de 10 mm e linha de encaixe a ±2 mm em um vão de 3 m, sujeitos à confirmação por escrito do fornecedor do vidro. Acrescente desnível de drenagem de 10 mm, furos inferiores de escoamento e uma cavidade ventilada. Essas metas e suas condições de medição vêm dos nossos registros de orçamentos e produção de 2024–2026. Elas não dimensionam o vidro. A empresa de instalação confirma os valores do lado do vidro antes da etapa 3."
+  },
+  "blocks.59.data.text": {
+    "en": "What does a 1:1 subframe trial assembly include?",
+    "fr": "Que comprend le montage d’essai 1:1 d’une ossature secondaire ?",
+    "es": "¿Qué incluye el montaje de prueba 1:1 de una subestructura?",
+    "ar": "ماذا يشمل التجميع التجريبي للإطار الفرعي بمقياس 1:1؟",
+    "pt": "O que inclui uma montagem de teste 1:1 da subestrutura?"
+  },
+  "blocks.60.data.text": {
+    "en": "One straight bay, one opening jamb and one corner return, built at full height with the real brackets, skins, cable routes, drainage and glazing rebate line. The assembly is surveyed under the agreed A/B/C datum and the bracket adjustment is timed. The <a>elliptical curved metal entrance pavilion case</a> records the curved version; the <a>Murray Road column cladding case</a> shows the internal steel ring frame behind a full-height dry fit.",
+    "fr": "Une travée droite, un montant de baie et un retour d’angle sur toute la hauteur, avec consoles, parements, passages de câbles, drainage et ligne de feuillure réels. Relever l’ensemble suivant les références A/B/C convenues et chronométrer le réglage des consoles. Le <a>projet de pavillon d’entrée métallique à courbe elliptique</a> documente la variante cintrée. Le <a>projet d’habillage de colonnes de Murray Road</a> montre le cadre annulaire acier intérieur derrière le montage à blanc toute hauteur.",
+    "es": "Un módulo recto, una jamba de hueco y un retorno de esquina, construidos a toda altura con las ménsulas, envolventes, recorridos de cables, drenaje y línea de galce reales. Se mide el conjunto según las referencias A/B/C acordadas y se cronometra el ajuste de las ménsulas. El <a>caso del pabellón de entrada metálico de curva elíptica</a> documenta la versión curva. El <a>caso de revestimiento de columnas de Murray Road</a> muestra el bastidor anular interior de acero tras un montaje en seco a toda altura.",
+    "ar": "باكية مستقيمة وقائم فتحة وردّة ركن تُنفّذ بكامل الارتفاع بالحوامل والكسوات ومسارات الكابلات والصرف وخط مجرى الزجاج الفعلية. يُرفع التجميع وفق مرجع A/B/C المتفق عليه ويُقاس زمن ضبط الحامل. توثق <a>حالة جناح المدخل المعدني المنحني البيضاوي</a> النسخة المنحنية، وتُظهر <a>حالة كسوة أعمدة Murray Road</a> الإطار الحلقي الفولاذي الداخلي خلف تجميع جاف كامل الارتفاع.",
+    "pt": "Um vão reto, uma ombreira de abertura e um retorno de canto em toda a altura, com os suportes, revestimentos, trajetos dos cabos, drenagem e linha de encaixe do vidro reais. O conjunto é medido segundo a referência A/B/C acordada e o ajuste dos suportes é cronometrado. O <a>caso do pavilhão metálico de entrada elíptica</a> documenta a versão curva. O <a>caso do revestimento de colunas da Murray Road</a> mostra a estrutura anelar interna em aço por trás de uma montagem a seco em toda a altura."
+  },
+  "blocks.61.data.text": {
+    "en": "Can a storefront frame be measured after the stone floor is laid?",
+    "fr": "Peut-on mesurer un cadre de devanture après pose du sol en pierre ?",
+    "es": "¿Se puede medir el bastidor de una fachada comercial después de colocar el suelo de piedra?",
+    "ar": "هل يمكن قياس إطار واجهة متجر بعد رصف الأرضية الحجرية؟",
+    "pt": "É possível medir a estrutura da fachada de loja depois de assentar o piso de pedra?"
+  },
+  "blocks.62.data.text": {
+    "en": "Only if the finished floor level A is the survey datum and the frame has ±20 mm of vertical adjustment left. Where the grid line B was never fixed, the bay split has already been set from the floor and the elevation may taper. Re-survey A/B/C before the brackets are locked, restore B from the setting-out stations, and record any residual deviation in the dimension report rather than grinding the stone or the metal.",
+    "fr": "Uniquement si le sol fini A sert de référence et que le cadre conserve ±20 mm de réglage vertical. Sans axe de trame B fixé, le découpage des travées a déjà été implanté depuis le sol et la façade peut partir en sifflet. Relever à nouveau A/B/C avant blocage des consoles, rétablir B depuis les stations d’implantation et noter tout écart résiduel au rapport dimensionnel sans meuler la pierre ou le métal.",
+    "es": "Solo si la cota A de pavimento terminado es la referencia del levantamiento y el bastidor conserva ±20 mm de ajuste vertical. Si nunca se fijó el eje B, la modulación ya se habrá trazado desde el suelo y el alzado puede estrecharse. Antes de bloquear las ménsulas, repetir el levantamiento A/B/C, recuperar B desde las bases de replanteo y anotar cualquier desviación residual en el informe dimensional sin desbastar la piedra ni el metal.",
+    "ar": "فقط إذا كان منسوب الأرضية النهائية A مرجع الرفع وبقي للإطار مجال ضبط رأسي ±20 mm. إذا لم يُثبّت محور الشبكة B فقد جرى تقسيم الباكيات مسبقًا من الأرضية وقد تتدرج الواجهة في العرض. أعِد رفع A/B/C قبل قفل الحوامل واستعد B من محطات التوقيع وسجّل أي انحراف متبقٍ في تقرير الأبعاد دون جلخ الحجر أو المعدن.",
+    "pt": "Somente se o nível do piso acabado A for a referência de levantamento e ainda houver ±20 mm de ajuste vertical na estrutura. Se o eixo B nunca foi fixado, a divisão dos vãos já partiu do piso e a fachada pode se estreitar. Refaça o levantamento de A/B/C antes de travar os suportes, restabeleça B pelas estações de locação e registre o desvio residual no relatório dimensional, sem desbastar a pedra ou o metal."
+  },
+  "blocks.63.data.text": {
+    "en": "What does a subframe package cost, and how is it quoted?",
+    "fr": "Combien coûte un lot d’ossature secondaire et comment le chiffrer ?",
+    "es": "¿Cuánto cuesta el conjunto de subestructura y cómo se presupuesta?",
+    "ar": "كم تبلغ تكلفة حزمة الإطار الفرعي وكيف تُسعّر؟",
+    "pt": "Quanto custa o conjunto da subestrutura e como é feito o orçamento?"
+  },
+  "blocks.64.data.text": {
+    "en": "A price requested before the four documents exist is issued as a range with assumptions stated, not as a quotation. The response includes a landed cost per square metre, prior to price negotiation. Cost is rebuilt per enquiry from the bay split, bracket schedule and erection route; the figures here are acceptance targets, not a published price list.",
+    "fr": "Avant réception des quatre documents, une demande de prix donne lieu à une fourchette assortie d’hypothèses, sans valeur de devis. La réponse comprend le coût rendu par mètre carré avant négociation. Recalculer le coût à chaque demande selon le découpage en travées, le tableau des consoles et le parcours de montage. Les chiffres de cette page sont des objectifs de réception et ne constituent pas un tarif public.",
+    "es": "Si se pide precio antes de disponer de los cuatro documentos, se facilita un intervalo con las hipótesis expresas, sin carácter de oferta formal. La respuesta incluye el coste en destino por metro cuadrado antes de negociar el precio. Se recalcula para cada consulta según la modulación, el cuadro de ménsulas y la ruta de montaje. Las cifras de esta página son objetivos de aceptación y carecen de carácter tarifario.",
+    "ar": "إذا طُلب السعر قبل توافر الوثائق الأربع نقدمه كنطاق مع بيان الافتراضات دون اعتباره عرض سعر. يتضمن الرد تكلفة المتر المربع واصلًا إلى الوجهة قبل التفاوض. تُحسب التكلفة لكل استفسار من تقسيم الباكيات وجدول الحوامل ومسار التركيب، والأرقام هنا أهداف قبول ولا تمثل قائمة أسعار منشورة.",
+    "pt": "Antes de receber os quatro documentos, fornecemos uma faixa de preço com as premissas declaradas, sem valor de proposta formal. A resposta inclui o custo por metro quadrado posto no destino, antes da negociação. Recalculamos o custo a cada consulta com base na divisão dos vãos, no quadro de suportes e na rota de montagem. Os números desta página são metas de aceitação e não constituem uma tabela de preços."
+  },
+  "blocks.65.data.text": {
+    "en": "What is the lead time for a custom folded elevation?",
+    "fr": "Quel délai pour une façade pliée sur mesure ?",
+    "es": "¿Cuál es el plazo de una fachada plegada a medida?",
+    "ar": "ما مدة توريد واجهة مطوية حسب الطلب؟",
+    "pt": "Qual é o prazo para uma fachada dobrada sob medida?"
+  },
+  "blocks.66.data.text": {
+    "en": "A custom folded elevation runs 8–10 weeks from frozen design. A design change after release costs nine days and a re-cut frame at our workshop, versus three to four weeks in a Western shop. Both are illustrative ranges from our 2024–2026 quotation and production records, rebuilt for each enquiry.",
+    "fr": "Compter 8–10 semaines à partir de la validation définitive des études. Une modification après lancement coûte neuf jours et une nouvelle découpe du cadre dans notre atelier, contre trois à quatre semaines dans un atelier occidental. Ces deux indications proviennent de nos devis et dossiers de production 2024–2026 et sont recalculées pour chaque demande.",
+    "es": "Una fachada plegada a medida requiere 8–10 semanas desde el cierre del diseño. Modificarlo tras la autorización supone nueve días y cortar de nuevo el bastidor en nuestro taller, frente a tres o cuatro semanas en un taller occidental. Ambos intervalos son orientativos y proceden de nuestros registros de ofertas y producción de 2024–2026. Se recalculan para cada consulta.",
+    "ar": "تستغرق الواجهة المطوية المخصصة 8–10 أسابيع من تثبيت التصميم. يتطلب تعديل التصميم بعد الإجازة تسعة أيام وإعادة قص الإطار في ورشتنا مقابل ثلاثة إلى أربعة أسابيع في ورشة غربية. المدتان استرشاديتان من سجلات عروض الأسعار والإنتاج لدينا للفترة 2024–2026 ويُعاد تقديرهما لكل استفسار.",
+    "pt": "Uma fachada dobrada sob medida leva 8–10 semanas a partir da definição final do projeto. Uma alteração após a liberação custa nove dias e um novo corte da estrutura em nossa oficina, contra três a quatro semanas em uma oficina ocidental. Os prazos são indicativos, extraídos dos nossos registros de orçamentos e produção de 2024–2026 e recalculados a cada consulta."
+  },
+  "blocks.67.data.text": {
+    "en": "Is there a minimum order quantity?",
+    "fr": "Y a-t-il une quantité minimale de commande ?",
+    "es": "¿Hay una cantidad mínima de pedido?",
+    "ar": "هل يوجد حد أدنى لكمية الطلب؟",
+    "pt": "Há quantidade mínima de pedido?"
+  },
+  "blocks.68.data.text": {
+    "en": "No fixed minimum is published. Scope is defined per enquiry by the bay split, the 1:1 trial-assembly junction and the erection route, and is assessed against the four documents. Enquiry-specific quantities are confirmed with the GA.",
+    "fr": "Aucun minimum fixe n’est publié. Pour chaque demande, le découpage des travées, le raccord du montage d’essai 1:1 et le parcours de montage définissent la prestation, évaluée à partir des quatre documents. Les quantités propres à la demande sont confirmées avec le GA.",
+    "es": "No se publica un mínimo fijo. En cada consulta se define el alcance según la modulación, el encuentro del montaje de prueba 1:1 y la ruta de montaje, y se evalúa con los cuatro documentos. Las cantidades concretas se confirman junto con el GA.",
+    "ar": "لا ننشر حدًا أدنى ثابتًا. يُحدّد نطاق كل استفسار بتقسيم الباكيات ونقطة الالتقاء للتجميع التجريبي 1:1 ومسار التركيب ويُقيّم وفق الوثائق الأربع. تُؤكّد كميات كل طلب مع مخطط GA.",
+    "pt": "Não publicamos um mínimo fixo. Em cada consulta, a divisão dos vãos, a junção da montagem de teste 1:1 e a rota de montagem definem o escopo, avaliado com base nos quatro documentos. As quantidades de cada pedido são confirmadas com o GA."
+  },
+  "blocks.69.data.text": {
+    "en": "When is this the wrong approach?",
+    "fr": "Dans quels cas cette approche est-elle inadaptée ?",
+    "es": "¿Cuándo resulta inadecuado este enfoque?",
+    "ar": "متى لا يناسب هذا النهج المشروع؟",
+    "pt": "Quando essa abordagem é inadequada?"
+  },
+  "blocks.70.data.text": {
+    "en": "Four scopes are declined on the first call. A GA valid only on paper, or a frame that cannot absorb the site's actual tolerance, costs more over ten years than it saves in the quotation; stating this at enquiry stage is preferable to discovering it at gate 5.",
+    "fr": "Nous écartons quatre types de demandes dès le premier échange. Sur dix ans, un GA réalisable uniquement sur papier ou un cadre incapable d’absorber les écarts réels du site coûte plus que l’économie annoncée au devis. Mieux vaut le préciser dès la consultation qu’au contrôle 5.",
+    "es": "Hay cuatro tipos de encargo que rechazamos en la primera llamada. Un GA válido solo sobre el papel o un bastidor incapaz de absorber las tolerancias reales de obra cuestan en diez años más de lo que ahorran en la oferta. Conviene advertirlo en la consulta inicial antes de descubrirlo en el control 5.",
+    "ar": "نعتذر عن أربعة أنواع من الأعمال في المكالمة الأولى. فمخطط GA الذي يصلح على الورق وحده أو الإطار الذي لا يستوعب تفاوت الموقع الفعلي يكلف على مدى عشر سنوات أكثر مما يوفره في العرض، والأفضل توضيح ذلك عند الاستفسار قبل اكتشافه في المرحلة 5.",
+    "pt": "Recusamos quatro tipos de escopo já na primeira conversa. Um GA viável apenas no papel ou uma estrutura incapaz de absorver as tolerâncias reais da obra custa mais ao longo de dez anos do que economiza no orçamento. É melhor esclarecer isso na consulta do que descobrir o problema na etapa 5."
+  },
+  "blocks.71.data.items.0.content": {
+    "en": "<b>Standard aluminium shopfront system with a proprietary glazing package</b> — a glazing contractor is the appropriate supplier for the whole package; our value lies in the custom steel and the datum discipline this scope does not require.",
+    "fr": "<b>Devanture aluminium standard avec vitrage propriétaire</b> — Un vitrier est le bon interlocuteur pour l’ensemble. Notre apport tient à l’acier sur mesure et aux méthodes de référencement que cette prestation ne demande pas.",
+    "es": "<b>Fachada comercial estándar de aluminio con sistema propio de acristalamiento</b> — El contratista de acristalamiento es el proveedor adecuado para el conjunto. Nuestra aportación es el acero a medida y el rigor en las referencias, innecesarios en este caso.",
+    "ar": "<b>نظام واجهة متجر ألومنيوم قياسي مع حزمة زجاج خاصة بالنظام</b> — مقاول الزجاج هو المورّد المناسب للحزمة كاملة، وتكمن قيمتنا في الفولاذ المخصص ودقة ضبط المراجع التي لا يتطلبها هذا النطاق.",
+    "pt": "<b>Sistema padrão de fachada de loja em alumínio com envidraçamento proprietário</b> — Uma empresa de instalação de vidros é o fornecedor indicado para o conjunto. Nossa contribuição está no aço sob medida e no controle das referências que esse escopo dispensa."
+  },
+  "blocks.71.data.items.1.content": {
+    "en": "<b>No as-built survey and no named datum authority</b> — declined, or redesign at gate 1. A frame fabricated to a design drawing converts a survey problem into a site-cut problem.",
+    "fr": "<b>Absence de relevé de l’existant et de responsable désigné pour les références</b> — Refus ou reprise des études au contrôle 1. Fabriquer sur un plan de conception transforme une lacune de relevé en recoupe sur site.",
+    "es": "<b>Sin levantamiento de obra ejecutada ni responsable de referencias designado</b> — Rechazo o rediseño en el control 1. Fabricar según un plano de diseño convierte un problema de levantamiento en otro de corte en obra.",
+    "ar": "<b>غياب الرفع الفعلي والجهة المسؤولة عن المرجع</b> — نعتذر عن العمل أو يُعاد التصميم في المرحلة 1. يحوّل تصنيع الإطار وفق رسم التصميم مشكلة الرفع إلى مشكلة قص موقعي.",
+    "pt": "<b>Sem levantamento do executado nem responsável definido pelas referências</b> — Recusa ou revisão do projeto na etapa 1. Fabricar a estrutura a partir do desenho de projeto transforma um problema de levantamento em necessidade de corte em obra."
+  },
+  "blocks.71.data.items.2.content": {
+    "en": "<b>Opening outside the ±20 mm adjustment budget with no engineered bracket</b> — declined until the main contractor supplies the deflection case and the bracket is redesigned; shimming past three packs is not an adjustment strategy.",
+    "fr": "<b>Baie hors plage de réglage de ±20 mm sans console calculée</b> — Refus jusqu’à fourniture du cas de flèche par l’entreprise générale et nouvelle étude de la console. Le réglage ne peut reposer sur plus de trois paquets de cales.",
+    "es": "<b>Hueco fuera del margen de ajuste de ±20 mm sin ménsula calculada</b> — Se rechaza hasta que el contratista principal aporte la hipótesis de flecha y se rediseñe la ménsula. Superar tres paquetes de calzos no es una estrategia de ajuste.",
+    "ar": "<b>فتحة خارج ميزانية الضبط ±20 mm دون حامل مصمم هندسيًا</b> — نعتذر حتى يقدم المقاول الرئيسي حالة الترخيم ويُعاد تصميم الحامل، فزيادة الشرائح على ثلاث حزم ليست استراتيجية ضبط.",
+    "pt": "<b>Abertura fora da faixa de ajuste de ±20 mm sem suporte dimensionado</b> — Recusada até que a empreiteira geral forneça o caso de flecha e o suporte seja reprojetado. O ajuste não deve depender de mais de três conjuntos de calços."
+  },
+  "blocks.71.data.items.3.content": {
+    "en": "<b>Seasonal campaigns changed monthly</b> — a custom folded elevation runs 8–10 weeks from frozen design; modular printed systems and a local installer are faster and cheaper.",
+    "fr": "<b>Campagnes saisonnières renouvelées chaque mois</b> — Une façade pliée sur mesure exige 8–10 semaines à compter du gel des études. Des systèmes imprimés modulaires et un poseur local sont plus rapides et économiques.",
+    "es": "<b>Campañas estacionales con cambios mensuales</b> — Una fachada plegada a medida exige 8–10 semanas desde el cierre del diseño. Los sistemas impresos modulares con instalador local son más rápidos y económicos.",
+    "ar": "<b>حملات موسمية تتغير شهريًا</b> — تحتاج الواجهة المطوية المخصصة 8–10 أسابيع من تثبيت التصميم، والأنظمة المطبوعة المعيارية مع مركّب محلي أسرع وأوفر.",
+    "pt": "<b>Campanhas sazonais com troca mensal</b> — Uma fachada dobrada sob medida leva 8–10 semanas após a definição final do projeto. Sistemas impressos modulares com instalador local são mais rápidos e econômicos."
+  },
+  "blocks.72.data.text": {
+    "en": "What is the one next step?",
+    "fr": "Quelle est la prochaine démarche ?",
+    "es": "¿Cuál es el siguiente paso?",
+    "ar": "ما الخطوة التالية؟",
+    "pt": "Qual é o próximo passo?"
+  },
+  "blocks.73.data.text": {
+    "en": "Submit the four documents as one package: the as-built survey, the glazing and interface schedule, the tolerance budget and the erection route. The response comprises the subframe GA with the A/B/C datum sheet, the 1:1 trial-assembly scope at the most visible junction, the dimension-report template and a landed cost per square metre, prior to price negotiation.",
+    "fr": "Réunir dans un même dossier les quatre documents – relevé de l’existant, tableau des vitrages et interfaces, bilan des tolérances et parcours de montage. Avant négociation du prix, la réponse comprend le GA de l’ossature secondaire avec fiche A/B/C, le périmètre du montage d’essai 1:1 au raccord le plus visible, le modèle de rapport dimensionnel et le coût rendu par mètre carré.",
+    "es": "Enviar juntos los cuatro documentos del levantamiento de obra ejecutada, cuadro de acristalamiento y encuentros, presupuesto de tolerancias y ruta de montaje. Antes de negociar el precio, la respuesta incluye el GA de la subestructura con la ficha A/B/C, el alcance del montaje de prueba 1:1 en el encuentro más visible, la plantilla de informe dimensional y el coste en destino por metro cuadrado.",
+    "ar": "قدّم الوثائق الأربع في حزمة واحدة، وهي الرفع الفعلي وجدول الزجاج ونقاط الالتقاء وميزانية التفاوتات ومسار التركيب. يشمل الرد مخطط GA للإطار الفرعي مع ورقة مراجع A/B/C ونطاق التجميع التجريبي 1:1 عند أبرز نقطة التقاء ونموذج تقرير الأبعاد وتكلفة المتر المربع واصلًا إلى الوجهة قبل التفاوض.",
+    "pt": "Envie os quatro documentos em um só pacote – levantamento do executado, quadro de vidros e interfaces, balanço de tolerâncias e rota de montagem. Antes da negociação de preço, a resposta inclui o GA da subestrutura com ficha de referências A/B/C, o escopo da montagem de teste 1:1 na junção mais visível, o modelo de relatório dimensional e o custo por metro quadrado posto no destino."
+  },
+  "blocks.74.data.text": {
+    "en": "<b>Next step:</b> <a>prepare the RFQ package</a> from those four documents and submit it through the <i>Discuss a project</i> button in the header.",
+    "fr": "<b>Étape suivante</b> – <a>préparer le dossier de demande de devis (RFQ)</a> avec ces quatre documents et l’envoyer par le bouton <i>Discuter d’un projet</i> en haut de page.",
+    "es": "<b>Siguiente paso</b> — <a>Preparar la solicitud de oferta (RFQ)</a> con esos cuatro documentos y enviarla mediante el botón <i>Consultar un proyecto</i> de la cabecera.",
+    "ar": "<b>الخطوة التالية:</b> <a>أعدّ حزمة طلب عرض السعر (RFQ)</a> من هذه الوثائق الأربع وأرسلها عبر زر <i>ناقش مشروعًا</i> في رأس الصفحة.",
+    "pt": "<b>Próximo passo</b> – <a>prepare o pacote de solicitação de cotação (RFQ)</a> com esses quatro documentos e envie-o pelo botão <i>Conversar sobre o projeto</i> no cabeçalho."
+  },
+  "blocks.76.data.text": {
+    "en": "<i>Written by Li Yuexiu (李岳秀), GUOYAO METAL facade engineering team, Foshan, Guangdong — custom architectural metalwork, steel subframes, 1:1 trial assemblies and per-bay dimension reports. Production runs under an ISO 9001-certified system in place since 2014; see the <a>workshop and company record</a>. Figures are specification targets with their measurement conditions from 2024–2026 quotation and production records, not third-party product certificates. Standards are cited by designation and the publisher's official page; test reports are requested from the responsible party and are not issued by us. We are a metal fabricator and do not certify glass, glazing systems, primary structure or sealant warranties. Brand or venue names in linked project records describe premises where our workshop fabricated or delivered metalwork, not a client endorsement. Cost and lead-time ranges are illustrative and rebuilt for each enquiry.</i>",
+    "fr": "<i>Texte de Li Yuexiu (李岳秀), équipe d’ingénierie des façades de GUOYAO METAL, Foshan, Guangdong — métallerie architecturale sur mesure, ossatures secondaires acier, montages d’essai 1:1 et rapports dimensionnels par travée. La production suit un système certifié ISO 9001 en place depuis 2014. Voir la <a>présentation de l’atelier et de l’entreprise</a>. Les valeurs sont des objectifs de spécification avec conditions de mesure issus des devis et dossiers de production 2024–2026, sans valeur de certificat produit tiers. Les normes sont citées par référence avec la page officielle de l’éditeur. Les rapports d’essai sont demandés à l’intervenant responsable et ne sont pas émis par nos soins. En tant que métallier, nous ne certifions ni le verre, ni les systèmes de vitrage, ni la structure principale, ni les garanties des mastics. Les marques ou lieux cités dans les projets liés désignent les locaux pour lesquels notre atelier a fabriqué ou livré des ouvrages métalliques, sans impliquer de recommandation du client. Les fourchettes de coûts et de délais sont indicatives et recalculées pour chaque demande.</i>",
+    "es": "<i>Por Li Yuexiu (李岳秀), equipo de ingeniería de fachadas de GUOYAO METAL, Foshan, Guangdong. Metalistería arquitectónica a medida, subestructuras de acero, montajes de prueba 1:1 e informes dimensionales por módulo. La producción se rige por un sistema certificado según ISO 9001 desde 2014. Consulte el <a>registro del taller y la empresa</a>. Las cifras son objetivos de especificación con sus condiciones de medición, procedentes de registros de ofertas y producción de 2024–2026, sin carácter de certificado de producto de terceros. Las normas se citan por su designación y la página oficial del editor. Los informes de ensayo se solicitan a la parte responsable, que se encarga de emitirlos. Fabricamos elementos metálicos y no certificamos vidrio, sistemas de acristalamiento, estructuras principales ni garantías de selladores. Los nombres de marcas o establecimientos en los proyectos enlazados identifican lugares para los que nuestro taller fabricó o entregó metalistería, sin implicar el respaldo del cliente. Los intervalos de costes y plazos son orientativos y se recalculan en cada consulta.</i>",
+    "ar": "<i>بقلم Li Yuexiu (李岳秀)، فريق هندسة الواجهات في GUOYAO METAL، Foshan، Guangdong. يختص الفريق بالأعمال المعدنية المعمارية حسب الطلب والإطارات الفولاذية الفرعية والتجميعات التجريبية 1:1 وتقارير أبعاد كل باكية. يعمل الإنتاج بنظام معتمد وفق ISO 9001 منذ 2014، راجع <a>سجل الورشة والشركة</a>. الأرقام أهداف مواصفات بشروط قياس من سجلات عروض الأسعار والإنتاج للفترة 2024–2026، ولا تمثل شهادات منتج من طرف ثالث. يُستشهد بالمعايير برمزها وصفحة الناشر الرسمية، وتُطلب تقارير الاختبار من الجهة المسؤولة ولا نصدرها نحن. نحن مصنّع معادن ولا نصادق على الزجاج أو أنظمة تركيبه أو الهيكل الرئيسي أو ضمانات مانع التسرب. تصف أسماء العلامات أو الأماكن في سجلات المشاريع المرتبطة مواقع صنّعت لها ورشتنا أعمالًا معدنية أو وردتها، ولا تعني تزكية من العميل. نطاقات التكلفة والمدة استرشادية وتُحسب لكل استفسار.</i>",
+    "pt": "<i>Texto de Li Yuexiu (李岳秀), equipe de engenharia de fachadas da GUOYAO METAL, Foshan, Guangdong — soluções metálicas arquitetônicas sob medida, subestruturas de aço, montagens de teste 1:1 e relatórios dimensionais por vão. A produção segue um sistema certificado pela ISO 9001 em vigor desde 2014. Consulte a <a>apresentação da oficina e da empresa</a>. Os valores são metas de especificação com condições de medição extraídas dos registros de orçamentos e produção de 2024–2026 e não equivalem a certificados de produto emitidos por terceiros. As normas são citadas pela designação e pela página oficial da entidade editora. Os relatórios de ensaio são solicitados ao responsável e não são emitidos por nós. Como fabricantes de componentes metálicos, não certificamos vidros, sistemas de envidraçamento, estrutura principal ou garantias de selantes. As marcas e os locais citados nos projetos vinculados identificam estabelecimentos para os quais nossa oficina fabricou ou forneceu peças metálicas, sem implicar endosso do cliente. As faixas de custos e prazos são indicativas e recalculadas a cada consulta.</i>"
+  },
+  "blocks.77.data.text": {
+    "en": "Revision record — 16 December 2026: first issue; English throughout; decision, preconditions, seven gates, failure diagnosis, FAQ and single CTA applied; official standard references verified by designation.",
+    "fr": "Historique des révisions — 16 décembre 2026, première édition, intégralement en anglais. Décision, prérequis, sept contrôles, diagnostic des défauts, FAQ et appel à l’action unique (CTA) mis en place. Références officielles des normes vérifiées par désignation.",
+    "es": "Historial de revisiones — 16 de diciembre de 2026. Primera edición íntegramente en inglés. Se incorporaron la decisión, los requisitos previos, siete controles, diagnóstico de fallos, preguntas frecuentes y una única llamada a la acción (CTA). Se verificaron las referencias oficiales de las normas por su designación.",
+    "ar": "سجل المراجعات — 16 ديسمبر 2026: الإصدار الأول بالإنجليزية بالكامل، وشمل القرار والمتطلبات المسبقة والمراحل السبع وتشخيص الإخفاق والأسئلة الشائعة (FAQ) ودعوة واحدة لاتخاذ إجراء (CTA)، مع التحقق من المراجع الرسمية للمعايير برموزها.",
+    "pt": "Histórico de revisões — 16 de dezembro de 2026, primeira edição integralmente em inglês. Inclusão da decisão, dos pré-requisitos, das sete etapas, do diagnóstico de falhas, das perguntas frequentes (FAQ) e de uma única chamada para ação (CTA). Referências oficiais das normas verificadas pela designação."
+  }
+}

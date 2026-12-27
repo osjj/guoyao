@@ -1,0 +1,163 @@
+{
+  "blocks.0.data.text": {
+    "en": "A material schedule for a commercial interior can include a display case, the framing behind it and several door or counter edges. These components may have different exposure, forming and maintenance requirements even when the surfaces appear to match. List the components by location and function, then choose the substrate, surface finish and any decorative coating for each. This makes competing bids easier to compare and shows where an alternative requires design approval.",
+    "fr": "Le tableau des matériaux d’un intérieur commercial peut réunir une vitrine, son ossature arrière et plusieurs chants de portes ou de comptoirs. Même d’aspect identique, ces éléments peuvent différer par leur exposition, leur formage et leurs besoins d’entretien. Les classer par emplacement et fonction, puis choisir pour chacun le support, la finition et l’éventuel revêtement décoratif. Cette méthode facilite la comparaison des offres et signale les variantes nécessitant l’accord du concepteur.",
+    "es": "El cuadro de materiales de un interior comercial puede incluir una vitrina, el bastidor posterior y varios cantos de puertas o mostradores. Aunque sus superficies parezcan iguales, estos componentes pueden tener requisitos distintos de exposición, conformado y mantenimiento. Enumérelos por ubicación y función y elija para cada uno el soporte, el acabado superficial y cualquier recubrimiento decorativo. Así se comparan mejor las ofertas y se identifica cuándo una alternativa necesita aprobación de diseño.",
+    "ar": "قد يضم جدول مواد لفراغ تجاري داخلي خزانة عرض والإطار خلفها وعدة حواف لأبواب أو مناضد. قد تختلف متطلبات هذه المكونات من حيث التعرض والتشكيل والصيانة وإن بدت أسطحها متطابقة. رتّب المكونات حسب الموقع والوظيفة، ثم اختر الركيزة وتشطيب السطح وأي طلاء زخرفي لكل منها. يسهّل ذلك مقارنة العروض ويبيّن المواضع التي يتطلب فيها البديل اعتمادًا تصميميًا.",
+    "pt": "Uma lista de materiais para interiores comerciais pode incluir uma vitrine, a estrutura por trás dela e várias bordas de portas ou balcões. Esses componentes podem ter requisitos diferentes de exposição, conformação e manutenção mesmo quando as superfícies parecem iguais. Liste os componentes por localização e função e escolha para cada um o substrato, o acabamento superficial e o eventual revestimento decorativo. Isso facilita a comparação de propostas e indica quando uma alternativa exige aprovação do projetista."
+  },
+  "blocks.1.data.text": {
+    "en": "Screen 304 and 316L by exposure before pricing",
+    "fr": "Comparer 304 et 316L selon l’exposition avant de chiffrer",
+    "es": "Evalúe 304 y 316L según la exposición antes de pedir precios",
+    "ar": "قيّم 304 و316L وفق ظروف التعرض قبل التسعير",
+    "pt": "Avalie a exposição antes de cotar 304 e 316L"
+  },
+  "blocks.2.data.text": {
+    "en": "Type 304 is a useful option to evaluate for many dry, regularly cleaned interior components. The 316 family adds molybdenum, which improves resistance to chloride attack compared with 304. The L in 316L denotes low carbon, a useful distinction when assessing corrosion at welded joints. The project specifier still needs to account for the environment and fabrication method when choosing a grade. <a>International Molybdenum Association stainless steel FAQ</a>",
+    "fr": "La nuance 304 mérite examen pour de nombreux éléments intérieurs au sec et régulièrement nettoyés. La famille 316 contient aussi du molybdène, qui améliore la résistance aux chlorures par rapport au 304. Le L de 316L indique une faible teneur en carbone, distinction utile pour évaluer la corrosion des joints soudés. Le prescripteur doit aussi tenir compte du milieu et du procédé de fabrication dans le choix de la nuance. <a>FAQ sur les inox de l’International Molybdenum Association</a>",
+    "es": "El tipo 304 merece considerarse para numerosos componentes interiores secos de limpieza habitual. La familia 316 incorpora molibdeno, que mejora la resistencia al ataque de cloruros respecto al 304. La L de 316L indica bajo contenido de carbono, una distinción útil al evaluar la corrosión en juntas soldadas. Al elegir el grado, el responsable de la especificación del proyecto también debe considerar el entorno y el método de fabricación. <a>Preguntas frecuentes sobre acero inoxidable de la International Molybdenum Association</a>",
+    "ar": "الصنف 304 خيار يستحق التقييم لكثير من المكونات الداخلية الجافة التي تُنظف بانتظام. تحتوي عائلة 316 على الموليبدينوم الذي يحسّن مقاومة تأثير الكلوريدات مقارنةً بـ304. يشير الحرف L في 316L إلى انخفاض الكربون، وهو تمييز مفيد عند تقييم التآكل بالوصلات الملحومة. ويظل على واضع مواصفات المشروع مراعاة البيئة وطريقة التصنيع عند اختيار الصنف. <a>الأسئلة الشائعة (FAQ) عن الفولاذ المقاوم للصدأ لدى International Molybdenum Association</a>",
+    "pt": "Vale avaliar o tipo 304 para muitos componentes internos secos e limpos regularmente. A família 316 incorpora molibdênio, que aumenta a resistência ao ataque de cloretos em comparação ao 304. O L em 316L indica baixo teor de carbono, distinção útil para avaliar a corrosão em juntas soldadas. O responsável pela especificação ainda deve considerar o ambiente e o método de fabricação ao escolher o tipo de aço. <a>Perguntas frequentes da International Molybdenum Association sobre aço inox</a>"
+  },
+  "blocks.3.data.text": {
+    "en": "Start the exposure review by marking each part of the assembly. A sheltered vestibule near salt spray or deicing salts may collect deposits where rain never rinses the metal. Ask how the window line, joints and fasteners can be cleaned. Drainage, crevices, the finish and maintenance also affect performance. For severe or uncertain exposure, ask the project specifier to review suitable grades before accepting an alternate. <a>IMOA site and design evaluation guide</a>",
+    "fr": "Commencer l’étude d’exposition en repérant chaque pièce de l’ensemble. Dans un vestibule abrité proche d’embruns ou de sels de déverglaçage, les dépôts peuvent s’accumuler aux endroits que la pluie ne rince jamais. Vérifier les possibilités de nettoyage du pourtour des vitrages, des joints et des fixations. Le drainage, les interstices, la finition et l’entretien influent aussi sur la tenue. En cas d’exposition sévère ou incertaine, faire examiner les nuances adaptées par le prescripteur avant d’accepter une variante. <a>Guide IMOA d’évaluation du site et de la conception</a>",
+    "es": "Comience el análisis de exposición marcando cada pieza del conjunto. En un vestíbulo protegido próximo a aerosoles marinos o sales de deshielo pueden acumularse depósitos donde la lluvia nunca lava el metal. Pregunte cómo se limpiarán la línea de ventanas, las juntas y las fijaciones. También influyen el drenaje, los intersticios, el acabado y el mantenimiento. Ante una exposición severa o incierta, pida al responsable de la especificación que revise los grados adecuados antes de aceptar una alternativa. <a>Guía de evaluación del emplazamiento y del diseño de IMOA</a>",
+    "ar": "ابدأ مراجعة التعرض بتحديد كل جزء من التجميعة. قد تتراكم الرواسب في دهليز محمي قرب الرذاذ الملحي أو أملاح إذابة الجليد حيث لا يغسل المطر المعدن أبدًا. اسأل عن إمكانية تنظيف خط النافذة والوصلات والمثبتات. يؤثر الصرف والشقوق والتشطيب والصيانة أيضًا في الأداء. عند التعرض الشديد أو غير المؤكد اطلب من واضع المواصفات مراجعة الأصناف المناسبة قبل قبول البديل. <a>دليل IMOA لتقييم الموقع والتصميم</a>",
+    "pt": "Comece a avaliação da exposição marcando cada parte do conjunto. Em um vestíbulo coberto próximo à névoa salina ou a sais de degelo, podem se acumular depósitos onde a chuva nunca lava o metal. Pergunte como limpar a linha das janelas, juntas e fixadores. Drenagem, frestas, acabamento e manutenção também afetam o desempenho. Para exposição severa ou incerta, peça ao especificador do projeto que analise os tipos adequados antes de aceitar uma alternativa. <a>Guia da IMOA para avaliação do local e do projeto</a>"
+  },
+  "blocks.4.data.caption": {
+    "en": "Curved stainless steel column shells standing near vertical inspection lights during a workshop trial",
+    "fr": "Coques de colonne en inox cintré dressées près de lampes verticales de contrôle lors d’un essai en atelier",
+    "es": "Envolventes curvas de columna de acero inoxidable junto a luces verticales de inspección durante una prueba en taller",
+    "ar": "أغلفة أعمدة منحنية من الفولاذ المقاوم للصدأ منتصبة قرب أضواء فحص رأسية أثناء تجربة الورشة",
+    "pt": "Revestimentos curvos de coluna em aço inox de pé junto a luminárias verticais de inspeção durante um ensaio na oficina"
+  },
+  "blocks.5.data.text": {
+    "en": "Review welds and fixings as separate line items",
+    "fr": "Examiner les soudures et fixations sur des lignes distinctes",
+    "es": "Revise las soldaduras y las fijaciones como partidas independientes",
+    "ar": "راجع اللحامات والمثبتات كبنود مستقلة",
+    "pt": "Avalie soldas e fixações em itens separados"
+  },
+  "blocks.6.data.text": {
+    "en": "Include the base metal and finish around exposed welds, concealed brackets and fasteners in the bid schedule. Ask how the supplier will handle weld heat tint, surface contamination and any required post-weld treatment. Specify the documentation needed to verify the delivered grade. A bracket photograph is useful for discussing the junction and access for finishing.",
+    "fr": "Inclure au bordereau de consultation le métal de base et la finition autour des soudures visibles, des consoles cachées et des fixations. Demander comment le fournisseur traitera les colorations thermiques de soudage, la contamination de surface et les traitements requis après soudage. Préciser les documents nécessaires pour vérifier la nuance livrée. Une photo de console aide à discuter du raccord et de l’accès pour les finitions.",
+    "es": "Incluya en el cuadro de oferta el metal base y el acabado en torno a soldaduras vistas, ménsulas ocultas y fijaciones. Pregunte cómo tratará el proveedor la coloración térmica de la soldadura, la contaminación superficial y los tratamientos posteriores necesarios. Especifique la documentación para verificar el grado suministrado. Una foto de la ménsula ayuda a estudiar el encuentro y el acceso para realizar el acabado.",
+    "ar": "أدرج في جدول العرض المعدن الأساسي والتشطيب حول اللحامات المكشوفة والحوامل المخفية والمثبتات. اسأل عن كيفية معالجة المورّد للتلون الحراري للحام وتلوث السطح وأي معالجة لازمة بعد اللحام. حدّد الوثائق اللازمة للتحقق من الصنف المورّد. تفيد صورة الحامل في مناقشة الوصلة وإمكانية الوصول للتشطيب.",
+    "pt": "Inclua na planilha de cotação o metal de base e o acabamento junto às soldas expostas, os suportes ocultos e os fixadores. Pergunte como o fornecedor tratará a coloração térmica da solda, a contaminação superficial e eventuais tratamentos pós-soldagem. Especifique a documentação necessária para verificar o tipo de aço entregue. Uma foto do suporte ajuda a discutir o encontro e o acesso para acabamento."
+  },
+  "blocks.7.data.caption": {
+    "en": "Round tubular handrail bracket joined to the underside of a metal rail",
+    "fr": "Console tubulaire ronde de main courante assemblée sous une lisse métallique",
+    "es": "Ménsula tubular redonda de pasamanos unida a la cara inferior de un perfil metálico",
+    "ar": "حامل أنبوبي دائري لمسند يد متصل بباطن المسند المعدني",
+    "pt": "Suporte tubular redondo de corrimão unido à face inferior de um perfil metálico"
+  },
+  "blocks.8.data.text": {
+    "en": "Choose the copper alloy and expected appearance over time",
+    "fr": "Choisir l’alliage de cuivre et l’aspect souhaité dans le temps",
+    "es": "Elija la aleación de cobre y el aspecto esperado con el tiempo",
+    "ar": "اختر سبيكة النحاس والمظهر المتوقع بمرور الوقت",
+    "pt": "Escolha a liga de cobre e a aparência esperada ao longo do tempo"
+  },
+  "blocks.9.data.text": {
+    "en": "Brass and bronze are families of copper alloys. In architectural usage, a product sold with a bronze appearance may be a copper alloy, a patinated surface or a finish applied to another metal. Ask bidders for the specific alloy designation and component form before comparing them. For a rail or hardware item, the approved alloy also needs to suit the forming, joining and service requirements. <a>Copper Development Association architectural handbook</a>",
+    "fr": "Laitons et bronzes sont des familles d’alliages de cuivre. En architecture, un produit vendu comme étant d’aspect bronze peut être un alliage de cuivre, une surface patinée ou une finition sur un autre métal. Avant de comparer les offres, demander la désignation exacte de l’alliage et la forme du composant. Pour une main courante ou une quincaillerie, l’alliage retenu doit aussi répondre aux exigences de formage, d’assemblage et d’usage. <a>Manuel d’architecture de la Copper Development Association</a>",
+    "es": "El latón y el bronce son familias de aleaciones de cobre. En arquitectura, un producto vendido con aspecto de bronce puede ser una aleación de cobre, una superficie patinada o un acabado aplicado sobre otro metal. Antes de comparar ofertas, pida la designación exacta de la aleación y el formato del componente. En pasamanos o herrajes, la aleación aprobada también debe adaptarse a los requisitos de conformado, unión y servicio. <a>Manual de arquitectura de la Copper Development Association</a>",
+    "ar": "النحاس الأصفر والبرونز عائلتان من سبائك النحاس. في الاستخدام المعماري قد يكون المنتج المباع بمظهر برونزي سبيكة نحاسية أو سطحًا معتّقًا أو تشطيبًا مطبقًا على معدن آخر. اطلب من المتنافسين تسمية السبيكة المحددة وشكل المكوّن قبل المقارنة. للمساند أو الإكسسوارات يجب أن تناسب السبيكة المعتمدة أيضًا متطلبات التشكيل والوصل والخدمة. <a>الدليل المعماري لجمعية Copper Development Association</a>",
+    "pt": "Latão e bronze são famílias de ligas de cobre. Em arquitetura, um produto vendido com aparência de bronze pode ser uma liga de cobre, uma superfície patinada ou um acabamento aplicado sobre outro metal. Antes de comparar propostas, peça a designação específica da liga e a forma do componente. Para um corrimão ou uma ferragem, a liga aprovada também deve atender às exigências de conformação, união e uso. <a>Manual de arquitetura da Copper Development Association</a>"
+  },
+  "blocks.10.data.text": {
+    "en": "A brass vitrine and a brass-toned stainless fixture can both suit a warm colour brief. The review should include what will happen at corners, handled surfaces and repair areas over time. If the design calls for brass to age visibly, agree an appearance range and maintenance routine. For a protected tone, review the clear coat, touch-up process and expected renewal with the supplier. <a>Copper Development Association architectural handbook</a>",
+    "fr": "Une vitrine en laiton et un agencement inox ton laiton peuvent tous deux répondre à une demande de couleur chaude. Examiner l’évolution des angles, des surfaces manipulées et des zones réparées. Si le laiton doit vieillir visiblement, convenir d’une plage d’aspects et d’un entretien courant. Pour une teinte protégée, examiner avec le fournisseur le vernis transparent, le procédé de retouche et le renouvellement prévu. <a>Manuel d’architecture de la Copper Development Association</a>",
+    "es": "Tanto una vitrina de latón como un mueble de inoxidable en tono latón pueden responder a un diseño de colores cálidos. Revise cómo evolucionarán las esquinas, superficies de contacto y zonas reparadas. Si se desea que el latón envejezca de forma visible, acuerde un intervalo de aspecto admisible y una rutina de mantenimiento. Para conservar el tono protegido, revise con el proveedor la capa transparente, el procedimiento de retoque y la renovación prevista. <a>Manual de arquitectura de la Copper Development Association</a>",
+    "ar": "قد تحقق خزانة نحاس أصفر وتجهيزة من فولاذ مقاوم للصدأ بلون النحاس الأصفر مطلب اللون الدافئ معًا. ينبغي أن تشمل المراجعة ما سيطرأ مع الوقت على الأركان والأسطح التي تُلمس ومناطق الإصلاح. إذا تطلب التصميم ظهور علامات العتق على النحاس الأصفر فاتفق على نطاق للمظهر ونظام صيانة. ولحماية درجة اللون راجع الطبقة الشفافة وإجراء الترميم والتجديد المتوقع مع المورّد. <a>الدليل المعماري لجمعية Copper Development Association</a>",
+    "pt": "Tanto uma vitrine de latão quanto uma peça de inox em tom de latão podem atender a um projeto de cores quentes. A avaliação deve considerar o que acontecerá com cantos, superfícies de contato e áreas de reparo ao longo do tempo. Se o projeto prevê envelhecimento aparente do latão, combine uma faixa de aparência e uma rotina de manutenção. Para preservar o tom, avalie com o fornecedor a camada transparente, os retoques e a renovação prevista. <a>Manual de arquitetura da Copper Development Association</a>"
+  },
+  "blocks.11.data.caption": {
+    "en": "Hammered brass trim meeting the glass line at a mitered display case corner",
+    "fr": "Profil en laiton martelé rejoignant la ligne du vitrage à l’angle en onglet d’une vitrine",
+    "es": "Remate de latón martillado que se encuentra con la línea del vidrio en la esquina a inglete de una vitrina",
+    "ar": "حلية من النحاس الأصفر المطروق تلتقي بخط الزجاج عند ركن مشطوف لخزانة عرض",
+    "pt": "Arremate de latão martelado junto à linha do vidro no canto em meia-esquadria de uma vitrine"
+  },
+  "blocks.12.data.text": {
+    "en": "Evaluate PVD as a coating option",
+    "fr": "Évaluer l’option d’un dépôt PVD",
+    "es": "Evalúe el PVD como opción de recubrimiento",
+    "ar": "قيّم PVD كخيار للطلاء",
+    "pt": "Avalie o PVD como opção de revestimento"
+  },
+  "blocks.13.data.text": {
+    "en": "Physical vapour deposition (PVD) can give stainless steel a bronze or brass tone while allowing the underlying texture to show. Ask the supplier to identify the base grade and finish, where the coating is applied in the sequence and the practical replacement plan for scratched faces. Where salt or pollution is a concern, assess the stainless grade independently. <a>IMOA guidance on coloured stainless steel</a>",
+    "fr": "Le dépôt physique en phase vapeur (PVD) peut donner à l’inox une teinte bronze ou laiton en laissant apparaître la texture sous-jacente. Demander au fournisseur de préciser la nuance et la finition de base, le moment du dépôt dans la fabrication et les modalités concrètes de remplacement des faces rayées. Si le sel ou la pollution pose problème, évaluer séparément la nuance d’inox. <a>Conseils de l’IMOA sur les inox colorés</a>",
+    "es": "La deposición física de vapor (PVD) puede dar al inoxidable un tono bronce o latón dejando visible la textura inferior. Pida al proveedor que identifique el grado y el acabado de la base, cuándo se aplica el recubrimiento en el proceso y cómo se sustituirán en la práctica las caras rayadas. Si preocupan la sal o la contaminación, evalúe el grado de inoxidable de forma independiente. <a>Guía de IMOA sobre acero inoxidable coloreado</a>",
+    "ar": "يمكن للترسيب الفيزيائي للبخار (PVD) إضفاء لون برونزي أو نحاسي أصفر على الفولاذ المقاوم للصدأ مع إبقاء النسيج تحته ظاهرًا. اطلب من المورّد تحديد صنف الأساس وتشطيبه ومرحلة تطبيق الطلاء وخطة عملية لاستبدال الأوجه المخدوشة. عند القلق من الأملاح أو التلوث قيّم صنف الفولاذ المقاوم للصدأ مستقلًا. <a>إرشادات IMOA بشأن الفولاذ المقاوم للصدأ الملوّن</a>",
+    "pt": "A deposição física de vapor (PVD) pode dar ao aço inox um tom de bronze ou latão mantendo a textura de base visível. Peça ao fornecedor que identifique o tipo de aço e o acabamento de base, em que etapa aplica o revestimento e como substituirá na prática as faces riscadas. Quando o sal ou a poluição preocuparem, avalie o tipo de inox separadamente. <a>Orientações da IMOA sobre aço inox colorido</a>"
+  },
+  "blocks.14.data.caption": {
+    "en": "Fluted champagne-brass counter with a formed return and fitted dark top",
+    "fr": "Comptoir cannelé laiton champagne à retour formé et plateau sombre ajusté",
+    "es": "Mostrador acanalado de latón champán con retorno conformado y encimera oscura instalada",
+    "ar": "منضدة مخددة بلون النحاس الأصفر الشمبانيا بردّة مشكّلة وسطح داكن مركّب",
+    "pt": "Balcão canelado de latão champanhe com retorno conformado e tampo escuro ajustado"
+  },
+  "blocks.15.data.text": {
+    "en": "Check the bill of materials before awarding the package",
+    "fr": "Vérifier la nomenclature avant d’attribuer le lot",
+    "es": "Compruebe la lista de materiales antes de adjudicar",
+    "ar": "راجع قائمة المواد قبل ترسية الأعمال",
+    "pt": "Confira a lista de materiais antes da contratação"
+  },
+  "blocks.16.data.items.0": {
+    "en": "Locate each visible facing, bracket, fastener and concealed frame by drawing reference.",
+    "fr": "Repérer chaque parement visible, console, fixation et cadre dissimulé par référence au plan.",
+    "es": "Localice mediante referencia al plano cada cara vista, ménsula, fijación y bastidor oculto.",
+    "ar": "حدّد موضع كل وجه ظاهر وحامل ومثبت وإطار مخفي بمرجع الرسم.",
+    "pt": "Localize por referência ao desenho cada revestimento aparente, suporte, fixador e estrutura oculta."
+  },
+  "blocks.16.data.items.1": {
+    "en": "List the requested grade or alloy designation and the thickness or section separately from the visual finish.",
+    "fr": "Distinguer la nuance ou désignation d’alliage et l’épaisseur ou la section de la finition visuelle.",
+    "es": "Indique el grado o la designación de aleación solicitados y el espesor o sección por separado del acabado visual.",
+    "ar": "اذكر الصنف المطلوب أو تسمية السبيكة والسماكة أو القطاع منفصلة عن التشطيب المرئي.",
+    "pt": "Liste a designação do tipo de aço ou da liga solicitada e a espessura ou seção separadamente do acabamento visual."
+  },
+  "blocks.16.data.items.2": {
+    "en": "Identify salt exposure, wet crevices and dissimilar-metal interfaces for the specifier to assess.",
+    "fr": "Signaler au prescripteur l’exposition saline, les interstices humides et les interfaces entre métaux différents.",
+    "es": "Identifique la exposición a sales, los intersticios húmedos y los contactos entre metales distintos para que los evalúe el responsable de la especificación.",
+    "ar": "حدّد التعرض للأملاح والشقوق الرطبة ونقاط التقاء المعادن المختلفة ليقيّمها واضع المواصفات.",
+    "pt": "Identifique exposição ao sal, frestas úmidas e contatos entre metais diferentes para avaliação pelo especificador."
+  },
+  "blocks.16.data.items.3": {
+    "en": "Ask for material documentation and a formed finish sample with an exposed joint.",
+    "fr": "Demander les documents matière et un témoin de finition formé avec joint apparent.",
+    "es": "Pida documentación de materiales y una muestra de acabado conformada con una junta vista.",
+    "ar": "اطلب وثائق المواد وعينة تشطيب مشكّلة بوصلة مكشوفة.",
+    "pt": "Solicite a documentação dos materiais e uma amostra conformada do acabamento com uma junta aparente."
+  },
+  "blocks.16.data.items.4": {
+    "en": "Require each alternate to describe where the metal, colour system, service assumptions or maintenance provisions change.",
+    "fr": "Exiger pour chaque variante le détail des modifications du métal, du système de coloration, des hypothèses d’usage ou des dispositions d’entretien.",
+    "es": "Exija que cada alternativa indique dónde cambian el metal, el sistema de color, las hipótesis de servicio o las previsiones de mantenimiento.",
+    "ar": "اشترط أن يوضح كل بديل مواضع تغير المعدن أو نظام اللون أو افتراضات الخدمة أو ترتيبات الصيانة.",
+    "pt": "Exija que cada alternativa descreva onde mudam o metal, o sistema de cor, as premissas de uso ou as medidas de manutenção."
+  },
+  "blocks.17.data.caption": {
+    "en": "Fabricated facade subframe supported across workshop stands before cladding",
+    "fr": "Ossature secondaire de façade fabriquée et posée sur des supports d’atelier avant habillage",
+    "es": "Subestructura de fachada fabricada y apoyada en caballetes de taller antes del revestimiento",
+    "ar": "إطار واجهة فرعي مصنّع يستند إلى حوامل الورشة قبل الكسوة",
+    "pt": "Subestrutura de fachada fabricada e apoiada em cavaletes na oficina antes da aplicação do revestimento"
+  },
+  "blocks.18.data.text": {
+    "en": "For fabrication scope and reference assemblies, see <a>storefronts and facades</a>, <a>curved architectural cladding</a> or <a>display vitrines and hospitality FF&amp;E</a>. Bring the material schedule, exposure conditions and a marked-up elevation to the quotation review.",
+    "fr": "Pour les prestations de fabrication et les assemblages de référence, voir les <a>devantures et façades</a>, les <a>habillages architecturaux cintrés</a> ou les <a>vitrines et le mobilier hôtelier FF&amp;E</a>. Apporter au rendez-vous de chiffrage le tableau des matériaux, les conditions d’exposition et une élévation annotée.",
+    "es": "Para consultar el alcance de fabricación y conjuntos de referencia, vea <a>frentes comerciales y fachadas</a>, <a>revestimientos arquitectónicos curvos</a> o <a>vitrinas y equipamiento FF&amp;E para hostelería</a>. Lleve a la revisión de oferta el cuadro de materiales, las condiciones de exposición y un alzado anotado.",
+    "ar": "لنطاق التصنيع والتجميعات المرجعية راجع <a>مداخل المتاجر والواجهات</a> أو <a>الكسوات المعمارية المنحنية</a> أو <a>خزائن العرض وأثاث وتجهيزات الضيافة FF&amp;E</a>. أحضر جدول المواد وظروف التعرض وواجهة مشروحة إلى مراجعة عرض السعر.",
+    "pt": "Para conhecer o escopo de fabricação e conjuntos de referência, consulte <a>frentes de loja e fachadas</a>, <a>revestimentos arquitetônicos curvos</a> ou <a>vitrines e mobiliário, acessórios e equipamentos de hotelaria (FF&amp;E)</a>. Leve a lista de materiais, as condições de exposição e uma elevação anotada para a análise da cotação."
+  }
+}

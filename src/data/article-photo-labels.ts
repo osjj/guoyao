@@ -1,3 +1,16 @@
+import type { Locale, TranslatedLocale } from "@/i18n/routing";
+
+const translations: Record<string, Record<TranslatedLocale, string>> = {
+  "Soffit": { fr: "Sous-face", es: "Intradós", ar: "السطح السفلي", pt: "Face inferior" },
+  "Side fascia": { fr: "Bandeau", es: "Faldón", ar: "الشريط الجانبي", pt: "Faixa lateral" },
+  "Joint line": { fr: "Joint", es: "Junta", ar: "خط الفاصل", pt: "Junta" },
+  "End pod": { fr: "Embout", es: "Remate", ar: "النهاية المنحنية", pt: "Extremidade" },
+};
+
+export function photoLabel(locale: Locale, text: string) {
+  return locale === "en" ? text : translations[text]?.[locale] ?? text;
+}
+
 // Coordinates are relative to the uncropped frame. A replacement photo gets no labels by default.
 type PhotoLabel = { text: string; x: number; y: number; alignLeft?: boolean };
 type AnnotatedPhoto = { width: number; height: number; labels: PhotoLabel[] };

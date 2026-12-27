@@ -10,7 +10,7 @@ type PageMetadata = {
   locale?: Locale;
 };
 
-const graphLocales: Record<Locale, string> = {
+export const graphLocales: Record<Locale, string> = {
   en: "en_US", fr: "fr_FR", es: "es_ES", ar: "ar_SA", pt: "pt_BR",
 };
 

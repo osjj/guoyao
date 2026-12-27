@@ -1,0 +1,604 @@
+{
+  "conclusion": {
+    "en": "A helical stair brings the steel structure, guard, handrail and stone into one continuous line through the interior. For an initial fabrication review, send coordinated CAD or PDF drawings with the floor levels, opening and landing geometry, preferred finishes and any restrictions on site access or lifting.",
+    "fr": "Un escalier hélicoïdal réunit l’ossature acier, le garde-corps, la main courante et la pierre en une ligne continue dans l’espace intérieur. Pour une première étude de fabrication, envoyez des plans CAD ou PDF coordonnés précisant niveaux des sols, géométrie de la trémie et des paliers, finitions souhaitées et contraintes d’accès ou de levage sur site.",
+    "es": "Una escalera helicoidal integra estructura de acero, barandilla, pasamanos y piedra en una línea continua que recorre el interior. Para una primera revisión de fabricación, envíe planos coordinados en CAD o PDF con cotas de planta, geometría del hueco y del descansillo, acabados preferidos y restricciones de acceso a obra o izado.",
+    "ar": "يجمع السلم الحلزوني الهيكل الفولاذي والحاجز ومسند اليد والحجر في خط متصل عبر الفراغ الداخلي. للمراجعة الأولية للتصنيع أرسل رسومات منسّقة بصيغة CAD أو PDF تبيّن مناسيب الطوابق وهندسة الفتحة والبسطة والتشطيبات المفضلة وأي قيود على دخول الموقع أو الرفع.",
+    "pt": "Uma escada helicoidal reúne estrutura de aço, guarda-corpo, corrimão e pedra numa linha contínua pelo ambiente interno. Para uma análise inicial de fabricação, envie desenhos compatibilizados em CAD ou PDF com níveis dos pisos, geometria do vão e do patamar, acabamentos preferidos e eventuais restrições de acesso ou içamento na obra."
+  },
+  "introduction": {
+    "en": "A helical feature stair rises through a commercial interior, its dark stringer and handrail set against mirror-finished stainless steel balusters and black stone treads. Site photographs record the exposed curved steel during erection and the assembled stair near the end of fit-out. Close views show the starter treads, the rail’s scroll-shaped end and the balustrade against the faceted mirrored wall.",
+    "fr": "Un escalier hélicoïdal sculptural s’élève dans un intérieur commercial. Son limon et sa main courante sombres se détachent sur les balustres en inox miroir et les marches en pierre noire. Les photos de chantier montrent l’acier cintré apparent au montage puis l’escalier assemblé en fin d’agencement. Les gros plans présentent les marches de départ, la volute de la main courante et le garde-corps devant le mur de miroirs à facettes.",
+    "es": "Una escalera helicoidal escultórica asciende por un interior comercial. Su zanca y su pasamanos oscuros contrastan con los balaustres de acero inoxidable acabado espejo y los peldaños de piedra negra. Las fotos de obra documentan el acero curvo expuesto durante el montaje y la escalera ensamblada casi al final del acondicionamiento. Los detalles muestran los peldaños de arranque, el extremo en voluta del pasamanos y la barandilla ante la pared de espejos facetados.",
+    "ar": "يرتفع سلم حلزوني مميز في فراغ تجاري داخلي، وتبرز كمرته الجانبية ومسنده الداكنان أمام قوائم درابزين من الفولاذ المقاوم للصدأ بتشطيب مرآتي ونائمات من الحجر الأسود. توثّق صور الموقع الفولاذ المنحني المكشوف أثناء التركيب والسلم المجمّع قرب نهاية التجهيز. وتُظهر اللقطات القريبة الدرجات الأولى ونهاية المسند الملتفة والدرابزين أمام جدار المرايا متعدد الأوجه.",
+    "pt": "Uma escada helicoidal se destaca no interior de um espaço comercial. A longarina e o corrimão escuros contrastam com os balaústres de aço inox espelhado e os degraus de pedra preta. As fotografias da obra registram o aço curvado exposto durante a montagem e a escada montada perto do fim dos trabalhos de interiores. As fotos de perto mostram os degraus de partida, a ponta do corrimão em voluta e o guarda-corpo diante da parede de espelhos facetados."
+  },
+  "relatedLinks.0.label": {
+    "en": "Double-curved fluted escalator cladding",
+    "fr": "Habillage cannelé d’escalier mécanique à double courbure",
+    "es": "Revestimiento acanalado de doble curvatura para escalera mecánica",
+    "ar": "كسوة سلم متحرك مخددة مزدوجة الانحناء",
+    "pt": "Revestimento canelado de dupla curvatura para escada rolante"
+  },
+  "relatedLinks.1.label": {
+    "en": "Metalwork welding and quality control",
+    "fr": "Soudage et contrôle qualité en métallerie",
+    "es": "Soldadura y control de calidad en metalistería",
+    "ar": "لحام الأعمال المعدنية وضبط الجودة",
+    "pt": "Soldagem e controle de qualidade em metalurgia"
+  },
+  "relatedLinks.2.label": {
+    "en": "Metalwork assembly and fit-out",
+    "fr": "Assemblage et agencement métalliques",
+    "es": "Ensamblaje e instalación de metalistería",
+    "ar": "تجميع الأعمال المعدنية وتركيبها",
+    "pt": "Montagem e instalação de elementos metálicos"
+  },
+  "sections.0.navLabel": {
+    "en": "Project Scope",
+    "fr": "Périmètre du projet",
+    "es": "Alcance del proyecto",
+    "ar": "نطاق المشروع",
+    "pt": "Escopo do projeto"
+  },
+  "sections.0.paragraphs.0": {
+    "en": "The record covers the curved steel flights, the balustrade and its continuous dark handrail, and the adjoining stone treads. The flights curve around an open well and meet a landing, where the rail links the different slopes in a continuous profile.",
+    "fr": "Le dossier couvre les volées cintrées en acier, le garde-corps avec sa main courante sombre continue et les marches de pierre attenantes. Les volées s’enroulent autour d’un jour ouvert et rejoignent un palier où la main courante relie les différentes pentes en un profil continu.",
+    "es": "El registro abarca los tramos curvos de acero, la barandilla con pasamanos oscuro continuo y los peldaños de piedra contiguos. Los tramos giran alrededor de un ojo abierto y llegan a un descansillo, donde el pasamanos enlaza las distintas pendientes con un perfil continuo.",
+    "ar": "يشمل السجل قلبات السلم الفولاذية المنحنية والدرابزين بمسنده الداكن المستمر والنائمات الحجرية المجاورة. تلتف القلبات حول بئر مفتوحة وتلتقي ببسطة يصل عندها المسند بين الميول المختلفة بقطاع متصل.",
+    "pt": "O registro abrange os lances curvos de aço, o guarda-corpo com corrimão escuro contínuo e os degraus de pedra adjacentes. Os lances contornam um vão aberto e encontram um patamar, onde o corrimão une as diferentes inclinações num perfil contínuo."
+  },
+  "sections.0.table.caption": {
+    "en": "Stair components and visible fit-out interfaces",
+    "fr": "Composants de l’escalier et interfaces visibles d’agencement",
+    "es": "Componentes de la escalera y encuentros vistos de los acabados",
+    "ar": "مكونات السلم ونقاط التقاء التشطيبات الظاهرة",
+    "pt": "Componentes da escada e encontros visíveis dos acabamentos"
+  },
+  "sections.0.table.headings.0": {
+    "en": "Component",
+    "fr": "Composant",
+    "es": "Componente",
+    "ar": "المكوّن",
+    "pt": "Componente"
+  },
+  "sections.0.table.headings.1": {
+    "en": "Base Material & Finish",
+    "fr": "Matériau de base et finition",
+    "es": "Material base y acabado",
+    "ar": "المادة الأساسية والتشطيب",
+    "pt": "Material de base e acabamento"
+  },
+  "sections.0.table.headings.2": {
+    "en": "Key Control Focus",
+    "fr": "Point de contrôle principal",
+    "es": "Principal aspecto de control",
+    "ar": "محور الضبط الرئيسي",
+    "pt": "Principal ponto de controle"
+  },
+  "sections.0.table.headings.3": {
+    "en": "Verification Method",
+    "fr": "Méthode de vérification",
+    "es": "Método de verificación",
+    "ar": "طريقة التحقق",
+    "pt": "Método de verificação"
+  },
+  "sections.0.table.rows.0.0": {
+    "en": "Main stringers",
+    "fr": "Limons principaux",
+    "es": "Zancas principales",
+    "ar": "الكمرات الجانبية الرئيسية",
+    "pt": "Longarinas principais"
+  },
+  "sections.0.table.rows.0.1": {
+    "en": "Curved structural steel",
+    "fr": "Acier de structure cintré",
+    "es": "Acero estructural curvado",
+    "ar": "فولاذ إنشائي منحنٍ",
+    "pt": "Aço estrutural curvado"
+  },
+  "sections.0.table.rows.0.2": {
+    "en": "Flight profile and landing relationship",
+    "fr": "Profil de la volée et rapport au palier",
+    "es": "Perfil del tramo y relación con el descansillo",
+    "ar": "شكل القلبة وعلاقتها بالبسطة",
+    "pt": "Perfil dos lances e relação com o patamar"
+  },
+  "sections.0.table.rows.0.3": {
+    "en": "Exposed site erection views",
+    "fr": "Vues de l’ossature apparente au montage sur site",
+    "es": "Vistas de la estructura expuesta durante el montaje en obra",
+    "ar": "مناظر التركيب الموقعي قبل التغطية",
+    "pt": "Vistas da estrutura exposta durante a montagem na obra"
+  },
+  "sections.0.table.rows.1.0": {
+    "en": "Balusters",
+    "fr": "Balustres",
+    "es": "Balaustres",
+    "ar": "قوائم الدرابزين",
+    "pt": "Balaústres"
+  },
+  "sections.0.table.rows.1.1": {
+    "en": "Mirror-finished stainless steel",
+    "fr": "Inox poli miroir",
+    "es": "Acero inoxidable acabado espejo",
+    "ar": "فولاذ مقاوم للصدأ بتشطيب مرآتي",
+    "pt": "Aço inox com acabamento espelhado"
+  },
+  "sections.0.table.rows.1.2": {
+    "en": "Rhythm and alignment around the curve",
+    "fr": "Rythme et alignement dans la courbe",
+    "es": "Ritmo y alineación a lo largo de la curva",
+    "ar": "الإيقاع والمحاذاة حول المنحنى",
+    "pt": "Ritmo e alinhamento ao longo da curva"
+  },
+  "sections.0.table.rows.1.3": {
+    "en": "Close site view and overhead view",
+    "fr": "Gros plan sur site et vue de dessus",
+    "es": "Detalle en obra y vista cenital",
+    "ar": "منظر موقعي قريب ومنظر علوي",
+    "pt": "Detalhe na obra e vista de cima"
+  },
+  "sections.0.table.rows.2.0": {
+    "en": "Handrail",
+    "fr": "Main courante",
+    "es": "Pasamanos",
+    "ar": "مسند اليد",
+    "pt": "Corrimão"
+  },
+  "sections.0.table.rows.2.1": {
+    "en": "Dark-finished curved rail",
+    "fr": "Lisse cintrée de finition sombre",
+    "es": "Perfil curvo de acabado oscuro",
+    "ar": "مسند منحنٍ بتشطيب داكن",
+    "pt": "Perfil curvo com acabamento escuro"
+  },
+  "sections.0.table.rows.2.2": {
+    "en": "Rail continuity, slope change at the landing and scroll termination",
+    "fr": "Continuité, changement de pente au palier et terminaison en volute",
+    "es": "Continuidad del pasamanos, cambio de pendiente en el descansillo y terminación en voluta",
+    "ar": "استمرارية المسند وتغير الميل عند البسطة والنهاية الملتفة",
+    "pt": "Continuidade, mudança de inclinação no patamar e término em voluta"
+  },
+  "sections.0.table.rows.2.3": {
+    "en": "Landing overview and termination detail",
+    "fr": "Vue générale du palier et détail de l’extrémité",
+    "es": "Vista general del descansillo y detalle de terminación",
+    "ar": "منظر عام للبسطة وتفصيل النهاية",
+    "pt": "Vista geral do patamar e detalhe da ponta"
+  },
+  "sections.0.table.rows.3.0": {
+    "en": "Starter treads and flight finishes",
+    "fr": "Marches de départ et finitions de volée",
+    "es": "Peldaños de arranque y acabados de los tramos",
+    "ar": "الدرجات الأولى وتشطيبات القلبة",
+    "pt": "Degraus de partida e acabamento dos lances"
+  },
+  "sections.0.table.rows.3.1": {
+    "en": "Dark stone",
+    "fr": "Pierre sombre",
+    "es": "Piedra oscura",
+    "ar": "حجر داكن",
+    "pt": "Pedra escura"
+  },
+  "sections.0.table.rows.3.2": {
+    "en": "Tread edges and the transition into the rising flight",
+    "fr": "Rives des marches et transition vers la volée montante",
+    "es": "Bordes de peldaños y transición al tramo ascendente",
+    "ar": "حواف النائمات والانتقال إلى القلبة الصاعدة",
+    "pt": "Bordas dos degraus e transição para o lance ascendente"
+  },
+  "sections.0.table.rows.3.3": {
+    "en": "Starter tread and near-complete site views",
+    "fr": "Vues des marches de départ et du chantier presque achevé",
+    "es": "Vistas en obra del peldaño de arranque y del conjunto casi terminado",
+    "ar": "مناظر الدرجات الأولى والموقع قرب الاكتمال",
+    "pt": "Vistas dos degraus de partida e da obra quase concluída"
+  },
+  "sections.0.title": {
+    "en": "A Helical Stair with Curved Rails and Stone Treads",
+    "fr": "Escalier hélicoïdal à mains courantes cintrées et marches en pierre",
+    "es": "Escalera helicoidal con pasamanos curvos y peldaños de piedra",
+    "ar": "سلم حلزوني بمساند منحنية ونائمات حجرية",
+    "pt": "Escada helicoidal com corrimãos curvos e degraus de pedra"
+  },
+  "sections.1.navLabel": {
+    "en": "Engineering Challenges",
+    "fr": "Défis techniques",
+    "es": "Retos de ingeniería",
+    "ar": "التحديات الهندسية",
+    "pt": "Desafios de engenharia"
+  },
+  "sections.1.paragraphs.0": {
+    "en": "The steel, tread edge and guard follow the same plan curve at different elevations. The tread meets the stringer at a changing angle, while each reflective baluster makes small changes in the guard line easy to see against the mirror wall.",
+    "fr": "L’acier, la rive des marches et le garde-corps suivent la même courbe en plan à des hauteurs différentes. L’angle entre marche et limon varie, tandis que chaque balustre réfléchissant révèle les petits écarts de la ligne du garde-corps devant le mur miroir.",
+    "es": "El acero, el borde del peldaño y la barandilla siguen la misma curva en planta a distintas alturas. El peldaño se encuentra con la zanca en un ángulo variable, mientras cada balaustre reflectante hace visibles los pequeños cambios de línea de la barandilla ante la pared de espejos.",
+    "ar": "يتبع الفولاذ وحافة النائمة والحاجز المنحنى نفسه في المسقط عند مناسيب مختلفة. تلتقي النائمة بالكمرة الجانبية بزاوية متغيرة، ويُبرز كل قائم عاكس للدرابزين التغيرات الطفيفة في خط الحاجز أمام جدار المرايا.",
+    "pt": "O aço, a borda dos degraus e o guarda-corpo seguem a mesma curva em planta, em cotas diferentes. O ângulo de encontro dos degraus com a longarina varia, e o reflexo de cada balaústre destaca pequenas alterações na linha do guarda-corpo diante da parede espelhada."
+  },
+  "sections.1.points.0.text": {
+    "en": "Set the steel curve and landing level from common plan and section datums so the finished tread line can follow the structure.",
+    "fr": "Implanter la courbe de l’acier et le niveau du palier à partir de références communes en plan et en coupe pour que la ligne des marches finies suive la structure.",
+    "es": "Defina la curva del acero y la cota del descansillo desde referencias comunes de planta y sección para que la línea de peldaños terminados pueda seguir la estructura.",
+    "ar": "اضبط منحنى الفولاذ ومنسوب البسطة وفق مراجع مشتركة للمسقط والمقطع ليتبع خط النائمات النهائي الهيكل.",
+    "pt": "Defina a curva do aço e o nível do patamar a partir de referências comuns em planta e corte para que a linha final dos degraus acompanhe a estrutura."
+  },
+  "sections.1.points.0.title": {
+    "en": "Rising stringer and landing",
+    "fr": "Limon montant et palier",
+    "es": "Zanca ascendente y descansillo",
+    "ar": "الكمرة الجانبية الصاعدة والبسطة",
+    "pt": "Longarina ascendente e patamar"
+  },
+  "sections.1.points.1.text": {
+    "en": "Review posts along the inner and outer guard separately. As the stair turns, the balusters are seen in both direct view and reflection, exposing irregular breaks in their spacing.",
+    "fr": "Examiner séparément les montants des garde-corps intérieur et extérieur. Au fil de la courbe, on voit les balustres directement et en reflet, ce qui révèle les ruptures irrégulières de leur espacement.",
+    "es": "Revise por separado los postes de las barandillas interior y exterior. Al girar la escalera, los balaustres se ven directamente y reflejados, lo que revela irregularidades en su separación.",
+    "ar": "راجع قوائم الحاجزين الداخلي والخارجي كلًا على حدة. عند انعطاف السلم تُرى القوائم مباشرة وفي الانعكاس، فينكشف أي انقطاع غير منتظم في تباعدها.",
+    "pt": "Avalie separadamente os montantes dos guarda-corpos interno e externo. Ao longo da curva, os balaústres aparecem tanto diretamente quanto refletidos, revelando irregularidades no espaçamento."
+  },
+  "sections.1.points.1.title": {
+    "en": "Baluster rhythm",
+    "fr": "Rythme des balustres",
+    "es": "Ritmo de los balaustres",
+    "ar": "إيقاع قوائم الدرابزين",
+    "pt": "Ritmo dos balaústres"
+  },
+  "sections.1.points.2.text": {
+    "en": "Resolve the handrail rise, the rail end and the curved starter treads together. Each follows a different profile at the base of the stair.",
+    "fr": "Étudier ensemble la montée de la main courante, son extrémité et les marches de départ courbes. Chacune suit un profil distinct au pied de l’escalier.",
+    "es": "Resuelva conjuntamente la subida del pasamanos, su extremo y los peldaños curvos de arranque. Cada uno sigue un perfil distinto en la base de la escalera.",
+    "ar": "احسم ارتفاع المسند ونهايته والدرجات الأولى المنحنية معًا. يتبع كل منها شكلًا مختلفًا عند قاعدة السلم.",
+    "pt": "Resolva em conjunto a subida do corrimão, a ponta do perfil e os degraus de partida curvos. Cada elemento segue um perfil diferente na base da escada."
+  },
+  "sections.1.points.2.title": {
+    "en": "Rail and tread transitions",
+    "fr": "Transitions de la main courante et des marches",
+    "es": "Transiciones del pasamanos y los peldaños",
+    "ar": "انتقالات المسند والنائمات",
+    "pt": "Transições do corrimão e dos degraus"
+  },
+  "sections.1.title": {
+    "en": "Controlling Geometry Across the Flights and Landing",
+    "fr": "Maîtriser la géométrie des volées et du palier",
+    "es": "Control de la geometría en tramos y descansillo",
+    "ar": "ضبط الهندسة عبر القلبات والبسطة",
+    "pt": "Controle da geometria ao longo dos lances e do patamar"
+  },
+  "sections.2.gallery.0.alt": {
+    "en": "Bare helical steel stair during erection alongside temporary site scaffold",
+    "fr": "Escalier hélicoïdal en acier brut en cours de montage près de l’échafaudage provisoire du chantier",
+    "es": "Escalera helicoidal de acero desnudo durante el montaje junto a un andamio provisional de obra",
+    "ar": "هيكل فولاذي خام لسلم حلزوني أثناء التركيب بجوار سقالة موقع مؤقتة",
+    "pt": "Estrutura de aço da escada helicoidal em montagem junto a um andaime provisório na obra"
+  },
+  "sections.2.gallery.0.caption": {
+    "en": "This site progress view records the steel runs before the finished surfaces and balustrades were fitted.",
+    "fr": "Cette vue d’avancement montre les volées acier avant la pose des parements finis et des garde-corps.",
+    "es": "Esta vista de avance de obra documenta los tramos de acero antes de colocar los acabados y las barandillas.",
+    "ar": "يوثّق منظر تقدم العمل بالموقع المسارات الفولاذية قبل تركيب الأسطح النهائية والدرابزين.",
+    "pt": "Esta foto de acompanhamento da obra registra os lances de aço antes da instalação dos acabamentos e guarda-corpos."
+  },
+  "sections.2.gallery.1.alt": {
+    "en": "Exposed curved steel stringer and lower tread framework during erection",
+    "fr": "Limon cintré apparent en acier et ossature des marches basses au montage",
+    "es": "Zanca curva de acero expuesta y estructura de peldaños inferiores durante el montaje",
+    "ar": "كمرة جانبية فولاذية منحنية مكشوفة وإطار الدرجات السفلية أثناء التركيب",
+    "pt": "Longarina curva de aço exposta e armação dos degraus inferiores durante a montagem"
+  },
+  "sections.2.gallery.1.caption": {
+    "en": "A front view shows the curved stringer joining the broad lower treads to the rising flight.",
+    "fr": "La vue frontale montre le limon cintré reliant les larges marches basses à la volée montante.",
+    "es": "Una vista frontal muestra la zanca curva que une los amplios peldaños inferiores con el tramo ascendente.",
+    "ar": "يُظهر المنظر الأمامي الكمرة المنحنية وهي تصل الدرجات السفلية العريضة بالقلبة الصاعدة.",
+    "pt": "A vista frontal mostra como a longarina curva liga os degraus inferiores largos ao lance ascendente."
+  },
+  "sections.2.gallery.2.alt": {
+    "en": "A curved steel stair stringer alongside unfinished tread supports",
+    "fr": "Limon d’escalier en acier cintré au droit des supports de marches inachevés",
+    "es": "Zanca curva de acero junto a soportes de peldaños sin terminar",
+    "ar": "كمرة جانبية فولاذية منحنية للسلم بجوار دعامات نائمات غير مشطّبة",
+    "pt": "Longarina curva de aço ao lado de apoios de degrau inacabados"
+  },
+  "sections.2.gallery.2.caption": {
+    "en": "The close view shows how individual treads meet the curved steel stringer as the flight rises.",
+    "fr": "Le gros plan montre la jonction de chaque marche au limon cintré à mesure que la volée s’élève.",
+    "es": "El detalle muestra cómo se encuentra cada peldaño con la zanca de acero curvada a medida que asciende el tramo.",
+    "ar": "يُظهر المنظر القريب التقاء كل نائمة بالكمرة الفولاذية الجانبية المنحنية مع صعود القلبة.",
+    "pt": "A vista de perto mostra o encontro de cada degrau com a longarina curva de aço à medida que o lance sobe."
+  },
+  "sections.2.navLabel": {
+    "en": "Fabrication & Substructure",
+    "fr": "Fabrication et sous-structure",
+    "es": "Fabricación y subestructura",
+    "ar": "التصنيع والهيكل الفرعي",
+    "pt": "Fabricação e subestrutura"
+  },
+  "sections.2.paragraphs.0": {
+    "en": "Before the architectural finishes were fitted, the structure was visible through the temporary scaffold. The erection photographs show the exposed curved stringer profiles, the lower stair geometry and the locations where the individual treads meet the rising steel.",
+    "fr": "Avant les finitions architecturales, la structure restait visible à travers l’échafaudage provisoire. Les photos du montage montrent les profils des limons cintrés apparents, la géométrie du bas de l’escalier et les points où chaque marche rejoint l’acier montant.",
+    "es": "Antes de colocar los acabados arquitectónicos se veía la estructura a través del andamio provisional. Las fotos de montaje muestran los perfiles expuestos de las zancas curvas, la geometría de la parte inferior de la escalera y los puntos donde cada peldaño se une al acero ascendente.",
+    "ar": "قبل تركيب التشطيبات المعمارية كان الهيكل ظاهرًا عبر السقالة المؤقتة. تُظهر صور التركيب قطاعات الكمرات الجانبية المنحنية المكشوفة وهندسة أسفل السلم ومواضع التقاء كل نائمة بالفولاذ الصاعد.",
+    "pt": "Antes da instalação dos acabamentos arquitetônicos, era possível ver a estrutura através do andaime provisório. As fotos da montagem mostram os perfis curvos expostos das longarinas, a geometria da parte inferior da escada e os pontos onde cada degrau encontra a estrutura de aço ascendente."
+  },
+  "sections.2.title": {
+    "en": "Curved Steel Stringers during Site Erection",
+    "fr": "Limons acier cintrés pendant le montage sur site",
+    "es": "Zancas curvas de acero durante el montaje en obra",
+    "ar": "الكمرات الفولاذية الجانبية المنحنية أثناء التركيب الموقعي",
+    "pt": "Longarinas curvas de aço durante a montagem na obra"
+  },
+  "sections.3.gallery.0.alt": {
+    "en": "Curved dark stone starter treads with protective material still present",
+    "fr": "Marches de départ courbes en pierre sombre encore protégées",
+    "es": "Peldaños curvos de arranque de piedra oscura aún con material protector",
+    "ar": "درجات أولى منحنية من الحجر الداكن لا تزال عليها مواد الحماية",
+    "pt": "Degraus de partida curvos de pedra escura ainda com proteção"
+  },
+  "sections.3.gallery.0.caption": {
+    "en": "The splayed stone starter treads are shown before site protection was removed, with the straight upper run visible behind them.",
+    "fr": "Les marches de départ évasées en pierre sont montrées avant retrait des protections de chantier, avec la volée haute droite à l’arrière.",
+    "es": "Los peldaños de arranque de piedra en abanico se muestran antes de retirar la protección de obra, con el tramo recto superior visible al fondo.",
+    "ar": "تظهر الدرجات الحجرية الأولى المتسعة قبل إزالة حماية الموقع وخلفها المسار العلوي المستقيم.",
+    "pt": "Os degraus de partida de pedra, abertos em leque, aparecem antes da retirada da proteção de obra, com o lance reto superior visível ao fundo."
+  },
+  "sections.3.gallery.1.alt": {
+    "en": "Scroll-shaped end detail of a dark curved handrail",
+    "fr": "Détail de l’extrémité en volute d’une main courante sombre cintrée",
+    "es": "Detalle de terminación en voluta de un pasamanos curvo oscuro",
+    "ar": "تفصيل نهاية ملتفة لمسند يد داكن منحنٍ",
+    "pt": "Detalhe da ponta em voluta de um corrimão curvo escuro"
+  },
+  "sections.3.gallery.1.caption": {
+    "en": "The handrail end forms a compact scroll return with a continuous rounded surface.",
+    "fr": "La main courante se termine par un retour en volute compact à surface arrondie continue.",
+    "es": "El extremo del pasamanos forma un retorno compacto en voluta con una superficie redondeada continua.",
+    "ar": "تشكّل نهاية المسند ردّة حلزونية مدمجة بسطح مستدير متصل.",
+    "pt": "A ponta do corrimão forma um retorno compacto em voluta com superfície arredondada contínua."
+  },
+  "sections.3.gallery.2.alt": {
+    "en": "Mirror-finished stainless steel balusters below the dark handrail beside faceted wall mirrors",
+    "fr": "Balustres inox miroir sous la main courante sombre près des miroirs muraux à facettes",
+    "es": "Balaustres de acero inoxidable acabado espejo bajo el pasamanos oscuro junto a espejos murales facetados",
+    "ar": "قوائم درابزين من الفولاذ المقاوم للصدأ بتشطيب مرآتي تحت المسند الداكن بجوار مرايا جدارية متعددة الأوجه",
+    "pt": "Balaústres de aço inox espelhado sob o corrimão escuro junto aos espelhos facetados da parede"
+  },
+  "sections.3.gallery.2.caption": {
+    "en": "The installed detail shows the regular rhythm of the reflective balusters below the dark rail and the way the adjacent mirrored wall repeats the pattern.",
+    "fr": "Le détail posé montre le rythme régulier des balustres réfléchissants sous la lisse sombre et la répétition du motif dans le mur miroir voisin.",
+    "es": "El detalle instalado muestra el ritmo regular de los balaustres reflectantes bajo el pasamanos oscuro y cómo la pared de espejos contigua repite el dibujo.",
+    "ar": "يُظهر التفصيل المركّب الإيقاع المنتظم للقوائم العاكسة أسفل المسند الداكن وكيف يكرر جدار المرايا المجاور هذا النمط.",
+    "pt": "O detalhe instalado mostra o ritmo regular dos balaústres refletivos sob o corrimão escuro e como a parede espelhada adjacente repete esse padrão."
+  },
+  "sections.3.navLabel": {
+    "en": "Fit-Out Details",
+    "fr": "Détails d’agencement",
+    "es": "Detalles de acabado",
+    "ar": "تفاصيل التجهيز",
+    "pt": "Detalhes de acabamento"
+  },
+  "sections.3.paragraphs.0": {
+    "en": "The site detail photographs show the curved stone starter treads and the dark rail above the polished balusters. A separate close-up records the rail’s scroll-shaped termination. Together, the photographs show how the touch points of the stair were detailed and how the polished posts appear against the adjoining faceted mirrors.",
+    "fr": "Les vues de détail du chantier montrent les marches de départ courbes en pierre et la main courante sombre au-dessus des balustres polis. Un gros plan distinct présente sa terminaison en volute. Ensemble, les photos montrent le traitement des zones de contact de l’escalier et l’aspect des montants polis devant les miroirs à facettes voisins.",
+    "es": "Las fotografías de detalle en obra muestran los peldaños curvos de piedra del arranque y el pasamanos oscuro sobre los balaustres pulidos. Otro primer plano registra la terminación en voluta del pasamanos. En conjunto, muestran cómo se resolvieron los puntos de contacto de la escalera y el aspecto de los postes pulidos ante los espejos facetados contiguos.",
+    "ar": "تُظهر صور التفاصيل الميدانية الدرجات الحجرية الأولى المنحنية والمسند الداكن فوق القوائم المصقولة. وتوثق لقطة قريبة منفصلة نهاية المسند الملتفة. تبيّن الصور معًا تفاصيل مواضع لمس السلم ومظهر القوائم المصقولة أمام المرايا المجاورة متعددة الأوجه.",
+    "pt": "As fotos de detalhe da obra mostram os degraus de partida curvos em pedra e o corrimão escuro acima dos balaústres polidos. Outra foto de perto registra a ponta em voluta do corrimão. Juntas, as fotos mostram o detalhamento das superfícies de contato da escada e o aspecto dos montantes polidos diante dos espelhos facetados vizinhos."
+  },
+  "sections.3.title": {
+    "en": "Stone Treads, Scroll Return and Balustrade Fit-Out",
+    "fr": "Marches en pierre, retour en volute et pose du garde-corps",
+    "es": "Montaje de peldaños de piedra, retorno en voluta y barandilla",
+    "ar": "النائمات الحجرية والردّة الملتفة وتركيب الدرابزين",
+    "pt": "Instalação dos degraus de pedra, do retorno em voluta e do guarda-corpo"
+  },
+  "sections.4.gallery.0.alt": {
+    "en": "Near-complete helical staircase with dark handrails and polished balusters across two levels",
+    "fr": "Escalier hélicoïdal presque achevé sur deux niveaux avec mains courantes sombres et balustres polis",
+    "es": "Escalera helicoidal casi terminada con pasamanos oscuros y balaustres pulidos entre dos niveles",
+    "ar": "سلم حلزوني شبه مكتمل بمساند داكنة وقوائم مصقولة عبر مستويين",
+    "pt": "Escada helicoidal quase concluída com corrimãos escuros e balaústres polidos em dois níveis"
+  },
+  "sections.4.gallery.0.caption": {
+    "en": "The upper and lower flights are visible together, with the dark handrail following the turn through the landing. Tread protection is still in place.",
+    "fr": "Les deux volées haute et basse sont visibles ensemble. La main courante sombre suit le tournant du palier. Les protections des marches sont encore en place.",
+    "es": "Los tramos superior e inferior se ven juntos, con el pasamanos oscuro siguiendo el giro a través del descansillo. Los peldaños aún conservan la protección.",
+    "ar": "تظهر القلبتان العليا والسفلى معًا والمسند الداكن يتبع الانعطاف عبر البسطة. لا تزال حماية النائمات في موضعها.",
+    "pt": "Os lances superior e inferior aparecem juntos, com o corrimão escuro acompanhando a curva pelo patamar. Os degraus ainda estão protegidos."
+  },
+  "sections.4.gallery.1.alt": {
+    "en": "Low-angle view of the installed curving stair and its reflective balustrade",
+    "fr": "Vue en contre-plongée de l’escalier courbe posé et de son garde-corps réfléchissant",
+    "es": "Vista desde abajo de la escalera curva instalada y su barandilla reflectante",
+    "ar": "منظر من زاوية منخفضة للسلم المنحني المركّب ودرابزينه العاكس",
+    "pt": "Vista de baixo da escada curva instalada e do guarda-corpo refletivo"
+  },
+  "sections.4.gallery.1.caption": {
+    "en": "The lower approach shows how the balustrade follows the rising curve. The photograph records the stairs before temporary protection was removed.",
+    "fr": "L’approche par le bas montre comment le garde-corps suit la courbe montante. La photo précède le retrait des protections temporaires.",
+    "es": "La aproximación inferior muestra cómo la barandilla sigue la curva ascendente. La foto registra la escalera antes de retirar la protección provisional.",
+    "ar": "يُظهر الاقتراب من الأسفل تتبّع الدرابزين للمنحنى الصاعد. توثق الصورة السلم قبل نزع الحماية المؤقتة.",
+    "pt": "A aproximação pelo piso inferior mostra como o guarda-corpo acompanha a curva ascendente. A foto registra a escada antes da retirada da proteção provisória."
+  },
+  "sections.4.gallery.2.alt": {
+    "en": "Side elevation of two curved black staircase flights and reflective balustrades",
+    "fr": "Élévation latérale de deux volées courbes noires et des garde-corps réfléchissants",
+    "es": "Alzado lateral de dos tramos curvos negros de escalera con barandillas reflectantes",
+    "ar": "واجهة جانبية لقلبتي سلم منحنيتين باللون الأسود ودرابزين عاكس",
+    "pt": "Elevação lateral de dois lances curvos pretos e guarda-corpos refletivos"
+  },
+  "sections.4.gallery.2.caption": {
+    "en": "The side view shows how the two dark stringer profiles are separated at the landing and linked visually by the rising rail.",
+    "fr": "La vue latérale montre les deux profils de limons sombres séparés au palier et reliés visuellement par la main courante ascendante.",
+    "es": "La vista lateral muestra cómo los dos perfiles de zanca oscuros se separan en el descansillo y quedan unidos visualmente por el pasamanos ascendente.",
+    "ar": "يُظهر المنظر الجانبي انفصال قطاعي الكمرتين الداكنتين عند البسطة واتصالهما بصريًا عبر المسند الصاعد.",
+    "pt": "A vista lateral mostra como os dois perfis escuros das longarinas se separam no patamar e se ligam visualmente pelo corrimão ascendente."
+  },
+  "sections.4.gallery.3.alt": {
+    "en": "View down into a near-complete stair turn framed by dark curved handrails",
+    "fr": "Vue plongeante sur le tournant presque terminé entre les mains courantes cintrées sombres",
+    "es": "Vista descendente del giro casi terminado de una escalera enmarcada por pasamanos curvos oscuros",
+    "ar": "منظر إلى أسفل عند انعطاف سلم شبه مكتمل تحيط به مساند داكنة منحنية",
+    "pt": "Vista de cima da curva da escada quase concluída, emoldurada por corrimãos curvos escuros"
+  },
+  "sections.4.gallery.3.caption": {
+    "en": "Viewed from above, the landing rail follows the curved opening while the outer balustrade tracks the line of the treads.",
+    "fr": "Vue de dessus, la lisse du palier suit l’ouverture courbe tandis que le garde-corps extérieur longe la rive des marches.",
+    "es": "Desde arriba, el pasamanos del descansillo sigue el hueco curvo mientras la barandilla exterior acompaña la línea de los peldaños.",
+    "ar": "من الأعلى يتبع مسند البسطة الفتحة المنحنية فيما يتبع الدرابزين الخارجي خط النائمات.",
+    "pt": "Visto de cima, o corrimão do patamar acompanha o vão curvo, enquanto o guarda-corpo externo segue a linha dos degraus."
+  },
+  "sections.4.gallery.4.alt": {
+    "en": "Overhead view of the inner helical stair opening and polished balusters",
+    "fr": "Vue verticale du jour intérieur de l’escalier hélicoïdal et des balustres polis",
+    "es": "Vista cenital del ojo interior de la escalera helicoidal y de los balaustres pulidos",
+    "ar": "منظر علوي لفتحة السلم الحلزوني الداخلية والقوائم المصقولة",
+    "pt": "Vista superior do vão interno da escada helicoidal e dos balaústres polidos"
+  },
+  "sections.4.gallery.4.caption": {
+    "en": "The overhead view traces the inner edge of the curved stringer and shows the polished balusters repeating around the open well.",
+    "fr": "La vue de dessus suit le bord intérieur du limon cintré et montre la répétition des balustres polis autour du jour.",
+    "es": "La vista cenital recorre el borde interior de la zanca curva y muestra la repetición de los balaustres pulidos alrededor del ojo abierto.",
+    "ar": "يتتبع المنظر العلوي الحافة الداخلية للكمرة المنحنية ويُظهر تكرار القوائم المصقولة حول البئر المفتوحة.",
+    "pt": "A vista superior acompanha a borda interna da longarina curva e mostra a sequência de balaústres polidos ao redor do vão aberto."
+  },
+  "sections.4.navLabel": {
+    "en": "Installed Outcome",
+    "fr": "Résultat après pose",
+    "es": "Resultado instalado",
+    "ar": "النتيجة بعد التركيب",
+    "pt": "Resultado após a instalação"
+  },
+  "sections.4.paragraphs.0": {
+    "en": "The upper and lower site views trace the handrail through the landing and around the open well. Tread protection remains in the photographs. The paired views from below and above make the steel profile and the differing radii of the inner and outer guards visible.",
+    "fr": "Les vues de chantier d’en haut et d’en bas suivent la main courante au palier et autour du jour. Les protections des marches restent visibles. La comparaison des deux angles révèle le profil de l’acier et les rayons différents des garde-corps intérieur et extérieur.",
+    "es": "Las vistas superior e inferior de obra siguen el pasamanos a través del descansillo y alrededor del ojo abierto. Los peldaños aún llevan protección en las fotos. Las vistas complementarias desde abajo y desde arriba permiten distinguir el perfil de acero y los distintos radios de las barandillas interior y exterior.",
+    "ar": "تتبع مناظر الموقع العلوية والسفلية المسند عبر البسطة وحول البئر المفتوحة. تظل حماية النائمات ظاهرة في الصور. ويبيّن المنظران من أسفل وأعلى قطاع الفولاذ واختلاف نصفي قطر الحاجزين الداخلي والخارجي.",
+    "pt": "As vistas superiores e inferiores da obra acompanham o corrimão pelo patamar e ao redor do vão aberto. Nas fotos, os degraus ainda estão protegidos. A combinação de vistas de baixo e de cima revela o perfil de aço e os diferentes raios dos guarda-corpos interno e externo."
+  },
+  "sections.4.title": {
+    "en": "Near-Complete Staircase during Site Fit-Out",
+    "fr": "Escalier presque achevé pendant les travaux d’agencement sur site",
+    "es": "Escalera casi terminada durante los trabajos de acabado en obra",
+    "ar": "سلم شبه مكتمل أثناء تجهيز الموقع",
+    "pt": "Escada quase concluída durante os trabalhos de interiores na obra"
+  },
+  "sections.5.navLabel": {
+    "en": "Specification Checklist",
+    "fr": "Points à préciser dans le cahier des charges",
+    "es": "Lista de comprobación de especificaciones",
+    "ar": "قائمة فحص المواصفات",
+    "pt": "Lista de verificação para especificação"
+  },
+  "sections.5.paragraphs.0": {
+    "en": "For a comparable project, share the coordinated architectural and structural information early enough to resolve where the visible metalwork meets the supporting steel, slab edges and stone.",
+    "fr": "Pour un projet comparable, partager assez tôt les données coordonnées d’architecture et de structure pour traiter les jonctions de la métallerie visible avec l’acier porteur, les rives de dalle et la pierre.",
+    "es": "En proyectos similares, comparta pronto la información arquitectónica y estructural coordinada para resolver los encuentros de la metalistería vista con el acero de apoyo, los bordes de forjado y la piedra.",
+    "ar": "لمشروع مماثل شارك المعلومات المعمارية والإنشائية المنسّقة مبكرًا بما يكفي لحسم مواضع التقاء المعدن الظاهر بالفولاذ الداعم وحواف البلاطات والحجر.",
+    "pt": "Em um projeto semelhante, compartilhe com antecedência as informações compatibilizadas de arquitetura e estrutura para resolver os encontros do metal aparente com a estrutura de aço, as bordas das lajes e a pedra."
+  },
+  "sections.5.points.0.text": {
+    "en": "Provide CAD or dimensioned PDF plans and sections showing floor levels, the rise and going, inner and outer radii, landing edges and supporting structure.",
+    "fr": "Fournir plans et coupes CAD ou PDF cotés indiquant niveaux de sol, hauteur et giron des marches, rayons intérieur et extérieur, rives de palier et structure porteuse.",
+    "es": "Facilite plantas y secciones en CAD o PDF acotado que muestren cotas de planta, contrahuella y huella, radios interior y exterior, bordes de descansillo y estructura de apoyo.",
+    "ar": "قدّم مساقط ومقاطع CAD أو PDF مبيّنة الأبعاد تبيّن مناسيب الطوابق وارتفاع القائمة وعرض النائمة ونصفي القطر الداخلي والخارجي وحواف البسطة والهيكل الداعم.",
+    "pt": "Forneça plantas e cortes em CAD ou PDF cotado com níveis dos pisos, altura dos espelhos e profundidade dos pisos dos degraus, raios interno e externo, bordas do patamar e estrutura de suporte."
+  },
+  "sections.5.points.0.title": {
+    "en": "Geometry and interfaces",
+    "fr": "Géométrie et interfaces",
+    "es": "Geometría y encuentros",
+    "ar": "الهندسة ونقاط الالتقاء",
+    "pt": "Geometria e interfaces"
+  },
+  "sections.5.points.1.text": {
+    "en": "Specify the guard and handrail requirements with the project team. Review the actual polish, rail section and end termination using a representative junction mock-up.",
+    "fr": "Définir avec l’équipe projet les exigences de garde-corps et de main courante. Examiner le poli réel, la section de lisse et sa terminaison sur une maquette de raccord représentative.",
+    "es": "Especifique con el equipo del proyecto los requisitos de barandilla y pasamanos. Revise el pulido real, la sección del pasamanos y su terminación mediante un prototipo de encuentro representativo.",
+    "ar": "حدّد متطلبات الحاجز والمسند مع فريق المشروع. راجع التلميع الفعلي وقطاع المسند وطريقة إنهاء طرفه باستخدام نموذج ممثل للوصلة.",
+    "pt": "Defina os requisitos de guarda-corpo e corrimão com a equipe de projeto. Avalie o polimento real, a seção do corrimão e o arremate da ponta em um protótipo de um encontro representativo."
+  },
+  "sections.5.points.1.title": {
+    "en": "Guard and finish samples",
+    "fr": "Échantillons de garde-corps et de finition",
+    "es": "Muestras de barandilla y acabado",
+    "ar": "عينات الحاجز والتشطيب",
+    "pt": "Amostras do guarda-corpo e do acabamento"
+  },
+  "sections.5.points.2.text": {
+    "en": "Confirm delivery sizes, lifts and site sequence with the structural and site teams, including how stone and polished surfaces will be protected through fit-out.",
+    "fr": "Confirmer gabarits de livraison, levages et phasage avec les équipes structure et chantier, y compris la protection de la pierre et des surfaces polies pendant l’agencement.",
+    "es": "Confirme con los equipos de estructuras y obra las dimensiones de entrega, los izados y la secuencia de montaje, incluida la protección de la piedra y las superficies pulidas durante los acabados.",
+    "ar": "أكّد مقاسات التسليم وعمليات الرفع وتسلسل العمل الموقعي مع فريقي الإنشاء والموقع، بما في ذلك كيفية حماية الحجر والأسطح المصقولة طوال التجهيز.",
+    "pt": "Confirme com as equipes de estrutura e de obra as dimensões para entrega, os içamentos e a sequência de montagem, incluindo a proteção da pedra e das superfícies polidas durante os trabalhos de interiores."
+  },
+  "sections.5.points.2.title": {
+    "en": "Transport and erection",
+    "fr": "Transport et montage",
+    "es": "Transporte y montaje",
+    "ar": "النقل والتركيب",
+    "pt": "Transporte e montagem"
+  },
+  "sections.5.title": {
+    "en": "What to Specify for a Helical Feature Stair",
+    "fr": "Prescriptions pour un escalier hélicoïdal sculptural",
+    "es": "Qué especificar para una escalera helicoidal escultórica",
+    "ar": "ما الذي تحدّده في مواصفات سلم حلزوني مميز؟",
+    "pt": "O que especificar para uma escada helicoidal de destaque"
+  },
+  "stats.0.label": {
+    "en": "Primary stair structure",
+    "fr": "Structure principale de l’escalier",
+    "es": "Estructura principal de la escalera",
+    "ar": "هيكل السلم الرئيسي",
+    "pt": "Estrutura principal da escada"
+  },
+  "stats.0.value": {
+    "en": "Curved steel",
+    "fr": "Acier cintré",
+    "es": "Acero curvado",
+    "ar": "فولاذ منحنٍ",
+    "pt": "Aço curvado"
+  },
+  "stats.1.label": {
+    "en": "Baluster finish",
+    "fr": "Finition des balustres",
+    "es": "Acabado de los balaustres",
+    "ar": "تشطيب قوائم الدرابزين",
+    "pt": "Acabamento dos balaústres"
+  },
+  "stats.1.value": {
+    "en": "Mirror-polished stainless steel",
+    "fr": "Inox poli miroir",
+    "es": "Acero inoxidable pulido a espejo",
+    "ar": "فولاذ مقاوم للصدأ مصقول كالمرآة",
+    "pt": "Aço inox polido espelhado"
+  },
+  "stats.2.label": {
+    "en": "Tread material",
+    "fr": "Matériau des marches",
+    "es": "Material de los peldaños",
+    "ar": "مادة النائمات",
+    "pt": "Material dos degraus"
+  },
+  "stats.2.value": {
+    "en": "Black stone",
+    "fr": "Pierre noire",
+    "es": "Piedra negra",
+    "ar": "حجر أسود",
+    "pt": "Pedra preta"
+  },
+  "stats.3.label": {
+    "en": "Erection and fit-out record",
+    "fr": "Dossier de montage et d’agencement",
+    "es": "Registro de montaje y acabados",
+    "ar": "سجل التركيب والتجهيز",
+    "pt": "Registro de montagem e acabamentos"
+  },
+  "stats.3.value": {
+    "en": "Site progress photographs",
+    "fr": "Photos d’avancement du chantier",
+    "es": "Fotografías del avance de obra",
+    "ar": "صور تقدم العمل بالموقع",
+    "pt": "Fotografias do andamento da obra"
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "blocks.0.data.text": {
+    "en": "A showroom finish swatch gives the design team a colour reference. The installed surface adds panel joints, curved returns, overhead lighting and cleaning access. Approve a sample with those conditions represented before releasing architectural metalwork for manufacture. For a display cabinet, that may mean a lit corner with the actual glass. For a cladding package, it may mean two adjoining panels at the proposed radius.",
+    "fr": "L’échantillon de finition en salle d’exposition donne une référence de couleur au concepteur. Une fois sur place, s’y ajoutent joints entre panneaux, retours cintrés, éclairage en plafond et accès pour le nettoyage. Avant de lancer la métallerie architecturale en fabrication, valider un échantillon reproduisant ces conditions. Pour une vitrine, ce peut être un angle éclairé avec le verre définitif. Pour un habillage, deux panneaux contigus au rayon prévu.",
+    "es": "Una muestra de acabado de exposición ofrece al equipo de diseño una referencia de color. En la superficie instalada intervienen además las juntas entre paneles, los retornos curvos, la iluminación cenital y el acceso para limpieza. Antes de autorizar la fabricación de la metalistería arquitectónica, apruebe una muestra que reproduzca esas condiciones. En una vitrina puede ser una esquina iluminada con el vidrio real. En un revestimiento pueden ser dos paneles contiguos con el radio previsto.",
+    "ar": "تمنح عينة التشطيب في صالة العرض فريق التصميم مرجعًا للون. وعند التركيب تدخل في الصورة فواصل الألواح والردّات المنحنية والإضاءة العلوية وسهولة الوصول للتنظيف. اعتمد عينة تمثّل هذه الظروف قبل إجازة تصنيع الأعمال المعدنية المعمارية. لخزانة عرض قد تكون العينة ركنًا مضاءً بالزجاج الفعلي، ولحزمة كسوة قد تكون لوحين متجاورين بنصف القطر المقترح.",
+    "pt": "Uma amostra de mostruário serve de referência de cor para a equipe de projeto. A superfície instalada também terá juntas entre painéis, retornos curvos, iluminação superior e condições específicas de acesso para limpeza. Aprove uma amostra que reproduza essas condições antes de liberar os elementos metálicos arquitetônicos para fabricação. Para uma vitrine, pode ser um canto iluminado com o vidro real. Para um revestimento, dois painéis adjacentes com o raio proposto."
+  },
+  "blocks.1.data.text": {
+    "en": "Separate the alloy, texture and colour",
+    "fr": "Distinguer alliage, texture et couleur",
+    "es": "Especifique por separado la aleación, la textura y el color",
+    "ar": "افصل بين السبيكة والنسيج واللون",
+    "pt": "Separe liga, textura e cor"
+  },
+  "blocks.2.data.text": {
+    "en": "Record the base metal, the mechanical finish and the colour or protection system as separate items on the finish schedule. For example, a written brief might request stainless steel of the grade shown on the metalwork schedule, a directional brushed finish and an approved champagne PVD colour. Give the reference sample a revision number and link it to the visible faces on the drawing. Ask the supplier to identify any clear topcoat or surface treatment that affects cleaning and future repair.",
+    "fr": "Inscrire séparément sur le tableau des finitions le métal de base, la finition mécanique et le système de coloration ou de protection. Le cahier des charges peut par exemple demander l’inox de la nuance indiquée au tableau de métallerie, un brossage directionnel et une couleur PVD champagne validée. Attribuer un indice de révision au témoin et le relier aux faces visibles du plan. Demander au fournisseur de préciser tout vernis transparent ou traitement de surface ayant une incidence sur le nettoyage et les réparations futures.",
+    "es": "Registre en partidas separadas del cuadro de acabados el metal base, el acabado mecánico y el sistema de color o protección. Por ejemplo, el pliego puede pedir acero inoxidable del grado indicado en el cuadro de metalistería, cepillado direccional y un tono champán PVD aprobado. Asigne un número de revisión a la muestra de referencia y vincúlela a las caras vistas del plano. Pida al proveedor que identifique cualquier capa transparente o tratamiento superficial que afecte a la limpieza y a futuras reparaciones.",
+    "ar": "سجّل المعدن الأساسي والتشطيب الميكانيكي ونظام التلوين أو الحماية كبنود مستقلة في جدول التشطيبات. مثلًا، قد تطلب المواصفة المكتوبة فولاذًا مقاومًا للصدأ بالصنف المحدد في جدول الأعمال المعدنية، وتشطيبًا مفرّشًا باتجاه محدد ولون شمبانيا معتمدًا بتقنية PVD. امنح العينة المرجعية رقم مراجعة واربطها بالأوجه الظاهرة في الرسم. اطلب من المورّد تحديد أي طبقة نهائية شفافة أو معالجة سطحية تؤثر في التنظيف والإصلاح مستقبلًا.",
+    "pt": "Registre o metal de base, o acabamento mecânico e o sistema de cor ou proteção em itens separados do quadro de acabamentos. Por exemplo, um memorial pode pedir aço inox da classe indicada na lista de peças metálicas, escovado direcional e PVD na cor champanhe aprovada. Dê um número de revisão à amostra de referência e vincule-a às faces visíveis no desenho. Peça ao fornecedor que identifique qualquer camada transparente ou tratamento de superfície que afete a limpeza e os reparos futuros."
+  },
+  "blocks.3.data.text": {
+    "en": "Start the visual review with a panel corner or junction. Hammered texture changes the size and direction of highlights, making the appearance at a brass mitre different from the appearance on a small flat sample. Inspect a <a>hotel lobby vitrine workshop trial</a> for an example of a textured face meeting a glazed display opening.",
+    "fr": "Commencer l’examen visuel par un angle de panneau ou un raccord. Le martelage modifie la taille et l’orientation des reflets. Un onglet en laiton n’a donc pas le même aspect qu’un petit échantillon plat. L’<a>essai en atelier d’une vitrine de hall d’hôtel</a> montre comment une face texturée rejoint une baie vitrée d’exposition.",
+    "es": "Comience la revisión visual en una esquina o encuentro de paneles. La textura martillada cambia el tamaño y la dirección de los reflejos, de modo que un inglete de latón se ve distinto de una pequeña muestra plana. Consulte el <a>montaje de prueba en taller de una vitrina para vestíbulo de hotel</a> para ver el encuentro de una cara texturizada con un hueco acristalado de exposición.",
+    "ar": "ابدأ المعاينة البصرية بركن لوح أو نقطة التقاء. يغيّر النسيج المطروق حجم اللمعات واتجاهها، فيختلف مظهر النحاس الأصفر عند وصلة مشطوفة عن عينة مسطحة صغيرة. اطّلع على <a>تجربة خزانة عرض بهو فندق في الورشة</a> لمثال على التقاء وجه ذي نسيج بفتحة عرض زجاجية.",
+    "pt": "Comece a avaliação visual por um canto de painel ou um encontro. A textura martelada altera o tamanho e a direção dos reflexos. Por isso, o aspecto de uma meia-esquadria em latão difere do de uma pequena amostra plana. Veja o <a>ensaio de oficina de uma vitrine para saguão de hotel</a> como exemplo do encontro de uma superfície texturizada com um vão de exposição envidraçado."
+  },
+  "blocks.4.data.caption": {
+    "en": "Close view of the hammered brass texture at the mitred corner of a glazed display case",
+    "fr": "Gros plan du laiton martelé à l’angle en onglet d’une vitrine",
+    "es": "Detalle de la textura de latón martillado en la esquina a inglete de una vitrina acristalada",
+    "ar": "لقطة قريبة لنسيج النحاس الأصفر المطروق عند الركن المشطوف لخزانة عرض زجاجية",
+    "pt": "Detalhe da textura de latão martelado no canto em meia-esquadria de uma vitrine envidraçada"
+  },
+  "blocks.5.data.text": {
+    "en": "Compare brushed, mirror and textured finishes in place",
+    "fr": "Comparer en situation les finitions brossées, miroir et texturées",
+    "es": "Compare en posición los acabados cepillados, espejo y texturizados",
+    "ar": "قارن التشطيبات المفرّشة والمرآتية والمنسّجة في موضع استخدامها",
+    "pt": "Compare acabamentos escovados, espelhados e texturizados na posição de uso"
+  },
+  "blocks.6.data.text": {
+    "en": "Brushed, satin or hairline stainless steel?",
+    "fr": "Inox brossé, satiné ou brossé à traits fins ?",
+    "es": "¿Acero inoxidable cepillado, satinado o de veta fina longitudinal?",
+    "ar": "فولاذ مقاوم للصدأ مفرّش أم ساتاني أم شعري الخطوط؟",
+    "pt": "Inox escovado, acetinado ou hairline?"
+  },
+  "blocks.7.data.text": {
+    "en": "Ask for a pair of samples before settling on a finish name. A brushed sheet shows a directional grain, a satin sample usually gives a softer reflection, and a hairline finish emphasises long, fine parallel lines. Suppliers use overlapping terms. A grit number alone cannot tell you how two panels will look across a joint.",
+    "fr": "Demander deux échantillons avant d’arrêter le nom de la finition. Une tôle brossée présente un grain directionnel, le satiné reflète généralement plus doucement la lumière et le brossé à traits fins, dit « hairline », souligne de longues lignes fines parallèles. Les vocabulaires des fournisseurs se recoupent. Un numéro de grain ne permet pas à lui seul de prévoir le raccord visuel entre deux panneaux.",
+    "es": "Solicite dos muestras antes de decidir el nombre del acabado. La chapa cepillada muestra una veta direccional, el satinado suele dar un reflejo más suave y el acabado de veta fina longitudinal destaca las líneas largas, finas y paralelas. Los proveedores emplean términos que se solapan. El número de grano por sí solo no permite prever cómo se verán dos paneles a ambos lados de una junta.",
+    "ar": "اطلب عينتين قبل الاستقرار على اسم التشطيب. تُظهر الصفيحة المفرّشة خطوطًا ذات اتجاه محدد، وتعطي العينة الساتانية عادةً انعكاسًا أنعم، ويبرز التشطيب الشعري خطوطًا طويلة دقيقة متوازية. تتداخل مصطلحات المورّدين ولا يُظهر رقم حبيبات الصنفرة وحده كيف سيبدو لوحان عند الفاصل بينهما.",
+    "pt": "Peça um par de amostras antes de definir o nome do acabamento. Uma chapa escovada mostra grãos orientados, uma amostra acetinada costuma dar um reflexo mais suave e o acabamento hairline destaca linhas longas, finas e paralelas. Os fornecedores usam termos que se sobrepõem. Só a granulometria do abrasivo não indica como dois painéis vão se apresentar junto a uma emenda."
+  },
+  "blocks.8.data.text": {
+    "en": "| Finish requested | What to compare on the sample | What to mark on the drawing |<br />| --- | --- | --- |<br />| Brushed | Grain direction and the visibility of individual strokes | Grain arrow on each face and return |<br />| Satin | Width and softness of the highlight across a curve | Sample reference and agreed viewing light |<br />| Hairline | Continuity of the fine lines at a seam or corner | Direction of the long lines and where they end |",
+    "fr": "| Finition demandée | Comparaison sur l’échantillon | À indiquer au plan |<br />| --- | --- | --- |<br />| Brossé | Sens du grain et visibilité des traits individuels | Flèche du grain sur chaque face et retour |<br />| Satiné | Largeur et douceur du reflet sur une courbe | Référence du témoin et éclairage d’observation convenu |<br />| Brossé à traits fins | Continuité des lignes fines au joint ou à l’angle | Sens des lignes longues et emplacement de leur arrêt |",
+    "es": "| Acabado solicitado | Qué comparar en la muestra | Qué indicar en el plano |<br />| --- | --- | --- |<br />| Cepillado | Sentido de la veta y visibilidad de cada trazo | Flecha de veta en cada cara y retorno |<br />| Satinado | Anchura y suavidad del reflejo en una curva | Referencia de muestra e iluminación acordada para observarla |<br />| Veta fina longitudinal | Continuidad de líneas finas en juntas o esquinas | Dirección y terminación de las líneas largas |",
+    "ar": "| التشطيب المطلوب | ما يُقارن على العينة | ما يُحدّد على الرسم |<br />| --- | --- | --- |<br />| مفرّش | اتجاه الخطوط ومدى ظهور كل ضربة فرشاة | سهم اتجاه الخطوط على كل وجه وردّة |<br />| ساتاني | عرض اللمعة ونعومتها عبر المنحنى | مرجع العينة وإضاءة المعاينة المتفق عليها |<br />| شعري | استمرار الخطوط الدقيقة عند الوصلة أو الركن | اتجاه الخطوط الطويلة وموضع انتهائها |",
+    "pt": "| Acabamento solicitado | O que comparar na amostra | O que marcar no desenho |<br />| --- | --- | --- |<br />| Escovado | Direção do grão e visibilidade dos traços individuais | Seta do grão em cada face e retorno |<br />| Acetinado | Largura e suavidade da faixa de luz ao longo da curva | Referência da amostra e luz de avaliação acordada |<br />| Hairline | Continuidade das linhas finas numa emenda ou num canto | Direção das linhas longas e onde terminam |"
+  },
+  "blocks.9.data.text": {
+    "en": "Stand the samples together in their proposed orientation. Look straight at them, then move to one side until a band of light crosses both faces. Photograph the pair from each position with the same exposure. If a difference appears, swap their positions and check whether it follows the sheet or stays under the light. Use the physical samples for sign-off.",
+    "fr": "Placer les échantillons côte à côte dans l’orientation de pose. Les observer de face, puis se décaler jusqu’à ce qu’une bande lumineuse traverse les deux surfaces. Photographier la paire de chaque position à exposition constante. Si une différence apparaît, intervertir les échantillons et vérifier si elle suit la tôle ou reste sous la lumière. Valider sur les échantillons physiques.",
+    "es": "Coloque las muestras juntas en la orientación prevista. Obsérvelas de frente y desplácese después hacia un lado hasta que una franja de luz cruce ambas caras. Fotografíelas juntas desde cada posición con la misma exposición. Si aparece una diferencia, intercambie sus posiciones y compruebe si la diferencia sigue a la chapa o permanece bajo la luz. Utilice las muestras físicas para la aprobación.",
+    "ar": "ضع العينات معًا بالاتجاه المقترح. انظر إليها من الأمام ثم تحرّك جانبًا حتى يعبر شريط ضوء الوجهين. صوّر العينتين من كل موضع بالتعريض نفسه. إذا ظهر اختلاف فبدّل موضعيهما وتحقق هل يتبع الصفيحة أم يبقى تحت الضوء. اعتمد العينات الفعلية بالتوقيع.",
+    "pt": "Coloque as amostras lado a lado na orientação proposta. Olhe de frente e depois se desloque para o lado até uma faixa de luz cruzar ambas as faces. Fotografe o par de cada posição com a mesma exposição. Se houver diferença, troque as amostras de lugar e verifique se a diferença acompanha a chapa ou permanece sob a luz. Use as amostras físicas para a aprovação."
+  },
+  "blocks.10.data.text": {
+    "en": "The <a>worldstainless surface treatment guide</a> describes brushed and satin finishes. For a hairline request, add the supplier’s sample code and draw the direction of the lines on each face.",
+    "fr": "Le <a>guide des traitements de surface de worldstainless</a> décrit les finitions brossées et satinées. Pour un brossage à traits fins, ajouter le code d’échantillon du fournisseur et tracer le sens des lignes sur chaque face.",
+    "es": "La <a>guía de tratamientos superficiales de worldstainless</a> describe los acabados cepillados y satinados. Para pedir veta fina longitudinal, añada el código de muestra del proveedor y dibuje la dirección de las líneas en cada cara.",
+    "ar": "يصف <a>دليل worldstainless لمعالجة الأسطح</a> التشطيبات المفرّشة والساتانية. عند طلب تشطيب شعري أضف رمز عينة المورّد وارسم اتجاه الخطوط على كل وجه.",
+    "pt": "O <a>guia de tratamento de superfícies da worldstainless</a> descreve os acabamentos escovados e acetinados. Para um pedido de hairline, acrescente o código da amostra do fornecedor e desenhe a direção das linhas em cada face."
+  },
+  "blocks.11.data.caption": {
+    "en": "Brush marks follow the top face of a metal handrail towards its rolled end in the workshop.",
+    "fr": "Dans l’atelier, les traits du brossage suivent le dessus d’une main courante métallique jusqu’à son extrémité roulée.",
+    "es": "En el taller, las marcas del cepillado recorren la cara superior de un pasamanos metálico hasta su extremo curvado.",
+    "ar": "تمتد آثار الفرشاة على الوجه العلوي لمسند يد معدني باتجاه نهايته الملفوفة في الورشة.",
+    "pt": "Marcas de escovamento percorrem a face superior de um corrimão metálico em direção à extremidade calandrada na oficina."
+  },
+  "blocks.12.data.text": {
+    "en": "On the handrail above, follow the grain as it approaches the rolled end. On the satin column further down the page, look at the change in reflection beside the recess. These photographs show how different shapes catch the light. Compare sheen on matched samples under the same lighting. Include a dressed weld on the trial piece if the finished work has one.",
+    "fr": "Sur la main courante ci-dessus, suivre le grain à l’approche de l’extrémité roulée. Sur la colonne satinée plus bas, observer le changement de reflet à côté du retrait. Ces photos illustrent la façon dont chaque forme capte la lumière. Comparer l’éclat sur des échantillons appariés sous le même éclairage. Inclure une soudure arasée sur la pièce d’essai si l’ouvrage fini en comporte une.",
+    "es": "En el pasamanos anterior, siga la veta al acercarse al extremo curvado. En la columna satinada que aparece más abajo, observe el cambio de reflejo junto al rebaje. Estas fotos muestran cómo captan la luz distintas formas. Compare el brillo en muestras equivalentes bajo la misma iluminación. Si la pieza terminada incluye una soldadura repasada, incorpórela a la muestra de prueba.",
+    "ar": "تتبّع خطوط المسند أعلاه وهي تقترب من النهاية الملفوفة. وفي العمود الساتاني أسفل الصفحة لاحظ تغير الانعكاس بجوار التجويف. تبيّن الصور كيف تلتقط الأشكال المختلفة الضوء. قارن البريق على عينات متناظرة تحت الإضاءة نفسها، وأدرج لحامًا مهذّبًا في قطعة التجربة إن كان موجودًا في العمل النهائي.",
+    "pt": "No corrimão acima, acompanhe o grão ao se aproximar da ponta calandrada. Na coluna acetinada mais abaixo, observe a mudança do reflexo junto ao rebaixo. Essas fotos mostram como formas diferentes captam a luz. Compare o brilho de amostras equivalentes sob a mesma iluminação. Se a peça final tiver uma solda com acabamento, inclua-a no corpo de prova."
+  },
+  "blocks.13.data.text": {
+    "en": "Mirror-polished finishes",
+    "fr": "Finitions polies miroir",
+    "es": "Acabados pulidos a espejo",
+    "ar": "التشطيبات المصقولة كالمرآة",
+    "pt": "Acabamentos com polimento espelhado"
+  },
+  "blocks.14.data.text": {
+    "en": "A mirror finish makes the reflection part of the design. View a full-size sample section from the entrance and along the wall to judge how broad reflected lines cross the joints. For a formed panel, inspect the bend and the finished edge. The buyer can then agree where a sharper reflection matters and where a satin finish suits the sightline. <a>worldstainless surface treatment guide</a>",
+    "fr": "Le poli miroir intègre le reflet à la conception. Observer une section grandeur nature depuis l’entrée puis dans l’axe du mur pour juger du passage des larges reflets linéaires aux joints. Sur un panneau formé, inspecter le pli et le chant fini. L’acheteur peut alors convenir des endroits où un reflet plus net est essentiel et de ceux où le satiné convient à l’angle de vue. <a>Guide des traitements de surface de worldstainless</a>",
+    "es": "Con un acabado espejo, el reflejo forma parte del diseño. Observe un tramo de muestra a escala real desde la entrada y a lo largo de la pared para juzgar cómo cruzan las juntas las líneas anchas reflejadas. En un panel conformado, inspeccione el pliegue y el borde terminado. El comprador podrá acordar dónde importa un reflejo más nítido y dónde conviene un satinado según la línea de visión. <a>Guía de tratamientos superficiales de worldstainless</a>",
+    "ar": "يجعل التشطيب المرآتي الانعكاس جزءًا من التصميم. عاين مقطع عينة بالحجم الكامل من المدخل وعلى امتداد الجدار لتقييم عبور الخطوط العريضة المنعكسة للفواصل. للوح المشكّل افحص الثنية والحافة النهائية. يمكن للمشتري بعدها تحديد مواضع أهمية الانعكاس الأوضح ومواضع ملاءمة الساتاني لخط النظر. <a>دليل worldstainless لمعالجة الأسطح</a>",
+    "pt": "Com o acabamento espelhado, o reflexo faz parte do projeto. Observe um trecho de amostra em tamanho natural a partir da entrada e ao longo da parede para avaliar como as linhas largas refletidas atravessam as juntas. Em um painel conformado, inspecione a dobra e a borda acabada. O comprador poderá então definir onde importa ter um reflexo mais nítido e onde o acetinado se adapta à linha de visão. <a>Guia de tratamento de superfícies da worldstainless</a>"
+  },
+  "blocks.15.data.text": {
+    "en": "Hammered and fluted finishes",
+    "fr": "Finitions martelées et cannelées",
+    "es": "Acabados martillados y acanalados",
+    "ar": "التشطيبات المطروقة والمخددة",
+    "pt": "Acabamentos martelados e canelados"
+  },
+  "blocks.16.data.text": {
+    "en": "Hammered metal adds small-scale texture. Flutes add a larger relief whose spacing should read continuously around a corner. On a counter, review the rhythm at the last flute, the interruption at a recess and the meeting line at the worktop. On an atrium soffit, add a low-angle view of the return to the approval set.",
+    "fr": "Le martelage crée une texture à petite échelle. Les cannelures forment un relief plus ample dont l’espacement doit rester visuellement continu à l’angle. Sur un comptoir, examiner le rythme à la dernière cannelure, l’interruption au retrait et le raccord au plateau. En sous-face d’atrium, ajouter au dossier de validation une vue du retour en contre-plongée.",
+    "es": "El martillado aporta textura a pequeña escala. Las acanaladuras añaden un relieve mayor cuyo espaciado debe percibirse continuo al doblar una esquina. En un mostrador, revise el ritmo de la última acanaladura, la interrupción en un rebaje y la línea de encuentro con la encimera. En el intradós de un atrio, incluya en la documentación de aprobación una vista del retorno desde abajo.",
+    "ar": "يضفي الطرق نسيجًا دقيقًا على المعدن وتضيف الأخاديد تضاريس أكبر ينبغي أن يظهر تباعدها مستمرًا حول الركن. في المنضدة راجع إيقاع آخر أخدود وانقطاعه عند التجويف وخط التقائه بسطح العمل. وفي باطن سقف البهو أضف إلى ملف الاعتماد منظرًا للردّة من زاوية منخفضة.",
+    "pt": "O metal martelado introduz uma textura de pequena escala. As caneluras criam um relevo maior, cujo espaçamento deve parecer contínuo ao contornar uma quina. Em um balcão, avalie o ritmo na última canelura, a interrupção junto a um rebaixo e a linha de encontro com o tampo. Para o forro de um átrio, inclua uma vista do retorno de baixo para cima no material de aprovação."
+  },
+  "blocks.17.data.caption": {
+    "en": "Champagne-brass counter with flutes following a rounded workshop-fitted corner",
+    "fr": "Comptoir en laiton champagne dont les cannelures suivent un angle arrondi ajusté en atelier",
+    "es": "Mostrador de latón tono champán con acanaladuras que siguen la esquina redondeada ajustada en taller",
+    "ar": "منضدة بلون النحاس الأصفر الشمبانيا تتبع أخاديدها ركنًا مستديرًا جُمّع في الورشة",
+    "pt": "Balcão de latão champanhe com caneluras acompanhando um canto arredondado ajustado na oficina"
+  },
+  "blocks.18.data.text": {
+    "en": "Approve PVD over the intended surface",
+    "fr": "Valider le PVD sur la surface prévue",
+    "es": "Apruebe el PVD sobre la superficie prevista",
+    "ar": "اعتمد طلاء PVD على السطح المقصود",
+    "pt": "Aprove o PVD sobre a superfície prevista"
+  },
+  "blocks.19.data.text": {
+    "en": "If the specification calls for a warm brass colour, compare the actual corner as well as the flat sample. Our <a>brushed brass and champagne PVD stainless steel comparison</a> covers the difference at a welded return and what each choice means for subsequent repairs.",
+    "fr": "Si les spécifications demandent un ton laiton chaud, comparer l’angle réel et le témoin plat. Notre <a>comparatif du laiton brossé et de l’inox PVD champagne</a> détaille la différence à un retour soudé et les conséquences de chaque choix pour les réparations ultérieures.",
+    "es": "Si la especificación exige un tono cálido de latón, compare también la esquina real con la muestra plana. Nuestra <a>comparación de latón cepillado y acero inoxidable con PVD champán</a> explica las diferencias en un retorno soldado y las implicaciones de cada opción para reparaciones futuras.",
+    "ar": "إذا طلبت المواصفة لون نحاس أصفر دافئًا فقارن الركن الفعلي أيضًا بالعينة المسطحة. تتناول <a>مقارنتنا بين النحاس الأصفر المفرّش والفولاذ المقاوم للصدأ بطلاء PVD بلون الشمبانيا</a> الاختلاف عند الردّة الملحومة وأثر كل خيار في الإصلاحات اللاحقة.",
+    "pt": "Se a especificação pedir um tom quente de latão, compare também o canto real com a amostra plana. Nossa <a>comparação entre latão escovado e aço inox com PVD champanhe</a> aborda a diferença num retorno soldado e as implicações de cada escolha para reparos posteriores."
+  },
+  "blocks.20.data.text": {
+    "en": "Physical vapour deposition (PVD) deposits a thin coloured coating, and the finish below remains visible. The same nominal colour can read differently over mirror and brushed bases. Ask for a colour range on the proposed substrate and have the fabricator document the sequence for cutting, forming, joining and coating. If any piece will be formed after coating, agree a representative formed sample. Confirm the intended cleaning method and how damaged modules would be replaced. <a>International Molybdenum Association guidance on coloured stainless steel</a>",
+    "fr": "Le dépôt physique en phase vapeur (PVD) forme une mince couche colorée qui laisse visible la finition sous-jacente. Une même teinte nominale peut varier d’aspect sur fond miroir ou brossé. Demander une gamme de teintes sur le support proposé et faire préciser par le métallier l’ordre de découpe, formage, assemblage et revêtement. Si une pièce est formée après dépôt, convenir d’un échantillon formé représentatif. Confirmer le nettoyage envisagé et la méthode de remplacement des modules endommagés. <a>Conseils de l’International Molybdenum Association sur les inox colorés</a>",
+    "es": "La deposición física de vapor (PVD) aplica una fina capa de color que deja visible el acabado inferior. Un mismo color nominal puede percibirse distinto sobre una base espejo y una cepillada. Pida una gama cromática sobre el soporte propuesto y solicite al fabricante que documente la secuencia de corte, conformado, unión y recubrimiento. Si alguna pieza se conformará después del recubrimiento, acuerde una muestra conformada representativa. Confirme el método previsto de limpieza y cómo se sustituirían los módulos dañados. <a>Guía de la International Molybdenum Association sobre acero inoxidable coloreado</a>",
+    "ar": "يُرسب الترسيب الفيزيائي للبخار (PVD) طبقة لونية رقيقة يبقى التشطيب تحتها ظاهرًا. وقد يختلف مظهر اللون الاسمي نفسه على أساس مرآتي وآخر مفرّش. اطلب نطاقًا لونيًا على القاعدة المقترحة ووثّق مع المصنّع تسلسل القص والتشكيل والوصل والطلاء. إذا شُكّلت أي قطعة بعد الطلاء فاتفق على عينة مشكّلة ممثلة لها. أكّد طريقة التنظيف المقررة وكيفية استبدال الوحدات التالفة. <a>إرشادات International Molybdenum Association بشأن الفولاذ المقاوم للصدأ الملوّن</a>",
+    "pt": "A deposição física de vapor (PVD) aplica uma camada fina colorida e deixa visível o acabamento de base. A mesma cor nominal pode parecer diferente sobre bases espelhadas e escovadas. Peça uma gama de cores sobre o substrato proposto e solicite ao fabricante que documente a sequência de corte, conformação, união e revestimento. Se alguma peça for conformada após o revestimento, combine uma amostra conformada representativa. Confirme o método de limpeza previsto e como seriam substituídos os módulos danificados. <a>Orientações da International Molybdenum Association sobre aço inox colorido</a>"
+  },
+  "blocks.21.data.text": {
+    "en": "Compare junctions using <a>the satin stainless column workshop trial</a> and <a>the fluted escalator cladding case</a>. The photos show where grain, shape and seam appearance are reviewed. Coating type and alloy grade should be recorded on the material submittal.",
+    "fr": "Comparer les raccords de l’<a>essai en atelier de la colonne inox satinée</a> et du <a>projet d’habillage cannelé d’escalier mécanique</a>. Les photos indiquent où examiner grain, forme et aspect des joints. Consigner type de revêtement et nuance d’alliage dans le dossier d’agrément des matériaux.",
+    "es": "Compare encuentros en <a>la prueba en taller de una columna de inoxidable satinado</a> y <a>el caso de revestimiento acanalado de escalera mecánica</a>. Las fotos muestran dónde se revisan la veta, la forma y el aspecto de la junta. El tipo de recubrimiento y el grado de aleación deben constar en la documentación de aprobación de materiales.",
+    "ar": "قارن نقاط الالتقاء في <a>تجربة عمود الفولاذ المقاوم للصدأ الساتاني في الورشة</a> و<a>حالة كسوة السلم المتحرك المخددة</a>. تبيّن الصور مواضع مراجعة الخطوط والشكل ومظهر الوصلة. يجب تسجيل نوع الطلاء وصنف السبيكة في مستند اعتماد المواد.",
+    "pt": "Compare os encontros no <a>ensaio de oficina da coluna de inox acetinado</a> e no <a>caso do revestimento canelado de escadas rolantes</a>. As fotos mostram onde se avaliam o grão, a forma e a aparência das juntas. Registre o tipo de revestimento e a classe da liga na documentação do material para aprovação."
+  },
+  "blocks.22.data.caption": {
+    "en": "Satin stainless column cladding with a recessed vertical joint meeting horizontal seams",
+    "fr": "Habillage de colonne en inox satiné avec joint vertical en retrait croisant les joints horizontaux",
+    "es": "Revestimiento de columna de acero inoxidable satinado con una junta vertical rehundida que se encuentra con juntas horizontales",
+    "ar": "كسوة عمود من الفولاذ المقاوم للصدأ الساتاني بفاصل رأسي غائر يلتقي بوصلات أفقية",
+    "pt": "Revestimento de coluna em inox acetinado com junta vertical rebaixada no encontro com emendas horizontais"
+  },
+  "blocks.23.data.caption": {
+    "en": "Champagne-toned escalator end pod with flutes continuing around the compound curve",
+    "fr": "Capot d’extrémité d’escalier mécanique champagne aux cannelures continues sur la double courbure",
+    "es": "Carenado de extremo de escalera mecánica en tono champán con acanaladuras continuas alrededor de una curva compuesta",
+    "ar": "غلاف نهاية سلم متحرك بلون الشمبانيا تستمر أخاديده حول المنحنى المركّب",
+    "pt": "Extremidade da escada rolante em tom champanhe com caneluras contínuas ao longo da curva composta"
+  },
+  "blocks.24.data.text": {
+    "en": "Use this finish approval checklist",
+    "fr": "Liste de contrôle pour valider les finitions",
+    "es": "Lista de comprobación para aprobar acabados",
+    "ar": "استخدم قائمة فحص اعتماد التشطيب",
+    "pt": "Use esta lista de verificação para aprovar acabamentos"
+  },
+  "blocks.25.data.text": {
+    "en": "Copy this finish schedule into the submittal and complete one entry for each visible surface. Repeat the entry if the direction or finish changes at a return.",
+    "fr": "Reprendre ce tableau dans le dossier de soumission et renseigner une fiche par face visible. Créer une nouvelle entrée si le sens du grain ou la finition change sur un retour.",
+    "es": "Copie este cuadro de acabados en la documentación de aprobación y complete una entrada por superficie vista. Repita la entrada si cambia el sentido o el acabado en un retorno.",
+    "ar": "انسخ جدول التشطيب هذا إلى مستند الاعتماد وأكمل سجلًا لكل سطح ظاهر. كرر السجل إذا تغير الاتجاه أو التشطيب عند ردّة.",
+    "pt": "Copie este quadro para a documentação de aprovação e preencha um registro para cada superfície visível. Repita o registro se a direção ou o acabamento mudar num retorno."
+  },
+  "blocks.26.data.text": {
+    "en": "| Field | Entry to complete |<br />| --- | --- |<br />| Location | Drawing revision, panel mark and visible face |<br />| Material | Alloy and product form |<br />| Surface | Finish designation, grain arrow, colour and any clear coat |<br />| Reference | Supplier, physical sample ID and revision |<br />| Viewing conditions | Light source, approach, distance and adjacent finish |<br />| Release | Accepted features, open items, reviewer and date |",
+    "fr": "| Rubrique | Informations à compléter |<br />| --- | --- |<br />| Emplacement | Indice du plan, repère du panneau et face visible |<br />| Matériau | Alliage et forme du produit |<br />| Surface | Désignation de finition, flèche du grain, couleur et éventuel vernis transparent |<br />| Référence | Fournisseur, identifiant (ID) et indice de l’échantillon physique |<br />| Conditions d’observation | Source lumineuse, axe d’approche, distance et finition voisine |<br />| Autorisation | Caractéristiques acceptées, points ouverts, contrôleur et date |",
+    "es": "| Campo | Datos que deben completarse |<br />| --- | --- |<br />| Ubicación | Revisión del plano, marca de panel y cara vista |<br />| Material | Aleación y formato de producto |<br />| Superficie | Designación del acabado, flecha de veta, color y cualquier capa transparente |<br />| Referencia | Proveedor, identificador de muestra física y revisión |<br />| Condiciones de observación | Fuente de luz, dirección de aproximación, distancia y acabado contiguo |<br />| Autorización | Características aceptadas, asuntos pendientes, revisor y fecha |",
+    "ar": "| الحقل | البيانات المطلوب استكمالها |<br />| --- | --- |<br />| الموقع | مراجعة الرسم وعلامة اللوح والوجه الظاهر |<br />| المادة | السبيكة وشكل المنتج |<br />| السطح | تسمية التشطيب وسهم اتجاه الخطوط واللون وأي طبقة شفافة |<br />| المرجع | المورّد ومعرّف العينة الفعلية (ID) ومراجعتها |<br />| ظروف المعاينة | مصدر الضوء واتجاه الاقتراب والمسافة والتشطيب المجاور |<br />| الإجازة | الخصائص المقبولة والبنود المعلّقة والمراجع والتاريخ |",
+    "pt": "| Campo | Dados a preencher |<br />| --- | --- |<br />| Localização | Revisão do desenho, identificação do painel e face visível |<br />| Material | Liga e forma do produto |<br />| Superfície | Designação do acabamento, seta do grão, cor e eventual camada transparente |<br />| Referência | Fornecedor, identificação da amostra física e revisão |<br />| Condições de observação | Fonte de luz, aproximação, distância e acabamento vizinho |<br />| Liberação | Características aceitas, pendências, responsável pela análise e data |"
+  },
+  "blocks.27.data.items.0": {
+    "en": "Identify the base alloy, the visible finish and any colour layer or topcoat by drawing reference.",
+    "fr": "Identifier par référence au plan l’alliage de base, la finition visible et toute couche colorée ou de protection.",
+    "es": "Identifique mediante referencia al plano la aleación base, el acabado visto y cualquier capa de color o de protección final.",
+    "ar": "حدّد السبيكة الأساسية والتشطيب الظاهر وأي طبقة لونية أو نهائية بالإحالة إلى الرسم.",
+    "pt": "Identifique por referência ao desenho a liga de base, o acabamento aparente e as eventuais camadas de cor ou proteção final."
+  },
+  "blocks.27.data.items.1": {
+    "en": "Approve two adjacent panels and one representative corner, bend or welded junction under the intended light.",
+    "fr": "Valider deux panneaux voisins et un angle, pli ou raccord soudé représentatif sous l’éclairage prévu.",
+    "es": "Apruebe dos paneles contiguos y una esquina, pliegue o unión soldada representativa bajo la iluminación prevista.",
+    "ar": "اعتمد لوحين متجاورين وركنًا أو ثنية أو وصلة ملحومة ممثلة للعمل تحت الإضاءة المقررة.",
+    "pt": "Aprove sob a luz prevista dois painéis adjacentes e um canto, uma dobra ou uma junta soldada representativa."
+  },
+  "blocks.27.data.items.2": {
+    "en": "Mark the viewing distance, grain direction, exposed edges and acceptable variation on the approval record.",
+    "fr": "Inscrire au procès-verbal de validation la distance d’observation, le sens du grain, les chants exposés et les variations admises.",
+    "es": "Indique en el acta de aprobación la distancia de observación, el sentido de la veta, los bordes expuestos y la variación admisible.",
+    "ar": "دوّن مسافة المشاهدة واتجاه الخطوط والحواف المكشوفة والتباين المقبول في سجل الاعتماد.",
+    "pt": "Marque no registro de aprovação a distância de observação, a direção do grão, as bordas expostas e a variação aceitável."
+  },
+  "blocks.27.data.items.3": {
+    "en": "Agree how the client will clean the surface and how the installer will protect it during handling.",
+    "fr": "Convenir du mode de nettoyage par le client et des moyens de protection pendant la manutention par le poseur.",
+    "es": "Acuerde cómo limpiará el cliente la superficie y cómo la protegerá el instalador durante la manipulación.",
+    "ar": "اتفق على كيفية تنظيف العميل للسطح وحماية المركّب له أثناء المناولة.",
+    "pt": "Combine como o cliente limpará a superfície e como o instalador vai protegê-la durante o manuseio."
+  },
+  "blocks.27.data.items.4": {
+    "en": "Keep a signed control sample and specify matching requirements for spare panels.",
+    "fr": "Conserver un témoin signé et préciser les exigences de correspondance des panneaux de rechange.",
+    "es": "Conserve una muestra de control firmada y especifique los requisitos de correspondencia de los paneles de repuesto.",
+    "ar": "احتفظ بعينة ضبط موقعة وحدّد متطلبات مطابقة الألواح الاحتياطية.",
+    "pt": "Guarde uma amostra de controle assinada e especifique os requisitos de correspondência para painéis sobressalentes."
+  },
+  "blocks.28.data.caption": {
+    "en": "Satin silver display island with rounded shells and raised surfaces on a workshop floor",
+    "fr": "Îlot d’exposition argent satiné à coques arrondies et surfaces surélevées dans l’atelier",
+    "es": "Isla de exposición en plata satinada con envolventes redondeadas y superficies elevadas sobre el suelo del taller",
+    "ar": "جزيرة عرض فضية ساتانية بأغلفة مستديرة وأسطح مرتفعة على أرض الورشة",
+    "pt": "Ilha de exposição prateada acetinada com envoltórios arredondados e superfícies elevadas no piso da oficina"
+  },
+  "blocks.29.data.text": {
+    "en": "For drawings and quote scope, use the capability matching the assembly. <a>Storefronts and facades</a>, <a>curved architectural cladding</a>, <a>custom staircases and balustrades</a> and <a>display vitrines and hospitality FF&amp;E</a>.",
+    "fr": "Pour les plans et le périmètre du devis, consulter la prestation correspondant à l’ensemble – <a>devantures et façades</a>, <a>habillages architecturaux cintrés</a>, <a>escaliers et garde-corps sur mesure</a> et <a>vitrines et mobilier hôtelier FF&amp;E</a>.",
+    "es": "Para los planos y el alcance de la oferta, consulte la especialidad correspondiente al conjunto. <a>Frentes comerciales y fachadas</a>, <a>revestimientos arquitectónicos curvos</a>, <a>escaleras y barandillas a medida</a> y <a>vitrinas y equipamiento FF&amp;E para hostelería</a>.",
+    "ar": "للرسومات ونطاق عرض السعر اختر مجال العمل الموافق للتجميعة. <a>مداخل المتاجر والواجهات</a> و<a>الكسوات المعمارية المنحنية</a> و<a>السلالم والدرابزين حسب الطلب</a> و<a>خزائن العرض وأثاث وتجهيزات الضيافة FF&amp;E</a>.",
+    "pt": "Para desenhos e escopo da cotação, consulte a especialidade correspondente ao conjunto. <a>Frentes de loja e fachadas</a>, <a>revestimentos arquitetônicos curvos</a>, <a>escadas e guarda-corpos sob medida</a> e <a>vitrines e mobiliário, acessórios e equipamentos de hotelaria (FF&amp;E)</a>."
+  }
+}

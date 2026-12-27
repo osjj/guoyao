@@ -1,0 +1,233 @@
+{
+  "blocks.0.data.text": {
+    "en": "A column can look round on a floor plan and change shape twice before it reaches the ceiling. If the quotation request gives only a diameter and a height, one fabricator may price two rolled halves while another allows for individually formed panels and a separate frame. The difference is hard to spot in a price per square metre.",
+    "fr": "Une colonne peut sembler ronde en plan et changer deux fois de forme avant le plafond. Si la consultation ne donne qu’un diamètre et une hauteur, un métallier peut chiffrer deux demi-coques roulées et un autre des panneaux formés individuellement et une ossature indépendante. Le prix au mètre carré révèle difficilement cette différence.",
+    "es": "Una columna que parece redonda en planta puede cambiar de forma dos veces antes de llegar al techo. Si la solicitud de oferta solo indica diámetro y altura, un fabricante puede presupuestar dos mitades cilindradas y otro prever paneles conformados individualmente y un bastidor independiente. Es difícil detectar la diferencia en un precio por metro cuadrado.",
+    "ar": "قد يبدو العمود دائريًا في المسقط ويتغير شكله مرتين قبل بلوغ السقف. إذا اقتصر طلب عرض السعر على قطر وارتفاع فقد يسعّر مصنّع نصفين ملفوفين بالدرافيل، بينما يحسب آخر ألواحًا مشكّلة منفردة وإطارًا مستقلًا. يصعب تمييز الفرق من سعر المتر المربع.",
+    "pt": "Uma coluna pode parecer redonda na planta e mudar de forma duas vezes antes de chegar ao teto. Se o pedido de cotação informar apenas diâmetro e altura, um fabricante poderá orçar duas metades calandradas e outro prever painéis conformados individualmente e uma estrutura independente. É difícil perceber a diferença no preço por metro quadrado."
+  },
+  "blocks.1.data.text": {
+    "en": "For a comparable quotation, send a section at each change of profile, mark the joints on the elevation and identify the view from which the client will judge them. Ask each bidder to draw the last panel going into place. That drawing often reveals an unresolved corner, a missing clearance or a gap between trades.",
+    "fr": "Pour obtenir des devis comparables, envoyer une coupe à chaque changement de profil, marquer les joints en élévation et préciser le point de vue du client pour les juger. Demander à chaque soumissionnaire de dessiner la mise en place du dernier panneau. Ce dessin révèle souvent un angle non résolu, un dégagement manquant ou une prestation oubliée entre deux lots.",
+    "es": "Para obtener ofertas comparables, envíe una sección en cada cambio de perfil, marque las juntas en el alzado e identifique el punto de vista desde el que las juzgará el cliente. Pida a cada licitador un dibujo de la colocación del último panel. Ese dibujo suele revelar una esquina sin resolver, una holgura insuficiente o una responsabilidad sin asignar entre oficios.",
+    "ar": "للحصول على عروض قابلة للمقارنة أرسل مقطعًا عند كل تغير في الشكل وحدّد الفواصل على الواجهة والزاوية التي سيحكم العميل منها عليها. اطلب من كل متنافس رسم آخر لوح أثناء إدخاله في موضعه. غالبًا يكشف هذا الرسم ركنًا غير محسوم أو خلوصًا مفقودًا أو فجوة في مسؤوليات التخصصات.",
+    "pt": "Para obter cotações comparáveis, envie um corte em cada mudança de perfil, marque as juntas na elevação e identifique o ponto de vista de onde o cliente as avaliará. Peça a cada concorrente um desenho da colocação do último painel. Esse desenho costuma revelar um canto mal resolvido, uma folga insuficiente ou uma lacuna entre especialidades."
+  },
+  "blocks.2.data.text": {
+    "en": "The photographs here follow a <a>full-height stainless steel column trial in the workshop</a>. The exposed frame, loose skins and standing assembly show three stages of the same project. Site dimensions and final installation details still need confirmation on each job.",
+    "fr": "Les photos suivent un <a>essai en atelier de colonne inox toute hauteur</a>. Ossature apparente, parements séparés et montage debout montrent trois étapes du même projet. Les dimensions sur site et les détails de pose définitifs restent à confirmer pour chaque chantier.",
+    "es": "Estas fotografías siguen una <a>prueba en taller de una columna de acero inoxidable a toda altura</a>. El bastidor descubierto, las envolventes sueltas y el conjunto en vertical muestran tres etapas del mismo proyecto. Las dimensiones de obra y los detalles de instalación definitiva deben confirmarse en cada encargo.",
+    "ar": "تتابع الصور هنا <a>تجربة عمود من الفولاذ المقاوم للصدأ كامل الارتفاع في الورشة</a>. يُظهر الإطار المكشوف والأغلفة المنفصلة والتجميعة القائمة ثلاث مراحل للمشروع نفسه. وتظل أبعاد الموقع وتفاصيل التركيب النهائي بحاجة إلى تأكيد لكل مشروع.",
+    "pt": "As fotos acompanham um <a>ensaio de coluna de aço inox em altura total na oficina</a>. A estrutura exposta, os painéis soltos e o conjunto em pé mostram três etapas do mesmo projeto. É preciso confirmar em cada obra as dimensões locais e os detalhes da instalação definitiva."
+  },
+  "blocks.3.data.text": {
+    "en": "What should the site survey show?",
+    "fr": "Que doit montrer le relevé du site ?",
+    "es": "¿Qué debe mostrar el levantamiento en obra?",
+    "ar": "ماذا يجب أن يُظهر الرفع الموقعي؟",
+    "pt": "O que deve mostrar o levantamento em obra?"
+  },
+  "blocks.4.data.text": {
+    "en": "Start with a plan that shows both the existing structure and the intended finished face. Give the surveyor a common grid line and a level from which to measure. If each section has its own centre, an offset between the top and bottom can disappear when the drawings are overlaid.",
+    "fr": "Partir d’un plan montrant la structure existante et le nu fini prévu. Donner au géomètre un axe de trame et un niveau communs pour ses mesures. Si chaque coupe possède son propre centre, le décalage entre le haut et le bas peut disparaître en superposant les dessins.",
+    "es": "Comience con una planta que muestre tanto la estructura existente como la cara terminada prevista. Facilite al topógrafo un eje y una cota comunes desde los que medir. Si cada sección tiene su propio centro, un desplazamiento entre la cabeza y la base puede desaparecer al superponer los planos.",
+    "ar": "ابدأ بمسقط يوضح الهيكل القائم ووجه التشطيب المقصود. زوّد المسّاح بمحور شبكة ومنسوب مشتركين للقياس. إذا اتخذ كل مقطع مركزًا مستقلًا فقد يختفي الانزياح بين الأعلى والأسفل عند مطابقة الرسومات فوق بعضها.",
+    "pt": "Comece com uma planta que mostre tanto a estrutura existente quanto a face acabada prevista. Dê ao responsável pelo levantamento um eixo comum e uma cota de nível para medir. Se cada corte tiver seu próprio centro, um deslocamento entre o topo e a base pode desaparecer na sobreposição dos desenhos."
+  },
+  "blocks.5.data.text": {
+    "en": "For a changing profile, draw the base, middle and head at the same scale and orientation. Add a section wherever the enclosure flares, narrows or meets another finish. On a lobed column, mark the valley between the faces as well as the furthest point of each curve. Two sections can share the same overall width and still need different forming templates.",
+    "fr": "Si le profil varie, dessiner pied, milieu et tête à la même échelle et dans le même sens. Ajouter une coupe à chaque évasement, rétrécissement ou jonction avec une autre finition. Sur une colonne lobée, marquer le creux entre faces et le point le plus saillant de chaque courbe. Deux coupes de largeur identique peuvent nécessiter des gabarits de formage différents.",
+    "es": "En perfiles variables, dibuje base, centro y cabeza a la misma escala y con igual orientación. Añada una sección donde la envolvente se ensanche, se estreche o se encuentre con otro acabado. En una columna lobulada, marque tanto el valle entre caras como el punto más saliente de cada curva. Dos secciones de igual anchura total pueden necesitar plantillas de conformado distintas.",
+    "ar": "للقطاع المتغير ارسم القاعدة والوسط والرأس بالمقياس والاتجاه نفسيهما. أضف مقطعًا حيث يتسع الغلاف أو يضيق أو يلتقي بتشطيب آخر. في العمود المفصص حدّد الوادي بين الأوجه وأبعد نقطة لكل منحنى. قد يتساوى مقطعان في العرض الإجمالي ويحتاجان مع ذلك إلى قالبي تشكيل مختلفين.",
+    "pt": "Para um perfil variável, desenhe a base, o meio e o topo na mesma escala e orientação. Acrescente um corte sempre que o revestimento se abrir, se estreitar ou encontrar outro acabamento. Numa coluna lobada, marque o vale entre as faces e o ponto mais externo de cada curva. Dois cortes com a mesma largura total ainda podem exigir gabaritos de conformação diferentes."
+  },
+  "blocks.6.data.caption": {
+    "en": "Steel rings at successive heights trace the changing profile of the column inside the workshop scaffold.",
+    "fr": "Dans l’échafaudage d’atelier, les anneaux d’acier à différentes hauteurs dessinent le profil variable de la colonne.",
+    "es": "Anillos de acero a distintas alturas trazan el perfil variable de la columna dentro del andamio del taller.",
+    "ar": "تتبع حلقات فولاذية على ارتفاعات متتابعة تغير قطاع العمود داخل سقالة الورشة.",
+    "pt": "Anéis de aço em alturas sucessivas delineiam o perfil variável da coluna dentro do andaime na oficina."
+  },
+  "blocks.7.data.text": {
+    "en": "| Survey record | Mark on the drawing | Question to resolve |<br />| --- | --- | --- |<br />| Plan and orientation | Grid, column ID and principal approach | Which face greets visitors? |<br />| Sections by level | Existing outline, projected finish and obstructions | Where is the space behind the skin tightest? |<br />| Base and head | Floor build-up, ceiling edge and adjacent trims | Which trade closes each edge? |<br />| Survey status | Date, revision and unverified areas | Who releases each outstanding dimension? |",
+    "fr": "| Relevé | À indiquer au plan | Question à trancher |<br />| --- | --- | --- |<br />| Plan et orientation | Trame, repère de colonne (ID) et axe d’approche principal | Quelle face accueille les visiteurs ? |<br />| Coupes par niveau | Contour existant, finition projetée et obstacles | Où le vide derrière le parement est-il le plus étroit ? |<br />| Pied et tête | Composition du sol, rive du plafond et profils voisins | Quel corps d’état termine chaque rive ? |<br />| État du relevé | Date, indice et zones non vérifiées | Qui valide chaque cote en suspens ? |",
+    "es": "| Registro del levantamiento | Qué marcar en el plano | Cuestión por resolver |<br />| --- | --- | --- |<br />| Planta y orientación | Retícula, identificador de columna y acceso principal | ¿Qué cara ven primero los visitantes? |<br />| Secciones por nivel | Contorno existente, acabado proyectado y obstáculos | ¿Dónde queda menos espacio tras la envolvente? |<br />| Base y cabeza | Capas del suelo, borde del techo y remates contiguos | ¿Qué oficio remata cada borde? |<br />| Estado del levantamiento | Fecha, revisión y zonas sin verificar | ¿Quién autoriza cada cota pendiente? |",
+    "ar": "| سجل الرفع | ما يوضّح على الرسم | السؤال المطلوب حسمه |<br />| --- | --- | --- |<br />| المسقط والاتجاه | الشبكة ومعرّف العمود (ID) واتجاه الاقتراب الرئيسي | أي وجه يستقبل الزوار؟ |<br />| المقاطع حسب المنسوب | الحدود القائمة والتشطيب المتوقع والعوائق | أين يضيق الحيز خلف الكسوة أكثر ما يمكن؟ |<br />| القاعدة والرأس | طبقات الأرضية وحافة السقف والحليات المجاورة | أي تخصص يُنهي كل حافة؟ |<br />| حالة الرفع | التاريخ والمراجعة والمناطق غير المتحقق منها | من يجيز كل بُعد معلّق؟ |",
+    "pt": "| Registro do levantamento | O que marcar no desenho | Questão a resolver |<br />| --- | --- | --- |<br />| Planta e orientação | Malha de eixos, identificação da coluna e direção principal de aproximação | Qual face recebe os visitantes? |<br />| Cortes por nível | Contorno existente, acabamento projetado e obstáculos | Onde o espaço atrás do painel é mais apertado? |<br />| Base e topo | Camadas do piso, borda do forro e arremates vizinhos | Qual equipe fecha cada borda? |<br />| Situação do levantamento | Data, revisão e áreas não verificadas | Quem libera cada dimensão pendente? |"
+  },
+  "blocks.8.data.text": {
+    "en": "Keep proposed dimensions and measured dimensions in separate columns on the survey sheet. If a ceiling is still open, show the intended finish level and flag the closing trim as provisional. The estimator can then price that assumption explicitly.",
+    "fr": "Distinguer les cotes prévues et mesurées dans deux colonnes de la fiche de relevé. Si le plafond est encore ouvert, indiquer le niveau fini prévu et signaler le profil de fermeture comme provisoire. Le métreur pourra chiffrer explicitement cette hypothèse.",
+    "es": "Separe en columnas distintas de la ficha de levantamiento las cotas proyectadas y las medidas. Si el techo aún está abierto, muestre la cota de acabado prevista y marque el perfil de cierre como provisional. Así el responsable del presupuesto podrá valorar esa hipótesis expresamente.",
+    "ar": "ضع الأبعاد المقترحة والمقاسة في عمودين منفصلين بورقة الرفع. إذا ظل السقف مفتوحًا فبيّن منسوب التشطيب المقصود وميّز حلية الإنهاء كمؤقتة. يستطيع المقدّر عندئذ تسعير هذا الافتراض صراحةً.",
+    "pt": "Mantenha as dimensões propostas e medidas em colunas separadas na ficha de levantamento. Se o forro ainda estiver aberto, indique o nível de acabamento previsto e sinalize o arremate de fechamento como provisório. Assim o orçamentista poderá explicitar o preço dessa premissa."
+  },
+  "blocks.9.data.text": {
+    "en": "Where should the panels split?",
+    "fr": "Où fractionner les panneaux ?",
+    "es": "¿Dónde conviene dividir los paneles?",
+    "ar": "أين تُقسّم الألواح؟",
+    "pt": "Onde dividir os painéis?"
+  },
+  "blocks.10.data.text": {
+    "en": "On a circular cover, start by drawing two halves in plan. Rotate the pair of longitudinal joints away from the principal approach, then check the view from the opposite side. Compare the width of each half, including its edge returns and packing, with the tightest turn on the delivery route. A narrower segment may be easier to bring in, but it adds another visible joint.",
+    "fr": "Pour un habillage circulaire, dessiner d’abord deux moitiés en plan. Faire pivoter les deux joints longitudinaux hors de l’axe principal d’approche puis vérifier la vue opposée. Comparer la largeur de chaque moitié, retours de rive et emballage compris, au virage le plus serré du parcours de livraison. Un segment plus étroit entre plus facilement, mais ajoute un joint visible.",
+    "es": "Para una envolvente circular, empiece dibujando dos mitades en planta. Gire las dos juntas longitudinales para alejarlas del acceso principal y compruebe después la vista desde el lado opuesto. Compare la anchura de cada mitad, incluidos retornos de borde y embalaje, con el giro más estrecho de la ruta de entrega. Un segmento más estrecho puede facilitar la entrada, aunque añade otra junta vista.",
+    "ar": "للغلاف الدائري ابدأ برسم نصفين في المسقط. أدر الفاصلين الطوليين بعيدًا عن اتجاه الاقتراب الرئيسي ثم افحص المنظر من الجهة المقابلة. قارن عرض كل نصف بما فيه ردّات الحواف والتغليف بأضيق منعطف بمسار التوريد. قد يسهل إدخال قطاع أضيق لكنه يضيف فاصلًا ظاهرًا آخر.",
+    "pt": "Para um revestimento circular, comece desenhando duas metades em planta. Gire o par de juntas longitudinais para longe da direção principal de aproximação e confira a vista do lado oposto. Compare a largura de cada metade, incluindo retornos das bordas e embalagem, com a curva mais apertada do trajeto de entrega. Um segmento mais estreito pode entrar com mais facilidade, mas acrescenta outra junta visível."
+  },
+  "blocks.11.data.text": {
+    "en": "The choice changes where the profile bends in two directions. Lay the sections over one another and trace a proposed edge from the base to the head. If the line crosses from a broad face into a tight valley, ask the fabricator to show the return at both ends and at the change in curvature. Give each distinct piece a panel mark.",
+    "fr": "Le choix évolue lorsque le profil se courbe dans deux directions. Superposer les coupes et suivre une rive envisagée du pied à la tête. Si elle passe d’une face large à un creux étroit, demander au métallier de dessiner le retour aux deux extrémités et au changement de courbure. Attribuer un repère de panneau à chaque pièce distincte.",
+    "es": "La decisión cambia donde el perfil se curva en dos direcciones. Superponga las secciones y trace un borde propuesto desde la base hasta la cabeza. Si pasa de una cara ancha a un valle estrecho, pida al fabricante que muestre el retorno en ambos extremos y en el cambio de curvatura. Asigne una marca de panel a cada pieza distinta.",
+    "ar": "يختلف الاختيار حين ينحني القطاع في اتجاهين. طابق المقاطع فوق بعضها وتتبع حافة مقترحة من القاعدة إلى الرأس. إذا انتقل الخط من وجه عريض إلى وادٍ ضيق فاطلب من المصنّع إظهار الردّة عند الطرفين وموضع تغير الانحناء. خصص علامة لوح لكل قطعة مميزة.",
+    "pt": "A escolha muda onde o perfil se curva em duas direções. Sobreponha os cortes e trace uma borda proposta da base até o topo. Se a linha passar de uma face larga para um vale estreito, peça ao fabricante que mostre o retorno nas duas pontas e na mudança de curvatura. Dê uma identificação a cada painel distinto."
+  },
+  "blocks.12.data.caption": {
+    "en": "Formed stainless steel skins stand side by side before assembly. Their edge returns and curvatures vary from piece to piece.",
+    "fr": "Les parements inox formés se dressent côte à côte avant assemblage. Retours de rive et courbures varient d’une pièce à l’autre.",
+    "es": "Envolventes de acero inoxidable conformadas, colocadas una junto a otra antes del montaje. Los retornos de borde y las curvaturas varían de una pieza a otra.",
+    "ar": "تنتصب أغلفة فولاذ مقاوم للصدأ مشكّلة جنبًا إلى جنب قبل التجميع، وتتفاوت ردّات حوافها وانحناءاتها بين القطع.",
+    "pt": "Painéis de inox conformados, de pé lado a lado antes da montagem. Os retornos de borda e as curvaturas variam de peça para peça."
+  },
+  "blocks.13.data.text": {
+    "en": "Ask for two views of the closing panel. One should show the piece clear of its neighbours. The second should show its final position with adjacent panels and the floor trim in place. A clear path in an empty workshop may disappear once the surrounding finishes are installed.",
+    "fr": "Demander deux vues du panneau de fermeture. La première le montre dégagé des panneaux voisins. La seconde le situe à sa place définitive, panneaux voisins et profil de sol posés. Une trajectoire libre dans un atelier vide peut disparaître une fois les finitions voisines installées.",
+    "es": "Pida dos vistas del panel de cierre. Una debe mostrar la pieza separada de las contiguas. La segunda debe mostrar su posición definitiva con los paneles adyacentes y el remate del suelo ya colocados. Un recorrido libre en un taller vacío puede quedar bloqueado tras instalar los acabados circundantes.",
+    "ar": "اطلب منظرين للوح الإغلاق. يُظهر الأول القطعة بعيدًا عن جاراتها، والثاني موضعها النهائي مع الألواح المجاورة وحلية الأرضية مركّبة. قد يختفي مسار متاح في ورشة فارغة بمجرد تركيب التشطيبات المحيطة.",
+    "pt": "Peça duas vistas do painel de fechamento. Uma deve mostrar a peça afastada das vizinhas. A outra deve mostrar sua posição final com os painéis adjacentes e o arremate do piso instalados. Um caminho livre numa oficina vazia pode desaparecer após a instalação dos acabamentos ao redor."
+  },
+  "blocks.14.data.caption": {
+    "en": "The open lower portion of the trial assembly exposes the frame behind the curved skin.",
+    "fr": "La partie basse ouverte du montage d’essai laisse voir l’ossature derrière le parement cintré.",
+    "es": "La zona inferior abierta del montaje de prueba deja ver el bastidor detrás de la envolvente curva.",
+    "ar": "يكشف الجزء السفلي المفتوح من التجميعة التجريبية الإطار خلف الكسوة المنحنية.",
+    "pt": "A parte inferior aberta da pré-montagem revela a estrutura atrás do painel curvo."
+  },
+  "blocks.15.data.text": {
+    "en": "The opening in this photograph gives a useful view behind the metalwork. Any permanent access panel would need its own location, opening detail and approval on the project drawings.",
+    "fr": "L’ouverture photographiée offre une vue utile du dos de l’habillage. Une trappe permanente nécessiterait son propre emplacement, son détail d’ouverture et une approbation sur les plans du projet.",
+    "es": "La abertura de esta fotografía permite ver bien el interior de la metalistería. Cualquier registro permanente necesitaría ubicación propia, detalle de apertura y aprobación en los planos del proyecto.",
+    "ar": "تتيح الفتحة في الصورة رؤية مفيدة لما خلف المعدن. وأي لوح وصول دائم يتطلب تحديد موضعه وتفصيل فتحه واعتماده في رسومات المشروع.",
+    "pt": "A abertura nesta foto permite enxergar atrás do revestimento metálico. Para um painel de acesso permanente, seria necessário definir sua localização, detalhar a abertura e aprová-lo nos desenhos do projeto."
+  },
+  "blocks.16.data.text": {
+    "en": "How should a reveal joint look at a horizontal seam?",
+    "fr": "Quel aspect donner au joint creux au croisement d’un raccord horizontal ?",
+    "es": "¿Cómo debe verse una entrecalle al cruzar una junta horizontal?",
+    "ar": "كيف ينبغي أن يبدو الفاصل الغائر عند وصلة أفقية؟",
+    "pt": "Como deve ficar o encontro da junta rebaixada com uma emenda horizontal?"
+  },
+  "blocks.17.data.text": {
+    "en": "A reveal joint leaves a deliberate recessed line between adjacent panels. Its appearance depends on the opening, the setback of the backing strip and the finish visible in the recess. Show all three on an enlarged section alongside the face detail.",
+    "fr": "Un joint creux dessine volontairement une ligne en retrait entre deux panneaux. Son aspect dépend de la largeur d’ouverture, du retrait de la bande de fond et de la finition visible dans le creux. Représenter ces trois éléments en coupe agrandie près du détail du parement.",
+    "es": "La entrecalle deja una línea rehundida intencionada entre paneles contiguos. Su aspecto depende de la abertura, el retranqueo de la tira de respaldo y el acabado visible en el fondo. Muestre los tres en una sección ampliada junto al detalle de la cara.",
+    "ar": "يترك الفاصل الغائر خطًا مقصودًا بين لوحين متجاورين. ويتوقف مظهره على عرض الفتحة وارتداد شريط البطانة والتشطيب المرئي داخل التجويف. أظهر الثلاثة في مقطع مكبّر إلى جانب تفصيل الوجه.",
+    "pt": "Uma junta rebaixada cria intencionalmente uma linha recuada entre painéis adjacentes. Sua aparência depende da abertura, do recuo da tira de fundo e do acabamento visível na reentrância. Mostre os três itens num corte ampliado junto ao detalhe da face."
+  },
+  "blocks.18.data.text": {
+    "en": "Look at the photograph below. Follow the horizontal seam towards the centre from each side. Both ends turn slightly as the faces approach the vertical recess. A flat swatch cannot show how those two lines meet, or how the highlight changes across the return.",
+    "fr": "Sur la photo ci-dessous, suivre le joint horizontal depuis chaque côté jusqu’au centre. Les deux extrémités s’infléchissent légèrement à l’approche du retrait vertical. Un témoin plat ne montre ni la rencontre de ces lignes ni l’évolution du reflet sur le retour.",
+    "es": "Observe la fotografía inferior. Siga la junta horizontal desde ambos lados hacia el centro. Los dos extremos giran ligeramente al acercarse las caras al rebaje vertical. Una muestra plana no permite ver cómo se encuentran esas líneas ni cómo cambia el reflejo en el retorno.",
+    "ar": "انظر إلى الصورة أدناه. تتبع الوصلة الأفقية من الجانبين نحو الوسط. ينعطف الطرفان قليلًا عند اقتراب الوجهين من التجويف الرأسي. لا تُظهر العينة المسطحة كيفية التقاء الخطين أو تغير اللمعة عبر الردّة.",
+    "pt": "Observe a foto abaixo. Siga a emenda horizontal de cada lado em direção ao centro. As duas pontas mudam ligeiramente de direção quando as faces se aproximam do rebaixo vertical. Uma amostra plana não mostra como essas duas linhas se encontram nem como o brilho muda no retorno."
+  },
+  "blocks.19.data.caption": {
+    "en": "Horizontal seams meet a recessed vertical strip between two satin stainless steel faces on the workshop sample.",
+    "fr": "Les joints horizontaux rejoignent une bande verticale en retrait entre deux faces inox satinées du témoin d’atelier.",
+    "es": "En la muestra de taller, las juntas horizontales confluyen en una franja vertical rehundida entre dos caras de inoxidable satinado.",
+    "ar": "تلتقي وصلات أفقية بشريط رأسي غائر بين وجهين من الفولاذ المقاوم للصدأ الساتاني على عينة الورشة.",
+    "pt": "Emendas horizontais encontram uma tira vertical recuada entre duas faces de aço inox acetinado na amostra de oficina."
+  },
+  "blocks.20.data.text": {
+    "en": "For a sample review, place the joint intersection at a height the team can examine closely. First compare the endpoints against the elevation. Then step back to the agreed viewing position and follow the reflected light across both faces. Record an offset in the metal separately from a difference in grain or sheen. The two observations call for different checks.",
+    "fr": "Pour la revue d’échantillon, placer le croisement des joints à hauteur d’examen rapproché. Comparer d’abord leurs extrémités à l’élévation. Reculer ensuite jusqu’au point de vue convenu et suivre le reflet sur les deux faces. Consigner séparément un décalage du métal et une différence de grain ou d’éclat. Ces constats appellent des contrôles différents.",
+    "es": "Para revisar la muestra, sitúe el cruce de juntas a una altura que permita examinarlo de cerca. Primero contraste los extremos con el alzado. Después retroceda hasta el punto de observación acordado y siga la luz reflejada en ambas caras. Registre por separado los desniveles del metal y las diferencias de veta o brillo. Cada observación requiere comprobaciones distintas.",
+    "ar": "لمراجعة العينة ضع تقاطع الوصلات على ارتفاع يتيح للفريق فحصه عن قرب. قارن الأطراف أولًا بالواجهة، ثم تراجع إلى موضع المشاهدة المتفق عليه وتتبّع الضوء المنعكس عبر الوجهين. سجّل الانزياح في المعدن منفصلًا عن اختلاف الخطوط أو البريق، فلكل ملاحظة فحوص مختلفة.",
+    "pt": "Para avaliar uma amostra, coloque o cruzamento das juntas numa altura que permita à equipe examiná-lo de perto. Primeiro compare as extremidades com a elevação. Depois recue até a posição de observação acordada e acompanhe a luz refletida nas duas faces. Registre um desalinhamento do metal separadamente de uma diferença no grão ou no brilho. As duas observações exigem verificações distintas."
+  },
+  "blocks.21.data.text": {
+    "en": "Mark a grain arrow on each piece and retain a physical finish reference. The <a>architectural metal finishes guide</a> explains how to record surface direction, colour and sample approval.",
+    "fr": "Tracer une flèche de grain sur chaque pièce et conserver un témoin physique de finition. Le <a>guide des finitions métalliques architecturales</a> explique comment consigner l’orientation de la surface, sa couleur et l’approbation du témoin.",
+    "es": "Marque una flecha de veta en cada pieza y conserve una referencia física del acabado. La <a>guía de acabados metálicos arquitectónicos</a> explica cómo registrar la dirección superficial, el color y la aprobación de muestras.",
+    "ar": "ضع سهمًا لاتجاه الخطوط على كل قطعة واحتفظ بمرجع فعلي للتشطيب. يشرح <a>دليل التشطيبات المعدنية المعمارية</a> كيفية تسجيل اتجاه السطح واللون واعتماد العينة.",
+    "pt": "Marque a direção do grão com uma seta em cada peça e guarde uma referência física do acabamento. O <a>guia de acabamentos metálicos arquitetônicos</a> explica como registrar direção da superfície, cor e aprovação de amostras."
+  },
+  "blocks.22.data.text": {
+    "en": "What should a full-height trial prove?",
+    "fr": "Que doit démontrer un essai toute hauteur ?",
+    "es": "¿Qué debe demostrar una prueba a toda altura?",
+    "ar": "ما الذي تثبته تجربة كاملة الارتفاع؟",
+    "pt": "O que um ensaio em altura total deve comprovar?"
+  },
+  "blocks.23.data.text": {
+    "en": "A small corner sample can settle the return and the backing colour. A full-height assembly is useful when the question is whether the outline, joint positions and reflected bands remain consistent across several courses. Agree which of those decisions the mock-up will settle before requesting a price for it.",
+    "fr": "Un petit échantillon d’angle peut fixer le retour et la couleur du fond. Un montage toute hauteur sert à vérifier la cohérence du contour, de la position des joints et des bandes réfléchies sur plusieurs rangées. Définir les questions que la maquette doit trancher avant d’en demander le prix.",
+    "es": "Una pequeña muestra de esquina puede resolver el retorno y el color del respaldo. Un montaje a toda altura resulta útil para comprobar si el contorno, la posición de las juntas y las bandas reflejadas se mantienen uniformes a lo largo de varias hiladas. Acuerde qué decisiones resolverá el prototipo antes de pedir su precio.",
+    "ar": "قد تحسم عينة ركن صغيرة الردّة ولون البطانة. ويفيد تجميع كامل الارتفاع لتحديد مدى اتساق الشكل الخارجي ومواضع الفواصل والأشرطة المنعكسة عبر عدة صفوف. اتفق على القرارات التي سيحسمها النموذج قبل طلب سعره.",
+    "pt": "Uma pequena amostra de canto pode definir o retorno e a cor do fundo. Uma montagem em altura total é útil para verificar se contorno, posições das juntas e faixas refletidas permanecem coerentes em várias fiadas. Combine quais dessas decisões o protótipo deverá resolver antes de solicitar seu preço."
+  },
+  "blocks.24.data.caption": {
+    "en": "An upright column cover beside a bank of inspection lights shows the outline and reflected bands across the horizontal joint.",
+    "fr": "Un habillage de colonne debout près d’une rangée de lampes de contrôle montre son contour et les bandes réfléchies de part et d’autre du joint horizontal.",
+    "es": "Una envolvente de columna en vertical junto a una batería de luces de inspección muestra el contorno y las bandas reflejadas a ambos lados de la junta horizontal.",
+    "ar": "يُظهر غلاف عمود قائم بجوار صف أضواء فحص الشكل الخارجي والأشرطة المنعكسة عبر الفاصل الأفقي.",
+    "pt": "Revestimento de coluna em pé junto a um conjunto de luminárias de inspeção, mostrando o contorno e as faixas refletidas ao longo da junta horizontal."
+  },
+  "blocks.25.data.items.0": {
+    "en": "<b>Match the drawings.</b> Photograph the overall profile from the agreed approach and a second angle. Identify the panel marks and drawing revision on a separate reference view.",
+    "fr": "<b>Comparer aux plans.</b> Photographier le profil général depuis l’axe d’approche convenu et sous un deuxième angle. Reporter les repères de panneaux et l’indice du dessin sur une vue de référence distincte.",
+    "es": "<b>Contrastarlo con los planos.</b> Fotografíe el perfil completo desde el acceso acordado y desde un segundo ángulo. Identifique las marcas de panel y la revisión del plano en otra vista de referencia.",
+    "ar": "<b>طابق الرسومات.</b> صوّر الشكل الإجمالي من اتجاه الاقتراب المتفق عليه ومن زاوية ثانية. حدّد علامات الألواح ومراجعة الرسم في منظر مرجعي منفصل.",
+    "pt": "<b>Confronte com os desenhos.</b> Fotografe o perfil geral na direção de aproximação acordada e de um segundo ângulo. Identifique os painéis e a revisão do desenho em uma vista de referência separada."
+  },
+  "blocks.25.data.items.1": {
+    "en": "<b>Check the junction.</b> Take a close view square to the reveal, followed by an oblique view under the same light. Include both ends of the horizontal seam in each frame.",
+    "fr": "<b>Contrôler le raccord.</b> Prendre un gros plan perpendiculaire au joint creux puis une vue oblique sous la même lumière. Inclure les deux extrémités du joint horizontal dans chaque cadre.",
+    "es": "<b>Comprobar el encuentro.</b> Tome una vista cercana perpendicular a la entrecalle y otra oblicua con la misma luz. Incluya ambos extremos de la junta horizontal en cada encuadre.",
+    "ar": "<b>افحص الالتقاء.</b> التقط منظرًا قريبًا عموديًا على الفاصل الغائر ثم منظرًا مائلًا تحت الإضاءة نفسها. ضمّن طرفي الوصلة الأفقية في كل صورة.",
+    "pt": "<b>Confira o encontro.</b> Faça uma foto de perto perpendicular ao rebaixo, seguida de uma vista oblíqua sob a mesma luz. Inclua as duas pontas da emenda horizontal em cada foto."
+  },
+  "blocks.25.data.items.2": {
+    "en": "<b>Record the decision.</b> List the accepted features, the items to adjust and the person responsible for the next review. Keep the approved sample and the marked elevation together.",
+    "fr": "<b>Consigner la décision.</b> Lister les caractéristiques acceptées, les points à ajuster et la personne chargée du prochain examen. Conserver ensemble le témoin approuvé et l’élévation annotée.",
+    "es": "<b>Registrar la decisión.</b> Enumere las características aceptadas, los ajustes pendientes y el responsable de la siguiente revisión. Conserve juntos la muestra aprobada y el alzado anotado.",
+    "ar": "<b>وثّق القرار.</b> اذكر الخصائص المقبولة والبنود المطلوبة للتعديل والمسؤول عن المراجعة التالية. احتفظ بالعينة المعتمدة والواجهة المشروحة معًا.",
+    "pt": "<b>Registre a decisão.</b> Liste as características aceitas, os itens a ajustar e o responsável pela próxima análise. Guarde a amostra aprovada junto à elevação anotada."
+  },
+  "blocks.26.data.text": {
+    "en": "A workshop trial can settle panel fit and appearance under the recorded lighting. The installation team still needs to check the actual floor, ceiling and surrounding finishes against the latest survey. Define these responsibilities in the <a>factory trial assembly brief</a>.",
+    "fr": "Un essai en atelier permet de valider l’ajustement des panneaux et leur aspect sous l’éclairage consigné. L’équipe de pose doit encore comparer le sol, le plafond et les finitions voisines réels au dernier relevé. Définir les responsabilités dans le <a>cahier des charges du montage d’essai en atelier</a>.",
+    "es": "Una prueba en taller permite decidir el ajuste de los paneles y su aspecto bajo la iluminación documentada. El equipo de instalación aún debe contrastar el suelo, el techo y los acabados circundantes reales con el último levantamiento. Defina estas responsabilidades en el <a>encargo del montaje de prueba en taller</a>.",
+    "ar": "يمكن لتجربة الورشة حسم تطابق الألواح ومظهرها تحت الإضاءة الموثقة. ويبقى على فريق التركيب مطابقة الأرضية والسقف والتشطيبات المحيطة الفعلية بأحدث رفع. حدّد هذه المسؤوليات في <a>موجز التجميع التجريبي بالمصنع</a>.",
+    "pt": "O ensaio de oficina pode confirmar o encaixe e o aspecto dos painéis sob a iluminação registrada. A equipe de instalação ainda precisa conferir o piso, o forro e os acabamentos reais ao redor com o levantamento mais recente. Defina essas responsabilidades nas <a>instruções para pré-montagem em fábrica</a>."
+  },
+  "blocks.27.data.text": {
+    "en": "What should buyers send for a quotation?",
+    "fr": "Que doivent envoyer les acheteurs pour un devis ?",
+    "es": "¿Qué deben enviar los compradores para obtener una oferta?",
+    "ar": "ماذا يرسل المشتري لطلب عرض سعر؟",
+    "pt": "O que enviar para uma cotação?"
+  },
+  "blocks.28.data.text": {
+    "en": "Copy the following rows into the enquiry. Leave a named owner and a due date beside any open item so each supplier can return a comparable allowance.",
+    "fr": "Reprendre les lignes suivantes dans la consultation. Affecter un responsable nommé et une échéance à chaque point ouvert pour que les fournisseurs prévoient des provisions comparables.",
+    "es": "Copie las filas siguientes en la consulta. Junto a cada asunto pendiente, indique un responsable y una fecha límite para que todos los proveedores puedan presentar previsiones comparables.",
+    "ar": "انسخ الصفوف التالية في الاستفسار. اذكر مسؤولًا بالاسم وموعدًا نهائيًا بجانب كل بند معلّق كي يقدم كل مورّد مخصصًا قابلًا للمقارنة.",
+    "pt": "Copie as linhas a seguir para a consulta. Indique um responsável e um prazo para cada pendência a fim de que os fornecedores façam previsões comparáveis."
+  },
+  "blocks.29.data.text": {
+    "en": "| Enquiry item | Information to supply |<br />| --- | --- |<br />| Column schedule | Location, quantity by type, finished height and profile references |<br />| Geometry | Dimensioned plans, sections by level, survey status and current revision |<br />| Panel layout | Main sightlines, preferred vertical joints, horizontal breaks and closing piece |<br />| Surface | Base metal, approved sample ID, grain arrows and reveal backing finish |<br />| Scope | Responsibility for the frame, skin, trims, site survey and installation |<br />| Trial and delivery | Sample extent, review views, route restrictions and delivery location |",
+    "fr": "| Rubrique | Informations à fournir |<br />| --- | --- |<br />| Tableau des colonnes | Emplacement, quantité par type, hauteur finie et références des profils |<br />| Géométrie | Plans cotés, coupes par niveau, état du relevé et indice actuel |<br />| Calepinage | Axes de vue principaux, joints verticaux souhaités, coupures horizontales et pièce de fermeture |<br />| Surface | Métal de base, repère (ID) du témoin approuvé, flèches du grain et finition du fond de joint |<br />| Prestations | Responsabilités pour l’ossature, le parement, les profils, le relevé sur site et la pose |<br />| Essai et livraison | Étendue de l’échantillon, vues de contrôle, contraintes de parcours et lieu de livraison |",
+    "es": "| Partida de consulta | Información que debe facilitarse |<br />| --- | --- |<br />| Cuadro de columnas | Ubicación, cantidad por tipo, altura terminada y referencias de perfil |<br />| Geometría | Plantas acotadas, secciones por nivel, estado del levantamiento y revisión vigente |<br />| Despiece de paneles | Líneas de visión principales, juntas verticales preferidas, divisiones horizontales y pieza de cierre |<br />| Superficie | Metal base, identificador de muestra aprobada, flechas de veta y acabado del fondo de la entrecalle |<br />| Alcance | Responsabilidad del bastidor, envolvente, remates, levantamiento y montaje |<br />| Prueba y entrega | Alcance de muestra, vistas de revisión, restricciones de ruta y lugar de entrega |",
+    "ar": "| بند الاستفسار | المعلومات المطلوبة |<br />| --- | --- |<br />| جدول الأعمدة | الموقع والكمية حسب النوع والارتفاع النهائي ومراجع القطاعات |<br />| الهندسة | مساقط مبيّنة الأبعاد ومقاطع حسب المنسوب وحالة الرفع والمراجعة الحالية |<br />| توزيع الألواح | خطوط النظر الرئيسية والفواصل الرأسية المفضلة والتقسيمات الأفقية وقطعة الإغلاق |<br />| السطح | المعدن الأساسي ومعرّف العينة المعتمدة (ID) وأسهم الخطوط وتشطيب بطانة الفاصل الغائر |<br />| النطاق | مسؤولية الإطار والكسوة والحليات والرفع الموقعي والتركيب |<br />| التجربة والتسليم | نطاق العينة ومناظر المراجعة وقيود المسار ومكان التسليم |",
+    "pt": "| Item da consulta | Informações a fornecer |<br />| --- | --- |<br />| Quadro de colunas | Localização, quantidade por tipo, altura acabada e referências de perfil |<br />| Geometria | Plantas cotadas, cortes por nível, situação do levantamento e revisão atual |<br />| Disposição dos painéis | Principais linhas de visão, juntas verticais preferidas, divisões horizontais e peça de fechamento |<br />| Superfície | Metal de base, identificação da amostra aprovada, setas do grão e acabamento do fundo da junta |<br />| Escopo | Responsabilidade por estrutura, painéis, arremates, levantamento na obra e instalação |<br />| Ensaio e entrega | Extensão da amostra, vistas de avaliação, restrições de trajeto e local de entrega |"
+  },
+  "blocks.30.data.text": {
+    "en": "For an initial review, send the elevation, the section with the greatest change in shape and a finish reference to our <a>curved cladding team</a>. Ask for the proposed panel layout and a list of assumptions alongside the price. That makes it easier to see whether competing offers cover the same finished column.",
+    "fr": "Pour un premier examen, envoyer l’élévation, la coupe présentant la plus forte variation de forme et une référence de finition à notre <a>équipe d’habillages cintrés</a>. Demander le calepinage proposé et la liste des hypothèses avec le prix. Il sera plus facile de voir si les offres concurrentes couvrent la même colonne finie.",
+    "es": "Para una primera revisión, envíe el alzado, la sección con el mayor cambio de forma y una referencia de acabado a nuestro <a>equipo de revestimientos curvos</a>. Pida el despiece propuesto y una lista de hipótesis junto con el precio. Así resulta más fácil ver si las ofertas cubren la misma columna terminada.",
+    "ar": "للمراجعة الأولية أرسل الواجهة والمقطع الأكثر تغيرًا في الشكل ومرجع التشطيب إلى <a>فريق الكسوة المنحنية لدينا</a>. اطلب مخطط الألواح المقترح وقائمة الافتراضات مع السعر لتسهل معرفة ما إذا كانت العروض المتنافسة تشمل العمود النهائي نفسه.",
+    "pt": "Para uma análise inicial, envie a elevação, o corte com a maior variação de forma e uma referência de acabamento à nossa <a>equipe de revestimentos curvos</a>. Junto com o preço, peça uma proposta de divisão dos painéis e uma lista de premissas. Assim será mais fácil saber se as ofertas incluem a mesma coluna acabada."
+  }
+}

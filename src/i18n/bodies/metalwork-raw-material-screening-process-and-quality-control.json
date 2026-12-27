@@ -1,0 +1,1444 @@
+{
+  "blocks.0.data.text": {
+    "en": "Raw-material screening is where a luxury retail fit-out is won or lost. Long before the first panel is welded, the grade, the surface process and the supplier have already fixed the ceiling of what the finished metalwork can look like. This guide sets out the full sourcing discipline used for luxury boutiques, high-end residences and luxury hotels: eight screening gates, fourteen test items and three rounds of sample validation that turn \"premium feel\" into procurement standards which can be quantified, re-checked and held accountable.",
+    "fr": "La sélection des matières premières détermine la réussite de l’aménagement d’une boutique de luxe. Bien avant le soudage du premier panneau, la nuance, le traitement de surface et le fournisseur fixent déjà les limites du rendu final. Ce guide détaille la méthode d’approvisionnement des boutiques de luxe, résidences haut de gamme et hôtels de luxe. Huit étapes de sélection, quatorze essais et trois cycles de validation des échantillons traduisent la « qualité perçue » en critères d’achat mesurables et vérifiables, avec des responsabilités définies.",
+    "es": "La selección de materias primas es decisiva para el acondicionamiento de una tienda de lujo. Mucho antes de soldar el primer panel, el grado del material, el tratamiento superficial y el proveedor ya determinan qué aspecto podrá alcanzar la metalistería terminada. Esta guía describe el proceso de compras para boutiques, residencias de alta gama y hoteles de lujo. Ocho filtros de selección, catorce ensayos y tres rondas de validación de muestras convierten la percepción de calidad en criterios de compra cuantificables, verificables y con responsabilidades definidas.",
+    "ar": "يتوقف نجاح تجهيز المتاجر الفاخرة على انتقاء الخامات. فقبل لحام أول لوح بوقت طويل يكون صنف المعدن وطريقة معالجة السطح والمورّد قد رسموا حدود ما يمكن تحقيقه في المظهر النهائي. يعرض الدليل منهج التوريد الكامل للمتاجر والمساكن والفنادق الراقية، وفيه ثماني مراحل فرز وأربعة عشر بند اختبار وثلاث جولات للتحقق من العينات تحوّل «الإحساس بالفخامة» إلى معايير شراء قابلة للقياس وإعادة الفحص والمساءلة.",
+    "pt": "A seleção das matérias-primas pode decidir o sucesso da execução de uma loja de luxo. Muito antes da primeira solda, a liga, o processo superficial e o fornecedor já definiram o melhor resultado visual possível. Este guia apresenta o método completo de compras para boutiques de luxo, residências de alto padrão e hotéis de luxo. Oito etapas de seleção, quatorze itens de ensaio e três rodadas de validação de amostras transformam a “sensação de alto padrão” em critérios de compra mensuráveis, verificáveis e com responsáveis definidos."
+  },
+  "blocks.1.data.text": {
+    "en": "Headline screening targets for the whole process:",
+    "fr": "Objectifs clés de la sélection",
+    "es": "Principales objetivos del proceso de selección",
+    "ar": "أهم مؤشرات الفرز المستهدفة للعملية بأكملها:",
+    "pt": "Principais metas do processo de seleção"
+  },
+  "blocks.2.data.items.0.content": {
+    "en": "Screening gates: 8",
+    "fr": "Étapes de sélection – 8",
+    "es": "Filtros de selección: 8",
+    "ar": "مراحل الفرز: 8",
+    "pt": "Etapas de seleção — 8"
+  },
+  "blocks.2.data.items.1.content": {
+    "en": "Key test items: 14",
+    "fr": "Essais clés – 14",
+    "es": "Ensayos clave: 14",
+    "ar": "بنود الاختبار الأساسية: 14",
+    "pt": "Itens de ensaio essenciais — 14"
+  },
+  "blocks.2.data.items.2.content": {
+    "en": "Sample-validation rounds: 3",
+    "fr": "Cycles de validation des échantillons – 3",
+    "es": "Rondas de validación de muestras: 3",
+    "ar": "جولات التحقق من العينات: 3",
+    "pt": "Rodadas de validação de amostras — 3"
+  },
+  "blocks.2.data.items.3.content": {
+    "en": "Standard screening cycle: 6–8 weeks",
+    "fr": "Durée habituelle de la sélection – 6–8 semaines",
+    "es": "Duración habitual de la selección: 6–8 semanas",
+    "ar": "المدة القياسية للفرز: 6–8 أسابيع",
+    "pt": "Ciclo normal de seleção — 6–8 semanas"
+  },
+  "blocks.2.data.items.4.content": {
+    "en": "Overall supplier rejection rate: 98.3%",
+    "fr": "Taux global de rejet des fournisseurs – 98,3%",
+    "es": "Tasa global de rechazo de proveedores: 98,3%",
+    "ar": "النسبة الإجمالية لاستبعاد المورّدين: 98.3%",
+    "pt": "Taxa geral de rejeição de fornecedores — 98,3%"
+  },
+  "blocks.2.data.items.5.content": {
+    "en": "Same-batch colour-difference cap: ΔE ≤ 1.0",
+    "fr": "Écart de teinte maximal dans un même lot – ΔE ≤ 1,0",
+    "es": "Límite de diferencia de color dentro de un lote: ΔE ≤ 1,0",
+    "ar": "الحد الأقصى لفرق اللون داخل الدفعة: ΔE ≤ 1.0",
+    "pt": "Limite de diferença de cor no mesmo lote ΔE ≤ 1,0"
+  },
+  "blocks.3.data.text": {
+    "en": "1. The Screening Process: An Eight-Step Closed Loop",
+    "fr": "1. La sélection en huit étapes, avec contrôle jusqu’à la livraison",
+    "es": "1. Proceso de selección en un ciclo cerrado de ocho etapas",
+    "ar": "1. عملية الفرز في دورة متكاملة من ثماني خطوات",
+    "pt": "1. Seleção em ciclo fechado de oito etapas"
+  },
+  "blocks.4.data.text": {
+    "en": "Every step carries a \"one-vote veto item\": failing any one of them terminates the process immediately — no entry to the next round, no wasted sampling or time. The checklist below reads as Stage · Key action · Output · Owner · Cycle · One-vote veto item.",
+    "fr": "Chaque étape comporte un critère éliminatoire. Un seul échec interrompt immédiatement le processus, sans passage au tour suivant ni perte de temps ou d’échantillons. La liste suit l’ordre Étape · Action clé · Livrable · Responsable · Délai · Critère éliminatoire.",
+    "es": "Cada etapa incluye un criterio de exclusión inmediata. Un solo incumplimiento interrumpe el proceso antes de la siguiente ronda y evita perder tiempo y recursos en muestras. La lista se organiza por etapa · acción clave · resultado · responsable · plazo · criterio de exclusión.",
+    "ar": "لكل خطوة «شرط استبعاد حاسم» يُنهي الإخفاق فيه العملية فورًا، فلا انتقال إلى الجولة التالية ولا هدر للعينات أو الوقت. تُقرأ القائمة وفق الترتيب التالي: المرحلة · الإجراء الأساسي · المخرج · المسؤول · المدة · شرط الاستبعاد.",
+    "pt": "Cada etapa tem um critério eliminatório. A reprovação em qualquer um encerra o processo de imediato, sem avançar à rodada seguinte nem perder tempo e amostras. A lista abaixo segue a ordem etapa · ação principal · entrega · responsável · prazo · critério eliminatório."
+  },
+  "blocks.5.data.caption": {
+    "en": "Supplier pre-screening on site: an auditor checking capacity and equipment in the stainless sheet-stock warehouse",
+    "fr": "Présélection sur site, un auditeur contrôle les capacités et les équipements dans l’entrepôt de tôles inox",
+    "es": "Preselección en las instalaciones del proveedor. Un auditor comprueba la capacidad y los equipos del almacén de chapa inoxidable",
+    "ar": "الفرز الأولي للمورّد في الموقع، مدقق يتحقق من الطاقة الإنتاجية والمعدات في مستودع صفائح الفولاذ المقاوم للصدأ",
+    "pt": "Pré-seleção no local com auditor conferindo capacidade e equipamentos no depósito de chapas de inox"
+  },
+  "blocks.6.data.items.0.content": {
+    "en": "<b>01 Requirement breakdown</b> — Key action: fix colour code, gloss, texture, touch and jointing method from the brand VI and design drawings · Output: Metalwork Technical Requirements · Owner: Design + Procurement · Cycle: 3–5 days · One-vote veto: colour code or gloss not quantified",
+    "fr": "<b>01 Analyse des exigences</b> — Définir code couleur, brillance, texture, toucher et assemblage selon l’identité visuelle (VI) de la marque et les plans · Cahier des charges techniques de métallerie · Conception + achats · 3–5 jours · Rejet si code couleur ou brillance non chiffré",
+    "es": "<b>01 Desglose de requisitos</b> — Acción: fijar código de color, brillo, textura, tacto y método de unión según la identidad visual (VI) de la marca y los planos de diseño · Resultado: requisitos técnicos de metalistería · Responsable: Diseño + Compras · Plazo: 3–5 días · Exclusión: código de color o brillo sin cuantificar",
+    "ar": "<b>01 تحليل المتطلبات</b> — الإجراء: تحديد رمز اللون واللمعان والنسيج والملمس وطريقة الوصل من الهوية البصرية VI للعلامة ورسومات التصميم · المخرج: المتطلبات الفنية للأعمال المعدنية · المسؤول: التصميم + المشتريات · المدة: 3–5 أيام · الاستبعاد: عدم تحديد رمز اللون أو اللمعان رقميًا",
+    "pt": "<b>01 Detalhamento dos requisitos</b> — Definir código de cor, brilho, textura, toque e método de união a partir da identidade visual da marca e dos desenhos · Requisitos técnicos dos elementos metálicos · Projeto + Compras · 3–5 dias · Eliminar se código de cor ou brilho não estiver quantificado"
+  },
+  "blocks.6.data.items.1.content": {
+    "en": "<b>02 Supplier pre-screening</b> — Key action: verify credentials, capacity, equipment and comparable luxury-mall projects · Output: Pre-Screening Qualified List · Owner: Procurement · Cycle: 5–7 days · One-vote veto: no ISO9001 / no luxury project references",
+    "fr": "<b>02 Présélection des fournisseurs</b> — Vérifier qualifications, capacité, équipements et références comparables en centres commerciaux de luxe · Liste de présélection · Achats · 5–7 jours · Rejet en l’absence d’ISO9001 / de références dans le luxe",
+    "es": "<b>02 Preselección de proveedores</b> — Acción: verificar acreditaciones, capacidad, equipos y proyectos similares en centros comerciales de lujo · Resultado: lista de preseleccionados · Responsable: Compras · Plazo: 5–7 días · Exclusión: falta de ISO9001 / de referencias en proyectos de lujo",
+    "ar": "<b>02 الفرز الأولي للمورّدين</b> — الإجراء: التحقق من الشهادات والطاقة والمعدات ومشاريع مراكز التسوق الفاخرة المماثلة · المخرج: قائمة المجتازين للفرز الأولي · المسؤول: المشتريات · المدة: 5–7 أيام · الاستبعاد: غياب ISO9001 / غياب مراجع لمشاريع فاخرة",
+    "pt": "<b>02 Pré-seleção de fornecedores</b> — Conferir credenciais, capacidade, equipamentos e projetos comparáveis em centros comerciais de luxo · Lista de pré-qualificados · Compras · 5–7 dias · Eliminar sem ISO9001 / sem referências em projetos de luxo"
+  },
+  "blocks.6.data.items.2.content": {
+    "en": "<b>03 Material scheme comparison</b> — Key action: corrosion resistance, texture and cost trade-offs across stainless steel / brass / aluminium / titanium · Output: Base-Material Selection Comparison · Owner: Engineering + Procurement · Cycle: 5 days · One-vote veto: unclear grade designation or material substitution",
+    "fr": "<b>03 Comparaison des matériaux</b> — Arbitrer entre résistance à la corrosion, texture et coût de l’inox / laiton / aluminium / titane · Comparatif de choix du métal de base · Bureau d’études + achats · 5 jours · Rejet si nuance imprécise ou substitution de matériau",
+    "es": "<b>03 Comparación de materiales</b> — Acción: comparar resistencia a la corrosión, textura y coste de acero inoxidable / latón / aluminio / titanio · Resultado: comparativa para elegir el material base · Responsable: Ingeniería + Compras · Plazo: 5 días · Exclusión: grado impreciso o sustitución de material",
+    "ar": "<b>03 مقارنة خيارات المواد</b> — الإجراء: موازنة مقاومة التآكل والملمس والتكلفة بين الفولاذ المقاوم للصدأ / النحاس الأصفر / الألومنيوم / التيتانيوم · المخرج: مقارنة لاختيار المادة الأساسية · المسؤول: الهندسة + المشتريات · المدة: 5 أيام · الاستبعاد: غموض تسمية الصنف أو تبديل المادة",
+    "pt": "<b>03 Comparação de opções de material</b> — Ponderar resistência à corrosão, textura e custo de inox / latão / alumínio / titânio · Quadro comparativo dos materiais de base · Engenharia + Compras · 5 dias · Eliminar se a liga não estiver clara ou houver substituição de material"
+  },
+  "blocks.6.data.items.3.content": {
+    "en": "<b>04 Physical &amp; chemical testing</b> — Key action: spectrometry, hardness, coating thickness, salt spray and colour difference tested by a third party · Output: Third-Party Test Report · Owner: Third-party laboratory · Cycle: 7–10 days · One-vote veto: composition deviation / salt-spray failure",
+    "fr": "<b>04 Essais physiques &amp; chimiques</b> — Confier spectrométrie, dureté, épaisseur de dépôt, brouillard salin et écart de teinte à un tiers · Rapport d’essais indépendant · Laboratoire tiers · 7–10 jours · Rejet si composition non conforme / échec au brouillard salin",
+    "es": "<b>04 Ensayos físicos &amp; químicos</b> — Acción: realizar por terceros espectrometría, ensayos de dureza, espesor del recubrimiento, niebla salina y diferencia de color · Resultado: informe de ensayos independiente · Responsable: laboratorio externo · Plazo: 7–10 días · Exclusión: desviación de composición / fallo en niebla salina",
+    "ar": "<b>04 اختبارات فيزيائية &amp; كيميائية</b> — الإجراء: فحص طيفي واختبار الصلادة وسماكة الطلاء والرذاذ الملحي وفرق اللون لدى طرف ثالث · المخرج: تقرير اختبار مستقل · المسؤول: مختبر مستقل · المدة: 7–10 أيام · الاستبعاد: انحراف التركيب / إخفاق الرذاذ الملحي",
+    "pt": "<b>04 Ensaios físicos e químicos</b> — Laboratório independente verifica espectrometria, dureza, espessura de revestimento, névoa salina e diferença de cor · Relatório de ensaio independente · Laboratório externo · 7–10 dias · Eliminar por desvio de composição / reprovação em névoa salina"
+  },
+  "blocks.6.data.items.4.content": {
+    "en": "<b>05 Surface-treatment sampling</b> — Key action: small sample panels of PVD, plating, brushing, mirror and shot blasting compared side by side · Output: Sample Colour-Board Confirmation · Owner: Supplier + Design · Cycle: 7–12 days · One-vote veto: ΔE &gt; 1.5 or gloss deviation &gt; 3 GU",
+    "fr": "<b>05 Échantillons de traitements de surface</b> — Comparer côte à côte de petits panneaux PVD, métallisés, brossés, polis miroir et grenaillés · Validation du nuancier d’échantillons · Fournisseur + conception · 7–12 jours · Rejet si ΔE &gt; 1,5 ou écart de brillance &gt; 3 GU",
+    "es": "<b>05 Muestras de tratamientos superficiales</b> — Acción: comparar en paralelo paneles pequeños con PVD, baño metálico, cepillado, espejo y granallado · Resultado: aprobación del panel de color · Responsable: Proveedor + Diseño · Plazo: 7–12 días · Exclusión: ΔE &gt; 1,5 o desviación de brillo &gt; 3 GU",
+    "ar": "<b>05 عينات معالجة السطح</b> — الإجراء: مقارنة ألواح صغيرة جنبًا إلى جنب لتشطيبات PVD والطلاء المعدني والتفريش والمرآة والسفع بالحبيبات · المخرج: اعتماد لوحة ألوان العينات · المسؤول: المورّد + التصميم · المدة: 7–12 يومًا · الاستبعاد: ΔE &gt; 1.5 أو انحراف اللمعان &gt; 3 GU",
+    "pt": "<b>05 Amostras de tratamento superficial</b> — Comparar lado a lado pequenas placas de PVD, eletrodeposição, escovado, espelhado e jateado · Confirmação do painel de cores · Fornecedor + Projeto · 7–12 dias · Eliminar se ΔE &gt; 1,5 ou desvio de brilho &gt; 3 GU"
+  },
+  "blocks.6.data.items.5.content": {
+    "en": "<b>06 Trial production &amp; fitting</b> — Key action: small-batch production and 1:1 on-site trial fitting to verify joints and lighting effect · Output: Trial-Fit Acceptance Record · Owner: Supplier + Project · Cycle: 10–14 days · One-vote veto: joint &gt; 0.5 mm / poor fit",
+    "fr": "<b>06 Présérie &amp; montage d’essai</b> — Produire une petite série et réaliser un montage 1:1 sur site pour vérifier joints et rendu lumineux · Procès-verbal de réception du montage d’essai · Fournisseur + équipe projet · 10–14 jours · Rejet si joint &gt; 0,5 mm / mauvais ajustement",
+    "es": "<b>06 Producción &amp; montaje de prueba</b> — Acción: fabricar un lote pequeño y probar el montaje 1:1 en obra para verificar juntas y efecto de la iluminación · Resultado: acta de aceptación del montaje de prueba · Responsable: Proveedor + Proyecto · Plazo: 10–14 días · Exclusión: junta &gt; 0,5 mm / mal ajuste",
+    "ar": "<b>06 إنتاج تجريبي &amp; تركيب اختباري</b> — الإجراء: إنتاج دفعة صغيرة وتجربة تركيب موقعي بمقياس 1:1 للتحقق من الوصلات وتأثير الإضاءة · المخرج: سجل استلام التركيب التجريبي · المسؤول: المورّد + فريق المشروع · المدة: 10–14 يومًا · الاستبعاد: فاصل &gt; 0.5 mm / سوء التطابق",
+    "pt": "<b>06 Produção e ajuste de teste</b> — Produzir lote piloto e testar o ajuste 1:1 na obra para verificar juntas e efeito da luz · Registro de aceitação do ajuste · Fornecedor + Equipe do projeto · 10–14 dias · Eliminar por junta &gt; 0,5 mm / encaixe ruim"
+  },
+  "blocks.6.data.items.6.content": {
+    "en": "<b>07 Batch re-inspection</b> — Key action: batch sampling on arrival; re-test same-batch colour difference and coating thickness · Output: Incoming Inspection Report · Owner: Quality control · Cycle: 2–3 days per batch · One-vote veto: same-batch ΔE &gt; 1.0 / coating showing through",
+    "fr": "<b>07 Contre-contrôle des lots</b> — Échantillonner à réception et revérifier l’écart de teinte dans le lot et l’épaisseur du dépôt · Rapport de contrôle à réception · Contrôle qualité · 2–3 jours par lot · Rejet si ΔE du lot &gt; 1,0 / fond visible à travers le revêtement",
+    "es": "<b>07 Reinspección del lote</b> — Acción: tomar muestras a la llegada y volver a comprobar la diferencia de color dentro del lote y el espesor del recubrimiento · Resultado: informe de recepción · Responsable: Control de calidad · Plazo: 2–3 días por lote · Exclusión: ΔE &gt; 1,0 en el lote / fondo visible a través del recubrimiento",
+    "ar": "<b>07 إعادة فحص الدفعات</b> — الإجراء: أخذ عينات عند الوصول وإعادة اختبار فرق اللون داخل الدفعة وسماكة الطلاء · المخرج: تقرير فحص الوارد · المسؤول: ضبط الجودة · المدة: 2–3 أيام لكل دفعة · الاستبعاد: داخل الدفعة ΔE &gt; 1.0 / ظهور ما تحت الطلاء",
+    "pt": "<b>07 Reinspeção do lote</b> — Amostrar no recebimento e testar novamente diferença de cor no lote e espessura do revestimento · Relatório de recebimento · Controle de qualidade · 2–3 dias por lote · Eliminar se ΔE &gt; 1,0 no lote / base visível sob o revestimento"
+  },
+  "blocks.6.data.items.7.content": {
+    "en": "<b>08 Installation &amp; protection</b> — Key action: protective film and anti-fingerprint treatment on finished parts; sample retention archive set up at delivery · Output: Sample Ledger + Warranty · Owner: Project + Supplier · Cycle: with installation · One-vote veto: no retained sample / no warranty commitment",
+    "fr": "<b>08 Pose &amp; protection</b> — Poser un film protecteur et traiter les pièces finies contre les empreintes. Archiver les échantillons témoins à la livraison · Registre des témoins + garantie · Équipe projet + fournisseur · Pendant la pose · Rejet sans témoin conservé / engagement de garantie",
+    "es": "<b>08 Instalación &amp; protección</b> — Acción: aplicar lámina protectora y tratamiento antihuellas a las piezas terminadas y crear un archivo de muestras en la entrega · Resultado: registro de muestras + garantía · Responsable: Proyecto + Proveedor · Plazo: durante la instalación · Exclusión: falta de muestra de referencia / de compromiso de garantía",
+    "ar": "<b>08 تركيب &amp; حماية</b> — الإجراء: تغليف القطع المنجزة بغشاء واقٍ ومعالجتها ضد البصمات وإنشاء أرشيف عينات عند التسليم · المخرج: سجل العينات + الضمان · المسؤول: فريق المشروع + المورّد · المدة: بالتزامن مع التركيب · الاستبعاد: غياب عينة محفوظة / غياب التزام بالضمان",
+    "pt": "<b>08 Instalação e proteção</b> — Aplicar película protetora e tratamento contra impressões digitais nas peças acabadas e criar arquivo de amostras retidas na entrega · Registro de amostras + garantia · Equipe do projeto + Fornecedor · Durante a instalação · Eliminar sem amostra retida / sem compromisso de garantia"
+  },
+  "blocks.7.data.text": {
+    "en": "The five hard gates in pre-screening: ISO9001 and environmental credentials, comparable luxury-mall projects, monthly capacity ≥ 500 m², lead time ≤ 45 days, and an in-house surface-treatment line. Failing any one of them means immediate elimination — 120 candidates typically shrink to 48 at this gate alone.",
+    "fr": "Cinq exigences impératives en présélection – ISO9001 et qualifications environnementales, références comparables en centres commerciaux de luxe, capacité mensuelle ≥ 500 m², délai ≤ 45 jours et ligne interne de traitement de surface. Un seul manquement entraîne le rejet immédiat. Cette étape suffit généralement à ramener les 120 candidats à 48.",
+    "es": "La preselección exige cinco condiciones imprescindibles. Acreditaciones ISO9001 y ambientales, proyectos comparables en centros comerciales de lujo, capacidad mensual ≥ 500 m², plazo de entrega ≤ 45 días y línea propia de tratamiento superficial. Incumplir una sola implica la exclusión inmediata. Solo con este filtro, los 120 candidatos suelen reducirse a 48.",
+    "ar": "شروط الفرز الأولي الخمسة الملزمة هي شهادة ISO9001 والشهادات البيئية، ومشاريع مماثلة في مراكز تسوق فاخرة، وطاقة شهرية ≥ 500 m²، ومدة توريد ≤ 45 يومًا، وخط داخلي لمعالجة الأسطح. الإخفاق في أي منها يؤدي للاستبعاد الفوري، وعادةً ما ينخفض عدد المرشحين من 120 إلى 48 في هذه المرحلة وحدها.",
+    "pt": "A pré-seleção tem cinco requisitos obrigatórios. São eles ISO9001 e credenciais ambientais, projetos comparáveis em centros comerciais de luxo, capacidade mensal ≥ 500 m², prazo de entrega ≤ 45 dias e linha própria de tratamento superficial. Falhar em qualquer um elimina o candidato. Só nessa etapa, os 120 concorrentes costumam cair para 48."
+  },
+  "blocks.8.data.text": {
+    "en": "2. The Supplier Screening Funnel: From 120 Candidates to 2",
+    "fr": "2. Sélection des fournisseurs, de 120 candidats à 2 retenus",
+    "es": "2. Selección de proveedores de 120 candidatos a 2",
+    "ar": "2. مراحل تقليص عدد المورّدين من 120 مرشحًا إلى 2",
+    "pt": "2. Seleção de fornecedores de 120 candidatos a 2"
+  },
+  "blocks.9.data.text": {
+    "en": "Every level is a hard elimination, and only about 1.7% of suppliers finally enter the brand's qualified list. The funnel is not a ranking — it is a sequence of doors, each of which either opens or closes the process outright.",
+    "fr": "Chaque niveau est éliminatoire. Seuls environ 1,7% des fournisseurs rejoignent la liste agréée de la marque. À chaque étape, la décision est binaire, sans classement – poursuivre ou arrêter la procédure.",
+    "es": "Cada nivel es eliminatorio y solo alrededor del 1,7% de los proveedores entra finalmente en la lista de homologados de la marca. Cada filtro determina si el proceso continúa o termina, sin establecer una clasificación por méritos.",
+    "ar": "كل مستوى حاسم في الاستبعاد، ولا يدخل قائمة المورّدين المعتمدين للعلامة في النهاية سوى نحو 1.7%. ويعتمد الاختيار على سلسلة شروط يقرر كل منها الاستمرار أو الإيقاف التام دون ترتيب تفاضلي.",
+    "pt": "Cada nível é eliminatório e apenas cerca de 1,7% dos fornecedores entram na lista de qualificados da marca. Em cada fase se decide se o processo continua ou termina, sem classificação por pontos."
+  },
+  "blocks.10.data.caption": {
+    "en": "Supplier screening review: sample panels and technical documents screened level by level",
+    "fr": "Examen des fournisseurs, contrôle des panneaux échantillons et des documents techniques à chaque étape",
+    "es": "Revisión de proveedores mediante el examen por etapas de paneles de muestra y documentación técnica",
+    "ar": "مراجعة فرز المورّدين عبر فحص ألواح العينات والوثائق الفنية مستوى بمستوى",
+    "pt": "Análise de fornecedores com avaliação progressiva das placas de amostras e dos documentos técnicos"
+  },
+  "blocks.11.data.items.0.content": {
+    "en": "<b>120 → 48</b> — credential and capacity pre-screening (60% eliminated)",
+    "fr": "<b>120 → 48</b> — Présélection sur qualifications et capacité (60% éliminés)",
+    "es": "<b>120 → 48</b> — Preselección por acreditaciones y capacidad (60% excluido)",
+    "ar": "<b>120 ← 48</b> — فرز أولي للشهادات والطاقة الإنتاجية (استبعاد 60%)",
+    "pt": "<b>120 → 48</b> — Pré-seleção por credenciais e capacidade (60% eliminados)"
+  },
+  "blocks.11.data.items.1.content": {
+    "en": "<b>48 → 22</b> — material and process comparison (54% eliminated)",
+    "fr": "<b>48 → 22</b> — Comparaison des matériaux et procédés (54% éliminés)",
+    "es": "<b>48 → 22</b> — Comparación de materiales y procesos (54% excluido)",
+    "ar": "<b>48 ← 22</b> — مقارنة المواد وطرق التشغيل (استبعاد 54%)",
+    "pt": "<b>48 → 22</b> — Comparação de materiais e processos (54% eliminados)"
+  },
+  "blocks.11.data.items.2.content": {
+    "en": "<b>22 → 9</b> — physical and chemical testing (59% eliminated)",
+    "fr": "<b>22 → 9</b> — Essais physiques et chimiques (59% éliminés)",
+    "es": "<b>22 → 9</b> — Ensayos físicos y químicos (59% excluido)",
+    "ar": "<b>22 ← 9</b> — اختبارات فيزيائية وكيميائية (استبعاد 59%)",
+    "pt": "<b>22 → 9</b> — Ensaios físicos e químicos (59% eliminados)"
+  },
+  "blocks.11.data.items.3.content": {
+    "en": "<b>9 → 4</b> — sampling and trial fitting (56% eliminated)",
+    "fr": "<b>9 → 4</b> — Échantillonnage et montage d’essai (56% éliminés)",
+    "es": "<b>9 → 4</b> — Muestras y montaje de prueba (56% excluido)",
+    "ar": "<b>9 ← 4</b> — عينات وتركيب تجريبي (استبعاد 56%)",
+    "pt": "<b>9 → 4</b> — Amostras e ajuste de teste (56% eliminados)"
+  },
+  "blocks.11.data.items.4.content": {
+    "en": "<b>4 → 2</b> — onboarded to the qualified list",
+    "fr": "<b>4 → 2</b> — Inscription sur la liste agréée",
+    "es": "<b>4 → 2</b> — Incorporación a la lista de homologados",
+    "ar": "<b>4 ← 2</b> — إدراج في قائمة المعتمدين",
+    "pt": "<b>4 → 2</b> — Inclusão na lista de qualificados"
+  },
+  "blocks.11.data.items.5.content": {
+    "en": "<b>Overall pass rate</b> — 1.7%",
+    "fr": "<b>Taux global de réussite</b> — 1,7%",
+    "es": "<b>Tasa global de aprobación</b> — 1,7%",
+    "ar": "<b>نسبة الاجتياز الإجمالية</b> — 1.7%",
+    "pt": "<b>Taxa geral de aprovação</b> — 1,7%"
+  },
+  "blocks.12.data.text": {
+    "en": "2.1 Main pre-screening elimination causes",
+    "fr": "2.1 Principaux motifs de rejet en présélection",
+    "es": "2.1 Principales motivos de exclusión en la preselección",
+    "ar": "2.1 أبرز أسباب الاستبعاد في الفرز الأولي",
+    "pt": "2.1 Principais motivos de eliminação na pré-seleção"
+  },
+  "blocks.13.data.items.0.content": {
+    "en": "No ISO9001 or environmental credentials",
+    "fr": "Absence d’ISO9001 ou de qualifications environnementales",
+    "es": "Falta de ISO9001 o de acreditaciones ambientales",
+    "ar": "غياب شهادة ISO9001 أو الشهادات البيئية",
+    "pt": "Falta de ISO9001 ou credenciais ambientais"
+  },
+  "blocks.13.data.items.1.content": {
+    "en": "No luxury-mall project references",
+    "fr": "Aucune référence en centre commercial de luxe",
+    "es": "Sin referencias en centros comerciales de lujo",
+    "ar": "غياب مراجع لمشاريع مراكز تسوق فاخرة",
+    "pt": "Falta de referências em projetos de centros comerciais de luxo"
+  },
+  "blocks.13.data.items.2.content": {
+    "en": "Monthly capacity &lt; 500 m² or lead time &gt; 45 days",
+    "fr": "Capacité mensuelle &lt; 500 m² ou délai &gt; 45 jours",
+    "es": "Capacidad mensual &lt; 500 m² o plazo de entrega &gt; 45 días",
+    "ar": "طاقة شهرية &lt; 500 m² أو مدة توريد &gt; 45 يومًا",
+    "pt": "Capacidade mensal &lt; 500 m² ou prazo de entrega &gt; 45 dias"
+  },
+  "blocks.13.data.items.3.content": {
+    "en": "No in-house surface-treatment line",
+    "fr": "Aucune ligne interne de traitement de surface",
+    "es": "Sin línea propia de tratamiento superficial",
+    "ar": "غياب خط داخلي لمعالجة الأسطح",
+    "pt": "Sem linha própria de tratamento superficial"
+  },
+  "blocks.14.data.text": {
+    "en": "2.2 Main scheme-comparison elimination causes",
+    "fr": "2.2 Principaux motifs de rejet à la comparaison des solutions",
+    "es": "2.2 Principales motivos de exclusión al comparar soluciones",
+    "ar": "2.2 أبرز أسباب الاستبعاد عند مقارنة الخيارات",
+    "pt": "2.2 Principais motivos de eliminação na comparação de soluções"
+  },
+  "blocks.15.data.items.0.content": {
+    "en": "Insufficient colour gamut — the specified colour code cannot be matched",
+    "fr": "Gamme chromatique insuffisante pour reproduire le code couleur prescrit",
+    "es": "Gama cromática insuficiente para reproducir el código de color especificado",
+    "ar": "نطاق لوني محدود لا يتيح مطابقة رمز اللون المحدد",
+    "pt": "Gama de cores insuficiente para reproduzir o código especificado"
+  },
+  "blocks.15.data.items.1.content": {
+    "en": "Poor precision on shaped parts (&gt; ±0.5 mm)",
+    "fr": "Précision insuffisante des pièces de forme (&gt; ±0,5 mm)",
+    "es": "Baja precisión en piezas conformadas (&gt; ±0,5 mm)",
+    "ar": "ضعف دقة القطع المشكّلة (&gt; ±0.5 mm)",
+    "pt": "Precisão insuficiente em peças especiais (&gt; ±0,5 mm)"
+  },
+  "blocks.15.data.items.2.content": {
+    "en": "No same-heat-number / same-batch commitment",
+    "fr": "Aucun engagement sur une même coulée / un même lot",
+    "es": "Sin compromiso de mantener el mismo número de colada / lote",
+    "ar": "غياب الالتزام برقم صهرة واحد / دفعة واحدة",
+    "pt": "Sem compromisso de usar o mesmo número de corrida / lote"
+  },
+  "blocks.15.data.items.3.content": {
+    "en": "Quote clearly outside the reasonable range",
+    "fr": "Devis manifestement hors de la fourchette raisonnable",
+    "es": "Oferta claramente fuera de un intervalo razonable",
+    "ar": "عرض سعر يخرج بوضوح عن النطاق المعقول",
+    "pt": "Cotação claramente fora da faixa razoável"
+  },
+  "blocks.16.data.text": {
+    "en": "2.3 Main testing elimination causes",
+    "fr": "2.3 Principaux motifs de rejet aux essais",
+    "es": "2.3 Principales motivos de exclusión en los ensayos",
+    "ar": "2.3 أبرز أسباب الاستبعاد في الاختبارات",
+    "pt": "2.3 Principais motivos de eliminação nos ensaios"
+  },
+  "blocks.17.data.items.0.content": {
+    "en": "316L nickel / molybdenum content below specification",
+    "fr": "Teneur en nickel / molybdène du 316L inférieure aux spécifications",
+    "es": "Contenido de níquel / molibdeno del 316L inferior al especificado",
+    "ar": "محتوى النيكل / الموليبدينوم في 316L دون المواصفات",
+    "pt": "Teor de níquel / molibdênio do 316L abaixo da especificação"
+  },
+  "blocks.17.data.items.1.content": {
+    "en": "PVD coating thickness &lt; 0.8 μm",
+    "fr": "Épaisseur du dépôt PVD &lt; 0,8 μm",
+    "es": "Espesor del recubrimiento PVD &lt; 0,8 μm",
+    "ar": "سماكة طلاء PVD &lt; 0.8 μm",
+    "pt": "Espessura do revestimento PVD &lt; 0,8 μm"
+  },
+  "blocks.17.data.items.2.content": {
+    "en": "Red rust after 480 h salt spray",
+    "fr": "Rouille rouge après 480 h de brouillard salin",
+    "es": "Óxido rojo tras 480 h de niebla salina",
+    "ar": "ظهور صدأ أحمر بعد 480 h من الرذاذ الملحي",
+    "pt": "Ferrugem vermelha após 480 h de névoa salina"
+  },
+  "blocks.17.data.items.3.content": {
+    "en": "Cross-hatch adhesion failure",
+    "fr": "Échec à l’essai d’adhérence par quadrillage",
+    "es": "Fallo en el ensayo de adherencia por corte en rejilla",
+    "ar": "إخفاق اختبار الالتصاق بالقطع الشبكي",
+    "pt": "Falha de aderência no corte em grade"
+  },
+  "blocks.18.data.text": {
+    "en": "2.4 Main sampling and trial-fit elimination causes",
+    "fr": "2.4 Principaux motifs de rejet des échantillons et du montage d’essai",
+    "es": "2.4 Principales motivos de exclusión en muestras y montaje de prueba",
+    "ar": "2.4 أبرز أسباب الاستبعاد في العينات والتركيب التجريبي",
+    "pt": "2.4 Principais motivos de eliminação nas amostras e no ajuste de teste"
+  },
+  "blocks.19.data.items.0.content": {
+    "en": "ΔE &gt; 1.5 — colour difference visible to the eye",
+    "fr": "ΔE &gt; 1,5 — écart de teinte visible à l’œil nu",
+    "es": "ΔE &gt; 1,5 — Diferencia de color perceptible a simple vista",
+    "ar": "ΔE &gt; 1.5 — فرق لوني مرئي بالعين",
+    "pt": "ΔE &gt; 1,5 — Diferença de cor visível a olho nu"
+  },
+  "blocks.19.data.items.1.content": {
+    "en": "Joint &gt; 0.5 mm, obvious under lighting",
+    "fr": "Joint &gt; 0,5 mm, manifeste sous éclairage",
+    "es": "Junta &gt; 0,5 mm, evidente bajo la iluminación",
+    "ar": "فاصل &gt; 0.5 mm واضح تحت الإضاءة",
+    "pt": "Junta &gt; 0,5 mm, evidente sob iluminação"
+  },
+  "blocks.19.data.items.2.content": {
+    "en": "Poor trial fit, on-site re-drilling needed",
+    "fr": "Mauvais ajustement au montage d’essai nécessitant de repercer sur site",
+    "es": "Mal ajuste en el montaje de prueba, con necesidad de volver a taladrar en obra",
+    "ar": "ضعف تطابق القطع في التجربة والحاجة لإعادة الثقب موقعيًا",
+    "pt": "Ajuste ruim no ensaio, exigindo nova furação na obra"
+  },
+  "blocks.19.data.items.3.content": {
+    "en": "Heavy fingerprint residue on surfaces",
+    "fr": "Empreintes très marquées sur les surfaces",
+    "es": "Huellas muy marcadas en las superficies",
+    "ar": "بقاء آثار بصمات كثيفة على الأسطح",
+    "pt": "Marcas intensas de impressões digitais nas superfícies"
+  },
+  "blocks.20.data.text": {
+    "en": "3. Base-Material Grade and Application Matrix",
+    "fr": "3. Tableau des nuances et applications des métaux de base",
+    "es": "3. Matriz de grados y aplicaciones de los materiales base",
+    "ar": "3. مصفوفة أصناف المواد الأساسية وتطبيقاتها",
+    "pt": "3. Matriz de tipos de material de base e aplicações"
+  },
+  "blocks.21.data.text": {
+    "en": "Never write just \"stainless steel\" — specify the grade and condition. Within the same family, different grades and heat-treatment conditions mean huge differences in corrosion resistance, workability and final texture.",
+    "fr": "Toujours préciser la nuance et l’état de livraison de l’« acier inoxydable ». Dans une même famille, la nuance et l’état de traitement thermique modifient considérablement la résistance à la corrosion, l’aptitude à la transformation et la texture finale.",
+    "es": "Especificar siempre el grado y el estado del acero inoxidable. En una misma familia, los distintos grados y tratamientos térmicos producen grandes diferencias de resistencia a la corrosión, facilidad de transformación y textura final.",
+    "ar": "لا تكتفِ بعبارة «فولاذ مقاوم للصدأ»، بل حدّد الصنف والحالة. ففي العائلة الواحدة تتباين مقاومة التآكل وقابلية التشغيل والملمس النهائي بشدة حسب الصنف وحالة المعالجة الحرارية.",
+    "pt": "Especifique o tipo e a condição do aço inox em vez de indicar apenas “aço inox”. Na mesma família, mudanças de liga e tratamento térmico podem causar grandes diferenças de resistência à corrosão, facilidade de processamento e textura final."
+  },
+  "blocks.22.data.caption": {
+    "en": "Four base-material sample plates: stainless steel, brass, aluminium, titanium",
+    "fr": "Quatre plaques échantillons des métaux de base – inox, laiton, aluminium, titane",
+    "es": "Cuatro placas de muestra de los materiales base de acero inoxidable, latón, aluminio y titanio",
+    "ar": "أربعة ألواح عينات للمواد الأساسية، الفولاذ المقاوم للصدأ والنحاس الأصفر والألومنيوم والتيتانيوم",
+    "pt": "Quatro placas de amostra dos materiais de base, aço inox, latão, alumínio e titânio"
+  },
+  "blocks.23.data.items.0.content": {
+    "en": "<b>Stainless steel 316L (022Cr17Ni12Mo2)</b> — Condition: solution-annealed + BA / 2B · Surface treatments: PVD champagne gold, brushing, 8K mirror, shot blasting · Typical applications: door casings, columns, handrails, display-case frames, skirtings · Key note: pickling and passivation mandatory after welding; avoid direct contact with carbon steel to prevent galvanic corrosion",
+    "fr": "<b>Acier inoxydable 316L (022Cr17Ni12Mo2)</b> — État – hypertrempé + BA / 2B · Finitions – PVD or champagne, brossage, miroir 8K, grenaillage · Applications – huisseries, colonnes, mains courantes, cadres de vitrines, plinthes · Décapage et passivation obligatoires après soudage. Éviter le contact direct avec l’acier au carbone pour prévenir la corrosion galvanique",
+    "es": "<b>Acero inoxidable 316L (022Cr17Ni12Mo2)</b> — Estado: recocido de solubilización + BA / 2B · Tratamientos superficiales: PVD oro champán, cepillado, espejo 8K, granallado · Aplicaciones habituales: recercados de puertas, columnas, pasamanos, marcos de vitrinas, zócalos · Clave: decapado y pasivado obligatorios tras soldar. Evitar el contacto directo con acero al carbono para prevenir la corrosión galvánica",
+    "ar": "<b>فولاذ مقاوم للصدأ 316L (022Cr17Ni12Mo2)</b> — الحالة: تلدين إذابي + BA / 2B · المعالجات: ذهبي شمبانيا بتقنية PVD وتفريش ومرآة 8K وسفع بالحبيبات · التطبيقات: حليات الأبواب والأعمدة ومساند اليد وإطارات خزائن العرض والوزرات · ملاحظة: التخليل والتخميل إلزاميان بعد اللحام ويُتجنب التلامس المباشر مع الفولاذ الكربوني لمنع التآكل الجلفاني",
+    "pt": "<b>Aço inox 316L (022Cr17Ni12Mo2)</b> — Solubilizado + BA / 2B · PVD ouro champanhe, escovado, espelhado 8K, jateado · Guarnições de portas, colunas, corrimãos, molduras de vitrines e rodapés · Decapagem e passivação obrigatórias após soldagem. Evitar contato direto com aço carbono para prevenir corrosão galvânica"
+  },
+  "blocks.23.data.items.1.content": {
+    "en": "<b>Stainless steel 304 (06Cr19Ni10)</b> — Condition: 2B · Surface treatments: brushing, shot blasting, PVD · Typical applications: concealed structural parts, back panels, internal supports · Key note: weak chloride resistance — not recommended for coastal malls or high-frequency touch surfaces",
+    "fr": "<b>Acier inoxydable 304 (06Cr19Ni10)</b> — État – 2B · Finitions – brossage, grenaillage, PVD · Applications – éléments de structure cachés, panneaux arrière, supports internes · Faible résistance aux chlorures, déconseillé dans les centres commerciaux du littoral ou sur les surfaces souvent touchées",
+    "es": "<b>Acero inoxidable 304 (06Cr19Ni10)</b> — Estado: 2B · Tratamientos superficiales: cepillado, granallado, PVD · Aplicaciones habituales: elementos estructurales ocultos, paneles traseros y soportes interiores · Clave: baja resistencia a los cloruros. Se desaconseja en centros comerciales costeros y superficies de contacto frecuente",
+    "ar": "<b>فولاذ مقاوم للصدأ 304 (06Cr19Ni10)</b> — الحالة: 2B · المعالجات: التفريش والسفع بالحبيبات وPVD · التطبيقات: القطع الإنشائية المخفية والألواح الخلفية والدعامات الداخلية · ملاحظة: مقاومته للكلوريدات ضعيفة فلا يُنصح به للمراكز التجارية الساحلية أو الأسطح كثيرة اللمس",
+    "pt": "<b>Aço inox 304 (06Cr19Ni10)</b> — Condição 2B · Escovado, jateado, PVD · Peças estruturais ocultas, painéis de fundo e apoios internos · Resistência limitada a cloretos. Evitar em centros comerciais litorâneos ou superfícies de contato frequente"
+  },
+  "blocks.23.data.items.2.content": {
+    "en": "<b>Brass H59 / H62</b> — Condition: annealed · Surface treatments: nickel plating base + antique finish, transparent anti-oxidation coating · Typical applications: decorative trims, nameplates, pulls, 3D logo lettering · Key note: oxidises and discolours easily — sealing coating mandatory; fingerprints need AF treatment",
+    "fr": "<b>Laiton H59 / H62</b> — État – recuit · Finitions – sous-couche nickelée + patine antique, revêtement transparent antioxydant · Applications – moulures, plaques signalétiques, poignées, lettres de logo 3D · S’oxyde et change facilement de couleur. Protection de scellement obligatoire, traitement AF contre les empreintes",
+    "es": "<b>Latón H59 / H62</b> — Estado: recocido · Tratamientos superficiales: base niquelada + acabado antiguo, recubrimiento antioxidante transparente · Aplicaciones habituales: perfiles decorativos, placas identificativas, tiradores, letras 3D de logotipos · Clave: se oxida y decolora con facilidad. Requiere sellado y tratamiento AF contra huellas",
+    "ar": "<b>نحاس أصفر H59 / H62</b> — الحالة: ملدّن · المعالجات: طبقة أساس من النيكل + تعتيق وطلاء شفاف مضاد للأكسدة · التطبيقات: الحليات الزخرفية ولوحات الأسماء ومقابض السحب وحروف الشعارات 3D · ملاحظة: سريع التأكسد وتغيّر اللون فيلزم طلاء عازل ومعالجة AF لمقاومة البصمات",
+    "pt": "<b>Latão H59 / H62</b> — Recozido · Base niquelada + acabamento antigo, revestimento antioxidante transparente · Arremates decorativos, placas de identificação, puxadores e letras de logotipo em 3D · Oxida e muda de cor facilmente. Selagem obrigatória e tratamento AF para evitar marcas de dedos"
+  },
+  "blocks.23.data.items.3.content": {
+    "en": "<b>Aluminium alloy 6061-T6 / 6063-T5</b> — Condition: standard temper · Surface treatments: anodising, PVDF spraying, shot blasting · Typical applications: ceiling trims, light coves, lightweight partitions, shaped column wraps · Key note: low hardness — avoid high-touch areas; thin walls deform easily",
+    "fr": "<b>Alliage d’aluminium 6061-T6 / 6063-T5</b> — État métallurgique standard · Finitions – anodisation, pulvérisation PVDF, grenaillage · Applications – profils de plafond, gorges lumineuses, cloisons légères, habillages de colonnes de forme complexe · Faible dureté, éviter les zones de contact fréquent. Les parois minces se déforment facilement",
+    "es": "<b>Aleación de aluminio 6061-T6 / 6063-T5</b> — Estado: tratamiento estándar · Tratamientos superficiales: anodizado, pulverización de PVDF, granallado · Aplicaciones habituales: remates de techo, foseados de iluminación, divisiones ligeras, revestimientos de columnas especiales · Clave: baja dureza. Evitar zonas de contacto frecuente. Las paredes finas se deforman fácilmente",
+    "ar": "<b>سبيكة ألومنيوم 6061-T6 / 6063-T5</b> — الحالة: حالة تقسية قياسية · المعالجات: الأنودة ورش PVDF والسفع بالحبيبات · التطبيقات: حليات الأسقف وتجاويف الإضاءة والفواصل الخفيفة وأغلفة الأعمدة المشكّلة · ملاحظة: صلادتها منخفضة فتُتجنب في مناطق اللمس المتكرر، وجدرانها الرقيقة سهلة التشوه",
+    "pt": "<b>Liga de alumínio 6061-T6 / 6063-T5</b> — Têmpera padrão · Anodização, pintura PVDF por pulverização e jateamento · Arremates de forro, sancas de luz, divisórias leves e revestimentos de colunas de formas especiais · Baixa dureza. Evitar áreas de toque frequente. Paredes finas se deformam facilmente"
+  },
+  "blocks.23.data.items.4.content": {
+    "en": "<b>Titanium TA2 (commercially pure) / TC4</b> — Condition: as supplied · Surface treatments: anodised colouring, brushing, mirror · Typical applications: premium nodes, brand identity, art installations · Key note: difficult to machine and very costly; lead time usually 30+ days",
+    "fr": "<b>Titane TA2 (commercialement pur) / TC4</b> — État – tel que livré · Finitions – coloration par anodisation, brossage, miroir · Applications – détails haut de gamme, identité de marque, installations artistiques · Usinage difficile et coût très élevé. Délai habituel de 30+ jours",
+    "es": "<b>Titanio TA2 (comercialmente puro) / TC4</b> — Estado: de suministro · Tratamientos superficiales: coloración por anodizado, cepillado, espejo · Aplicaciones habituales: detalles exclusivos, identidad de marca, instalaciones artísticas · Clave: difícil de mecanizar y muy costoso. El plazo de entrega suele ser de 30+ días",
+    "ar": "<b>تيتانيوم TA2 (نقي تجاريًا) / TC4</b> — الحالة: كما ورد · المعالجات: تلوين بالأنودة وتفريش وتشطيب مرآتي · التطبيقات: التفاصيل المميزة وهوية العلامة والأعمال الفنية · ملاحظة: صعب التشغيل وعالي التكلفة جدًا ومدة توريده عادةً 30+ يومًا",
+    "pt": "<b>Titânio TA2 (comercialmente puro) / TC4</b> — Na condição de fornecimento · Coloração por anodização, escovado e espelhado · Nós de alto padrão, identidade da marca e instalações artísticas · Usinagem difícil e custo muito alto. Prazo habitual de 30+ dias"
+  },
+  "blocks.23.data.items.5.content": {
+    "en": "<b>Copper alloy (bronze / aluminium bronze)</b> — Condition: cast or forged · Surface treatments: aged finish, antique-bronze oxidation · Typical applications: art pieces, custom hardware · Key note: mostly custom with dedicated tooling — the longest cycle and the highest risk",
+    "fr": "<b>Alliage de cuivre (bronze / bronze d’aluminium)</b> — État – moulé ou forgé · Finitions – patine vieillie, oxydation bronze antique · Applications – œuvres d’art, quincaillerie sur mesure · Fabrication surtout sur mesure avec outillage dédié, délai le plus long et risque maximal",
+    "es": "<b>Aleación de cobre (bronce / bronce de aluminio)</b> — Estado: fundido o forjado · Tratamientos superficiales: acabado envejecido, oxidación de bronce antiguo · Aplicaciones habituales: obras de arte, herrajes a medida · Clave: fabricación mayormente a medida con utillaje específico, con el plazo más largo y el mayor riesgo",
+    "ar": "<b>سبيكة نحاسية (برونز / برونز ألومنيوم)</b> — الحالة: مسبوكة أو مطروقة · المعالجات: تعتيق وأكسدة بلون البرونز العتيق · التطبيقات: القطع الفنية والإكسسوارات الخاصة · ملاحظة: تُصنّع غالبًا حسب الطلب بأدوات مخصصة، مما يجعل دورتها الأطول ومخاطرها الأعلى",
+    "pt": "<b>Liga de cobre (bronze / bronze-alumínio)</b> — Fundida ou forjada · Acabamento envelhecido, oxidação em bronze antigo · Peças de arte e ferragens sob medida · Em geral, fabricação exclusiva com ferramental dedicado, maior prazo e maior risco"
+  },
+  "blocks.24.data.caption": {
+    "en": "Antique-finish brass close-up: nickel-plated base, antique oxidation and sealing coat",
+    "fr": "Gros plan sur le laiton patiné, avec sous-couche nickelée, oxydation antique et couche de scellement",
+    "es": "Detalle de latón con acabado antiguo, base niquelada, oxidación de envejecimiento y capa de sellado",
+    "ar": "لقطة مقربة للنحاس الأصفر المعتّق، أساس مطلي بالنيكل وأكسدة تعتيق وطبقة عازلة",
+    "pt": "Detalhe do latão de aspecto antigo com base niquelada, oxidação de envelhecimento e selagem"
+  },
+  "blocks.25.data.text": {
+    "en": "Brass oxidises and discolours very easily; the sealing coat is the final and mandatory step. High-touch areas also need an AF anti-fingerprint treatment, or fingerprint residue quickly ruins the look.",
+    "fr": "Le laiton s’oxyde et change très facilement de couleur. La dernière couche de scellement est indispensable. Dans les zones de contact fréquent, ajouter un traitement anti-traces de doigts AF pour éviter que les empreintes ne dégradent rapidement l’aspect.",
+    "es": "El latón se oxida y decolora con gran facilidad. El sellado es el último paso y es obligatorio. Las zonas de contacto frecuente también requieren tratamiento antihuellas AF para que las marcas no deterioren rápidamente su aspecto.",
+    "ar": "يتأكسد النحاس الأصفر ويتغير لونه بسهولة شديدة، فتكون الطبقة العازلة خطوة أخيرة إلزامية. ويلزم أيضًا في مناطق اللمس المتكرر تطبيق معالجة AF المضادة للبصمات كي لا تُفسد آثارها المظهر سريعًا.",
+    "pt": "O latão oxida e muda de cor com facilidade. A selagem é a fase final obrigatória. Áreas de contato frequente também precisam de tratamento AF contra impressões digitais para evitar que as marcas comprometam rapidamente a aparência."
+  },
+  "blocks.26.data.text": {
+    "en": "Selection principle: visible, touchable surfaces take 316L stainless plus PVD; accent-but-non-structural parts take antique brass; invisible, lightweight, budget-driven parts take aluminium; titanium is reserved only for well-funded nodes that must signal scarcity.",
+    "fr": "Principe de choix – inox 316L et PVD pour les faces visibles et accessibles au toucher, laiton antique pour les accents décoratifs sans rôle structurel, aluminium pour les pièces cachées, légères et économiques. Réserver le titane aux détails à budget élevé où la rareté doit se lire.",
+    "es": "Criterio de selección. En superficies visibles y accesibles al tacto, usar inoxidable 316L con PVD. Destinar el latón envejecido a detalles decorativos sin función estructural y el aluminio a piezas ocultas, ligeras y de presupuesto ajustado. Reservar el titanio para detalles con presupuesto suficiente que deban transmitir exclusividad.",
+    "ar": "مبدأ الاختيار: فولاذ مقاوم للصدأ 316L مع PVD للأسطح الظاهرة التي تُلمس، ونحاس أصفر معتّق للتفاصيل البارزة غير الإنشائية، وألومنيوم للأجزاء المخفية الخفيفة محدودة الميزانية. ويُحجز التيتانيوم للتفاصيل ذات الميزانية الكافية التي يُراد لها أن توحي بالندرة.",
+    "pt": "Para superfícies visíveis e de contato, escolha inox 316L com PVD. Para detalhes de destaque sem função estrutural, latão envelhecido. Para peças ocultas, leves e de orçamento limitado, alumínio. Reserve o titânio para pontos com verba suficiente em que a exclusividade seja essencial."
+  },
+  "blocks.27.data.text": {
+    "en": "4. Surface-Treatment Comparison and Cost Breakdown",
+    "fr": "4. Comparaison des traitements de surface et ventilation des coûts",
+    "es": "4. Comparación de tratamientos superficiales y desglose de costes",
+    "ar": "4. مقارنة معالجات الأسطح وتحليل التكلفة",
+    "pt": "4. Comparação de tratamentos superficiais e composição de custos"
+  },
+  "blocks.28.data.text": {
+    "en": "4.1 Seven mainstream surface treatments",
+    "fr": "4.1 Sept traitements de surface courants",
+    "es": "4.1 Siete tratamientos superficiales habituales",
+    "ar": "4.1 سبع معالجات سطحية شائعة",
+    "pt": "4.1 Sete tratamentos superficiais comuns"
+  },
+  "blocks.29.data.text": {
+    "en": "A side-by-side comparison of film thickness, colour, wear resistance, weatherability and relative cost.",
+    "fr": "Comparaison de l’épaisseur du film, de la couleur, de la résistance à l’usure et aux intempéries et du coût relatif.",
+    "es": "Comparativa de espesor de película, color, resistencia al desgaste y a la intemperie y coste relativo.",
+    "ar": "مقارنة مباشرة بين سماكة الطبقة واللون ومقاومة الاهتراء والعوامل الجوية والتكلفة النسبية.",
+    "pt": "Comparação de espessura do filme, cor, resistência ao desgaste e às intempéries e custo relativo."
+  },
+  "blocks.30.data.caption": {
+    "en": "Seven surface-treatment sample plates compared",
+    "fr": "Comparaison de sept plaques échantillons de traitements de surface",
+    "es": "Comparación de siete placas de muestra de tratamientos superficiales",
+    "ar": "مقارنة سبعة ألواح عينات لمعالجات الأسطح",
+    "pt": "Comparação de sete placas de amostras de tratamento superficial"
+  },
+  "blocks.31.data.items.0.content": {
+    "en": "<b>PVD vacuum coating</b> — Film thickness: 0.3–1.5 μm · Wear resistance: high · Weatherability: excellent · Relative cost: medium-high",
+    "fr": "<b>Dépôt PVD sous vide</b> — Épaisseur du film – 0,3–1,5 μm · Résistance à l’usure – élevée · Résistance aux intempéries – excellente · Coût relatif – moyen à élevé",
+    "es": "<b>Recubrimiento al vacío por PVD</b> — Espesor de película: 0,3–1,5 μm · Resistencia al desgaste: alta · Resistencia a la intemperie: excelente · Coste relativo: medio-alto",
+    "ar": "<b>طلاء PVD في الفراغ</b> — سماكة الطبقة: 0.3–1.5 μm · مقاومة الاهتراء: عالية · مقاومة الطقس: ممتازة · التكلفة النسبية: متوسطة إلى عالية",
+    "pt": "<b>PVD a vácuo</b> — Filme de 0,3–1,5 μm · Alta resistência ao desgaste · Excelente resistência às intempéries · Custo médio-alto"
+  },
+  "blocks.31.data.items.1.content": {
+    "en": "<b>Chrome plating</b> — Film thickness: 0.1–0.5 μm · Wear resistance: medium-high · Weatherability: good · Relative cost: medium",
+    "fr": "<b>Chromage</b> — Épaisseur du film – 0,1–0,5 μm · Résistance à l’usure – moyenne à élevée · Résistance aux intempéries – bonne · Coût relatif – moyen",
+    "es": "<b>Cromado</b> — Espesor de película: 0,1–0,5 μm · Resistencia al desgaste: media-alta · Resistencia a la intemperie: buena · Coste relativo: medio",
+    "ar": "<b>طلاء بالكروم</b> — سماكة الطبقة: 0.1–0.5 μm · مقاومة الاهتراء: متوسطة إلى عالية · مقاومة الطقس: جيدة · التكلفة النسبية: متوسطة",
+    "pt": "<b>Cromagem</b> — Filme de 0,1–0,5 μm · Resistência média-alta ao desgaste · Boa resistência às intempéries · Custo médio"
+  },
+  "blocks.31.data.items.2.content": {
+    "en": "<b>Gold plating</b> — Film thickness: 0.5–3 μm · Wear resistance: medium · Weatherability: medium · Relative cost: high",
+    "fr": "<b>Dorure</b> — Épaisseur du film – 0,5–3 μm · Résistance à l’usure – moyenne · Résistance aux intempéries – moyenne · Coût relatif – élevé",
+    "es": "<b>Baño de oro</b> — Espesor de película: 0,5–3 μm · Resistencia al desgaste: media · Resistencia a la intemperie: media · Coste relativo: alto",
+    "ar": "<b>طلاء بالذهب</b> — سماكة الطبقة: 0.5–3 μm · مقاومة الاهتراء: متوسطة · مقاومة الطقس: متوسطة · التكلفة النسبية: عالية",
+    "pt": "<b>Banho de ouro</b> — Filme de 0,5–3 μm · Resistência média ao desgaste · Resistência média às intempéries · Custo alto"
+  },
+  "blocks.31.data.items.3.content": {
+    "en": "<b>Brushing / mirror</b> — Film thickness: base material itself · Wear resistance: depends on base · Weatherability: depends on base · Relative cost: low",
+    "fr": "<b>Brossage / miroir</b> — Épaisseur du film – métal de base lui-même · Résistance à l’usure – selon le support · Résistance aux intempéries – selon le support · Coût relatif – faible",
+    "es": "<b>Cepillado / espejo</b> — Espesor de película: el propio material base · Resistencia al desgaste: depende de la base · Resistencia a la intemperie: depende de la base · Coste relativo: bajo",
+    "ar": "<b>تفريش / مرآة</b> — سماكة الطبقة: المادة الأساسية نفسها · مقاومة الاهتراء: حسب المادة · مقاومة الطقس: حسب المادة · التكلفة النسبية: منخفضة",
+    "pt": "<b>Escovado / espelhado</b> — Próprio material de base · Resistência ao desgaste e às intempéries depende da base · Custo baixo"
+  },
+  "blocks.31.data.items.4.content": {
+    "en": "<b>Shot blasting</b> — Film thickness: base material itself · Wear resistance: medium · Weatherability: medium · Relative cost: low",
+    "fr": "<b>Grenaillage</b> — Épaisseur du film – métal de base lui-même · Résistance à l’usure – moyenne · Résistance aux intempéries – moyenne · Coût relatif – faible",
+    "es": "<b>Granallado</b> — Espesor de película: el propio material base · Resistencia al desgaste: media · Resistencia a la intemperie: media · Coste relativo: bajo",
+    "ar": "<b>سفع بالحبيبات</b> — سماكة الطبقة: المادة الأساسية نفسها · مقاومة الاهتراء: متوسطة · مقاومة الطقس: متوسطة · التكلفة النسبية: منخفضة",
+    "pt": "<b>Jateamento com granalha</b> — Próprio material de base · Resistência média ao desgaste · Resistência média às intempéries · Custo baixo"
+  },
+  "blocks.31.data.items.5.content": {
+    "en": "<b>Anodising (aluminium)</b> — Film thickness: 5–20 μm · Wear resistance: medium-high · Weatherability: excellent · Relative cost: medium",
+    "fr": "<b>Anodisation (aluminium)</b> — Épaisseur du film – 5–20 μm · Résistance à l’usure – moyenne à élevée · Résistance aux intempéries – excellente · Coût relatif – moyen",
+    "es": "<b>Anodizado (aluminio)</b> — Espesor de película: 5–20 μm · Resistencia al desgaste: media-alta · Resistencia a la intemperie: excelente · Coste relativo: medio",
+    "ar": "<b>أنودة (الألومنيوم)</b> — سماكة الطبقة: 5–20 μm · مقاومة الاهتراء: متوسطة إلى عالية · مقاومة الطقس: ممتازة · التكلفة النسبية: متوسطة",
+    "pt": "<b>Anodização (alumínio)</b> — Filme de 5–20 μm · Resistência média-alta ao desgaste · Excelente resistência às intempéries · Custo médio"
+  },
+  "blocks.31.data.items.6.content": {
+    "en": "<b>PVDF spraying</b> — Film thickness: 30–60 μm · Wear resistance: medium · Weatherability: excellent · Relative cost: medium",
+    "fr": "<b>Pulvérisation PVDF</b> — Épaisseur du film – 30–60 μm · Résistance à l’usure – moyenne · Résistance aux intempéries – excellente · Coût relatif – moyen",
+    "es": "<b>Pulverización de PVDF</b> — Espesor de película: 30–60 μm · Resistencia al desgaste: media · Resistencia a la intemperie: excelente · Coste relativo: medio",
+    "ar": "<b>رش PVDF</b> — سماكة الطبقة: 30–60 μm · مقاومة الاهتراء: متوسطة · مقاومة الطقس: ممتازة · التكلفة النسبية: متوسطة",
+    "pt": "<b>Pintura PVDF por pulverização</b> — Filme de 30–60 μm · Resistência média ao desgaste · Excelente resistência às intempéries · Custo médio"
+  },
+  "blocks.32.data.text": {
+    "en": "Recommended process chain: 316L base → brushed undercoat → PVD champagne gold → AF anti-fingerprint coating. All four steps are indispensable — the final AF coating directly decides how the surface feels to a customer's touch.",
+    "fr": "Séquence conseillée – base 316L → fond brossé → PVD or champagne → revêtement anti-traces de doigts AF. Les quatre étapes sont indispensables. Le dépôt AF final détermine directement la sensation au toucher pour le client.",
+    "es": "Secuencia recomendada · base 316L → cepillado de fondo → PVD oro champán → recubrimiento antihuellas AF. Las cuatro etapas son indispensables. La última capa AF determina directamente la sensación que percibe el cliente al tocar la superficie.",
+    "ar": "التسلسل الموصى به: أساس 316L ← طبقة أساس مفرّشة ← ذهبي شمبانيا بتقنية PVD ← طبقة AF مضادة للبصمات. لا غنى عن الخطوات الأربع لأن طبقة AF الأخيرة تحدد مباشرة إحساس العميل بملمس السطح.",
+    "pt": "Sequência recomendada — Base 316L → acabamento de fundo escovado → PVD ouro champanhe → revestimento AF contra impressões digitais. As quatro etapas são indispensáveis. A camada AF final determina diretamente a sensação ao toque do cliente."
+  },
+  "blocks.33.data.text": {
+    "en": "4.2 Metalwork cost breakdown",
+    "fr": "4.2 Ventilation du coût de la métallerie",
+    "es": "4.2 Desglose de costes de metalistería",
+    "ar": "4.2 تفصيل تكاليف الأعمال المعدنية",
+    "pt": "4.2 Composição do custo dos elementos metálicos"
+  },
+  "blocks.34.data.text": {
+    "en": "Based on one standard stainless decorative wall, split from a 100% tax-included delivered price.",
+    "fr": "Exemple d’un mur décoratif standard en inox, sur une base de 100% du prix livré toutes taxes comprises.",
+    "es": "Ejemplo de una pared decorativa estándar de acero inoxidable. El 100% corresponde al precio entregado con impuestos incluidos.",
+    "ar": "استنادًا إلى جدار زخرفي قياسي من الفولاذ المقاوم للصدأ، وباعتبار سعر التسليم شامل الضرائب 100%.",
+    "pt": "Exemplo de uma parede decorativa de inox padrão, tomando como 100% o preço entregue com impostos."
+  },
+  "blocks.35.data.caption": {
+    "en": "A completed stainless decorative wall — the carrier of the cost structure",
+    "fr": "Mur décoratif en inox achevé servant de référence pour la ventilation des coûts",
+    "es": "Pared decorativa de acero inoxidable terminada que sirve de referencia para el desglose de costes",
+    "ar": "جدار زخرفي مكتمل من الفولاذ المقاوم للصدأ يُبيّن توزيع عناصر التكلفة",
+    "pt": "Parede decorativa de inox concluída, exemplo da composição de custos"
+  },
+  "blocks.36.data.items.0.content": {
+    "en": "<b>Base material</b> — 35%",
+    "fr": "<b>Métal de base</b> — 35%",
+    "es": "<b>Material base</b> — 35%",
+    "ar": "<b>المادة الأساسية</b> — 35%",
+    "pt": "<b>Material de base</b> — 35%"
+  },
+  "blocks.36.data.items.1.content": {
+    "en": "<b>Forming</b> — 22%",
+    "fr": "<b>Formage</b> — 22%",
+    "es": "<b>Conformado</b> — 22%",
+    "ar": "<b>التشكيل</b> — 22%",
+    "pt": "<b>Conformação</b> — 22%"
+  },
+  "blocks.36.data.items.2.content": {
+    "en": "<b>Surface treatment</b> — 20%",
+    "fr": "<b>Traitement de surface</b> — 20%",
+    "es": "<b>Tratamiento superficial</b> — 20%",
+    "ar": "<b>معالجة السطح</b> — 20%",
+    "pt": "<b>Tratamento superficial</b> — 20%"
+  },
+  "blocks.36.data.items.3.content": {
+    "en": "<b>Testing &amp; certification</b> — 6%",
+    "fr": "<b>Essais &amp; certification</b> — 6%",
+    "es": "<b>Ensayos &amp; certificación</b> — 6%",
+    "ar": "<b>الاختبار &amp; الاعتماد</b> — 6%",
+    "pt": "<b>Ensaios e certificação</b> — 6%"
+  },
+  "blocks.36.data.items.4.content": {
+    "en": "<b>Packing &amp; logistics</b> — 8%",
+    "fr": "<b>Emballage &amp; logistique</b> — 8%",
+    "es": "<b>Embalaje &amp; logística</b> — 8%",
+    "ar": "<b>التغليف &amp; الخدمات اللوجستية</b> — 8%",
+    "pt": "<b>Embalagem e logística</b> — 8%"
+  },
+  "blocks.36.data.items.5.content": {
+    "en": "<b>Management &amp; margin</b> — 9%",
+    "fr": "<b>Gestion &amp; marge</b> — 9%",
+    "es": "<b>Gestión &amp; margen</b> — 9%",
+    "ar": "<b>الإدارة &amp; هامش الربح</b> — 9%",
+    "pt": "<b>Gestão e margem</b> — 9%"
+  },
+  "blocks.37.data.text": {
+    "en": "<b>Where the savings are:</b> surface treatment is 20% — the second-largest cost after base material, and the last thing to cut. The real optimisation target is the 35% base material: consolidate purchasing, unify grades and reduce the variety of finishes to dilute cost, instead of lowering surface-treatment standards.",
+    "fr": "<b>Où économiser ?</b> Le traitement de surface représente 20%, l’un des principaux postes de coût et le dernier à réduire. Les économies doivent surtout porter sur les 35% de matière première. Regrouper les achats, harmoniser les nuances et réduire la diversité des finitions permet de répartir les coûts sans abaisser les exigences de traitement de surface.",
+    "es": "<b>Dónde ahorrar</b> — El tratamiento superficial representa el 20%, una de las mayores partidas del presupuesto y la última partida que conviene recortar. El principal margen de optimización está en el 35% del material base. Agrupar compras, unificar grados y reducir la variedad de acabados permite repartir el coste sin rebajar las exigencias del tratamiento superficial.",
+    "ar": "<b>فرص التوفير:</b> تستأثر معالجة السطح بنسبة 20%، وهي من أكبر بنود التكلفة وآخر ما ينبغي تخفيضه. الأولوية الفعلية لتحسين التكلفة هي حصة المادة الأساسية البالغة 35% عبر تجميع المشتريات وتوحيد الأصناف وتقليل تنوع التشطيبات لخفض تكلفة الوحدة مع الحفاظ على معايير معالجة الأسطح.",
+    "pt": "<b>Onde economizar</b> — O tratamento superficial representa 20%, uma das principais parcelas do custo e a última a reduzir. Priorize os 35% do material de base. Consolide compras, uniformize ligas e reduza a variedade de acabamentos para diluir o custo sem baixar o padrão do tratamento superficial."
+  },
+  "blocks.38.data.text": {
+    "en": "5. Performance Radar of the Four Candidate Base Materials",
+    "fr": "5. Diagramme radar des performances des quatre métaux envisagés",
+    "es": "5. Gráfico radial de prestaciones de los cuatro materiales base candidatos",
+    "ar": "5. مخطط راداري لأداء المواد الأساسية الأربع المرشحة",
+    "pt": "5. Gráfico de radar de desempenho dos quatro materiais de base candidatos"
+  },
+  "blocks.39.data.text": {
+    "en": "Five-dimension score on a 10-point scale, higher is better. Cost controllability combines price level with supply stability; durability and maintainability combine scratch resistance, fingerprint resistance and reparability.",
+    "fr": "Cinq critères notés sur 10, une note élevée indiquant de meilleures performances. La maîtrise des coûts associe niveau de prix et stabilité d’approvisionnement. La durabilité et la facilité d’entretien intègrent la résistance aux rayures et aux empreintes ainsi que la réparabilité.",
+    "es": "Se puntúan cinco aspectos en una escala de 10 puntos, donde más es mejor. El control del coste combina el nivel de precios y la estabilidad del suministro. La durabilidad y la facilidad de mantenimiento reúnen la resistencia a arañazos y huellas y la posibilidad de reparación.",
+    "ar": "تقييم لخمسة أبعاد من 10 نقاط، والأعلى أفضل. تجمع قابلية ضبط التكاليف بين مستوى السعر واستقرار التوريد، وتجمع المتانة وسهولة الصيانة بين مقاومة الخدوش والبصمات وإمكانية الإصلاح.",
+    "pt": "Avaliação em cinco dimensões numa escala de 10 pontos, em que notas maiores são melhores. O controle de custos combina nível de preço e estabilidade da oferta. Durabilidade e manutenção combinam resistência a riscos, resistência a marcas de dedos e facilidade de reparo."
+  },
+  "blocks.40.data.caption": {
+    "en": "Four candidate base-material samples: 316L stainless, brass, aluminium, titanium",
+    "fr": "Échantillons des quatre métaux envisagés – inox 316L, laiton, aluminium, titane",
+    "es": "Muestras de los cuatro materiales base candidatos, inoxidable 316L, latón, aluminio y titanio",
+    "ar": "عينات المواد الأساسية الأربع المرشحة، فولاذ مقاوم للصدأ 316L ونحاس أصفر وألومنيوم وتيتانيوم",
+    "pt": "Quatro amostras de materiais de base candidatos, inox 316L, latão, alumínio e titânio"
+  },
+  "blocks.41.data.items.0.content": {
+    "en": "<b>316L stainless steel</b> — Corrosion resistance: 9 · Formability: 7 · Texture grade: 8 · Cost controllability: 6 · Durability &amp; maintainability: 9",
+    "fr": "<b>Inox 316L</b> — Résistance à la corrosion – 9 · Formabilité – 7 · Qualité de texture – 8 · Maîtrise des coûts – 6 · Durabilité &amp; facilité d’entretien – 9",
+    "es": "<b>Acero inoxidable 316L</b> — Resistencia a la corrosión: 9 · Conformabilidad: 7 · Calidad de textura: 8 · Control del coste: 6 · Durabilidad &amp; facilidad de mantenimiento: 9",
+    "ar": "<b>فولاذ مقاوم للصدأ 316L</b> — مقاومة التآكل: 9 · قابلية التشكيل: 7 · جودة الملمس: 8 · ضبط التكلفة: 6 · المتانة &amp; سهولة الصيانة: 9",
+    "pt": "<b>Aço inox 316L</b> — Resistência à corrosão 9 · Conformabilidade 7 · Qualidade da textura 8 · Controle de custos 6 · Durabilidade e manutenção 9"
+  },
+  "blocks.41.data.items.1.content": {
+    "en": "<b>H59 brass</b> — Corrosion resistance: 6 · Formability: 9 · Texture grade: 9.5 · Cost controllability: 7 · Durability &amp; maintainability: 6",
+    "fr": "<b>Laiton H59</b> — Résistance à la corrosion – 6 · Formabilité – 9 · Qualité de texture – 9,5 · Maîtrise des coûts – 7 · Durabilité &amp; facilité d’entretien – 6",
+    "es": "<b>Latón H59</b> — Resistencia a la corrosión: 6 · Conformabilidad: 9 · Calidad de textura: 9,5 · Control del coste: 7 · Durabilidad &amp; facilidad de mantenimiento: 6",
+    "ar": "<b>نحاس أصفر H59</b> — مقاومة التآكل: 6 · قابلية التشكيل: 9 · جودة الملمس: 9.5 · ضبط التكلفة: 7 · المتانة &amp; سهولة الصيانة: 6",
+    "pt": "<b>Latão H59</b> — Resistência à corrosão 6 · Conformabilidade 9 · Qualidade da textura 9,5 · Controle de custos 7 · Durabilidade e manutenção 6"
+  },
+  "blocks.41.data.items.2.content": {
+    "en": "<b>6061 aluminium</b> — Corrosion resistance: 7 · Formability: 9.5 · Texture grade: 6 · Cost controllability: 9 · Durability &amp; maintainability: 7",
+    "fr": "<b>Aluminium 6061</b> — Résistance à la corrosion – 7 · Formabilité – 9,5 · Qualité de texture – 6 · Maîtrise des coûts – 9 · Durabilité &amp; facilité d’entretien – 7",
+    "es": "<b>Aluminio 6061</b> — Resistencia a la corrosión: 7 · Conformabilidad: 9,5 · Calidad de textura: 6 · Control del coste: 9 · Durabilidad &amp; facilidad de mantenimiento: 7",
+    "ar": "<b>ألومنيوم 6061</b> — مقاومة التآكل: 7 · قابلية التشكيل: 9.5 · جودة الملمس: 6 · ضبط التكلفة: 9 · المتانة &amp; سهولة الصيانة: 7",
+    "pt": "<b>Alumínio 6061</b> — Resistência à corrosão 7 · Conformabilidade 9,5 · Qualidade da textura 6 · Controle de custos 9 · Durabilidade e manutenção 7"
+  },
+  "blocks.41.data.items.3.content": {
+    "en": "<b>TA2 titanium</b> — Corrosion resistance: 10 · Formability: 5 · Texture grade: 8.5 · Cost controllability: 2 · Durability &amp; maintainability: 10",
+    "fr": "<b>Titane TA2</b> — Résistance à la corrosion – 10 · Formabilité – 5 · Qualité de texture – 8,5 · Maîtrise des coûts – 2 · Durabilité &amp; facilité d’entretien – 10",
+    "es": "<b>Titanio TA2</b> — Resistencia a la corrosión: 10 · Conformabilidad: 5 · Calidad de textura: 8,5 · Control del coste: 2 · Durabilidad &amp; facilidad de mantenimiento: 10",
+    "ar": "<b>تيتانيوم TA2</b> — مقاومة التآكل: 10 · قابلية التشكيل: 5 · جودة الملمس: 8.5 · ضبط التكلفة: 2 · المتانة &amp; سهولة الصيانة: 10",
+    "pt": "<b>Titânio TA2</b> — Resistência à corrosão 10 · Conformabilidade 5 · Qualidade da textura 8,5 · Controle de custos 2 · Durabilidade e manutenção 10"
+  },
+  "blocks.42.data.text": {
+    "en": "<b>How to read it:</b> 316L stainless leads across corrosion resistance, formability, and durability and maintainability — the default answer for luxury-store metalwork. Brass scores highest on texture but is weaker on durability and cost control, so it is best used as an accent. Aluminium is the most economical but lacks texture. Titanium is balanced on every axis except cost, where it is nearly last.",
+    "fr": "<b>Interprétation</b> – l’inox 316L se distingue par sa résistance à la corrosion, sa formabilité, sa durabilité et sa facilité d’entretien. C’est le choix par défaut pour les boutiques de luxe. Premier en texture, le laiton est moins durable et ses coûts sont moins maîtrisables. Il convient aux accents décoratifs. L’aluminium est le plus économique, mais manque de texture. Le titane est équilibré sur tous les axes sauf le coût, où il arrive presque dernier.",
+    "es": "<b>Interpretación</b> — El inoxidable 316L destaca por su resistencia a la corrosión, conformabilidad, durabilidad y facilidad de mantenimiento. Es la opción habitual en tiendas de lujo. El latón obtiene la mejor puntuación en textura, pero su menor durabilidad y control del coste aconsejan reservarlo para detalles. El aluminio es el más económico, aunque su textura destaca poco. El titanio ofrece un equilibrio general salvo en coste, donde queda entre los últimos.",
+    "ar": "<b>قراءة النتائج:</b> يتقدم الفولاذ المقاوم للصدأ 316L في مجمل مقاومة التآكل وقابلية التشكيل والمتانة وسهولة الصيانة، وهو الخيار الأساسي لمعدنيات المتاجر الفاخرة. يتصدر النحاس الأصفر في الملمس لكنه أضعف في المتانة وضبط التكلفة، فيناسب التفاصيل المميزة. الألومنيوم أوفرها لكنه أقل تميزًا في الملمس. والتيتانيوم متوازن في كل المحاور عدا التكلفة حيث يكاد يحتل المرتبة الأخيرة.",
+    "pt": "<b>Como interpretar</b> — O inox 316L se destaca no conjunto de resistência à corrosão, conformabilidade, durabilidade e manutenção. É a escolha habitual em lojas de luxo. O latão recebe a maior nota em textura, mas perde em durabilidade e controle de custos, por isso funciona melhor como destaque. O alumínio é o mais econômico, mas tem menos textura. O titânio apresenta equilíbrio nos eixos, exceto em custo, no qual fica entre os últimos."
+  },
+  "blocks.43.data.text": {
+    "en": "6. On-Site Inspection Operations",
+    "fr": "6. Opérations de contrôle sur site",
+    "es": "6. Operaciones de inspección en obra",
+    "ar": "6. إجراءات الفحص الموقعي",
+    "pt": "6. Operações de inspeção em obra"
+  },
+  "blocks.44.data.text": {
+    "en": "During incoming re-inspection and trial fitting, QC staff carry portable instruments and re-measure point by point on site, recording inspection-point numbers and batch information as they go.",
+    "fr": "Lors du contre-contrôle à réception et du montage d’essai, les contrôleurs qualité (QC) reprennent sur site chaque mesure avec des instruments portatifs en consignant au fur et à mesure les numéros des points de contrôle et les données du lot.",
+    "es": "Durante la reinspección de entrada y el montaje de prueba, el personal de control de calidad (QC) repite las mediciones punto por punto en obra con instrumentos portátiles y registra los identificadores de los puntos y los datos del lote.",
+    "ar": "يحمل فريق ضبط الجودة (QC) أجهزة محمولة أثناء إعادة فحص الوارد وتجربة التركيب ويعيد القياس موقعيًا نقطة بنقطة، مسجلًا أرقام نقاط الفحص ومعلومات الدفعة تباعًا.",
+    "pt": "Na reinspeção de recebimento e no ajuste de teste, a equipe de controle de qualidade leva instrumentos portáteis e refaz as medições ponto a ponto no local, registrando números de inspeção e dados de lote."
+  },
+  "blocks.45.data.caption": {
+    "en": "Incoming re-inspection: an inspector checking a stainless column cladding with a handheld spectrometer",
+    "fr": "Contre-contrôle à réception, un inspecteur examine un habillage de colonne inox au spectromètre portatif",
+    "es": "Reinspección de entrada. Un inspector comprueba el revestimiento inoxidable de una columna con un espectrómetro portátil",
+    "ar": "إعادة فحص الوارد، مفتش يفحص كسوة عمود من الفولاذ المقاوم للصدأ بمطياف محمول",
+    "pt": "Reinspeção de recebimento com inspetor verificando um revestimento de coluna de inox com espectrômetro portátil"
+  },
+  "blocks.46.data.text": {
+    "en": "Inspection points P-01 to P-05 are numbered one by one while a recorder logs the batch number, retained-sample number and measured values, so every column and every panel can be traced back to its exact heat number and process batch.",
+    "fr": "Les points de contrôle P-01 à P-05 sont numérotés individuellement tandis qu’un opérateur consigne le numéro du lot, celui du témoin conservé et les valeurs mesurées. Chaque colonne et panneau reste ainsi traçable jusqu’au numéro de coulée et au lot de traitement exacts.",
+    "es": "Los puntos P-01 a P-05 se numeran individualmente mientras otra persona anota el número de lote, el de la muestra conservada y los valores medidos. Así, cada columna y panel puede rastrearse hasta su número de colada y lote de proceso exactos.",
+    "ar": "تُرقّم نقاط الفحص من P-01 إلى P-05 بالتسلسل ويسجّل الموثّق رقم الدفعة ورقم العينة المحفوظة والقيم المقاسة، بما يتيح تتبع كل عمود ولوح حتى رقم الصهرة ودفعة المعالجة بدقة.",
+    "pt": "Numere os pontos de inspeção P-01 a P-05 um a um, enquanto o responsável registra número do lote, número da amostra retida e valores medidos. Assim é possível rastrear cada coluna e painel até a corrida exata e o lote de processamento."
+  },
+  "blocks.47.data.items.0.content": {
+    "en": "<b>Action 01 — Handheld spectrometer (PMI)</b> — point-by-point re-check of grade and nickel / molybdenum content, stopping 304 being passed off as 316L",
+    "fr": "<b>Opération 01 — Spectromètre portatif (PMI)</b> — Revérifier point par point la nuance et les teneurs en nickel / molybdène pour éviter qu’un 304 soit présenté comme du 316L",
+    "es": "<b>Operación 01 — Espectrómetro portátil (PMI)</b> — Volver a verificar en cada punto el grado y el contenido de níquel / molibdeno para impedir que se suministre 304 como 316L",
+    "ar": "<b>الإجراء 01 — مطياف محمول (PMI)</b> — إعادة التحقق من الصنف ومحتوى النيكل / الموليبدينوم نقطة بنقطة لمنع تمرير 304 على أنه 316L",
+    "pt": "<b>Ação 01 — Espectrômetro portátil (PMI)</b> — Confira ponto a ponto o tipo de aço e os teores de níquel / molibdênio para impedir a entrega de 304 como 316L"
+  },
+  "blocks.47.data.items.1.content": {
+    "en": "<b>Action 02 — Spectrophotometer</b> — compared against the sealed sample: same batch ΔE ≤ 1.0, cross-batch ≤ 1.5",
+    "fr": "<b>Opération 02 — Spectrophotomètre</b> — Comparer à l’échantillon scellé, ΔE ≤ 1,0 dans un lot et ≤ 1,5 entre lots",
+    "es": "<b>Operación 02 — Espectrofotómetro</b> — Comparar con la muestra sellada. Dentro del lote ΔE ≤ 1,0 y entre lotes ≤ 1,5",
+    "ar": "<b>الإجراء 02 — مقياس طيف ضوئي</b> — المقارنة بالعينة المختومة: داخل الدفعة ΔE ≤ 1.0 وبين الدفعات ≤ 1.5",
+    "pt": "<b>Ação 02 — Espectrofotômetro</b> — Compare com a amostra lacrada, ΔE ≤ 1,0 no mesmo lote e ≤ 1,5 entre lotes"
+  },
+  "blocks.47.data.items.2.content": {
+    "en": "<b>Action 03 — Coating thickness gauge</b> — PVD ≥ 0.8 μm, chrome plating ≥ 0.3 μm; a short fall means the whole batch goes back",
+    "fr": "<b>Opération 03 — Jauge d’épaisseur de revêtement</b> — PVD ≥ 0,8 μm, chromage ≥ 0,3 μm. En cas d’insuffisance, renvoyer le lot entier",
+    "es": "<b>Operación 03 — Medidor de espesor del recubrimiento</b> — PVD ≥ 0,8 μm, cromado ≥ 0,3 μm. Un espesor insuficiente implica devolver todo el lote",
+    "ar": "<b>الإجراء 03 — مقياس سماكة الطلاء</b> — طلاء PVD ≥ 0.8 μm وطلاء الكروم ≥ 0.3 μm، وأي نقص يستوجب رد الدفعة كاملة",
+    "pt": "<b>Ação 03 — Medidor de espessura do revestimento</b> — PVD ≥ 0,8 μm, cromagem ≥ 0,3 μm. Se a espessura for insuficiente, devolva o lote inteiro"
+  },
+  "blocks.47.data.items.3.content": {
+    "en": "<b>Action 04 — Straightedge and feeler gauges</b> — 2 m straightedge against the wall, feeler gauges in the gap; visible joints ≤ 0.5 mm to pass",
+    "fr": "<b>Opération 04 — Règle et jeu de cales</b> — Appliquer une règle de 2 m au mur et insérer les cales dans le jeu. Pour être acceptés, les joints visibles doivent être ≤ 0,5 mm",
+    "es": "<b>Operación 04 — Regla y galgas de espesores</b> — Apoyar una regla de 2 m en la pared e introducir galgas en el hueco. Se aceptan juntas vistas ≤ 0,5 mm",
+    "ar": "<b>الإجراء 04 — مسطرة ومقاييس خلوص</b> — تُسند مسطرة بطول 2 m إلى الجدار وتُدخل مقاييس الخلوص في الفجوة، وتُقبل الفواصل الظاهرة عند ≤ 0.5 mm",
+    "pt": "<b>Ação 04 — Régua e calibradores de folga</b> — Régua de 2 m contra a parede e calibradores na abertura. Juntas visíveis ≤ 0,5 mm para aprovação"
+  },
+  "blocks.48.data.caption": {
+    "en": "Close-up of PMI material re-inspection with a handheld spectrometer",
+    "fr": "Gros plan du contre-contrôle matière PMI au spectromètre portatif",
+    "es": "Detalle de reinspección de material mediante PMI con espectrómetro portátil",
+    "ar": "لقطة قريبة لإعادة فحص هوية المادة PMI بمطياف محمول",
+    "pt": "Detalhe da reinspeção de material por PMI com espectrômetro portátil"
+  },
+  "blocks.49.data.caption": {
+    "en": "Close-up of a spectrophotometer compared against a sealed colour sample",
+    "fr": "Gros plan du contrôle au spectrophotomètre par comparaison à un échantillon de couleur scellé",
+    "es": "Detalle de comparación con un patrón de color sellado mediante espectrofotómetro",
+    "ar": "لقطة قريبة لمقياس طيف ضوئي يُقارَن بعينة لون مختومة",
+    "pt": "Detalhe da comparação de cor com espectrofotômetro e amostra lacrada"
+  },
+  "blocks.50.data.caption": {
+    "en": "Close-up of a coating thickness gauge measuring a PVD layer",
+    "fr": "Gros plan d’une jauge mesurant l’épaisseur d’un dépôt PVD",
+    "es": "Detalle de un medidor de espesor aplicado a una capa de PVD",
+    "ar": "لقطة قريبة لجهاز يقيس سماكة طبقة PVD",
+    "pt": "Detalhe de medidor de espessura verificando uma camada de PVD"
+  },
+  "blocks.51.data.caption": {
+    "en": "Straightedge and feeler gauges checking wall flatness",
+    "fr": "Contrôle de la planéité du mur à la règle et au jeu de cales",
+    "es": "Comprobación de planitud de la pared con regla y galgas de espesores",
+    "ar": "فحص استواء الجدار بمسطرة ومقاييس خلوص",
+    "pt": "Régua e calibradores de folga na verificação da planicidade da parede"
+  },
+  "blocks.52.data.text": {
+    "en": "On-site operating requirements: inspectors must wear safety helmets and cut-resistant gloves to avoid scratching finished surfaces; instruments must be calibrated before use — the spectrometer runs one standard-block check at every start-up; every inspection point must be photographed, with files named \"area-component-point-date\"; on any failure, stop installing that batch immediately, tag it red and quarantine it — never mix it with passing parts.",
+    "fr": "Exigences sur site – les contrôleurs doivent porter un casque et des gants anticoupure en veillant à ne pas rayer les surfaces finies. Étalonner les appareils avant usage et vérifier le spectromètre sur un bloc étalon à chaque démarrage. Photographier chaque point de contrôle et nommer les fichiers « zone-composant-point-date ». À la moindre non-conformité, arrêter immédiatement la pose du lot, l’étiqueter en rouge et l’isoler. Ne jamais le mélanger aux pièces acceptées.",
+    "es": "Requisitos en obra. Usar casco de seguridad y guantes anticorte para no rayar los acabados. Calibrar los instrumentos antes de usarlos y comprobar el espectrómetro con un bloque patrón en cada arranque. Fotografiar cada punto y nombrar los archivos «zona-componente-punto-fecha». Ante cualquier incumplimiento, detener de inmediato la instalación del lote, identificarlo en rojo y aislarlo sin mezclarlo nunca con piezas conformes.",
+    "ar": "متطلبات العمل الموقعي: يرتدي المفتشون خوذات أمان وقفازات مقاومة للقطع مع الحرص على تجنب خدش الأسطح المنجزة. تُعايَر الأجهزة قبل الاستخدام ويُفحص المطياف بقطعة معيارية مرة عند كل تشغيل. تُصوّر كل نقطة فحص وتُسمى الملفات «المنطقة-المكوّن-النقطة-التاريخ». عند أي إخفاق يُوقف تركيب الدفعة فورًا وتُوسم بالأحمر وتُعزل ويُمنع خلطها بالقطع المقبولة.",
+    "pt": "Na obra, os inspetores devem usar capacete de segurança e luvas resistentes a cortes, evitando riscar as superfícies acabadas. Calibre os instrumentos antes do uso e confira o espectrômetro com bloco padrão a cada inicialização. Fotografe cada ponto de inspeção e nomeie o arquivo como “área-componente-ponto-data”. Em caso de falha, pare imediatamente a instalação do lote, identifique-o em vermelho e isole-o. Nunca o misture com peças aprovadas."
+  },
+  "blocks.53.data.text": {
+    "en": "7. Fourteen Test Items and Acceptance Criteria",
+    "fr": "7. Quatorze essais et critères de réception",
+    "es": "7. Catorce ensayos y criterios de aceptación",
+    "ar": "7. بنود الاختبار الأربعة عشر ومعايير القبول",
+    "pt": "7. Quatorze itens de ensaio e critérios de aceitação"
+  },
+  "blocks.54.data.text": {
+    "en": "These clauses are recommended as a direct annex to the purchase contract, fixing test methods, frequency and disposition of non-conforming material.",
+    "fr": "Il est recommandé d’annexer ces clauses directement au contrat d’achat pour fixer méthodes et fréquences d’essai ainsi que le sort des matériaux non conformes.",
+    "es": "Se recomienda incorporar estas cláusulas directamente como anexo al contrato de compra para fijar métodos de ensayo, frecuencia y tratamiento del material no conforme.",
+    "ar": "يُنصح بإلحاق هذه البنود مباشرة بعقد الشراء لتحديد طرق الاختبار وتكراره والتصرف في المواد غير المطابقة.",
+    "pt": "Recomenda-se anexar estas cláusulas diretamente ao contrato de compra para definir métodos, frequência dos ensaios e destino dos materiais não conformes."
+  },
+  "blocks.55.data.items.0.content": {
+    "en": "<b>01 Composition</b> — Requirement: 316L Ni 10–14%, Mo 2–3%; brass Cu ≥ 59%; recycled-material blending prohibited · Method: handheld PMI spectrometer / third-party spectrometry · Frequency: every batch · On failure: return whole batch",
+    "fr": "<b>01 Composition</b> — 316L Ni 10–14%, Mo 2–3%, laiton Cu ≥ 59%, incorporation de matières recyclées interdite · Spectromètre portatif PMI / spectrométrie indépendante · Chaque lot · Échec – renvoi du lot entier",
+    "es": "<b>01 Composición</b> — Requisito: 316L con Ni 10–14%, Mo 2–3%, latón con Cu ≥ 59%. Prohibido mezclar material reciclado · Método: espectrómetro PMI portátil / espectrometría externa · Frecuencia: cada lote · Incumplimiento: devolver todo el lote",
+    "ar": "<b>01 التركيب</b> — المطلوب: 316L بنسبة Ni 10–14% وMo 2–3%، والنحاس الأصفر بنسبة Cu ≥ 59%، ويُمنع خلط مواد معاد تدويرها · الطريقة: مطياف PMI محمول / تحليل طيفي مستقل · التكرار: كل دفعة · عند الإخفاق: رد الدفعة كاملة",
+    "pt": "<b>01 Composição</b> — 316L com Ni 10–14%, Mo 2–3%, latão com Cu ≥ 59%, proibida mistura de material reciclado · Espectrômetro PMI portátil / espectrometria independente · Cada lote · Em caso de falha, devolver o lote inteiro"
+  },
+  "blocks.55.data.items.1.content": {
+    "en": "<b>02 Mechanical properties</b> — Requirement: tensile strength and elongation per grade standard; hardness deviation ≤ ±10% · Method: universal testing machine / Rockwell hardness tester · Frequency: every batch · On failure: return whole batch",
+    "fr": "<b>02 Propriétés mécaniques</b> — Résistance à la traction et allongement selon la norme de la nuance, écart de dureté ≤ ±10% · Machine d’essais universelle / duromètre Rockwell · Chaque lot · Échec – renvoi du lot entier",
+    "es": "<b>02 Propiedades mecánicas</b> — Requisito: resistencia a tracción y alargamiento según la norma del grado, desviación de dureza ≤ ±10% · Método: máquina universal de ensayos / durómetro Rockwell · Frecuencia: cada lote · Incumplimiento: devolver todo el lote",
+    "ar": "<b>02 الخواص الميكانيكية</b> — المطلوب: مقاومة الشد والاستطالة وفق معيار الصنف وانحراف الصلادة ≤ ±10% · الطريقة: آلة اختبارات شاملة / جهاز صلادة Rockwell · التكرار: كل دفعة · عند الإخفاق: رد الدفعة كاملة",
+    "pt": "<b>02 Propriedades mecânicas</b> — Resistência à tração e alongamento conforme a norma da liga, desvio de dureza ≤ ±10% · Máquina universal de ensaios / durômetro Rockwell · Cada lote · Devolver o lote inteiro se reprovado"
+  },
+  "blocks.55.data.items.2.content": {
+    "en": "<b>03 Coating thickness</b> — Requirement: PVD ≥ 0.8 μm, chrome ≥ 0.3 μm, gold ≥ 0.5 μm · Method: coating thickness gauge (magnetic / eddy current) · Frequency: 10% sampled per batch · On failure: double sampling; return if still failing",
+    "fr": "<b>03 Épaisseur du dépôt</b> — PVD ≥ 0,8 μm, chrome ≥ 0,3 μm, or ≥ 0,5 μm · Jauge d’épaisseur (magnétique / courants de Foucault) · Échantillon de 10% par lot · Échec – doubler l’échantillon et renvoyer si l’échec persiste",
+    "es": "<b>03 Espesor del recubrimiento</b> — Requisito: PVD ≥ 0,8 μm, cromo ≥ 0,3 μm, oro ≥ 0,5 μm · Método: medidor de espesor (magnético / corrientes de Foucault) · Frecuencia: muestra del 10% de cada lote · Incumplimiento: duplicar la muestra y devolver el lote si persiste el fallo",
+    "ar": "<b>03 سماكة الطلاء</b> — المطلوب: PVD ≥ 0.8 μm والكروم ≥ 0.3 μm والذهب ≥ 0.5 μm · الطريقة: مقياس سماكة الطلاء (مغناطيسي / بالتيارات الدوامية) · التكرار: عينة 10% من كل دفعة · عند الإخفاق: مضاعفة العينة والرد إن استمر الإخفاق",
+    "pt": "<b>03 Espessura do revestimento</b> — PVD ≥ 0,8 μm, cromo ≥ 0,3 μm, ouro ≥ 0,5 μm · Medidor de espessura de revestimento (magnético / correntes parasitas) · Amostragem de 10% por lote · Dobrar a amostragem em caso de falha e devolver se persistir"
+  },
+  "blocks.55.data.items.3.content": {
+    "en": "<b>04 Coating adhesion</b> — Requirement: cross-hatch class 0 (no detachment); no peeling after 90° bend · Method: cross-hatch cutter + 3M tape · Frequency: every batch · On failure: return whole batch",
+    "fr": "<b>04 Adhérence du dépôt</b> — Quadrillage classe 0 (aucun décollement), aucun écaillage après pliage à 90° · Peigne de quadrillage + ruban 3M · Chaque lot · Échec – renvoi du lot entier",
+    "es": "<b>04 Adherencia del recubrimiento</b> — Requisito: clase 0 en corte en rejilla (sin desprendimiento) y sin descamación tras plegar a 90° · Método: cortador de rejilla + cinta 3M · Frecuencia: cada lote · Incumplimiento: devolver todo el lote",
+    "ar": "<b>04 التصاق الطلاء</b> — المطلوب: الفئة 0 في القطع الشبكي (لا انفصال) ولا تقشر بعد الثني 90° · الطريقة: أداة قطع شبكي + شريط 3M · التكرار: كل دفعة · عند الإخفاق: رد الدفعة كاملة",
+    "pt": "<b>04 Aderência do revestimento</b> — Classe 0 no corte em grade (sem desprendimento) e sem descascamento após dobra de 90° · Cortador em grade + fita 3M · Cada lote · Devolver o lote inteiro se reprovado"
+  },
+  "blocks.55.data.items.4.content": {
+    "en": "<b>05 Colour consistency</b> — Requirement: same batch ΔE ≤ 1.0; cross-batch ΔE ≤ 1.5 · Method: spectrophotometer (D65 source) · Frequency: compared with retained sample each batch · On failure: off-colour pieces picked out for rework",
+    "fr": "<b>05 Uniformité de teinte</b> — Même lot ΔE ≤ 1,0, entre lots ΔE ≤ 1,5 · Spectrophotomètre (source D65) · Comparaison au témoin de chaque lot · Échec – trier les pièces hors teinte pour reprise",
+    "es": "<b>05 Uniformidad de color</b> — Requisito: dentro del lote ΔE ≤ 1,0, entre lotes ΔE ≤ 1,5 · Método: espectrofotómetro (iluminante D65) · Frecuencia: comparar cada lote con la muestra conservada · Incumplimiento: separar las piezas de color incorrecto para reprocesarlas",
+    "ar": "<b>05 تجانس اللون</b> — المطلوب: داخل الدفعة ΔE ≤ 1.0 وبين الدفعات ΔE ≤ 1.5 · الطريقة: مقياس طيف ضوئي (مصدر D65) · التكرار: مقارنة كل دفعة بالعينة المحفوظة · عند الإخفاق: فرز القطع المختلفة لونيًا وإعادة معالجتها",
+    "pt": "<b>05 Uniformidade da cor</b> — Mesmo lote ΔE ≤ 1,0, entre lotes ΔE ≤ 1,5 · Espectrofotômetro (fonte D65) · Comparar cada lote com a amostra retida · Separar peças de cor divergente para retrabalho"
+  },
+  "blocks.55.data.items.5.content": {
+    "en": "<b>06 Gloss</b> — Requirement: deviation from sealed sample ≤ 3 GU (mirror and matte controlled separately) · Method: gloss meter, 60° · Frequency: sampled every batch · On failure: off-spec pieces reworked",
+    "fr": "<b>06 Brillance</b> — Écart au témoin scellé ≤ 3 GU (contrôle séparé du miroir et du mat) · Brillancemètre à 60° · Échantillonnage de chaque lot · Échec – reprise des pièces non conformes",
+    "es": "<b>06 Brillo</b> — Requisito: desviación respecto a la muestra sellada ≤ 3 GU (control separado de espejo y mate) · Método: brillómetro a 60° · Frecuencia: muestreo de cada lote · Incumplimiento: reprocesar piezas fuera de especificación",
+    "ar": "<b>06 اللمعان</b> — المطلوب: انحراف عن العينة المختومة ≤ 3 GU (ضبط المرآتي والمطفأ كل على حدة) · الطريقة: مقياس لمعان بزاوية 60° · التكرار: عينة من كل دفعة · عند الإخفاق: إعادة معالجة القطع غير المطابقة",
+    "pt": "<b>06 Brilho</b> — Desvio da amostra lacrada ≤ 3 GU (espelhado e fosco controlados separadamente) · Medidor de brilho a 60° · Amostrar cada lote · Retrabalhar peças fora da especificação"
+  },
+  "blocks.55.data.items.6.content": {
+    "en": "<b>07 Surface roughness</b> — Requirement: brushed Ra 0.4–0.8 μm; mirror Ra ≤ 0.05 μm · Method: roughness tester · Frequency: sampled every batch · On failure: off-spec pieces reworked",
+    "fr": "<b>07 Rugosité de surface</b> — Brossé Ra 0,4–0,8 μm, miroir Ra ≤ 0,05 μm · Rugosimètre · Échantillonnage de chaque lot · Échec – reprise des pièces non conformes",
+    "es": "<b>07 Rugosidad superficial</b> — Requisito: cepillado Ra 0,4–0,8 μm, espejo Ra ≤ 0,05 μm · Método: rugosímetro · Frecuencia: muestreo de cada lote · Incumplimiento: reprocesar piezas fuera de especificación",
+    "ar": "<b>07 خشونة السطح</b> — المطلوب: للمفرّش Ra 0.4–0.8 μm وللمرآتي Ra ≤ 0.05 μm · الطريقة: مقياس خشونة · التكرار: عينة من كل دفعة · عند الإخفاق: إعادة معالجة القطع غير المطابقة",
+    "pt": "<b>07 Rugosidade superficial</b> — Escovado Ra 0,4–0,8 μm, espelhado Ra ≤ 0,05 μm · Rugosímetro · Amostrar cada lote · Retrabalhar peças fora da especificação"
+  },
+  "blocks.55.data.items.7.content": {
+    "en": "<b>08 Salt spray</b> — Requirement: neutral salt spray 480 h with no red rust; decorative faces 240 h with no white rust · Method: GB/T 10125 salt-spray chamber · Frequency: quarterly / per supplier · On failure: supply suspended pending corrective action",
+    "fr": "<b>08 Brouillard salin</b> — Brouillard salin neutre 480 h sans rouille rouge, faces décoratives 240 h sans rouille blanche · Enceinte de brouillard salin GB/T 10125 · Trimestriel / par fournisseur · Échec – suspension des livraisons jusqu’à correction",
+    "es": "<b>08 Niebla salina</b> — Requisito: niebla salina neutra durante 480 h sin óxido rojo, caras decorativas 240 h sin óxido blanco · Método: cámara de niebla salina según GB/T 10125 · Frecuencia: trimestral / por proveedor · Incumplimiento: suspender el suministro hasta corregir la causa",
+    "ar": "<b>08 الرذاذ الملحي</b> — المطلوب: رذاذ ملحي متعادل لمدة 480 h بلا صدأ أحمر، وللأوجه الزخرفية 240 h بلا صدأ أبيض · الطريقة: حجرة رذاذ ملحي GB/T 10125 · التكرار: ربع سنوي / لكل مورّد · عند الإخفاق: تعليق التوريد لحين التصحيح",
+    "pt": "<b>08 Névoa salina</b> — Névoa salina neutra por 480 h sem ferrugem vermelha, faces decorativas por 240 h sem ferrugem branca · Câmara de névoa salina GB/T 10125 · Trimestral por fornecedor · Suspender fornecimento até a correção em caso de falha"
+  },
+  "blocks.55.data.items.8.content": {
+    "en": "<b>09 Wear resistance</b> — Requirement: RCA wear ≥ 100 cycles (PVD decorative faces) · Method: RCA wear tester · Frequency: quarterly · On failure: process rectification",
+    "fr": "<b>09 Résistance à l’usure</b> — Usure RCA ≥ 100 cycles (faces décoratives PVD) · Abrasimètre RCA · Trimestriel · Échec – correction du procédé",
+    "es": "<b>09 Resistencia al desgaste</b> — Requisito: desgaste RCA ≥ 100 ciclos (caras decorativas PVD) · Método: equipo de ensayo de desgaste RCA · Frecuencia: trimestral · Incumplimiento: corregir el proceso",
+    "ar": "<b>09 مقاومة الاهتراء</b> — المطلوب: اختبار اهتراء RCA ≥ 100 دورة (أوجه PVD الزخرفية) · الطريقة: جهاز اختبار اهتراء RCA · التكرار: ربع سنوي · عند الإخفاق: تصحيح العملية",
+    "pt": "<b>09 Resistência ao desgaste</b> — Desgaste RCA ≥ 100 ciclos (faces decorativas PVD) · Equipamento de desgaste RCA · Trimestral · Corrigir o processo em caso de falha"
+  },
+  "blocks.55.data.items.9.content": {
+    "en": "<b>10 Artificial sweat resistance</b> — Requirement: 24 h artificial-sweat immersion with no discolouration or blistering · Method: GB/T 10125 annex / artificial sweat formulation · Frequency: quarterly · On failure: process rectification",
+    "fr": "<b>10 Résistance à la sueur artificielle</b> — Immersion de 24 h dans la sueur artificielle sans décoloration ni cloquage · Annexe GB/T 10125 / formulation de sueur artificielle · Trimestriel · Échec – correction du procédé",
+    "es": "<b>10 Resistencia al sudor artificial</b> — Requisito: inmersión de 24 h en sudor artificial sin decoloración ni ampollas · Método: anexo de GB/T 10125 / formulación de sudor artificial · Frecuencia: trimestral · Incumplimiento: corregir el proceso",
+    "ar": "<b>10 مقاومة العرق الاصطناعي</b> — المطلوب: غمر لمدة 24 h في عرق اصطناعي بلا تغير لون أو تنفط · الطريقة: ملحق GB/T 10125 / تركيبة عرق اصطناعي · التكرار: ربع سنوي · عند الإخفاق: تصحيح العملية",
+    "pt": "<b>10 Resistência ao suor artificial</b> — Imersão por 24 h em suor artificial sem alteração de cor ou bolhas · Anexo GB/T 10125 / fórmula de suor artificial · Trimestral · Corrigir o processo em caso de falha"
+  },
+  "blocks.55.data.items.10.content": {
+    "en": "<b>11 Environmental compliance</b> — Requirement: lead, cadmium, hexavalent chromium etc. within RoHS / REACH limits · Method: third-party test report (renewed annually) · Frequency: annual · On failure: cooperation suspended",
+    "fr": "<b>11 Conformité environnementale</b> — Plomb, cadmium, chrome hexavalent, etc. dans les limites RoHS / REACH · Rapport d’essais tiers (renouvelé chaque année) · Annuel · Échec – suspension de la collaboration",
+    "es": "<b>11 Cumplimiento ambiental</b> — Requisito: plomo, cadmio, cromo hexavalente y otros dentro de los límites RoHS / REACH · Método: informe de ensayos externo (renovación anual) · Frecuencia: anual · Incumplimiento: suspender la colaboración",
+    "ar": "<b>11 الامتثال البيئي</b> — المطلوب: الرصاص والكادميوم والكروم سداسي التكافؤ وغيرها ضمن حدود RoHS / REACH · الطريقة: تقرير اختبار مستقل (يُجدّد سنويًا) · التكرار: سنوي · عند الإخفاق: تعليق التعاون",
+    "pt": "<b>11 Conformidade ambiental</b> — Chumbo, cádmio, cromo hexavalente e outros dentro dos limites RoHS / REACH · Relatório de ensaio independente renovado anualmente · Anual · Suspender a parceria se reprovado"
+  },
+  "blocks.55.data.items.11.content": {
+    "en": "<b>12 Flatness</b> — Requirement: mirror parts show no visible distortion over 2 m; flatness ≤ 1 mm/m · Method: 2 m straightedge + feeler gauges / laser level · Frequency: 100% inspected · On failure: re-formed on site or returned",
+    "fr": "<b>12 Planéité</b> — Aucune déformation visible sur 2 m pour les pièces miroir, écart de planéité ≤ 1 mm/m · Règle de 2 m + cales / niveau laser · Contrôle à 100% · Échec – reformage sur site ou renvoi",
+    "es": "<b>12 Planitud</b> — Requisito: piezas espejo sin distorsión visible en 2 m, planitud ≤ 1 mm/m · Método: regla de 2 m + galgas de espesores / nivel láser · Frecuencia: inspección del 100% · Incumplimiento: volver a conformar en obra o devolver",
+    "ar": "<b>12 الاستواء</b> — المطلوب: لا تشوه ظاهر في القطع المرآتية على امتداد 2 m وانحراف الاستواء ≤ 1 mm/m · الطريقة: مسطرة بطول 2 m + مقاييس خلوص / ميزان ليزر · التكرار: فحص 100% · عند الإخفاق: إعادة التشكيل في الموقع أو الرد",
+    "pt": "<b>12 Planicidade</b> — Peças espelhadas sem distorção visível em 2 m, planicidade ≤ 1 mm/m · Régua de 2 m + calibradores de folga / nível a laser · Inspeção de 100% · Refazer a conformação na obra ou devolver se reprovado"
+  },
+  "blocks.55.data.items.12.content": {
+    "en": "<b>13 Joint precision</b> — Requirement: visible joints ≤ 0.5 mm; concealed joints ≤ 1.0 mm · Method: feeler gauges + on-site trial fit · Frequency: 100% inspected · On failure: reworked on site",
+    "fr": "<b>13 Précision des joints</b> — Joints visibles ≤ 0,5 mm, joints cachés ≤ 1,0 mm · Cales + montage d’essai sur site · Contrôle à 100% · Échec – reprise sur site",
+    "es": "<b>13 Precisión de juntas</b> — Requisito: juntas vistas ≤ 0,5 mm, juntas ocultas ≤ 1,0 mm · Método: galgas de espesores + montaje de prueba en obra · Frecuencia: inspección del 100% · Incumplimiento: corregir en obra",
+    "ar": "<b>13 دقة الفواصل</b> — المطلوب: الفواصل الظاهرة ≤ 0.5 mm والمخفية ≤ 1.0 mm · الطريقة: مقاييس خلوص + تركيب تجريبي موقعي · التكرار: فحص 100% · عند الإخفاق: إعادة المعالجة في الموقع",
+    "pt": "<b>13 Precisão das juntas</b> — Juntas visíveis ≤ 0,5 mm, ocultas ≤ 1,0 mm · Calibradores de folga + ajuste de teste na obra · Inspeção de 100% · Retrabalho no local se reprovado"
+  },
+  "blocks.55.data.items.13.content": {
+    "en": "<b>14 Packing &amp; protection</b> — Requirement: anti-fingerprint film + pearl cotton + timber crate; transport damage borne by the supplier · Method: unpacking acceptance record on arrival · Frequency: every shipment · On failure: free replacement by the supplier",
+    "fr": "<b>14 Emballage &amp; protection</b> — Film anti-traces de doigts + mousse de polyéthylène + caisse en bois, dégâts de transport à la charge du fournisseur · Procès-verbal de réception au déballage à l’arrivée · Chaque envoi · Échec – remplacement gratuit par le fournisseur",
+    "es": "<b>14 Embalaje &amp; protección</b> — Requisito: lámina antihuellas + espuma de polietileno expandido + cajón de madera. El proveedor asume los daños de transporte · Método: acta de recepción al desembalar · Frecuencia: cada envío · Incumplimiento: sustitución gratuita a cargo del proveedor",
+    "ar": "<b>14 التغليف &amp; الحماية</b> — المطلوب: غشاء مضاد للبصمات + رغوة بولي إيثيلين لؤلؤية + صندوق خشبي، ويتحمل المورّد أضرار النقل · الطريقة: سجل استلام عند فتح الشحنة فور وصولها · التكرار: كل شحنة · عند الإخفاق: استبدال مجاني من المورّد",
+    "pt": "<b>14 Embalagem e proteção</b> — Película contra impressões digitais + espuma de polietileno expandido + caixote de madeira, com danos de transporte a cargo do fornecedor · Registro de aceitação na abertura dos volumes no destino · Cada remessa · Substituição gratuita pelo fornecedor em caso de falha"
+  },
+  "blocks.56.data.caption": {
+    "en": "Metal test coupons inside a salt-spray chamber",
+    "fr": "Éprouvettes métalliques dans l’enceinte de brouillard salin",
+    "es": "Probetas metálicas en una cámara de niebla salina",
+    "ar": "عينات اختبار معدنية داخل حجرة رذاذ ملحي",
+    "pt": "Corpos de prova metálicos dentro de uma câmara de névoa salina"
+  },
+  "blocks.57.data.caption": {
+    "en": "Spectrometric composition analysis in a third-party laboratory",
+    "fr": "Analyse spectrométrique de composition dans un laboratoire indépendant",
+    "es": "Análisis espectrométrico de composición en un laboratorio externo",
+    "ar": "تحليل طيفي للتركيب في مختبر مستقل",
+    "pt": "Análise de composição por espectrometria em laboratório independente"
+  },
+  "blocks.58.data.text": {
+    "en": "Salt spray is submitted quarterly per supplier, and any failure suspends supply until corrective action is complete — it is the only objective evidence of corrosion performance. Composition, tensile strength, elongation and hardness are reported by a third party and renewed annually, with the original reports archived alongside the retained samples.",
+    "fr": "Chaque fournisseur soumet trimestriellement des échantillons au brouillard salin. Tout échec suspend les livraisons jusqu’à l’achèvement des corrections. C’est la seule preuve objective de la tenue à la corrosion. Un tiers établit chaque année les rapports de composition, résistance à la traction, allongement et dureté. Les originaux sont archivés avec les témoins.",
+    "es": "Cada proveedor se somete trimestralmente al ensayo de niebla salina. Un fallo suspende el suministro hasta completar las acciones correctivas, pues este ensayo es la única prueba objetiva del comportamiento frente a la corrosión. Una entidad independiente informa sobre composición, resistencia a tracción, alargamiento y dureza. Los informes se renuevan anualmente y los originales se archivan junto con las muestras conservadas.",
+    "ar": "تُرسل عينات كل مورّد لاختبار الرذاذ الملحي ربع سنويًا، وأي إخفاق يعلق التوريد حتى اكتمال التصحيح، فهو الدليل الموضوعي الوحيد على مقاومة التآكل. يصدر طرف ثالث تقارير التركيب ومقاومة الشد والاستطالة والصلادة وتُجدد سنويًا وتُحفظ أصولها مع العينات المرجعية.",
+    "pt": "O ensaio de névoa salina é solicitado trimestralmente por fornecedor. Qualquer falha suspende o fornecimento até a conclusão da ação corretiva. É a única evidência objetiva de desempenho contra a corrosão neste processo. Um laboratório independente emite relatórios de composição, resistência à tração, alongamento e dureza, renovados anualmente. Arquive os originais junto às amostras retidas."
+  },
+  "blocks.59.data.text": {
+    "en": "8. First-Pass Yield and Colour-Difference Control",
+    "fr": "8. Taux de réussite au premier contrôle et maîtrise des écarts de teinte",
+    "es": "8. Tasa de aprobación al primer intento y control de diferencias de color",
+    "ar": "8. نسبة النجاح من المرة الأولى وضبط فرق اللون",
+    "pt": "8. Aprovação na primeira passagem e controle de diferença de cor"
+  },
+  "blocks.60.data.text": {
+    "en": "8.1 Actual performance of seven high-frequency tests",
+    "fr": "8.1 Résultats réels des sept essais les plus fréquents",
+    "es": "8.1 Resultados reales de siete ensayos frecuentes",
+    "ar": "8.1 الأداء الفعلي لسبعة اختبارات متكررة",
+    "pt": "8.1 Desempenho real de sete ensaios frequentes"
+  },
+  "blocks.61.data.text": {
+    "en": "Statistics from metalwork submitted by high-end retail stores over the past three years, about 2,400 samples.",
+    "fr": "Statistiques sur les ouvrages métalliques présentés par des boutiques haut de gamme ces trois dernières années, soit environ 2 400 échantillons.",
+    "es": "Estadísticas de unas 2 400 muestras de metalistería enviadas por tiendas de alta gama en los últimos tres años.",
+    "ar": "إحصاءات لنحو 2,400 عينة من الأعمال المعدنية المقدمة من متاجر راقية خلال السنوات الثلاث الماضية.",
+    "pt": "Estatísticas de elementos metálicos enviados por lojas de alto padrão nos últimos três anos, cerca de 2 400 amostras."
+  },
+  "blocks.62.data.caption": {
+    "en": "A gloss meter measuring a brushed panel",
+    "fr": "Mesure d’un panneau brossé au brillancemètre",
+    "es": "Medición de un panel cepillado con brillómetro",
+    "ar": "مقياس لمعان يقيس لوحًا مفرّشًا",
+    "pt": "Medidor de brilho sobre painel escovado"
+  },
+  "blocks.63.data.items.0.content": {
+    "en": "<b>PMI spectrometry</b> — 98%",
+    "fr": "<b>Spectrométrie PMI</b> — 98%",
+    "es": "<b>Espectrometría PMI</b> — 98%",
+    "ar": "<b>التحليل الطيفي PMI</b> — 98%",
+    "pt": "<b>Espectrometria PMI</b> — 98%"
+  },
+  "blocks.63.data.items.1.content": {
+    "en": "<b>Hardness &amp; tensile strength</b> — 95%",
+    "fr": "<b>Dureté &amp; résistance à la traction</b> — 95%",
+    "es": "<b>Dureza &amp; resistencia a tracción</b> — 95%",
+    "ar": "<b>الصلادة &amp; مقاومة الشد</b> — 95%",
+    "pt": "<b>Dureza e resistência à tração</b> — 95%"
+  },
+  "blocks.63.data.items.2.content": {
+    "en": "<b>Coating thickness</b> — 93%",
+    "fr": "<b>Épaisseur du dépôt</b> — 93%",
+    "es": "<b>Espesor del recubrimiento</b> — 93%",
+    "ar": "<b>سماكة الطلاء</b> — 93%",
+    "pt": "<b>Espessura do revestimento</b> — 93%"
+  },
+  "blocks.63.data.items.3.content": {
+    "en": "<b>Coating adhesion</b> — 91%",
+    "fr": "<b>Adhérence du dépôt</b> — 91%",
+    "es": "<b>Adherencia del recubrimiento</b> — 91%",
+    "ar": "<b>التصاق الطلاء</b> — 91%",
+    "pt": "<b>Aderência do revestimento</b> — 91%"
+  },
+  "blocks.63.data.items.4.content": {
+    "en": "<b>Surface roughness</b> — 88%",
+    "fr": "<b>Rugosité de surface</b> — 88%",
+    "es": "<b>Rugosidad superficial</b> — 88%",
+    "ar": "<b>خشونة السطح</b> — 88%",
+    "pt": "<b>Rugosidade superficial</b> — 88%"
+  },
+  "blocks.63.data.items.5.content": {
+    "en": "<b>480 h salt spray</b> — 82%",
+    "fr": "<b>Brouillard salin 480 h</b> — 82%",
+    "es": "<b>Niebla salina durante 480 h</b> — 82%",
+    "ar": "<b>رذاذ ملحي لمدة 480 h</b> — 82%",
+    "pt": "<b>Névoa salina de 480 h</b> — 82%"
+  },
+  "blocks.63.data.items.6.content": {
+    "en": "<b>Colour difference ΔE ≤ 1.5</b> — only 76%",
+    "fr": "<b>Écart de teinte ΔE ≤ 1,5</b> — seulement 76%",
+    "es": "<b>Diferencia de color ΔE ≤ 1,5</b> — Solo 76%",
+    "ar": "<b>فرق اللون ΔE ≤ 1.5</b> — 76% فقط",
+    "pt": "<b>Diferença de cor ΔE ≤ 1,5</b> — Apenas 76%"
+  },
+  "blocks.64.data.text": {
+    "en": "<b>Risk ranking:</b> colour difference (76%) &gt; salt spray (82%) &gt; roughness (88%). These three decide whether the customer's first glance reads cheap, so they must be locked down at the sampling stage.",
+    "fr": "<b>Risques par ordre décroissant</b> – écart de teinte (76%) &gt; brouillard salin (82%) &gt; rugosité (88%). Ces trois critères déterminent si le client perçoit d’emblée un produit bas de gamme. Les fixer dès l’échantillonnage.",
+    "es": "<b>Riesgo en orden descendente</b> — Diferencia de color (76%) &gt; niebla salina (82%) &gt; rugosidad (88%). Estos tres factores determinan si el cliente percibe una calidad inferior a primera vista, por lo que deben quedar definidos en la fase de muestras.",
+    "ar": "<b>ترتيب المخاطر:</b> فرق اللون (76%) &gt; الرذاذ الملحي (82%) &gt; الخشونة (88%). تحدد هذه الثلاثة ما إذا كان العمل سيبدو رخيصًا للعميل من النظرة الأولى، فيجب ضبطها منذ مرحلة العينات.",
+    "pt": "<b>Ordem de risco</b> — Diferença de cor (76%) &gt; névoa salina (82%) &gt; rugosidade (88%). Esses três fatores determinam se o cliente terá uma primeira impressão de baixa qualidade. Defina-os já na etapa de amostras."
+  },
+  "blocks.65.data.text": {
+    "en": "8.2 Colour-difference control standard (ΔE scale)",
+    "fr": "8.2 Norme de contrôle des écarts de teinte (échelle ΔE)",
+    "es": "8.2 Norma de control de diferencias de color (escala ΔE)",
+    "ar": "8.2 معيار ضبط فرق اللون (مقياس ΔE)",
+    "pt": "8.2 Padrão de controle da diferença de cor (escala ΔE)"
+  },
+  "blocks.66.data.text": {
+    "en": "Measured under a D65 standard source at 45°/0° geometry, compared against the sealed sample board.",
+    "fr": "Mesure sous source normalisée D65 en géométrie 45°/0° par comparaison à la plaquette témoin scellée.",
+    "es": "Medición con iluminante estándar D65 y geometría de 45°/0° por comparación con el panel de muestra sellado.",
+    "ar": "يُقاس تحت مصدر ضوء قياسي D65 بهندسة قياس 45°/0° مقارنةً بلوحة العينة المختومة.",
+    "pt": "Medição sob fonte padrão D65 com geometria de 45°/0°, em comparação com o painel de amostras lacrado."
+  },
+  "blocks.67.data.caption": {
+    "en": "Sealed colour boards compared under a standard light booth",
+    "fr": "Comparaison des plaquettes scellées sous cabine à lumière normalisée",
+    "es": "Comparación de paneles de color sellados en cabina de iluminación normalizada",
+    "ar": "مقارنة ألواح ألوان مختومة في خزانة إضاءة قياسية",
+    "pt": "Comparação de painéis de cores lacrados numa cabine de luz padrão"
+  },
+  "blocks.68.data.items.0.content": {
+    "en": "<b>ΔE ≤ 0.5</b> — excellent; pass without further check",
+    "fr": "<b>ΔE ≤ 0,5</b> — Excellent, accepté sans contrôle complémentaire",
+    "es": "<b>ΔE ≤ 0,5</b> — Excelente, aprobación sin comprobación adicional",
+    "ar": "<b>ΔE ≤ 0.5</b> — ممتاز، يُقبل دون فحص إضافي",
+    "pt": "<b>ΔE ≤ 0,5</b> — Excelente, aprovar sem nova verificação"
+  },
+  "blocks.68.data.items.1.content": {
+    "en": "<b>ΔE ≤ 1.0</b> — good; normal pass",
+    "fr": "<b>ΔE ≤ 1,0</b> — Bon, accepté normalement",
+    "es": "<b>ΔE ≤ 1,0</b> — Bueno, aprobación ordinaria",
+    "ar": "<b>ΔE ≤ 1.0</b> — جيد، قبول عادي",
+    "pt": "<b>ΔE ≤ 1,0</b> — Bom, aprovação normal"
+  },
+  "blocks.68.data.items.2.content": {
+    "en": "<b>ΔE ≤ 1.5</b> — acceptable; pick pieces for use",
+    "fr": "<b>ΔE ≤ 1,5</b> — Acceptable, trier les pièces utilisables",
+    "es": "<b>ΔE ≤ 1,5</b> — Aceptable, seleccionar las piezas que se utilizarán",
+    "ar": "<b>ΔE ≤ 1.5</b> — مقبول، تُنتقى القطع للاستخدام",
+    "pt": "<b>ΔE ≤ 1,5</b> — Aceitável, selecionar as peças para uso"
+  },
+  "blocks.68.data.items.3.content": {
+    "en": "<b>ΔE &gt; 1.5</b> — rejected; whole batch returned",
+    "fr": "<b>ΔE &gt; 1,5</b> — Rejet, renvoi du lot entier",
+    "es": "<b>ΔE &gt; 1,5</b> — Rechazado, devolución de todo el lote",
+    "ar": "<b>ΔE &gt; 1.5</b> — مرفوض، تُرد الدفعة كاملة",
+    "pt": "<b>ΔE &gt; 1,5</b> — Reprovado, devolver o lote inteiro"
+  },
+  "blocks.69.data.text": {
+    "en": "<b>Actions to land it:</b> lock \"same heat number + same-batch PVD process\" in the contract; the supplier provides a retained colour board with every shipment, numbered and archived; re-verify on site under the same light as in operation (3000 K / 4000 K); and replacements must be colour-matched from the original batch's retained samples — cross-batch replacements are prohibited.",
+    "fr": "<b>Mise en œuvre</b> – inscrire « même numéro de coulée + même lot de traitement PVD » au contrat. À chaque envoi, le fournisseur remet une plaquette témoin numérotée et archivée. Revérifier sur site sous l’éclairage d’exploitation (3000 K / 4000 K). Caler les teintes de remplacement sur les témoins du lot d’origine. Les remplacements entre lots sont interdits.",
+    "es": "<b>Medidas de aplicación</b> — Estipular en el contrato «mismo número de colada + mismo lote de proceso PVD». El proveedor entrega con cada envío un panel de color numerado para conservarlo en archivo. Repetir la verificación en obra con la iluminación de uso (3000 K / 4000 K). Ajustar el color de las reposiciones a las muestras conservadas del lote original. Se prohíben reposiciones de otros lotes.",
+    "ar": "<b>خطوات التنفيذ:</b> تثبيت «رقم صهرة واحد + معالجة PVD في دفعة واحدة» في العقد. يرفق المورّد بكل شحنة لوحة لون مرجعية مرقّمة ومؤرشفة، وتُعاد المعاينة موقعيًا تحت إضاءة التشغيل نفسها (3000 K / 4000 K). يجب مطابقة لون البدائل بعينات الدفعة الأصلية المحفوظة ويُمنع الاستبدال من دفعات أخرى.",
+    "pt": "<b>Como aplicar</b> — Fixe no contrato “mesmo número de corrida + PVD no mesmo lote”. O fornecedor entrega um painel de cor numerado a cada remessa para retenção e arquivo. Confira novamente na obra sob a mesma iluminação da operação (3000 K / 4000 K). Compare a cor das reposições com as amostras retidas do lote original. São proibidas reposições de outro lote."
+  },
+  "blocks.70.data.text": {
+    "en": "9. Supplier Scorecard and Tiered Management",
+    "fr": "9. Grille d’évaluation et gestion par catégorie de fournisseur",
+    "es": "9. Ficha de evaluación y gestión de proveedores por niveles",
+    "ar": "9. بطاقة تقييم المورّدين وإدارتهم حسب الفئة",
+    "pt": "9. Ficha de avaliação e gestão de fornecedores por categoria"
+  },
+  "blocks.71.data.text": {
+    "en": "9.1 Scoring weights",
+    "fr": "9.1 Pondération des critères",
+    "es": "9.1 Ponderación de las puntuaciones",
+    "ar": "9.1 أوزان التقييم",
+    "pt": "9.1 Pesos das notas"
+  },
+  "blocks.72.data.text": {
+    "en": "Total 100 points; below 80 points does not enter sampling, and below 70 points is eliminated outright.",
+    "fr": "Total de 100 points. En dessous de 80 points, pas d’échantillonnage. En dessous de 70 points, élimination immédiate.",
+    "es": "El total es de 100 puntos. Por debajo de 80 puntos no se pasa a muestras y por debajo de 70 puntos la exclusión es inmediata.",
+    "ar": "المجموع 100 نقطة، ومن يحصل على أقل من 80 نقطة لا يدخل مرحلة العينات، ومن يقل عن 70 نقطة يُستبعد فورًا.",
+    "pt": "Total de 100 pontos. Abaixo de 80 pontos, o fornecedor não passa à etapa de amostras. Abaixo de 70 pontos, é eliminado de imediato."
+  },
+  "blocks.73.data.caption": {
+    "en": "A supplier scorecard reviewed alongside sample panels",
+    "fr": "Examen de la grille d’un fournisseur en regard des panneaux échantillons",
+    "es": "Revisión de una ficha de evaluación de proveedores junto a paneles de muestra",
+    "ar": "مراجعة بطاقة تقييم مورّد بجانب ألواح العينات",
+    "pt": "Ficha de avaliação de fornecedor analisada junto a painéis de amostras"
+  },
+  "blocks.74.data.items.0.content": {
+    "en": "<b>Appearance texture &amp; colour difference</b> — 35%",
+    "fr": "<b>Aspect, texture &amp; écart de teinte</b> — 35%",
+    "es": "<b>Textura visual &amp; diferencia de color</b> — 35%",
+    "ar": "<b>جودة المظهر والملمس &amp; فرق اللون</b> — 35%",
+    "pt": "<b>Textura visual e diferença de cor</b> — 35%"
+  },
+  "blocks.74.data.items.1.content": {
+    "en": "<b>Physical &amp; chemical performance</b> — 25%",
+    "fr": "<b>Performances physiques &amp; chimiques</b> — 25%",
+    "es": "<b>Prestaciones físicas &amp; químicas</b> — 25%",
+    "ar": "<b>الأداء الفيزيائي &amp; الكيميائي</b> — 25%",
+    "pt": "<b>Desempenho físico e químico</b> — 25%"
+  },
+  "blocks.74.data.items.2.content": {
+    "en": "<b>Weather &amp; corrosion resistance</b> — 20%",
+    "fr": "<b>Tenue aux intempéries &amp; à la corrosion</b> — 20%",
+    "es": "<b>Resistencia a la intemperie &amp; a la corrosión</b> — 20%",
+    "ar": "<b>مقاومة الطقس &amp; التآكل</b> — 20%",
+    "pt": "<b>Resistência às intempéries e à corrosão</b> — 20%"
+  },
+  "blocks.74.data.items.3.content": {
+    "en": "<b>Machining &amp; schedule</b> — 10%",
+    "fr": "<b>Usinage &amp; délais</b> — 10%",
+    "es": "<b>Mecanizado &amp; plazos</b> — 10%",
+    "ar": "<b>التشغيل &amp; الجدول الزمني</b> — 10%",
+    "pt": "<b>Usinagem e prazo</b> — 10%"
+  },
+  "blocks.74.data.items.4.content": {
+    "en": "<b>Cost control</b> — 10%",
+    "fr": "<b>Maîtrise des coûts</b> — 10%",
+    "es": "<b>Control de costes</b> — 10%",
+    "ar": "<b>ضبط التكلفة</b> — 10%",
+    "pt": "<b>Controle de custos</b> — 10%"
+  },
+  "blocks.75.data.text": {
+    "en": "Scoring example for appearance texture (35 points): ΔE ≤ 0.5 scores the full 35 points; each 0.2 over deducts 5; ΔE &gt; 1.5 scores 0 and is vetoed outright.",
+    "fr": "Exemple de notation de l’aspect et de la texture (35 points) – ΔE ≤ 0,5 donne les 35 points, chaque dépassement de 0,2 en retire 5. Un ΔE &gt; 1,5 donne 0 et entraîne le rejet immédiat.",
+    "es": "Ejemplo de puntuación de la textura visual (35 puntos). Con ΔE ≤ 0,5 se obtienen los 35 puntos. Por cada 0,2 de exceso se restan 5. Un ΔE &gt; 1,5 recibe 0 puntos e implica exclusión inmediata.",
+    "ar": "مثال لتقييم المظهر والملمس (35 نقطة): عند ΔE ≤ 0.5 تُمنح النقاط الـ35 كاملة، ولكل زيادة 0.2 تُخصم 5 نقاط، وعند ΔE &gt; 1.5 تكون النتيجة 0 مع الاستبعاد الفوري.",
+    "pt": "Exemplo de pontuação da textura visual (35 pontos). ΔE ≤ 0,5 recebe os 35 pontos. A cada 0,2 acima desse limite, descontam-se 5 pontos. ΔE &gt; 1,5 recebe 0 e elimina o fornecedor."
+  },
+  "blocks.76.data.text": {
+    "en": "9.2 Four-tier supplier classification",
+    "fr": "9.2 Classement des fournisseurs en quatre catégories",
+    "es": "9.2 Clasificación de proveedores en cuatro niveles",
+    "ar": "9.2 تصنيف المورّدين إلى أربع فئات",
+    "pt": "9.2 Quatro categorias de fornecedores"
+  },
+  "blocks.77.data.text": {
+    "en": "Passing onboarding is not permanent; suppliers are re-evaluated at least once a year.",
+    "fr": "L’agrément n’est jamais définitif. Les fournisseurs sont réévalués au moins une fois par an.",
+    "es": "La homologación se revisa al menos una vez al año mediante una nueva evaluación de los proveedores.",
+    "ar": "الاعتماد أول مرة غير دائم، إذ يُعاد تقييم المورّدين مرة سنويًا على الأقل.",
+    "pt": "A qualificação tem prazo. Reavalie os fornecedores pelo menos uma vez ao ano."
+  },
+  "blocks.78.data.caption": {
+    "en": "Supplier evaluation meeting: scorecards reviewed alongside sample panels",
+    "fr": "Réunion d’évaluation des fournisseurs avec examen des grilles et des panneaux échantillons",
+    "es": "Reunión de evaluación de proveedores con revisión de fichas junto a paneles de muestra",
+    "ar": "اجتماع تقييم المورّدين ومراجعة بطاقات الدرجات إلى جانب ألواح العينات",
+    "pt": "Reunião de avaliação de fornecedores com análise de fichas e painéis de amostras"
+  },
+  "blocks.79.data.items.0.content": {
+    "en": "<b>Tier A — ≥ 90 points</b> — strategic supplier; joins new-store sampling, with priority on payment terms and orders",
+    "fr": "<b>Catégorie A — ≥ 90 points</b> — Fournisseur stratégique, associé aux échantillons des nouvelles boutiques et prioritaire pour les conditions de paiement et les commandes",
+    "es": "<b>Nivel A — ≥ 90 puntos</b> — Proveedor estratégico. Participa en las muestras de nuevas tiendas y tiene prioridad en condiciones de pago y pedidos",
+    "ar": "<b>الفئة A — ≥ 90 نقطة</b> — مورّد استراتيجي يشارك في إعداد عينات المتاجر الجديدة وله الأولوية في شروط الدفع والطلبات",
+    "pt": "<b>Categoria A — ≥ 90 pontos</b> — Fornecedor estratégico, participa das amostras de novas lojas e tem prioridade nas condições de pagamento e pedidos"
+  },
+  "blocks.79.data.items.1.content": {
+    "en": "<b>Tier B — 80–89 points</b> — qualified supplier; takes orders normally, re-inspected batch by batch",
+    "fr": "<b>Catégorie B — 80–89 points</b> — Fournisseur agréé, commandes normales et nouveau contrôle de chaque lot",
+    "es": "<b>Nivel B — 80–89 puntos</b> — Proveedor homologado. Recibe pedidos ordinarios y se reinspecciona cada lote",
+    "ar": "<b>الفئة B — 80–89 نقطة</b> — مورّد معتمد يتلقى الطلبات كالمعتاد مع إعادة فحص كل دفعة",
+    "pt": "<b>Categoria B — 80–89 pontos</b> — Fornecedor qualificado, recebe pedidos normalmente e passa por reinspeção lote a lote"
+  },
+  "blocks.79.data.items.2.content": {
+    "en": "<b>Tier C — 70–79 points</b> — standby supplier; non-critical areas only, with rectification within a deadline",
+    "fr": "<b>Catégorie C — 70–79 points</b> — Fournisseur de réserve limité aux zones non critiques, avec délai de mise en conformité",
+    "es": "<b>Nivel C — 70–79 puntos</b> — Proveedor de reserva. Solo para zonas no críticas y con plazo para subsanar deficiencias",
+    "ar": "<b>الفئة C — 70–79 نقطة</b> — مورّد احتياطي للمناطق غير الحرجة فقط مع مهلة محددة للتصحيح",
+    "pt": "<b>Categoria C — 70–79 pontos</b> — Fornecedor reserva, apenas para áreas de baixa criticidade e com prazo para correção"
+  },
+  "blocks.79.data.items.3.content": {
+    "en": "<b>Tier D — &lt; 70 points</b> — eliminated; excluded from RFQs for two years",
+    "fr": "<b>Catégorie D — &lt; 70 points</b> — Éliminé, exclu des demandes de devis pendant deux ans",
+    "es": "<b>Nivel D — &lt; 70 puntos</b> — Excluido de las solicitudes de oferta (RFQ) durante dos años",
+    "ar": "<b>الفئة D — &lt; 70 نقطة</b> — مستبعد، ويُحرم من طلبات عروض الأسعار لمدة عامين",
+    "pt": "<b>Categoria D — &lt; 70 pontos</b> — Eliminado, excluído das cotações por dois anos"
+  },
+  "blocks.80.data.text": {
+    "en": "Re-evaluation triggers: colour difference over limit in two consecutive batches; failed salt-spray re-test; delivery delayed more than 7 days; major customer or mall complaints; expired credentials not renewed.",
+    "fr": "Motifs de réévaluation – écart de teinte hors limites sur deux lots consécutifs, échec au nouvel essai de brouillard salin, retard de livraison supérieur à 7 jours, réclamation majeure d’un client ou du centre commercial, qualifications échues non renouvelées.",
+    "es": "Motivos para repetir la evaluación. Diferencia de color fuera de límites en dos lotes consecutivos, fallo al repetir el ensayo de niebla salina, retraso de entrega superior a 7 días, reclamaciones graves de clientes o del centro comercial y acreditaciones caducadas sin renovar.",
+    "ar": "دواعي إعادة التقييم: تجاوز فرق اللون الحد في دفعتين متتاليتين، أو الإخفاق في إعادة اختبار الرذاذ الملحي، أو تأخر التسليم أكثر من 7 أيام، أو شكاوى جسيمة من العميل أو المركز التجاري، أو انتهاء صلاحية الشهادات دون تجديد.",
+    "pt": "Motivos para reavaliar incluem diferença de cor acima do limite em dois lotes consecutivos, reprovação no novo ensaio de névoa salina, entrega com atraso superior a 7 dias, reclamações graves do cliente ou centro comercial e credenciais vencidas sem renovação."
+  },
+  "blocks.81.data.text": {
+    "en": "10. Sampling and Validation Timeline (8 Weeks)",
+    "fr": "10. Calendrier d’échantillonnage et de validation (8 semaines)",
+    "es": "10. Calendario de muestras y validación (8 semanas)",
+    "ar": "10. الجدول الزمني لإعداد العينات والتحقق منها (8 أسابيع)",
+    "pt": "10. Cronograma de amostras e validação (8 semanas)"
+  },
+  "blocks.82.data.text": {
+    "en": "Standard rhythm for a single batch of metalwork. Urgent projects can compress to 5 weeks, but physical and chemical testing and salt spray cannot be compressed.",
+    "fr": "Cadence normale pour un lot de métallerie. En urgence, le délai peut être ramené à 5 semaines, mais les durées des essais physiques, chimiques et au brouillard salin sont incompressibles.",
+    "es": "Ritmo habitual para un solo lote de metalistería. Los proyectos urgentes pueden reducirse a 5 semanas, manteniendo íntegros los tiempos de ensayos físicos y químicos y de niebla salina.",
+    "ar": "المدة المعتادة لدفعة واحدة من الأعمال المعدنية. يمكن اختصارها إلى 5 أسابيع في المشاريع العاجلة، لكن لا يمكن تقليص مدة الاختبارات الفيزيائية والكيميائية والرذاذ الملحي.",
+    "pt": "Ritmo normal para um lote de elementos metálicos. Projetos urgentes podem chegar a 5 semanas, mas os ensaios físicos e químicos e de névoa salina mantêm sua duração."
+  },
+  "blocks.83.data.caption": {
+    "en": "First sampling round: several colour boards laid out for comparison",
+    "fr": "Premier cycle d’échantillonnage, comparaison de plusieurs plaquettes de couleur",
+    "es": "Primera ronda de muestras con varios paneles de color dispuestos para compararlos",
+    "ar": "جولة العينات الأولى، عدة ألواح ألوان معروضة للمقارنة",
+    "pt": "Primeira rodada de amostras com vários painéis de cores para comparação"
+  },
+  "blocks.84.data.items.0.content": {
+    "en": "<b>W1 — Requirement briefing</b> — confirm colour code, gloss, texture and jointing; issue the technical requirements",
+    "fr": "<b>W1 — Présentation des exigences</b> — Confirmer code couleur, brillance, texture et assemblage. Émettre le cahier des charges technique",
+    "es": "<b>W1 — Presentación de requisitos</b> — Confirmar código de color, brillo, textura y uniones. Emitir los requisitos técnicos",
+    "ar": "<b>W1 — شرح المتطلبات</b> — تأكيد رمز اللون واللمعان والملمس وطريقة الوصل وإصدار المتطلبات الفنية",
+    "pt": "<b>W1 — Apresentação dos requisitos</b> — Confirmar código de cor, brilho, textura e juntas e emitir os requisitos técnicos"
+  },
+  "blocks.84.data.items.1.content": {
+    "en": "<b>W2 — Base material &amp; process confirmation</b> — lock grades, condition, surface-treatment route and same-batch commitment",
+    "fr": "<b>W2 — Validation du métal de base &amp; du procédé</b> — Fixer nuances, état, séquence de traitement de surface et engagement de lot unique",
+    "es": "<b>W2 — Confirmación de material base &amp; proceso</b> — Fijar grados, estado, secuencia de tratamiento superficial y compromiso de lote único",
+    "ar": "<b>W2 — اعتماد المادة الأساسية &amp; العملية</b> — تثبيت الأصناف والحالة ومسار معالجة السطح والالتزام بدفعة واحدة",
+    "pt": "<b>W2 — Confirmação de base e processo</b> — Definir ligas, condição, sequência de tratamento superficial e compromisso de lote único"
+  },
+  "blocks.84.data.items.2.content": {
+    "en": "<b>W3 — First sampling round</b> — provide 3–5 colour boards covering different gloss and texture options",
+    "fr": "<b>W3 — Premier cycle d’échantillonnage</b> — Fournir 3–5 plaquettes de couleur de brillances et textures différentes",
+    "es": "<b>W3 — Primera ronda de muestras</b> — Aportar 3–5 paneles de color con distintas opciones de brillo y textura",
+    "ar": "<b>W3 — الجولة الأولى للعينات</b> — تقديم 3–5 ألواح ألوان بخيارات مختلفة للمعان والملمس",
+    "pt": "<b>W3 — Primeira rodada de amostras</b> — Fornecer 3–5 painéis de cores com opções de brilho e textura"
+  },
+  "blocks.84.data.items.3.content": {
+    "en": "<b>W4 — Colour &amp; physical testing</b> — four tests submitted: ΔE, gloss, coating thickness, adhesion",
+    "fr": "<b>W4 — Couleur &amp; essais physiques</b> — Soumettre les échantillons à quatre essais – ΔE, brillance, épaisseur du dépôt, adhérence",
+    "es": "<b>W4 — Ensayos de color &amp; físicos</b> — Encargar cuatro ensayos de ΔE, brillo, espesor del recubrimiento y adherencia",
+    "ar": "<b>W4 — اختبارات اللون &amp; الخواص الفيزيائية</b> — إرسال العينات لأربعة اختبارات هي ΔE واللمعان وسماكة الطلاء والالتصاق",
+    "pt": "<b>W4 — Ensaios de cor e propriedades físicas</b> — Solicitar quatro ensaios, ΔE, brilho, espessura do revestimento e aderência"
+  },
+  "blocks.84.data.items.4.content": {
+    "en": "<b>W5 — Second sampling round</b> — adjust process parameters per test results; freeze the sealed sample board",
+    "fr": "<b>W5 — Deuxième cycle d’échantillonnage</b> — Ajuster les paramètres selon les résultats et arrêter définitivement la plaquette témoin scellée",
+    "es": "<b>W5 — Segunda ronda de muestras</b> — Ajustar los parámetros de proceso según los resultados y fijar el panel de muestra sellado definitivo",
+    "ar": "<b>W5 — الجولة الثانية للعينات</b> — ضبط إعدادات العملية وفق نتائج الاختبار واعتماد لوحة العينة المختومة نهائيًا",
+    "pt": "<b>W5 — Segunda rodada de amostras</b> — Ajustar parâmetros de processo conforme os resultados e fixar o painel de amostra lacrado"
+  },
+  "blocks.84.data.items.5.content": {
+    "en": "<b>W6 — Small-batch trial</b> — trial-produce 5–10 m² to verify batch colour difference and machining precision",
+    "fr": "<b>W6 — Essai en petite série</b> — Produire 5–10 m² à titre d’essai pour vérifier l’écart de teinte du lot et la précision d’usinage",
+    "es": "<b>W6 — Prueba de lote pequeño</b> — Fabricar 5–10 m² de prueba para verificar diferencias de color del lote y precisión del mecanizado",
+    "ar": "<b>W6 — تجربة دفعة صغيرة</b> — إنتاج تجريبي بمساحة 5–10 m² للتحقق من فرق لون الدفعة ودقة التشغيل",
+    "pt": "<b>W6 — Teste de lote piloto</b> — Produzir 5–10 m² para verificar a diferença de cor do lote e a precisão de usinagem"
+  },
+  "blocks.84.data.items.6.content": {
+    "en": "<b>W7 — On-site 1:1 trial fit</b> — verify joints, light reflection and closure with stone / timber",
+    "fr": "<b>W7 — Montage d’essai 1:1 sur site</b> — Vérifier joints, reflets et raccords à la pierre / au bois",
+    "es": "<b>W7 — Montaje de prueba 1:1 en obra</b> — Verificar juntas, reflejo de la luz y remates con piedra / madera",
+    "ar": "<b>W7 — تركيب تجريبي موقعي بمقياس 1:1</b> — التحقق من الوصلات وانعكاس الضوء والالتقاء بالحجر / الخشب",
+    "pt": "<b>W7 — Ajuste de teste 1:1 em obra</b> — Verificar juntas, reflexos da luz e fechamento junto à pedra / madeira"
+  },
+  "blocks.84.data.items.7.content": {
+    "en": "<b>W8 — Review &amp; onboarding</b> — scores archived, warranty signed, sample ledger established",
+    "fr": "<b>W8 — Revue &amp; agrément</b> — Archiver les notes, signer la garantie et ouvrir le registre des témoins",
+    "es": "<b>W8 — Revisión &amp; homologación</b> — Archivar puntuaciones, firmar la garantía y crear el registro de muestras",
+    "ar": "<b>W8 — المراجعة &amp; الاعتماد</b> — أرشفة الدرجات وتوقيع الضمان وإنشاء سجل العينات",
+    "pt": "<b>W8 — Análise e qualificação</b> — Arquivar notas, assinar a garantia e abrir o registro de amostras"
+  },
+  "blocks.85.data.caption": {
+    "en": "On-site 1:1 trial fit: verifying joints and light reflection",
+    "fr": "Montage d’essai 1:1 sur site pour vérifier les joints et les reflets",
+    "es": "Montaje de prueba 1:1 en obra para verificar juntas y reflejo de la luz",
+    "ar": "تركيب تجريبي موقعي بمقياس 1:1 للتحقق من الوصلات وانعكاس الضوء",
+    "pt": "Ajuste de teste 1:1 na obra para conferir juntas e reflexos de luz"
+  },
+  "blocks.86.data.text": {
+    "en": "W7 trial-fits on site per the installation drawings — visible joints ≤ 0.5 mm and closures to stone and timber right first time — and the acceptance record is archived.",
+    "fr": "En W7, réaliser le montage d’essai sur site selon les plans de pose. Les joints visibles doivent être ≤ 0,5 mm et les raccords à la pierre et au bois corrects du premier coup. Archiver le procès-verbal de réception.",
+    "es": "En W7 se prueba el montaje en obra según los planos de instalación. Las juntas vistas deben ser ≤ 0,5 mm y los remates con piedra y madera deben ajustar al primer intento. Se archiva el acta de aceptación.",
+    "ar": "في W7 يُجرى التركيب التجريبي في الموقع وفق رسومات التركيب، ويُشترط أن تكون الفواصل الظاهرة ≤ 0.5 mm وأن تتطابق النهايات مع الحجر والخشب من المحاولة الأولى، ويُؤرشف سجل الاستلام.",
+    "pt": "Na W7, faça o ajuste de teste conforme os desenhos de instalação, com juntas visíveis ≤ 0,5 mm e fechamentos junto a pedra e madeira corretos na primeira tentativa. Arquive o registro de aceitação."
+  },
+  "blocks.87.data.text": {
+    "en": "Key reminder: a 480 h salt-spray test takes about 20 days and must run in parallel with sampling, otherwise the whole cycle stretches past 10 weeks. Send the first samples to the third-party laboratory as early as W2.",
+    "fr": "Rappel important – un essai de brouillard salin de 480 h prend environ 20 jours. Le mener en parallèle de l’échantillonnage pour éviter un délai total supérieur à 10 semaines. Envoyer les premiers échantillons au laboratoire indépendant dès W2.",
+    "es": "Recordatorio clave. El ensayo de niebla salina de 480 h tarda unos 20 días. Debe realizarse en paralelo con las muestras para evitar que el ciclo supere las 10 semanas. Enviar las primeras muestras al laboratorio externo ya en W2.",
+    "ar": "تذكير مهم: يستغرق اختبار الرذاذ الملحي لمدة 480 h نحو 20 يومًا، فيجب إجراؤه بالتوازي مع إعداد العينات وإلا تجاوزت الدورة 10 أسابيع. أرسل العينات الأولى إلى المختبر المستقل مبكرًا منذ W2.",
+    "pt": "O ensaio de névoa salina de 480 h leva cerca de 20 dias e deve ocorrer em paralelo com as amostras. Caso contrário, o ciclo ultrapassa 10 semanas. Envie as primeiras amostras ao laboratório independente já na W2."
+  },
+  "blocks.88.data.text": {
+    "en": "11. Common Failure Modes and Countermeasures",
+    "fr": "11. Défaillances fréquentes et mesures préventives",
+    "es": "11. Fallos habituales y medidas correctivas",
+    "ar": "11. أوجه الإخفاق الشائعة وتدابير الوقاية",
+    "pt": "11. Modos de falha comuns e medidas preventivas"
+  },
+  "blocks.89.data.text": {
+    "en": "These eight problems recur across past projects; confirm each one at the technical briefing.",
+    "fr": "Ces huit problèmes reviennent régulièrement dans les projets antérieurs. Examiner chacun à la réunion technique.",
+    "es": "Estos ocho problemas se repiten en proyectos anteriores. Revisar cada uno durante la reunión técnica inicial.",
+    "ar": "تكررت المشكلات الثماني التالية في المشاريع السابقة، فراجِع كلًا منها عند شرح المتطلبات الفنية.",
+    "pt": "Estes oito problemas são recorrentes nos projetos anteriores. Confirme cada um na reunião técnica."
+  },
+  "blocks.90.data.caption": {
+    "en": "Same-batch colour difference across three champagne-gold PVD panels",
+    "fr": "Écart de teinte entre trois panneaux PVD or champagne d’un même lot",
+    "es": "Diferencia de color en tres paneles de PVD oro champán del mismo lote",
+    "ar": "تفاوت اللون داخل الدفعة بين ثلاثة ألواح مطلية بتقنية PVD بالذهبي الشمبانيا",
+    "pt": "Diferença de cor entre três painéis PVD ouro champanhe do mesmo lote"
+  },
+  "blocks.91.data.caption": {
+    "en": "Coating peeling and cross-hatch test scratches close-up",
+    "fr": "Gros plan du décollement du revêtement et des incisions de l’essai de quadrillage",
+    "es": "Detalle de desprendimiento del recubrimiento y marcas del ensayo de corte en rejilla",
+    "ar": "لقطة قريبة لتقشر الطلاء وخدوش اختبار القطع الشبكي",
+    "pt": "Detalhe de revestimento descascando e riscos do ensaio de corte em grade"
+  },
+  "blocks.92.data.items.0.content": {
+    "en": "<b>Visible same-batch colour difference</b> — Root cause: mixed heat numbers, or PVD coated in separate runs · Prevention: lock same heat number plus same-batch process in the contract; retained colour board with every shipment · Severity: high",
+    "fr": "<b>Écart visible au sein du lot</b> — Cause – mélange de coulées ou dépôts PVD en plusieurs cycles · Prévention – imposer au contrat une même coulée et un même lot de traitement, avec plaquette témoin à chaque envoi · Gravité élevée",
+    "es": "<b>Diferencia de color visible en el mismo lote</b> — Causa: mezcla de coladas o recubrimientos PVD en ciclos distintos · Prevención: exigir por contrato la misma colada y el mismo lote de proceso y conservar un panel de color de cada envío · Gravedad: alta",
+    "ar": "<b>تفاوت مرئي للون داخل الدفعة</b> — السبب الجذري: خلط أرقام الصهرات أو تطبيق PVD في دورات منفصلة · الوقاية: اشتراط رقم صهرة واحد ومعالجة في دفعة واحدة تعاقديًا وإرفاق لوحة لون مرجعية بكل شحنة · الخطورة: عالية",
+    "pt": "<b>Diferença de cor visível no lote</b> — Mistura de corridas ou aplicação de PVD em cargas diferentes · Fixar em contrato a mesma corrida e o processamento no mesmo lote, reter painel de cor de cada remessa · Gravidade alta"
+  },
+  "blocks.92.data.items.1.content": {
+    "en": "<b>Coating detachment / peeling</b> — Root cause: inadequate pre-treatment cleaning, oil residue · Prevention: add cross-hatch adhesion testing, 10% sampled per batch · Severity: high",
+    "fr": "<b>Décollement / écaillage</b> — Cause – nettoyage de préparation insuffisant, résidus d’huile · Prévention – ajouter un essai d’adhérence par quadrillage sur 10% de chaque lot · Gravité élevée",
+    "es": "<b>Desprendimiento / descamación del recubrimiento</b> — Causa: limpieza previa insuficiente, restos de aceite · Prevención: incorporar el ensayo de adherencia por corte en rejilla en una muestra del 10% de cada lote · Gravedad: alta",
+    "ar": "<b>انفصال الطلاء / تقشره</b> — السبب الجذري: ضعف التنظيف التحضيري وبقايا الزيوت · الوقاية: إضافة اختبار الالتصاق بالقطع الشبكي لعينة 10% من كل دفعة · الخطورة: عالية",
+    "pt": "<b>Desprendimento / descascamento do revestimento</b> — Limpeza insuficiente no pré-tratamento, resíduos de óleo · Acrescentar ensaio de aderência por corte em grade com amostragem de 10% por lote · Gravidade alta"
+  },
+  "blocks.92.data.items.2.content": {
+    "en": "<b>Red rust in salt-spray test</b> — Root cause: impure 316L, or no pickling-passivation after welding · Prevention: PMI spectrometry sampling plus designated passivation for welded parts · Severity: high",
+    "fr": "<b>Rouille rouge au brouillard salin</b> — Cause – 316L impur ou absence de décapage-passivation après soudage · Prévention – sondages spectrométriques PMI et passivation prescrite pour les pièces soudées · Gravité élevée",
+    "es": "<b>Óxido rojo en niebla salina</b> — Causa: impurezas en el 316L o falta de decapado y pasivado tras soldar · Prevención: muestreo por espectrometría PMI y pasivado específico de piezas soldadas · Gravedad: alta",
+    "ar": "<b>صدأ أحمر في اختبار الرذاذ الملحي</b> — السبب الجذري: شوائب في 316L أو غياب التخليل والتخميل بعد اللحام · الوقاية: فحص عينات بمطياف PMI واشتراط تخميل القطع الملحومة · الخطورة: عالية",
+    "pt": "<b>Ferrugem vermelha na névoa salina</b> — 316L com impurezas ou sem decapagem e passivação após solda · Amostrar por espectrometria PMI e especificar passivação para peças soldadas · Gravidade alta"
+  },
+  "blocks.92.data.items.3.content": {
+    "en": "<b>Heavy fingerprint residue</b> — Root cause: no AF anti-fingerprint coating, or insufficient wear resistance · Prevention: specify AF coating with RCA wear ≥ 100 cycles · Severity: medium-high",
+    "fr": "<b>Empreintes marquées</b> — Cause – absence de revêtement anti-traces AF ou résistance à l’usure insuffisante · Prévention – prescrire un dépôt AF résistant à l’usure RCA ≥ 100 cycles · Gravité moyenne à élevée",
+    "es": "<b>Huellas muy marcadas</b> — Causa: falta de recubrimiento antihuellas AF o resistencia al desgaste insuficiente · Prevención: especificar recubrimiento AF con resistencia al desgaste RCA ≥ 100 ciclos · Gravedad: media-alta",
+    "ar": "<b>بقاء آثار بصمات كثيفة</b> — السبب الجذري: غياب طلاء AF المضاد للبصمات أو ضعف مقاومة الاهتراء · الوقاية: اشتراط طلاء AF بمقاومة اهتراء RCA ≥ 100 دورة · الخطورة: متوسطة إلى عالية",
+    "pt": "<b>Marcas intensas de dedos</b> — Falta de camada AF ou resistência insuficiente ao desgaste · Especificar proteção AF com resistência ao desgaste RCA ≥ 100 ciclos · Gravidade média-alta"
+  },
+  "blocks.92.data.items.4.content": {
+    "en": "<b>Mirror distortion / waviness</b> — Root cause: sheet too thin, unbraced, or transport knocks · Prevention: minimum sheet thickness, rear stiffeners, timber crate plus pearl cotton · Severity: medium-high",
+    "fr": "<b>Déformation / ondulations du miroir</b> — Cause – tôle trop mince, sans renfort ou heurtée pendant le transport · Prévention – épaisseur minimale de tôle, raidisseurs au dos, caisse bois et mousse de polyéthylène · Gravité moyenne à élevée",
+    "es": "<b>Distorsión / ondulación del espejo</b> — Causa: chapa demasiado fina, sin refuerzo o golpeada durante el transporte · Prevención: espesor mínimo de chapa, rigidizadores traseros, cajón de madera y espuma de polietileno expandido · Gravedad: media-alta",
+    "ar": "<b>تشوه المرآة / التموج</b> — السبب الجذري: رقة الصفيحة المفرطة أو غياب التدعيم أو صدمات النقل · الوقاية: حد أدنى للسماكة ومقويات خلفية وصندوق خشبي مع رغوة بولي إيثيلين لؤلؤية · الخطورة: متوسطة إلى عالية",
+    "pt": "<b>Distorção / ondulação do espelho</b> — Chapa fina demais, sem reforço ou impactos no transporte · Espessura mínima de chapa, reforços traseiros, caixote de madeira e espuma de polietileno expandido · Gravidade média-alta"
+  },
+  "blocks.92.data.items.5.content": {
+    "en": "<b>Misaligned / lipped joints</b> — Root cause: on-site re-measurement error, no factory pre-assembly · Prevention: pre-assemble and number in the factory; install by number on site · Severity: medium",
+    "fr": "<b>Joints décalés / désaffleurements</b> — Cause – erreur de contre-mesure sur site, absence de prémontage en atelier · Prévention – préassembler et numéroter en atelier, poser par numéro sur site · Gravité moyenne",
+    "es": "<b>Juntas desalineadas / con resalto</b> — Causa: error de comprobación de medidas en obra, falta de premontaje en taller · Prevención: premontar y numerar en taller e instalar en obra según la numeración · Gravedad: media",
+    "ar": "<b>فواصل منحرفة / متفاوتة المنسوب</b> — السبب الجذري: خطأ إعادة القياس الموقعي أو غياب التجميع المسبق في المصنع · الوقاية: تجميع مسبق وترقيم في المصنع ثم تركيب حسب الأرقام موقعيًا · الخطورة: متوسطة",
+    "pt": "<b>Juntas desalinhadas / desniveladas</b> — Erro na nova medição em obra, falta de pré-montagem na fábrica · Pré-montar e numerar na fábrica e instalar por número na obra · Gravidade média"
+  },
+  "blocks.92.data.items.6.content": {
+    "en": "<b>Brass oxidising black</b> — Root cause: missing or too-thin anti-oxidation coating · Prevention: mandatory sealing coat, with anti-oxidation care notes at delivery · Severity: medium",
+    "fr": "<b>Noircissement du laiton par oxydation</b> — Cause – protection antioxydante absente ou trop mince · Prévention – imposer une couche de scellement et remettre les consignes d’entretien antioxydant à la livraison · Gravité moyenne",
+    "es": "<b>Ennegrecimiento del latón por oxidación</b> — Causa: recubrimiento antioxidante ausente o demasiado fino · Prevención: sellado obligatorio e instrucciones de conservación contra la oxidación en la entrega · Gravedad: media",
+    "ar": "<b>اسوداد النحاس الأصفر بالأكسدة</b> — السبب الجذري: غياب الطلاء المضاد للأكسدة أو رقته المفرطة · الوقاية: إلزامية الطبقة العازلة وتقديم إرشادات العناية المضادة للأكسدة عند التسليم · الخطورة: متوسطة",
+    "pt": "<b>Latão enegrecido por oxidação</b> — Camada antioxidante ausente ou fina demais · Selagem obrigatória e instruções de prevenção de oxidação na entrega · Gravidade média"
+  },
+  "blocks.92.data.items.7.content": {
+    "en": "<b>Replacement colour mismatch</b> — Root cause: cross-batch replacement, original retained samples lost · Prevention: maintain a sample ledger; colour-match replacements from the original batch · Severity: medium",
+    "fr": "<b>Teinte de remplacement différente</b> — Cause – pièce d’un autre lot, témoins originaux perdus · Prévention – tenir le registre des témoins et assortir les remplacements au lot d’origine · Gravité moyenne",
+    "es": "<b>Diferencia de color en reposiciones</b> — Causa: reposición de otro lote, pérdida de las muestras originales · Prevención: llevar un registro de muestras e igualar el color de las reposiciones al lote original · Gravedad: media",
+    "ar": "<b>اختلاف لون البديل</b> — السبب الجذري: استبدال من دفعة أخرى أو فقدان العينات الأصلية المحفوظة · الوقاية: حفظ سجل عينات ومطابقة لون البدائل بالدفعة الأصلية · الخطورة: متوسطة",
+    "pt": "<b>Cor de reposição incompatível</b> — Peça de outro lote, perda das amostras originais · Manter registro das amostras e ajustar a cor das reposições com base no lote original · Gravidade média"
+  },
+  "blocks.93.data.text": {
+    "en": "Inadequate pre-treatment cleaning and oil residue are the main causes of coating lifting at the edge of a cross-hatch cut. Run cross-hatch adhesion tests on 10% of each batch — class 0 passes, and there must be no peeling after a 90° bend.",
+    "fr": "Un nettoyage préalable insuffisant et les résidus d’huile sont les principales causes de soulèvement du dépôt en bord d’incision au quadrillage. Tester l’adhérence par quadrillage sur 10% de chaque lot. Exiger la classe 0 et aucun écaillage après pliage à 90°.",
+    "es": "Una limpieza previa insuficiente y los restos de aceite son las principales causas de levantamiento del recubrimiento en los bordes del corte en rejilla. Ensayar la adherencia por este método en el 10% de cada lote. Se acepta la clase 0 y no debe haber desprendimientos tras un pliegue de 90°.",
+    "ar": "ضعف التنظيف التحضيري وبقايا الزيت أبرز أسباب ارتفاع الطلاء عند حواف القطع الشبكي. اختبر الالتصاق بالقطع الشبكي على 10% من كل دفعة، وتُقبل الفئة 0 ويُشترط عدم التقشر بعد الثني 90°.",
+    "pt": "Limpeza insuficiente no pré-tratamento e resíduos de óleo são as principais causas de levantamento da camada nas bordas do corte em grade. Teste a aderência por corte em grade em 10% de cada lote. A classe 0 é aprovada e não deve haver descascamento após a dobra a 90°."
+  },
+  "blocks.94.data.text": {
+    "en": "12. Sample Retention and Archive Checklist",
+    "fr": "12. Conservation des échantillons et liste des pièces à archiver",
+    "es": "12. Lista de conservación de muestras y archivo",
+    "ar": "12. قائمة حفظ العينات والأرشفة",
+    "pt": "12. Lista de retenção de amostras e arquivo"
+  },
+  "blocks.95.data.text": {
+    "en": "Twelve documents must be archived at delivery. They are the only basis for replacements, maintenance and traceability, and none can be missing.",
+    "fr": "À la livraison, archiver impérativement les douze pièces suivantes. Elles constituent l’unique référence pour les remplacements, l’entretien et la traçabilité.",
+    "es": "Al entregar la obra se deben archivar doce documentos. Todos son indispensables como única base para reposiciones, mantenimiento y trazabilidad.",
+    "ar": "يجب أرشفة اثنتي عشرة وثيقة عند التسليم، فهي المرجع الوحيد للاستبدال والصيانة والتتبع ولا يجوز غياب أي منها.",
+    "pt": "Na entrega, arquive doze documentos. São a única base para reposições, manutenção e rastreabilidade. Nenhum pode faltar."
+  },
+  "blocks.96.data.caption": {
+    "en": "Numbered colour boards in the sample retention cabinet",
+    "fr": "Plaquettes de couleur numérotées dans l’armoire des témoins",
+    "es": "Paneles de color numerados en el armario de muestras de referencia",
+    "ar": "ألواح ألوان مرقمة في خزانة حفظ العينات",
+    "pt": "Painéis de cores numerados no armário de retenção de amostras"
+  },
+  "blocks.97.data.caption": {
+    "en": "Original test reports, warranty and technical annex documents",
+    "fr": "Rapports d’essais originaux, garantie et annexes techniques",
+    "es": "Informes de ensayo originales, garantía y documentación del anexo técnico",
+    "ar": "أصول تقارير الاختبار والضمان ووثائق الملحق الفني",
+    "pt": "Relatórios originais de ensaios, garantia e anexos técnicos"
+  },
+  "blocks.98.data.items.0.content": {
+    "en": "Sealed colour boards (with number, date, batch number)",
+    "fr": "Plaquettes de couleur scellées (numéro, date, numéro de lot)",
+    "es": "Paneles de color sellados (con número, fecha y número de lote)",
+    "ar": "ألواح ألوان مختومة (بالرقم والتاريخ ورقم الدفعة)",
+    "pt": "Painéis de cores lacrados com número, data e lote"
+  },
+  "blocks.98.data.items.1.content": {
+    "en": "Original third-party test reports (composition / salt spray / environmental)",
+    "fr": "Rapports d’essais tiers originaux (composition / brouillard salin / environnement)",
+    "es": "Informes originales de ensayos externos (composición / niebla salina / medio ambiente)",
+    "ar": "أصول تقارير الاختبار المستقلة (التركيب / الرذاذ الملحي / البيئة)",
+    "pt": "Originais dos relatórios independentes (composição / névoa salina / meio ambiente)"
+  },
+  "blocks.98.data.items.2.content": {
+    "en": "Coating thickness and adhesion test records",
+    "fr": "Relevés d’épaisseur et d’adhérence du dépôt",
+    "es": "Registros de ensayos de espesor y adherencia del recubrimiento",
+    "ar": "سجلات اختبار سماكة الطلاء والتصاقه",
+    "pt": "Registros de ensaios de espessura e aderência do revestimento"
+  },
+  "blocks.98.data.items.3.content": {
+    "en": "Base-material warranty and heat-number traceability",
+    "fr": "Certificat de garantie du métal de base et traçabilité des coulées",
+    "es": "Garantía del material base y trazabilidad del número de colada",
+    "ar": "ضمان المادة الأساسية وإمكانية تتبع رقم الصهرة",
+    "pt": "Garantia do material de base e rastreabilidade do número de corrida"
+  },
+  "blocks.98.data.items.4.content": {
+    "en": "Surface-treatment parameter card (PVD target, time, temperature)",
+    "fr": "Fiche des paramètres de traitement de surface (cible PVD, durée, température)",
+    "es": "Ficha de parámetros de tratamiento superficial (blanco de PVD, tiempo y temperatura)",
+    "ar": "بطاقة إعدادات معالجة السطح (هدف ترسيب PVD والزمن والحرارة)",
+    "pt": "Ficha de parâmetros do tratamento superficial (alvo de PVD, tempo e temperatura)"
+  },
+  "blocks.98.data.items.5.content": {
+    "en": "Trial-fit acceptance records and site photos",
+    "fr": "Procès-verbaux de réception du montage d’essai et photos du site",
+    "es": "Actas de aceptación del montaje de prueba y fotografías de obra",
+    "ar": "سجلات استلام التركيب التجريبي وصور الموقع",
+    "pt": "Registros de aceitação do ajuste de teste e fotos da obra"
+  },
+  "blocks.98.data.items.6.content": {
+    "en": "Supplier scorecards and tier conclusions",
+    "fr": "Grilles d’évaluation des fournisseurs et catégories attribuées",
+    "es": "Fichas de evaluación de proveedores y nivel asignado",
+    "ar": "بطاقات تقييم المورّدين ونتائج تصنيفهم",
+    "pt": "Fichas de avaliação de fornecedores e categorias atribuídas"
+  },
+  "blocks.98.data.items.7.content": {
+    "en": "Purchase-contract technical annex (signed and stamped)",
+    "fr": "Annexe technique du contrat d’achat (signée et tamponnée)",
+    "es": "Anexo técnico al contrato de compra (firmado y sellado)",
+    "ar": "الملحق الفني لعقد الشراء (موقّع ومختوم)",
+    "pt": "Anexo técnico do contrato de compra assinado e carimbado"
+  },
+  "blocks.98.data.items.8.content": {
+    "en": "Installation detail drawings and numbering cross-reference",
+    "fr": "Plans de détail de pose et table de correspondance des numéros",
+    "es": "Planos de detalle del montaje y tabla de correspondencia de números",
+    "ar": "رسومات تفاصيل التركيب وجدول مطابقة الأرقام",
+    "pt": "Desenhos de detalhe da instalação e tabela de correspondência da numeração"
+  },
+  "blocks.98.data.items.9.content": {
+    "en": "Maintenance manual (cleaners / prohibited items)",
+    "fr": "Guide d’entretien (nettoyants / produits interdits)",
+    "es": "Manual de mantenimiento (limpiadores / productos prohibidos)",
+    "ar": "دليل الصيانة (المنظفات / المحظورات)",
+    "pt": "Manual de manutenção (produtos de limpeza / itens proibidos)"
+  },
+  "blocks.98.data.items.10.content": {
+    "en": "Warranty (typically 2 years; 3 years recommended for PVD faces)",
+    "fr": "Garantie (généralement 2 ans, 3 ans recommandés pour les faces PVD)",
+    "es": "Garantía (habitualmente 2 años, se recomiendan 3 años para caras con PVD)",
+    "ar": "الضمان (المدة المعتادة بالسنوات 2، ويوصى بمدة 3 سنوات لأوجه PVD)",
+    "pt": "Garantia (em geral 2 anos, recomendam-se 3 anos para faces PVD)"
+  },
+  "blocks.98.data.items.11.content": {
+    "en": "Replacement response commitment (48 h quotation / 15-day delivery)",
+    "fr": "Engagement de délai pour les remplacements (devis sous 48 h / livraison en 15 jours)",
+    "es": "Compromiso de respuesta para reposiciones (oferta en 48 h / entrega en 15 días)",
+    "ar": "التزام الاستجابة لطلبات الاستبدال (عرض سعر خلال 48 h / تسليم خلال 15 يومًا)",
+    "pt": "Compromisso de resposta para reposição (cotação em 48 h / entrega em 15 dias)"
+  },
+  "blocks.99.data.text": {
+    "en": "Sample retention policy: each batch retains at least 3 boards (A4 size) — one with the supplier, one with the project team, one with the brand. Retention is at least the warranty period plus 1 year; at expiry the boards are destroyed together and the destruction recorded.",
+    "fr": "Règle de conservation – garder au moins 3 plaquettes (format A4) par lot, une chez le fournisseur, une auprès de l’équipe projet et une chez la marque. Les conserver au minimum pendant la garantie plus 1 an. À échéance, détruire ensemble les plaquettes et consigner leur destruction.",
+    "es": "Política de conservación. Guardar al menos 3 paneles (formato A4) de cada lote, uno con el proveedor, otro con el equipo de proyecto y otro con la marca. Conservarlos como mínimo durante la garantía más 1 año. Al vencer el plazo, destruirlos conjuntamente y dejar constancia de su destrucción.",
+    "ar": "سياسة حفظ العينات: يُحتفظ من كل دفعة بما لا يقل عن 3 ألواح (مقاس A4)، واحد لدى المورّد وآخر لدى فريق المشروع والثالث لدى العلامة. تمتد مدة الحفظ على الأقل طوال فترة الضمان مضافًا إليها عام واحد (1)، وعند انقضائها تُتلف الألواح معًا ويوثَّق الإتلاف.",
+    "pt": "Política de retenção de amostras — Guarde pelo menos 3 placas (tamanho A4) por lote, uma com o fornecedor, uma com a equipe de projeto e uma com a marca. O período mínimo é o prazo de garantia mais 1 ano. No vencimento, destrua as placas juntas e registre a destruição."
+  },
+  "blocks.100.data.text": {
+    "en": "<b>Closing note.</b> Screening looks like paperwork, but every clause in it is a decision made in advance about how the finished metalwork will look in a spotlight three years from now. Fix the gates, fix the numbers, and hold both sides to them — that is the whole method.",
+    "fr": "<b>En conclusion.</b> Chaque clause de la procédure de sélection engage dès maintenant l’aspect qu’aura la métallerie sous un projecteur dans trois ans. Définir les étapes éliminatoires, fixer les valeurs chiffrées et les faire respecter par les deux parties résume toute la méthode.",
+    "es": "<b>Nota final.</b> La selección puede parecer un trámite, pero cada cláusula anticipa el aspecto que tendrá la metalistería terminada bajo un foco dentro de tres años. El método consiste en fijar los filtros y los valores y exigir su cumplimiento a ambas partes.",
+    "ar": "<b>كلمة أخيرة.</b> قد يبدو الفرز عملًا ورقيًا، لكن كل بند فيه قرار مسبق بشأن مظهر المعدن المنجز تحت ضوء مركّز بعد ثلاث سنوات. تتلخص الطريقة كلها في تحديد شروط الاجتياز والأرقام وإلزام الطرفين بها.",
+    "pt": "<b>Consideração final.</b> A seleção parece burocrática, mas cada cláusula antecipa uma decisão sobre a aparência do metal sob um refletor daqui a três anos. Defina os critérios eliminatórios e os números e cobre seu cumprimento de ambas as partes. Esse é o método."
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "blocks.0.data.text": {
+    "en": "A useful RFQ lets a fabricator work out what to make, how it meets the building and how it can be shipped. It also makes assumptions visible so competing tender prices can be compared. Send the current drawing set, sample brief, site envelope and delivery information together. List open decisions with their owners and due dates so tenderers price them on the same basis.",
+    "fr": "Une demande de devis (RFQ) utile permet au métallier de déterminer quoi fabriquer, comment raccorder l’ouvrage au bâtiment et comment l’expédier. Elle explicite aussi les hypothèses pour comparer les prix des offres. Envoyer ensemble les plans à jour, les exigences d’échantillonnage, le gabarit du site et les informations de livraison. Lister les décisions en suspens avec leurs responsables et échéances afin que tous chiffrent sur la même base.",
+    "es": "Una solicitud de oferta (RFQ) útil permite al fabricante determinar qué debe fabricar, cómo se integra en el edificio y cómo puede enviarlo. También explicita las hipótesis para comparar las ofertas. Envíe juntos los planos vigentes, los requisitos de muestras, el gálibo de obra y los datos de entrega. Enumere las decisiones pendientes con responsables y fechas límite para que los licitadores las valoren sobre la misma base.",
+    "ar": "يتيح طلب عرض السعر RFQ الجيد للمصنّع تحديد ما يصنعه وكيف يلتقي بالمبنى وكيف يُشحن. ويوضح الافتراضات لتسهيل مقارنة أسعار المناقصين. أرسل الرسومات الحالية وموجز العينات وحدود الحيز الموقعي ومعلومات التسليم معًا. اذكر القرارات المعلقة ومسؤول كل منها وموعد حسمها كي يسعّرها المتنافسون على أساس واحد.",
+    "pt": "Um bom pedido de cotação (RFQ) permite ao fabricante definir o que produzir, como as peças se ligam ao edifício e como transportá-las. Também explicita as premissas para comparar os preços das propostas. Envie juntos os desenhos atuais, as instruções para as amostras, os limites dimensionais da obra e os dados de entrega. Liste as decisões pendentes com responsáveis e prazos para que todos os concorrentes calculem os preços na mesma base."
+  },
+  "blocks.1.data.text": {
+    "en": "Issue a dimensioned drawing package",
+    "fr": "Transmettre un dossier de plans cotés",
+    "es": "Entregue un juego de planos acotados",
+    "ar": "أصدر حزمة رسومات مبيّنة الأبعاد",
+    "pt": "Envie um conjunto de desenhos cotados"
+  },
+  "blocks.2.data.text": {
+    "en": "Start with a drawing register showing revision numbers. Include plans, elevations, key sections and details at connections to stone, glass, timber or the main structure. If the metal surface has compound curvature, include the current model with units and reference axes. Make clear which dimensions on drawings or survey records govern if the model and the drawings disagree.",
+    "fr": "Commencer par un registre des plans avec leurs indices de révision. Inclure plans, élévations, coupes principales et détails de raccordement à la pierre, au verre, au bois ou à la structure principale. En cas de double courbure de la surface métallique, joindre le modèle à jour avec unités et axes de référence. Préciser quelles cotes des plans ou des relevés font foi en cas de divergence entre modèle et dessins.",
+    "es": "Comience con un registro de planos que indique los números de revisión. Incluya plantas, alzados, secciones principales y detalles de conexión con piedra, vidrio, madera o la estructura principal. Si la superficie metálica tiene curvatura compuesta, adjunte el modelo vigente con unidades y ejes de referencia. Aclare qué cotas de planos o registros topográficos prevalecen si el modelo y los planos discrepan.",
+    "ar": "ابدأ بسجل رسومات يوضح أرقام المراجعات. أدرج المساقط والواجهات والمقاطع الرئيسية وتفاصيل الاتصال بالحجر أو الزجاج أو الخشب أو الهيكل الرئيسي. إذا كان السطح المعدني مركب الانحناء فأرفق النموذج الحالي بوحداته ومحاوره المرجعية. وضّح الأبعاد الملزمة في الرسومات أو سجلات الرفع إذا اختلف النموذج والرسومات.",
+    "pt": "Comece por uma lista de desenhos com números de revisão. Inclua plantas, elevações, cortes principais e detalhes das ligações com pedra, vidro, madeira ou estrutura principal. Se a superfície metálica tiver curvatura composta, inclua o modelo atualizado com unidades e eixos de referência. Esclareça quais cotas dos desenhos ou dos levantamentos prevalecem em caso de divergência entre modelo e desenhos."
+  },
+  "blocks.3.data.caption": {
+    "en": "Bare fluted escalator casing on a bench showing the formed sheet and its edge",
+    "fr": "Capotage cannelé brut d’escalier mécanique sur établi montrant la tôle formée et sa rive",
+    "es": "Carenado acanalado de escalera mecánica sin acabado sobre una mesa, con la chapa conformada y su borde visibles",
+    "ar": "غلاف سلم متحرك مخدد غير مشطّب على طاولة يوضح الصفيحة المشكّلة وحافتها",
+    "pt": "Revestimento canelado de escada rolante sem acabamento sobre a bancada, mostrando a chapa conformada e sua borda"
+  },
+  "blocks.4.data.text": {
+    "en": "A curved enclosure needs more than its overall width and height. Show the panel breaks, changes in section, return depths and support points. For a stair or balustrade, include landing levels, profile sections and the start and finish of the rail. A visual reference helps communicate intent. A dimensioned section gives the fabricator something to price and check.",
+    "fr": "Une enveloppe cintrée demande plus que sa largeur et sa hauteur hors tout. Montrer les coupures de panneaux, changements de section, profondeurs de retour et points d’appui. Pour un escalier ou un garde-corps, inclure niveaux des paliers, coupes des profilés et extrémités de la main courante. Une référence visuelle communique l’intention. Une coupe cotée donne au métallier une base de chiffrage et de contrôle.",
+    "es": "Una envolvente curva requiere más que la anchura y la altura totales. Muestre las divisiones de paneles, cambios de sección, profundidades de retorno y puntos de apoyo. En una escalera o barandilla, incluya cotas de descansillos, secciones de perfiles e inicio y final del pasamanos. Una referencia visual ayuda a comunicar la intención. Una sección acotada da al fabricante una base para presupuestar y verificar.",
+    "ar": "يحتاج الغلاف المنحني إلى تفاصيل تتجاوز عرضه وارتفاعه الإجماليين. أظهر فواصل الألواح وتغيرات المقطع وأعماق الردّات ونقاط الدعم. للسلم أو الدرابزين أدرج مناسيب البسطات ومقاطع القطاعات وبداية المسند ونهايته. يساعد المرجع البصري في توضيح القصد، ويمنح المقطع المبيّن الأبعاد المصنّع أساسًا للتسعير والفحص.",
+    "pt": "Para um fechamento curvo, largura e altura totais são insuficientes. Mostre as divisões dos painéis, as mudanças de seção, as profundidades dos retornos e os pontos de apoio. Para escadas ou guarda-corpos, inclua níveis dos patamares, cortes dos perfis e início e fim do corrimão. Uma referência visual ajuda a comunicar a intenção. Um corte cotado dá ao fabricante uma base para orçar e conferir."
+  },
+  "blocks.5.data.caption": {
+    "en": "Formed rail sections laid out in the workshop before fit-up",
+    "fr": "Tronçons de main courante formés et disposés en atelier avant ajustage",
+    "es": "Tramos de pasamanos conformados dispuestos en taller antes del ajuste",
+    "ar": "مقاطع مسند مشكّلة موزعة في الورشة قبل التجميع",
+    "pt": "Trechos conformados de corrimão dispostos na oficina antes do ajuste"
+  },
+  "blocks.6.data.text": {
+    "en": "In a finish schedule, identify each visible metal face, the proposed base metal if known, the grain direction and any surface treatment. Put the schedule reference on the drawings so it is clear which parts it applies to.",
+    "fr": "Dans un tableau des finitions, repérer chaque face métallique visible, le métal de base envisagé s’il est connu, le sens du grain et les traitements de surface. Reporter la référence du tableau aux plans pour identifier clairement les pièces concernées.",
+    "es": "Identifique en un cuadro de acabados cada cara metálica vista, el metal base propuesto si se conoce, el sentido de la veta y los tratamientos superficiales. Incluya la referencia del cuadro en los planos para dejar claro a qué piezas se aplica.",
+    "ar": "حدّد في جدول التشطيبات كل وجه معدني ظاهر والمعدن الأساسي المقترح إن عُرف واتجاه الخطوط وأي معالجة سطحية. ضع مرجع الجدول على الرسومات لتوضيح القطع التي ينطبق عليها.",
+    "pt": "No quadro de acabamentos, identifique cada face metálica visível, o metal de base proposto, se conhecido, a direção do grão e eventuais tratamentos superficiais. Indique a referência do quadro nos desenhos, deixando claro a quais peças se aplica."
+  },
+  "blocks.7.data.text": {
+    "en": "Define what the sample must prove",
+    "fr": "Définir ce que l’échantillon doit démontrer",
+    "es": "Defina qué debe demostrar la muestra",
+    "ar": "حدّد ما يجب أن تثبته العينة",
+    "pt": "Defina o que a amostra deve comprovar"
+  },
+  "blocks.8.data.text": {
+    "en": "Photographs and colour codes are a good starting point. Ask bidders to price the sample that will settle the decision. A small finish coupon may be enough for colour. A formed corner or assembled bay is more useful for checking brushing across returns, the appearance of a seam or reflection where the curvature changes.",
+    "fr": "Les photos et codes couleur donnent un bon point de départ. Demander aux soumissionnaires de chiffrer le témoin qui permettra de trancher. Une petite plaquette peut suffire pour la couleur. Un angle formé ou une travée assemblée permet de mieux vérifier le brossage sur les retours, l’aspect d’un joint ou le reflet au changement de courbure.",
+    "es": "Las fotos y los códigos de color son un buen punto de partida. Pida a los licitadores que valoren la muestra que permitirá decidir. Para el color puede bastar una probeta pequeña de acabado. Una esquina conformada o un módulo montado resulta más útil para comprobar el cepillado en retornos, el aspecto de una junta o el reflejo donde cambia la curvatura.",
+    "ar": "الصور ورموز الألوان بداية جيدة. اطلب من المتنافسين تسعير العينة التي تحسم القرار. قد تكفي قطعة تشطيب صغيرة للون، ويفيد ركن مشكّل أو باكية مجمعة أكثر لفحص امتداد التفريش عبر الردّات ومظهر الوصلة أو الانعكاس عند تغيّر الانحناء.",
+    "pt": "Fotografias e códigos de cor são um bom ponto de partida. Peça aos concorrentes que cotem a amostra que permitirá tomar a decisão. Um pequeno corpo de prova pode bastar para a cor. Um canto conformado ou módulo montado é mais útil para verificar o escovamento ao longo dos retornos, a aparência de uma emenda ou o reflexo onde muda a curvatura."
+  },
+  "blocks.9.data.caption": {
+    "en": "A hammered brass display case lit for a workshop check before delivery",
+    "fr": "Vitrine en laiton martelé éclairée pour un contrôle en atelier avant livraison",
+    "es": "Vitrina de latón martillado iluminada para una comprobación en taller antes de la entrega",
+    "ar": "خزانة عرض من النحاس الأصفر المطروق مضاءة لفحص الورشة قبل التسليم",
+    "pt": "Vitrine de latão martelado iluminada para verificação na oficina antes da entrega"
+  },
+  "blocks.10.data.text": {
+    "en": "For lighting integrated into metalwork, state who supplies the light source, driver and diffuser and who connects them on site. Include the expected viewing distance and whether you want the sample checked lit and unlit. Ask the bidder to identify where the driver can be accessed after the surrounding work is closed. If the sample must include glazing, stone or a door that opens, show that boundary in the brief.",
+    "fr": "Pour un éclairage intégré à la métallerie, préciser qui fournit la source, l’alimentation et le diffuseur et qui les raccorde sur site. Indiquer la distance d’observation prévue et si l’examen doit se faire éclairage allumé et éteint. Demander au soumissionnaire de montrer l’accès à l’alimentation après fermeture des ouvrages voisins. Si l’échantillon doit comprendre du vitrage, de la pierre ou une porte ouvrante, en délimiter l’étendue dans le cahier des charges.",
+    "es": "Si la iluminación se integra en la metalistería, indique quién suministra la fuente de luz, la fuente de alimentación y el difusor y quién los conecta en obra. Incluya la distancia de observación prevista y si desea revisar la muestra encendida y apagada. Pida al licitador que identifique el acceso a la fuente de alimentación una vez cerrados los elementos circundantes. Si la muestra debe incluir vidrio, piedra o una puerta practicable, defina ese límite en el encargo.",
+    "ar": "للإضاءة المدمجة بالمعدن، حدّد مورّد مصدر الضوء والمشغّل والناشر ومن سيوصلها في الموقع. أدرج مسافة المشاهدة المتوقعة وما إذا كنت تريد فحص العينة مضاءة ومطفأة. اطلب من المتنافس تحديد موضع الوصول للمشغّل بعد إغلاق الأعمال المحيطة. إذا وجب تضمين زجاج أو حجر أو باب يفتح فأظهر حدود ذلك في الموجز.",
+    "pt": "Para iluminação integrada ao metal, indique quem fornece a fonte luminosa, o driver e o difusor e quem faz as ligações na obra. Inclua a distância de observação prevista e informe se deseja verificar a amostra com a luz acesa e apagada. Peça ao proponente que indique o acesso ao driver após o fechamento dos elementos ao redor. Se a amostra precisar incluir vidro, pedra ou uma porta que abra, indique esse limite no pedido."
+  },
+  "blocks.11.data.text": {
+    "en": "Supply the site envelope and the delivery route",
+    "fr": "Fournir le gabarit du site et l’itinéraire de livraison",
+    "es": "Facilite el gálibo de obra y la ruta de entrega",
+    "ar": "قدّم حدود الحيز الموقعي ومسار التوريد",
+    "pt": "Informe os limites físicos da obra e o trajeto de entrega"
+  },
+  "blocks.12.data.text": {
+    "en": "Provide a marked-up survey or identify the dimensions still to be verified. Show finished floor levels, soffits, floor openings and fixed obstructions. State where the metal package meets other suppliers and whether adjustable connections are available. For an escalator casing, include the equipment supplier’s clearance and access zones. For a lobby display case, show plinth fixings and the space needed for doors or service panels.",
+    "fr": "Fournir un relevé annoté ou repérer les cotes à vérifier. Montrer les niveaux des sols finis, sous-faces, trémies et obstacles fixes. Indiquer les interfaces entre le lot métal et les autres fournisseurs et la disponibilité de liaisons réglables. Pour un capotage d’escalier mécanique, joindre les dégagements et zones d’accès du fournisseur de l’appareil. Pour une vitrine de hall, montrer les fixations du socle et l’espace nécessaire aux portes ou panneaux de visite.",
+    "es": "Aporte un levantamiento anotado o identifique las cotas pendientes de verificación. Muestre niveles de pavimento terminado, intradoses, huecos de forjado y obstáculos fijos. Indique dónde se encuentra la metalistería con los trabajos de otros proveedores y si existen conexiones regulables. Para carenados de escalera mecánica, incluya holguras y zonas de acceso del proveedor del equipo. Para una vitrina de vestíbulo, indique las fijaciones del pedestal y el espacio necesario para puertas o registros.",
+    "ar": "قدّم رفعًا مساحيًا مشروحًا أو حدّد الأبعاد التي لا تزال تتطلب تحققًا. أظهر مناسيب الأرضيات النهائية وبواطن الأسقف وفتحات الأرضيات والعوائق الثابتة. اذكر نقاط التقاء حزمة المعادن بأعمال المورّدين الآخرين ومدى توفر وصلات قابلة للضبط. لغلاف سلم متحرك أدرج خلوصات مورّد المعدات ومناطق الوصول. ولخزانة عرض بهو أظهر مثبتات القاعدة والحيز اللازم للأبواب أو ألواح الصيانة.",
+    "pt": "Forneça um levantamento anotado ou identifique as dimensões ainda por verificar. Mostre níveis de piso acabado, faces inferiores, aberturas no piso e obstáculos fixos. Indique onde o metal encontra os elementos de outros fornecedores e se há ligações ajustáveis. Para revestir uma escada rolante, inclua as zonas de folga e acesso definidas pelo fornecedor do equipamento. Para uma vitrine de saguão, mostre as fixações da base e o espaço necessário para portas ou painéis de manutenção."
+  },
+  "blocks.13.data.caption": {
+    "en": "A workshop floor layout supporting adjoining curved balustrade sections",
+    "fr": "Implantation au sol en atelier servant de support à des sections voisines de garde-corps cintré",
+    "es": "Disposición sobre el suelo del taller que sostiene tramos curvos contiguos de barandilla",
+    "ar": "ترتيب أرضي في الورشة يسند مقاطع متجاورة لدرابزين منحنٍ",
+    "pt": "Disposição no piso da oficina para apoiar trechos adjacentes de guarda-corpo curvo"
+  },
+  "blocks.14.data.text": {
+    "en": "Record the usable dimensions of the service entrance, lift and tightest turn on the route to the final position. Include handling restrictions, loading access and where crates can be opened. These details can affect the position of module joints and the sequence of assembly. Ask how exposed edges, finished faces and glass will be protected. The existing <a>fit-out guide’s packing and logistics section</a> covers the packing questions to raise before dispatch.",
+    "fr": "Relever les dimensions utiles de l’entrée de service, du monte-charge et du virage le plus serré sur le trajet jusqu’à la position finale. Inclure les restrictions de manutention, l’accès au chargement et l’emplacement de déballage des caisses. Ces éléments peuvent modifier la position des joints de modules et l’ordre de montage. Demander comment seront protégés les chants apparents, les faces finies et le verre. La <a>section emballage et logistique du guide d’agencement</a> présente les questions à poser avant expédition.",
+    "es": "Registre las dimensiones útiles de la entrada de servicio, del ascensor y del giro más estrecho de la ruta hasta la posición final. Incluya restricciones de manipulación, acceso de carga y lugares donde pueden abrirse los cajones. Estos detalles pueden afectar a la posición de las juntas entre módulos y a la secuencia de montaje. Pregunte cómo se protegerán los bordes expuestos, las caras acabadas y el vidrio. La <a>sección de embalaje y logística de la guía de instalación</a> recoge las cuestiones que conviene plantear antes del envío.",
+    "ar": "سجّل الأبعاد المتاحة لمدخل الخدمة والمصعد وأضيق منعطف على المسار إلى الموضع النهائي. أدرج قيود المناولة وإمكانية الوصول للتحميل ومكان فتح الصناديق. قد تؤثر هذه التفاصيل في مواضع وصلات الوحدات وتسلسل التجميع. اسأل عن كيفية حماية الحواف المكشوفة والأوجه المكتملة والزجاج. يغطي <a>قسم التغليف والخدمات اللوجستية في دليل التجهيز</a> أسئلة التغليف المطلوب طرحها قبل الإرسال.",
+    "pt": "Registre as dimensões úteis da entrada de serviço, do elevador e da curva mais apertada no caminho até a posição final. Inclua restrições de manuseio, acesso para carga e local de abertura dos caixotes. Esses detalhes podem alterar a posição das juntas entre módulos e a sequência de montagem. Pergunte como serão protegidas as bordas expostas, as faces acabadas e os vidros. A <a>seção de embalagem e logística do guia de instalação</a> aborda as perguntas sobre embalagem a fazer antes da expedição."
+  },
+  "blocks.15.data.text": {
+    "en": "Ask each fabricator to return the same information",
+    "fr": "Demander les mêmes informations à chaque métallier",
+    "es": "Solicite la misma información a cada fabricante",
+    "ar": "اطلب المعلومات نفسها من كل مصنّع",
+    "pt": "Solicite as mesmas informações a cada fabricante"
+  },
+  "blocks.16.data.text": {
+    "en": "Use the same response checklist for every bidder so each price can be read against an agreed scope.",
+    "fr": "Utiliser une liste de réponse commune à tous les soumissionnaires pour rapprocher chaque prix du périmètre convenu.",
+    "es": "Utilice la misma lista de respuesta para todos los licitadores a fin de contrastar cada precio con el alcance acordado.",
+    "ar": "استخدم قائمة رد موحدة لكل متنافس لتقييم كل سعر وفق النطاق المتفق عليه.",
+    "pt": "Use uma única lista de resposta para todos os concorrentes, permitindo avaliar cada preço em relação ao escopo acordado."
+  },
+  "blocks.17.data.items.0": {
+    "en": "<b>Scope and quantities.</b> Ask for items included, quantities, finish references and interfaces assigned to other trades.",
+    "fr": "<b>Prestations et quantités.</b> Demander les postes inclus, quantités, références de finition et interfaces attribuées aux autres corps d’état.",
+    "es": "<b>Alcance y cantidades.</b> Pida las partidas incluidas, cantidades, referencias de acabado y encuentros asignados a otros oficios.",
+    "ar": "<b>النطاق والكميات.</b> اطلب البنود المشمولة والكميات ومراجع التشطيب ونقاط الالتقاء المسندة لتخصصات أخرى.",
+    "pt": "<b>Escopo e quantidades.</b> Solicite os itens incluídos, quantidades, referências de acabamento e interfaces atribuídas a outras especialidades."
+  },
+  "blocks.17.data.items.1": {
+    "en": "<b>Price basis and open decisions.</b> Ask which drawings were priced, what is provisional and how a change in grade, finish or module size would be handled.",
+    "fr": "<b>Base du prix et décisions ouvertes.</b> Identifier les plans chiffrés, les éléments provisoires et le traitement d’un changement de nuance, de finition ou de taille de module.",
+    "es": "<b>Base del precio y decisiones pendientes.</b> Pregunte qué planos se han valorado, qué es provisional y cómo se trataría un cambio de grado, acabado o tamaño de módulo.",
+    "ar": "<b>أساس السعر والقرارات المعلقة.</b> اسأل عن الرسومات التي سُعّرت والبنود المؤقتة وكيفية التعامل مع تغيير الصنف أو التشطيب أو مقاس الوحدة.",
+    "pt": "<b>Base do preço e decisões pendentes.</b> Pergunte quais desenhos embasaram o orçamento, o que é provisório e como seriam tratadas alterações de classe do material, acabamento ou tamanho dos módulos."
+  },
+  "blocks.17.data.items.2": {
+    "en": "<b>Fabrication checks.</b> Request the proposed samples and trial extent, the points to be checked and the evidence you will receive before dispatch.",
+    "fr": "<b>Contrôles de fabrication.</b> Demander les échantillons et l’étendue des essais proposés, les points à vérifier et les justificatifs fournis avant expédition.",
+    "es": "<b>Controles de fabricación.</b> Solicite las muestras y el alcance de prueba propuestos, los puntos que se comprobarán y las pruebas documentales que recibirá antes del envío.",
+    "ar": "<b>فحوص التصنيع.</b> اطلب العينات ونطاق التجربة المقترحين ونقاط الفحص والأدلة التي ستتلقاها قبل الإرسال.",
+    "pt": "<b>Verificações de fabricação.</b> Peça as amostras propostas e a extensão do ensaio, os pontos de verificação e as evidências que receberá antes do envio."
+  },
+  "blocks.17.data.items.3": {
+    "en": "<b>Packing and handling.</b> Ask for proposed module breaks and package sizes, lifting or handling notes and the packing scope included in the quote.",
+    "fr": "<b>Emballage et manutention.</b> Demander les fractionnements de modules et formats de colis proposés, consignes de levage ou de manutention et prestations d’emballage incluses au devis.",
+    "es": "<b>Embalaje y manipulación.</b> Pida el despiece modular propuesto y las dimensiones de los bultos, indicaciones de izado o manipulación y el alcance del embalaje incluido en la oferta.",
+    "ar": "<b>التغليف والمناولة.</b> اطلب تقسيمات الوحدات وأحجام الطرود المقترحة وملاحظات الرفع أو المناولة ونطاق التغليف المشمول بالعرض.",
+    "pt": "<b>Embalagem e manuseio.</b> Solicite a divisão proposta dos módulos e as dimensões dos volumes, instruções de içamento ou manuseio e o escopo da embalagem incluído na cotação."
+  },
+  "blocks.17.data.items.4": {
+    "en": "<b>Programme and approvals.</b> Separate drawing approval, sample sign-off, fabrication and dispatch. Identify the decisions or dimensions the fabricator needs before starting each stage.",
+    "fr": "<b>Calendrier et validations.</b> Distinguer approbation des plans, validation des témoins, fabrication et expédition. Identifier les décisions ou cotes nécessaires au métallier avant chaque étape.",
+    "es": "<b>Programa y aprobaciones.</b> Separe aprobación de planos, firma de muestras, fabricación y envío. Identifique las decisiones o cotas que el fabricante necesita antes de iniciar cada etapa.",
+    "ar": "<b>الجدول الزمني والاعتمادات.</b> افصل اعتماد الرسومات وتوقيع العينات والتصنيع والإرسال. حدّد القرارات أو الأبعاد التي يحتاجها المصنّع قبل بدء كل مرحلة.",
+    "pt": "<b>Cronograma e aprovações.</b> Separe aprovação de desenhos, aceite de amostras, fabricação e expedição. Identifique as decisões ou dimensões de que o fabricante precisa antes de iniciar cada etapa."
+  },
+  "blocks.18.data.text": {
+    "en": "For help identifying the drawings or samples your package needs, review the <a>architectural metalwork capabilities</a> and <a>send a project enquiry</a>. Start with the current drawings and the open decisions. That gives the enquiry a defined scope even when some finishes or site dimensions still need approval.",
+    "fr": "Pour identifier les plans ou échantillons nécessaires, consulter les <a>prestations de métallerie architecturale</a> et <a>envoyer une demande pour votre projet</a>. Commencer par les plans à jour et les décisions en suspens. Le périmètre de la consultation sera ainsi clair même si certaines finitions ou cotes du site restent à valider.",
+    "es": "Para identificar los planos o muestras que requiere su encargo, consulte las <a>capacidades de metalistería arquitectónica</a> y <a>envíe una consulta de proyecto</a>. Comience con los planos vigentes y las decisiones pendientes. Así la consulta tendrá un alcance definido aunque falte aprobar algunos acabados o cotas de obra.",
+    "ar": "للمساعدة في تحديد الرسومات والعينات اللازمة لحزمتك راجع <a>قدرات الأعمال المعدنية المعمارية</a> و<a>أرسل استفسارًا عن مشروع</a>. ابدأ بالرسومات الحالية والقرارات المعلقة لتحديد نطاق الاستفسار حتى إذا بقيت بعض التشطيبات أو أبعاد الموقع بانتظار الاعتماد.",
+    "pt": "Para identificar os desenhos ou as amostras de que precisa, consulte nossas <a>especialidades em metalurgia arquitetônica</a> e <a>envie uma consulta sobre o projeto</a>. Comece pelos desenhos atuais e pelas decisões pendentes. Assim a consulta terá escopo definido mesmo quando alguns acabamentos ou medidas da obra ainda dependerem de aprovação."
+  }
+}

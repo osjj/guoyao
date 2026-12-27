@@ -1,6 +1,8 @@
 import { Fragment, type JSX, type ReactNode } from "react";
 import Image from "next/image";
 import { localizedPath, type Locale } from "@/i18n/routing";
+import { isolateTechnicalValues } from "@/i18n/technical-values";
+import { editorial } from "@/i18n/editorial";
 import { DEFAULT_SITE_URL } from "@/lib/site-identity";
 import {
   plainTextFromEditorHtml,
@@ -9,7 +11,7 @@ import {
 } from "@/lib/article-content-server";
 import { isSafeArticleImageUrl, readArticleTable, type ArticleListItem } from "@/lib/article-content";
 import { canOptimizeImage } from "@/lib/image-optimization";
-import { articlePhotoLabels } from "@/data/article-photo-labels";
+import { articlePhotoLabels, photoLabel } from "@/data/article-photo-labels";
 import tableStyles from "./article-tables.module.css";
 import editorialStyles from "./metal-editorial.module.css";
 
@@ -23,15 +25,29 @@ export function headingId(value: string, index: number) {
   return base || `section-${index + 1}`;
 }
 
+export function articleHeadingIds(blocks: ReturnType<typeof readStoredArticleContent>["blocks"]) {
+  const used = new Set<string>();
+  return blocks.map((block, index) => {
+    if (block.type !== "header") return "";
+    const base = headingId(String(block.data.text ?? ""), index);
+    let id = base;
+    let suffix = 2;
+    while (used.has(id)) id = `${base}-${suffix++}`;
+    used.add(id);
+    return id;
+  });
+}
+
 function inlineHtml(value: unknown, locale: Locale) {
   const html = sanitizeArticleInlineHtml(value);
   if (locale === "en") return html;
   // The CMS stores both root-relative and absolute internal links in Editor.js text.
-  return html.replace(/(<a\b[^>]*?\shref=")([^"]+)"/g, (_, prefix: string, href: string) => {
+  const localized = html.replace(/(<a\b[^>]*?\shref=")([^"]+)"/g, (_, prefix: string, href: string) => {
     const path = href.startsWith(DEFAULT_SITE_URL + "/") ? href.slice(DEFAULT_SITE_URL.length) : href;
     const target = localizedPath(locale, path);
     return prefix + (target === path ? href : target) + '"';
   });
+  return locale === "ar" ? isolateTechnicalValues(localized) : localized;
 }
 
 function listItems(items: ArticleListItem[], ordered: boolean, locale: Locale): JSX.Element[] {
@@ -51,17 +67,19 @@ function listItems(items: ArticleListItem[], ordered: boolean, locale: Locale): 
 
 export function RichContentRenderer({
   content,
+  headingIds,
   locale = "en",
   fallbackImageAlt = "Article illustration",
   insertBeforeHeading,
 }: {
   content: string;
+  headingIds?: string[];
   locale?: Locale;
   fallbackImageAlt?: string;
   insertBeforeHeading?: { id: string; content: ReactNode };
 }) {
   const data = readStoredArticleContent(content);
-  const usedHeadingIds = new Set<string>();
+  const ids = headingIds ?? articleHeadingIds(data.blocks);
 
   const rendered = data.blocks.map((block, index) => {
     const key = block.id || `${block.type}-${index}`;
@@ -70,7 +88,7 @@ export function RichContentRenderer({
       const table = readArticleTable(block.data.text);
       if (table) {
         return (
-          <div key={key} className={editorialStyles.tableWrap}>
+          <div key={key} className={editorialStyles.tableWrap} data-hint={editorial(locale)("scrollTable")}>
             <table>
               <thead><tr>{table.headings.map((cell, column) => (
                 <th key={column} scope="col" dangerouslySetInnerHTML={{ __html: inlineHtml(cell, locale) }} />
@@ -97,11 +115,7 @@ export function RichContentRenderer({
     if (block.type === "header") {
       const html = inlineHtml(block.data.text, locale);
       const level = Math.max(2, Math.min(4, Number(block.data.level) || 2));
-      const baseId = headingId(String(block.data.text ?? ""), index);
-      let id = baseId;
-      let suffix = 2;
-      while (usedHeadingIds.has(id)) id = `${baseId}-${suffix++}`;
-      usedHeadingIds.add(id);
+      const id = ids[index];
 
       if (level === 3) {
         return <h3 key={key} id={id} dangerouslySetInnerHTML={{ __html: html }} />;
@@ -182,7 +196,7 @@ export function RichContentRenderer({
                 data-left={alignLeft}
                 style={{ left: `${x}%`, top: `${y}%` }}
               >
-                {text}
+                {photoLabel(locale, text)}
               </span>
             ))}
           </div>
@@ -196,7 +210,7 @@ export function RichContentRenderer({
     return null;
   });
   if (!insertBeforeHeading) return rendered;
-  const index = data.blocks.findIndex((block, i) => block.type === "header" && headingId(String(block.data.text ?? ""), i) === insertBeforeHeading.id);
+  const index = ids.indexOf(insertBeforeHeading.id);
   const position = index < 0 ? rendered.length : index;
   return [...rendered.slice(0, position), <Fragment key="article-product-insertion">{insertBeforeHeading.content}</Fragment>, ...rendered.slice(position)];
 }
