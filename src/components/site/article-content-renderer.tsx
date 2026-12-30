@@ -40,11 +40,11 @@ export function articleHeadingIds(blocks: ReturnType<typeof readStoredArticleCon
 
 function inlineHtml(value: unknown, locale: Locale) {
   const html = sanitizeArticleInlineHtml(value);
-  if (locale === "en") return html;
   // The CMS stores both root-relative and absolute internal links in Editor.js text.
   const localized = html.replace(/(<a\b[^>]*?\shref=")([^"]+)"/g, (_, prefix: string, href: string) => {
     const path = href.startsWith(DEFAULT_SITE_URL + "/") ? href.slice(DEFAULT_SITE_URL.length) : href;
-    const target = localizedPath(locale, path);
+    // The backlit facade guide cites the old catalog for its panel and finish options.
+    const target = localizedPath(locale, path === "/products" ? "/capabilities/storefront-facades" : path);
     return prefix + (target === path ? href : target) + '"';
   });
   return locale === "ar" ? isolateTechnicalValues(localized) : localized;

@@ -199,8 +199,9 @@ export function MetalCaseStudyArticle({
               <nav className={styles.related} aria-label={t("related")}>
                 <p className={styles.eyebrow}>{t("related")}</p>
                 <ol>
+                  {/* Server-rendered keys appear in page scripts. Never append a list index to a URL. */}
                   {relatedLinks.map((link, index) => (
-                    <li key={`${link.href}-${index}`}>
+                    <li key={`related-reading-${index}`}>
                       <Link href={link.href} {...bodyLanguage}>
                         {link.label}
                         <ArrowUpRight size={13} aria-hidden="true" />

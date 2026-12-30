@@ -7,7 +7,23 @@ const nextConfig: NextConfig = {
   compress: true,
   allowedDevOrigins: ["127.0.0.1"],
   async redirects() {
+    // The old related-reading list serialized these URLs with a numeric key suffix.
+    // Only redirect observed combinations. Real slugs can also end in numbers.
+    const relatedLinkSuffixes: Record<string, number[]> = {
+      "/blog/luxury-metalwork-requirements-designers-owners": [1, 3],
+      "/blog/metalwork-assembly-fit-out-process-and-quality-control": [2, 3],
+      "/blog/metalwork-raw-material-screening-process-and-quality-control": [2],
+      "/blog/metalwork-welding-process-and-quality-control": [1, 2],
+      "/case-studies/backlit-fluted-metal-boutique-facade": [0],
+      "/case-studies/curved-fluted-escalator-atrium-cladding": [0],
+      "/case-studies/elliptical-curved-metal-entrance-pavilion": [0],
+      "/case-studies/helical-metal-feature-staircase": [1],
+      "/case-studies/murray-road-column-cladding": [0, 1],
+    };
     const redirects = [
+      ...Object.entries(relatedLinkSuffixes).flatMap(([destination, suffixes]) =>
+        suffixes.map((suffix) => ({ source: `${destination}-${suffix}`, destination, permanent: true })),
+      ),
       {
         source: "/case-studies/tiffany-boutique-backlit-facade",
         destination: "/case-studies/backlit-fluted-metal-boutique-facade",

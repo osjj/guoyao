@@ -2,6 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 import * as cheerio from "cheerio";
 import { getSiteUrl } from "../src/lib/site-url";
+import { unlocalizedPath } from "../src/i18n/routing";
 
 // Read-only HTTP checks. Run against the local production server before deploy,
 // then against the public origin after deploy; no database or GSC writes.
@@ -33,9 +34,11 @@ async function main() {
   const urls = sitemap("url > loc").toArray().map((element) => sitemap(element).text());
   check(sitemapResponse.status === 200, "sitemap.xml must return 200");
   check(urls.length >= 4 && urls.length === new Set(urls).size, "sitemap must contain unique public URLs");
+  const sitemapPaths = new Set(urls.map((url) => new URL(url).pathname));
   const links = new Set<string>();
   for (const url of urls) {
     const canonical = new URL(url);
+    const route = unlocalizedPath(canonical.pathname);
     check(canonical.origin === canonicalOrigin, `noncanonical sitemap URL: ${url}`);
     check(!/^\/(admin|api|products|guides)(\/|$)/.test(canonical.pathname), `private or retired sitemap URL: ${url}`);
     const response = await request(canonical.pathname);
@@ -44,13 +47,14 @@ async function main() {
     const title = $("title").text().trim();
     const description = $("meta[name='description']").attr("content")?.trim();
     const pageCanonical = $("link[rel='canonical']").attr("href");
+    const matchesCanonical = (value?: string) => !!value && URL.canParse(value) && new URL(value).href === canonical.href;
     check(response.status === 200, `${canonical.pathname}: expected 200, got ${response.status}`);
     check(!/noindex/i.test(pageRobots), `${canonical.pathname}: public page is noindex`);
     check(Boolean(title), `${canonical.pathname}: missing title`);
     check(Boolean(description), `${canonical.pathname}: missing description`);
     check($("h1").length === 1, `${canonical.pathname}: expected one H1`);
-    check($("link[rel='canonical']").length === 1 && pageCanonical === url, `${canonical.pathname}: canonical does not match sitemap`);
-    check($("meta[property='og:url']").attr("content") === url, `${canonical.pathname}: OG URL does not match canonical`);
+    check($("link[rel='canonical']").length === 1 && matchesCanonical(pageCanonical), `${canonical.pathname}: canonical does not match sitemap`);
+    check(matchesCanonical($("meta[property='og:url']").attr("content")), `${canonical.pathname}: OG URL does not match canonical`);
     const schemaTypes: string[] = [];
     $("script[type='application/ld+json']").each((_, script) => {
       try {
@@ -61,12 +65,19 @@ async function main() {
       } catch { findings.push(`${canonical.pathname}: invalid JSON-LD`); }
     });
     check(schemaTypes.includes("Organization") && schemaTypes.includes("WebSite"), `${canonical.pathname}: missing site schema`);
-    if (/^\/(blog|case-studies)\/.+/.test(canonical.pathname)) {
+    if (/^\/(blog|case-studies)\/.+/.test(route)) {
       check(schemaTypes.includes("Article") && schemaTypes.includes("BreadcrumbList"), `${canonical.pathname}: missing article/breadcrumb schema`);
     }
-    if (canonical.pathname.startsWith("/case-studies/")) {
-      const invalidGalleryUrl = $("script").text().match(/https:\/\/media\.guoyaometal\.com\/case-studies\/[^\s"\\<>]+\.(?:avif|gif|jpe?g|png|webp)-\d+(?=[\s"\\<>]|$)/i)?.[0];
+    if (route.startsWith("/case-studies/")) {
+      const scripts = $("script").text();
+      const invalidGalleryUrl = scripts.match(/https:\/\/media\.guoyaometal\.com\/case-studies\/[^\s"\\<>]+\.(?:avif|gif|jpe?g|png|webp)-\d+(?=[\s"\\<>]|$)/i)?.[0];
       check(!invalidGalleryUrl, `${canonical.pathname}: malformed gallery image URL in page scripts: ${invalidGalleryUrl}`);
+      // Serialized React keys can expose phantom URLs even when every anchor is correct.
+      const paths = scripts.match(/\/(?:blog|case-studies)\/[\w-]+-\d+(?=[\s"\\<>]|$)/g) ?? [];
+      for (const path of new Set(paths)) {
+        if (sitemapPaths.has(path) || !sitemapPaths.has(path.replace(/-\d+$/, ""))) continue;
+        findings.push(`${canonical.pathname}: malformed related link in page scripts: ${path}`);
+      }
     }
     $("a[href]").each((_, element) => {
       const href = $(element).attr("href")!;
@@ -78,7 +89,6 @@ async function main() {
     pages.push({ path: canonical.pathname, status: response.status, title, description, canonical: pageCanonical, h1: $("h1").text().trim(), schemaTypes });
   }
 
-  const sitemapPaths = new Set(urls.map((url) => new URL(url).pathname));
   for (const path of links) {
     if (sitemapPaths.has(path)) continue;
     const response = await request(path);
