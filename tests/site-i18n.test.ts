@@ -5,6 +5,7 @@ import { BRIEF_CHECKLIST } from "../src/data/homepage-redesign-data";
 import { commonText } from "../src/i18n/common";
 import { getHomeMessages } from "../src/i18n/home";
 import { localizedCapability } from "../src/i18n/capabilities";
+import { localizedArticleHref } from "../src/i18n/editorial";
 import { localizeEditorial } from "../src/i18n/editorial-content";
 import { inquiryError, localizedInquiryMessage } from "../src/i18n/inquiry";
 import { languageAlternates, localizedPath, locales, translatedLocales, unlocalizedPath } from "../src/i18n/routing";
@@ -27,6 +28,20 @@ test("switching languages preserves deep links, anchors and search without dupli
   for (const href of ["/admin/login", "/api/inquiries", "/images/metal.webp", "/_next/image?url=foo", "#top", "/framing", "//example.org/blog", "mailto:sales@example.org", "https://example.org/"]) {
     assert.equal(localizedPath("es", href), href);
   }
+});
+
+test("article guide index links go directly to the current language's blog", () => {
+  for (const locale of locales) {
+    const blog = locale === "en" ? "/blog" : `/${locale}/blog`;
+    assert.equal(localizedArticleHref(locale, "/guides"), blog);
+    assert.equal(localizedArticleHref(locale, "https://www.guoyaometal.com/guides/?a=1&amp;b=2#led"), blog + "?a=1&amp;b=2#led");
+    assert.equal(localizedArticleHref(locale, "/es/guides#topics"), blog + "#topics");
+  }
+  for (const href of ["/guides/old-guide", "/guides-extra", "https://example.org/guides", "//example.org/guides", "/images/guides"]) {
+    assert.equal(localizedArticleHref("pt", href), href);
+  }
+  assert.equal(localizedArticleHref("pt", "/products"), "/pt/capabilities/storefront-facades");
+  assert.equal(localizedArticleHref("ar", "https://www.guoyaometal.com/blog/article#led"), "/ar/blog/article#led");
 });
 
 test("each translation has a self canonical and the same hreflang alternatives", () => {

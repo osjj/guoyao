@@ -1,4 +1,16 @@
-import type { Locale } from "./routing";
+import { DEFAULT_SITE_URL } from "../lib/site-identity";
+import { localizedPath, unlocalizedPath, type Locale } from "./routing";
+
+// Editor.js stores both root-relative links and absolute links to the public site.
+export function localizedArticleHref(locale: Locale, href: string) {
+  const path = href.startsWith(DEFAULT_SITE_URL + "/") ? href.slice(DEFAULT_SITE_URL.length) : href;
+  const guideIndex = unlocalizedPath(path).match(/^\/guides\/?([?#].*)?$/);
+  if (guideIndex) return localizedPath(locale, "/blog" + (guideIndex[1] ?? ""));
+
+  // The backlit facade guide cites the old catalog for its panel and finish options.
+  const target = localizedPath(locale, path === "/products" ? "/capabilities/storefront-facades" : path);
+  return target === path ? href : target;
+}
 
 const columns = { en: 0, fr: 1, es: 2, ar: 3, pt: 4 } as const;
 type Translation = [en: string, fr: string, es: string, ar: string, pt: string];

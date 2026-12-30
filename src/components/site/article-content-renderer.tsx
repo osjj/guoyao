@@ -1,9 +1,8 @@
 import { Fragment, type JSX, type ReactNode } from "react";
 import Image from "next/image";
-import { localizedPath, type Locale } from "@/i18n/routing";
+import type { Locale } from "@/i18n/routing";
 import { isolateTechnicalValues } from "@/i18n/technical-values";
-import { editorial } from "@/i18n/editorial";
-import { DEFAULT_SITE_URL } from "@/lib/site-identity";
+import { editorial, localizedArticleHref } from "@/i18n/editorial";
 import {
   plainTextFromEditorHtml,
   readStoredArticleContent,
@@ -40,12 +39,8 @@ export function articleHeadingIds(blocks: ReturnType<typeof readStoredArticleCon
 
 function inlineHtml(value: unknown, locale: Locale) {
   const html = sanitizeArticleInlineHtml(value);
-  // The CMS stores both root-relative and absolute internal links in Editor.js text.
   const localized = html.replace(/(<a\b[^>]*?\shref=")([^"]+)"/g, (_, prefix: string, href: string) => {
-    const path = href.startsWith(DEFAULT_SITE_URL + "/") ? href.slice(DEFAULT_SITE_URL.length) : href;
-    // The backlit facade guide cites the old catalog for its panel and finish options.
-    const target = localizedPath(locale, path === "/products" ? "/capabilities/storefront-facades" : path);
-    return prefix + (target === path ? href : target) + '"';
+    return prefix + localizedArticleHref(locale, href) + '"';
   });
   return locale === "ar" ? isolateTechnicalValues(localized) : localized;
 }

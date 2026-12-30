@@ -83,7 +83,9 @@ async function main() {
       const href = $(element).attr("href")!;
       try {
         const link = new URL(href, url);
-        if (link.origin === canonicalOrigin && !/^\/(admin|api|cdn-cgi)(\/|$)/.test(link.pathname)) links.add(`${link.pathname}${link.search}`);
+        if (link.origin !== canonicalOrigin || /^\/(admin|api|cdn-cgi)(\/|$)/.test(link.pathname)) return;
+        check(!/^\/guides\/?$/.test(unlocalizedPath(link.pathname)), `${canonical.pathname}: retired guide index link ${href}`);
+        links.add(`${link.pathname}${link.search}`);
       } catch { findings.push(`${canonical.pathname}: invalid link ${href}`); }
     });
     pages.push({ path: canonical.pathname, status: response.status, title, description, canonical: pageCanonical, h1: $("h1").text().trim(), schemaTypes });
