@@ -1,6 +1,8 @@
 import type { EditorialKind } from "@/lib/editorial-seo";
 import type { Locale } from "@/i18n/routing";
 import { SALES_WHATSAPP } from "@/lib/inquiries";
+import { capabilityPath } from "./capabilities";
+import { SPECIALIZED_SLUGS } from "./commercial-paths";
 
 export type EditorialCommercialCtaConfig = {
   eyebrow: string;
@@ -28,9 +30,9 @@ const topPageCtas: Record<string, CustomPageCta> = {
   "blog/escalator-cladding-soffit-metal-panels-design-fabrication-guide": {
     heading: "Planning an escalator cladding or curved soffit package?",
     description:
-      "Send your truss clearances, elevation drawings or finish references for a free 48-hour DFM feasibility review, or order brushed, fluted and PVD finish samples before tender.",
-    capabilityHref: "/capabilities/curved-architectural-cladding",
-    capabilityLabel: "Curved Cladding Capabilities",
+      "Send your truss clearances, elevation drawings or finish references for a free DFM review, or request brushed, fluted and PVD finish samples before tender.",
+    capabilityHref: capabilityPath(SPECIALIZED_SLUGS.escalator),
+    capabilityLabel: "Escalator Cladding & Soffits",
     whatsappPrompt: "Hi Guoyao Metal, I'm reading your Escalator Cladding & Soffit Guide and would like a free DFM review or finish samples.",
     inquirySubject: "Escalator Cladding & Soffit Panels",
   },
@@ -38,8 +40,8 @@ const topPageCtas: Record<string, CustomPageCta> = {
     heading: "Need double-curved fluted escalator casings with 1:1 trial-fit?",
     description:
       "Share your atrium escalator layout for a free DFM & panelization check, or request champagne-bronze fluted and PVD stainless finish coupons from our Guangzhou workshop.",
-    capabilityHref: "/capabilities/curved-architectural-cladding",
-    capabilityLabel: "Curved Cladding Capabilities",
+    capabilityHref: capabilityPath(SPECIALIZED_SLUGS.escalator),
+    capabilityLabel: "Escalator Cladding & Soffits",
     whatsappPrompt: "Hi Guoyao Metal, I saw your Fluted Escalator Cladding case study and would like to discuss DFM review or finish samples.",
     inquirySubject: "Double-Curved Fluted Escalator Cladding",
   },
@@ -47,8 +49,8 @@ const topPageCtas: Record<string, CustomPageCta> = {
     heading: "Specifying crisp V-grooved stainless steel panels?",
     description:
       "Send storefront, elevator portal or hotel column details for a free DFM bend-allowance & seam review, or request V-grooved 304/316L and PVD finish samples.",
-    capabilityHref: "/capabilities/storefront-facades",
-    capabilityLabel: "Storefront & Facade Capabilities",
+    capabilityHref: capabilityPath(SPECIALIZED_SLUGS.columns),
+    capabilityLabel: "Column Covers & Elevator Portals",
     whatsappPrompt: "Hi Guoyao Metal, I'm reading your V-Grooving Stainless Steel Guide and would like a DFM check or finish samples.",
     inquirySubject: "V-Grooved Stainless Steel Panels",
   },
@@ -74,14 +76,14 @@ const topPageCtas: Record<string, CustomPageCta> = {
     heading: "Planning double-curved stainless steel column covers?",
     description:
       "Send column survey dimensions or elevation sections for a free DFM panel-split & 1:1 trial-fit review, or request directional satin 304/316L finish coupons.",
-    capabilityHref: "/capabilities/curved-architectural-cladding",
-    capabilityLabel: "Curved Cladding Capabilities",
+    capabilityHref: capabilityPath(SPECIALIZED_SLUGS.columns),
+    capabilityLabel: "Column Covers & Elevator Portals",
     whatsappPrompt: "Hi Guoyao Metal, I viewed your Murray Road Column Cladding case study and would like a free DFM review or finish samples.",
     inquirySubject: "Double-Curved Stainless Steel Column Cladding",
   },
 };
 
-const localizedCopy: Record<Locale, {
+export const commercialLabels: Record<Locale, {
   eyebrow: string;
   defaultHeading: string;
   defaultDescription: string;
@@ -148,7 +150,7 @@ export function getEditorialCommercialCta(
   title: string,
   locale: Locale = "en",
 ): EditorialCommercialCtaConfig {
-  const copy = localizedCopy[locale];
+  const copy = commercialLabels[locale];
   const custom = topPageCtas[`${kind}/${slug}`];
   const prompt = custom?.whatsappPrompt ?? `Hi Guoyao Metal, I'm reading "${title}" and would like a free DFM review or finish samples.`;
 

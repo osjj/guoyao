@@ -102,6 +102,33 @@ test("attributes leads and contacts to known capability pages", () => {
   ]));
 });
 
+test("attributes commercial leads and contact clicks in all five languages without sending personal data", () => {
+  const slugs = [
+    "escalator-cladding-soffit-fabrication",
+    "hotel-column-covers-elevator-portals",
+    "custom-brass-reception-desks-bar-cladding",
+  ];
+  for (const prefix of ["", "/fr", "/es", "/ar", "/pt"]) {
+    for (const slug of ["samples", ...slugs]) {
+      const { analytics, events } = recorder();
+      const path = slug === "samples" ? "/samples" : `/capabilities/${slug}`;
+      const sourcePath = `${prefix}${path}/?email=private@example.com#name=Buyer`;
+      const expected = slug === "samples"
+        ? { page_type: "samples" }
+        : { page_type: "capability", capability_slug: slug };
+
+      analytics.trackSavedInquiry({ ...saved, sourcePath, result: { success: true, message: "Private project" } });
+      analytics.trackContactClick({ sourcePath, href: "https://wa.me/8618825913441?text=Private%20project", location: "editorial_cta" });
+      analytics.trackContactClick({ sourcePath, href: "mailto:sales@guoyaometal.com?body=Private%20project", location: "inquiry_form" });
+      assert.deepEqual(events, [
+        { name: "generate_lead", parameters: { form_id: "project_inquiry", ...expected } },
+        { name: "contact_whatsapp", parameters: { ...expected, contact_location: "editorial_cta" } },
+        { name: "contact_email", parameters: { ...expected, contact_location: "inquiry_form" } },
+      ], sourcePath);
+    }
+  }
+});
+
 test("uses a fixed classification for the capability overview and unknown capability paths", () => {
   const { analytics, events } = recorder();
   for (const sourcePath of ["/capabilities", "/capabilities/customer@example.com"]) {

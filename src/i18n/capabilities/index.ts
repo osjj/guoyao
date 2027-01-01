@@ -1,4 +1,5 @@
 import {
+  CAPABILITIES,
   CAPABILITIES_OVERVIEW,
   type CapabilityPageData,
   type CapabilityPhoto,
@@ -66,6 +67,24 @@ export type CapabilityTranslation = {
 
 const translations: Record<TranslatedLocale, CapabilityTranslation> = { ar, es, fr, pt };
 
+function photoKey(image: CapabilityPhoto) {
+  return image.src.slice(image.src.lastIndexOf("/") + 1, -".webp".length);
+}
+
+// Sample and specialist pages use the same approved photographs and translated captions.
+const photographs = new Map(CAPABILITIES.flatMap(({ slug, workshopProofGallery }) =>
+  workshopProofGallery.flatMap(({ photos }) => photos.map((image) => [photoKey(image), { slug, image }] as const)),
+));
+
+export function capabilityPhoto(locale: Locale, key: string): CapabilityPhoto {
+  const entry = photographs.get(key);
+  if (!entry) throw new Error(`Unknown capability photo: ${key}`);
+  const { image, slug } = entry;
+  if (locale === "en") return image;
+  const [alt, caption] = translations[locale].services[slug].photos[key];
+  return { ...image, alt, caption };
+}
+
 export function capabilityLabels(locale: Locale) {
   return locale === "en" ? en : translations[locale].ui;
 }
@@ -83,8 +102,7 @@ export function localizedCapability(locale: Locale, source: CapabilityPageData):
   const { highlights, questions, groups, photos, ...copy } = services[source.slug];
 
   function photo(image: CapabilityPhoto) {
-    const key = image.src.slice(image.src.lastIndexOf("/") + 1, -".webp".length);
-    const [alt, caption] = photos[key] ?? [image.alt, image.caption];
+    const [alt, caption] = photos[photoKey(image)] ?? [image.alt, image.caption];
     return { ...image, alt, caption };
   }
 

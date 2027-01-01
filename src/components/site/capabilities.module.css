@@ -224,6 +224,15 @@
 .page:not(:lang(en)) .hero h1 { max-width: 100%; font-size: clamp(2.05rem, 4.4vw, 4.5rem); hyphens: auto; }
 .page:not(:lang(en)) .section { overflow-wrap: anywhere; }
 
+@media (min-width: 801px) {
+  .hero[data-specialized] { padding-block: clamp(40px, 4.5vw, 70px); }
+  .hero[data-specialized] h1 { font-size: clamp(2.45rem, 4.4vw, 4.25rem); max-width: 100%; }
+}
+
+@media (min-width: 951px) {
+  .gallery[data-pairs] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 950px) {
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .galleryInquiry { grid-column: 1 / -1; padding: 22px 0 0; border-inline-start: 0; border-top: 1px solid var(--line-strong); }

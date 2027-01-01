@@ -1,5 +1,6 @@
 import { unlocalizedPath } from "../i18n/routing";
-import { CAPABILITIES_PATH, CAPABILITY_LINKS } from "@/data/capabilities";
+import { CAPABILITIES_PATH, CAPABILITY_LINKS, capabilityPath } from "@/data/capabilities";
+import { SAMPLES_PATH, SPECIALIZED_SLUGS } from "@/data/commercial-paths";
 import { isTrackableAnalyticsLocation } from "./analytics-guard";
 import { DEFAULT_SITE_URL, SALES_EMAIL, SALES_WHATSAPP_CONTACTS } from "./site-identity";
 
@@ -9,10 +10,15 @@ type AnalyticsSender = (name: InquiryAnalyticsEvent, parameters: InquiryAnalytic
 
 const contactLocations = new Set(["floating_rail", "header_bar", "editorial_cta", "inquiry_form", "footer", "page_content"]);
 const whatsappDestinations = new Set(SALES_WHATSAPP_CONTACTS.map(({ href }) => href));
+const capabilityLinks = [
+  ...CAPABILITY_LINKS,
+  ...Object.values(SPECIALIZED_SLUGS).map((slug) => ({ slug, href: capabilityPath(slug) })),
+];
 
 function pageType(path: string): string {
   if (path === "/") return "home";
   if (path === CAPABILITIES_PATH) return "capabilities";
+  if (path === SAMPLES_PATH) return "samples";
   if (path === "/case-studies") return "projects";
   if (path.startsWith("/case-studies/")) return "project";
   if (path === "/blog") return "blog";
@@ -24,7 +30,7 @@ function pageType(path: string): string {
 
 function pageAttribution(sourcePath: string): InquiryAnalyticsParameters {
   const path = unlocalizedPath(sourcePath.split(/[?#]/, 1)[0].replace(/\/$/, "") || "/");
-  const capability = CAPABILITY_LINKS.find(({ href }) => href === path);
+  const capability = capabilityLinks.find(({ href }) => href === path);
   return capability
     ? { page_type: "capability", capability_slug: capability.slug }
     : { page_type: pageType(path) };

@@ -4,6 +4,9 @@ import type { Locale } from "@/i18n/routing";
 import { capabilityLabels, type capabilityOverview } from "@/i18n/capabilities";
 import { ArrowUpRight } from "lucide-react";
 import { type CapabilityPageData, capabilityPath } from "@/data/capabilities";
+import { SAMPLES_PATH } from "@/data/commercial-paths";
+import { SPECIALIZED_CAPABILITIES, localizedCapabilityPage } from "@/data/specialized-capabilities";
+import { commonText } from "@/i18n/common";
 import { InquiryButton } from "./inquiry-contact";
 import alloy from "./alloy-subpages.module.css";
 import styles from "./capabilities.module.css";
@@ -63,6 +66,20 @@ export function CapabilitiesIndex({ locale, overview, capabilities }: {
             </Link>
           ))}
         </div>
+      </section>
+
+      <section className={`${styles.wrap} ${styles.section} ${styles.engineering}`} aria-labelledby="specialized-packages">
+        <h2 id="specialized-packages">{commonText(locale, "Focused Fabrication Packages & Finish Samples")}</h2>
+        <ul className={styles.articleLinks}>
+          {SPECIALIZED_CAPABILITIES.map((source) => (
+            <li key={source.slug}>
+              <Link href={capabilityPath(source.slug)}>
+                {localizedCapabilityPage(locale, source).navTitle} <ArrowUpRight size={17} aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
+          <li><Link href={SAMPLES_PATH}>{commonText(locale, "Finish samples")} <ArrowUpRight size={17} aria-hidden="true" /></Link></li>
+        </ul>
       </section>
 
       <section className={`${styles.wrap} ${styles.section}`} aria-labelledby="choose-a-finish">

@@ -1,0 +1,40 @@
+import type { SampleCopy } from "./types";
+
+export const pt: SampleCopy = {
+  seoTitle: "Amostras de acabamentos metálicos para arquitetura",
+  seoDescription: "Solicite amostras de aço inox escovado ou PVD em tom de latão. Compare acabamentos canelados, martelados e acetinados sob a iluminação do projeto.",
+  eyebrow: "Amostras físicas para aprovação no projeto",
+  h1: "Amostras de acabamentos metálicos para arquitetura",
+  lead: "Escolha os acabamentos que deseja comparar com a pedra, o vidro ou a marcenaria do projeto. Arquitetos, designers de interiores e empreiteiros podem solicitar uma caixa de amostras personalizada ou enviar um desenho de detalhe para análise gratuita.",
+  heroCaption: "As fotos da fábrica mostram como a luz incide sobre cada superfície. Para aprovar a cor, use uma amostra física.",
+  matrixTitle: "Compare sete acabamentos metálicos",
+  applicationLabel: "Onde usar",
+  checkLabel: "O que conferir",
+  swatches: {
+    satin: ["Aço inox acetinado com escovamento linear fino", "Os traços finos em uma única direção suavizam os reflexos na chapa de inox.", "Colunas de saguões e batentes de elevadores", "Coloque duas peças na vertical. Sob luz rasante, confira se o sentido do escovamento se mantém dos dois lados da junta."],
+    champagne: ["Metal canelado em tom bronze champanhe", "A chapa conformada tem acabamento metálico de tom quente. As nervuras criam faixas alternadas de luz e sombra.", "Forros e pontas curvas de escadas rolantes", "Especifique o metal de base. Observe um trecho curvo por baixo e compare o topo de uma nervura com o fundo de uma canelura."],
+    hammered: ["Latão martelado à mão", "As marcas sobrepostas do martelo fragmentam os reflexos na face de latão.", "Frentes de balcões de bar e molduras de vitrines envidraçadas", "Peça um canto em meia-esquadria para ver onde a textura termina e se a borda do corte fica aparente."],
+    fluted: ["Latão canelado em tom champanhe", "As nervuras verticais do revestimento de latão refletem uma faixa estreita de luz a cada mudança de direção.", "Balcões curvos de recepção e atendimento", "Confira se o espaçamento das nervuras se mantém na curva e examine a última canelura junto à abertura."],
+    bronze: ["Bronze arquitetônico acetinado", "Um tom de bronze discreto sobre o metal especificado para a estrutura. Confirme a liga ou o revestimento ao avaliar a amostra.", "Vitrines e estruturas de prateleiras atrás do bar", "Observe a amostra ao lado do vidro com as luzes da vitrine acesas e apagadas."],
+    silver: ["Aço arquitetônico escovado em tom prateado", "O escovamento fino confere à superfície do aço um brilho frio e difuso.", "Ilhas de exposição e rodapés recuados", "Confira o reflexo na junta da base tanto em pé quanto sentado."],
+    handrail: ["Corrimão curvo de aço inox escovado", "As marcas de escovamento acompanham o perfil de inox conformado até o retorno do corrimão.", "Escadas de destaque e guarda-corpos curvos", "Gire um pequeno trecho curvo na mão para conferir o sentido do escovamento na emenda e na voluta da ponta."],
+  },
+  checksTitle: "Da amostra à aprovação do lote",
+  checks: [
+    ["Reproduza a iluminação do ambiente", "Compare as amostras à luz do dia e sob a temperatura de cor prevista no projeto. Coloque ao lado delas os materiais que ficarão junto ao metal."],
+    ["Compare uma amostra plana e outra conformada", "Peça uma peça plana e outra com dobra, retorno ou canto. Marque a face aparente e o sentido do escovamento nas duas."],
+    ["Guarde uma amostra de referência assinada", "Identifique na etiqueta o substrato, a textura, o tratamento de proteção e a revisão. Mantenha amostras equivalentes na obra e na fábrica."],
+    ["Planeje os lotes de revestimento PVD", "Sempre que possível, agrupe os painéis vizinhos no mesmo ciclo de deposição. Guarde uma amostra testemunha de cada ciclo e compare-a com a referência assinada antes de liberar o lote."],
+  ],
+  selectionTitle: "Escolha os acabamentos para sua caixa",
+  selectionHint: "Selecione quantos quiser ou deixe a seleção em branco para receber orientação. Você pode editar o pedido antes de enviar.",
+  inquiryProductName: "Acabamentos metálicos para arquitetura",
+  whatsappPrompt: "Olá, equipe da Guoyao Metal! Podem me ajudar a montar uma caixa de amostras de acabamentos para o meu projeto?",
+  questions: [
+    ["É possível reproduzir a cor do projeto ou a amostra do designer?", "Envie o código do acabamento e uma foto dos materiais vizinhos. Se a correspondência de cor for essencial, combine conosco o envio de uma referência física e a escolha do substrato e da textura para o teste."],
+    ["Como são definidos os custos das amostras e do envio?", "Informe a cidade e o CEP de destino. Antes do envio, confirmaremos quais peças estão disponíveis, quais precisam de conformação ou revestimento e os custos de preparação e frete."],
+    ["Posso enviar desenhos para análise junto com o pedido de amostras?", "Escolha a análise gratuita de viabilidade de fabricação (DFM) ou solicite a análise na mensagem do pedido. Envie por e-mail um PDF com anotações ou um detalhe em CAD com o mesmo nome de projeto. Assim podemos avaliar a dobra, a junta ou o raio em função do acabamento escolhido."],
+    ["Como controlar a cor das peças produzidas em relação à amostra?", "Defina uma amostra padrão assinada e a iluminação de referência. Compare as amostras de cada lote de acabamento com esse padrão e confira as peças vizinhas lado a lado antes de embalar."],
+    ["Devo pedir latão ou acabamento PVD em tom de latão?", "Compare as duas opções lado a lado. O latão sem selante desenvolve pátina com o manuseio. Se quiser um tom mais uniforme, peça uma amostra de PVD em tom de latão sobre inox escovado. Teste o método de limpeza nas duas superfícies."],
+  ],
+};

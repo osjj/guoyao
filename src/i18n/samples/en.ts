@@ -1,0 +1,40 @@
+import type { SampleCopy } from "./types";
+
+export const en: SampleCopy = {
+  seoTitle: "Architectural Metal Finish Samples | Brass & Stainless Steel",
+  seoDescription: "Request a brushed stainless steel sample box or PVD brass finish samples. Compare fluted, hammered and satin surfaces under your project lighting.",
+  eyebrow: "Physical samples for project approval",
+  h1: "Architectural metal finish samples",
+  lead: "Choose the finishes you want to see beside your stone, glass or joinery. Architects, interior designers and contractors can request a project sample box or send a detail for a free drawing review.",
+  heroCaption: "Workshop details show how the surface catches light. Use a physical sample for colour approval.",
+  matrixTitle: "Compare seven metal finishes",
+  applicationLabel: "Where to use it",
+  checkLabel: "What to check",
+  swatches: {
+    satin: ["Directional satin / hairline stainless steel", "A fine linear grain softens reflections across a stainless sheet.", "Lobby columns and elevator jambs", "Place two pieces upright. Follow the grain across the seam in grazing light."],
+    champagne: ["Champagne-bronze fluted metal", "Formed sheet with a warm metallic finish. The ribs alternate between light and shade.", "Escalator soffits and curved end pods", "Specify the base metal. Compare a crest and a valley on a curved section from below."],
+    hammered: ["Hand-hammered brass", "Overlapping impressions break up reflections on a brass face.", "Bar fronts and glazed display surrounds", "Ask for a mitred corner to see where the texture stops and whether the cut edge shows."],
+    fluted: ["Fluted champagne brass", "Repeated vertical ribs give the brass facing a narrow band of light at each turn.", "Curved reception desks and service counters", "Match the rib spacing around the return and review the last flute at the opening."],
+    bronze: ["Satin architectural bronze", "A muted bronze tone over the specified frame metal. Confirm the alloy or coating with the sample.", "Vitrines and back-bar frames", "View the sample beside glass with the display lights on and off."],
+    silver: ["Brushed silver architectural steel", "A fine brush gives the steel face a cool, diffuse sheen.", "Display islands and recessed plinths", "Check the reflection at the base joint from both standing and seated positions."],
+    handrail: ["Brushed curved stainless handrail", "The brush marks follow a formed stainless profile into the handrail return.", "Feature stairs and curved balustrades", "Turn a short curved piece in your hand to inspect the grain over the splice and end scroll."],
+  },
+  checksTitle: "From sample to approved batch",
+  checks: [
+    ["Recreate the site lighting", "Compare the samples in daylight and at the specified colour temperature. Place the actual adjoining materials alongside them."],
+    ["Pair flat and formed samples", "Ask for a flat piece and a bend, return or corner. Mark the viewing side and grain direction on both."],
+    ["Keep a signed reference", "Label the approved sample with the substrate, texture, protective treatment and revision. Keep matching references on site and in the workshop."],
+    ["Agree the PVD batch plan", "Group adjacent panels in the same coating run where feasible. Retain a witness coupon from each run and compare it with the signed reference before release."],
+  ],
+  selectionTitle: "Choose finishes for your box",
+  selectionHint: "Select as many as you need, or leave the choice open for advice. You can edit the request before sending.",
+  inquiryProductName: "Architectural metal finishes",
+  whatsappPrompt: "Hello Guoyao Metal, could you help me put together a finish sample box for my project?",
+  questions: [
+    ["Can you match a project colour or a designer’s sample?", "Send a finish code and a photo of the adjoining materials. If the match is critical, arrange to share a physical reference and agree which substrate and surface texture to trial."],
+    ["How are sample costs and shipping arranged?", "Include the destination city and postcode. We’ll confirm which pieces are available, which need forming or coating, and the preparation and courier charges before dispatch."],
+    ["Can I submit drawings for review at the same time?", "Choose the free DFM review or mention it in the sample request. Email a marked PDF or CAD detail with the same project name so the team can check the fold, seam or radius against your selection."],
+    ["How do we control colour between samples and production?", "Agree on a signed master and the lighting for comparison. Review coupons from each finish batch against the master and check neighbouring pieces together before packing."],
+    ["Should I request brass or a brass-coloured PVD finish?", "Compare the two side by side. Unsealed brass develops a patina with handling. For a more consistent tone, sample brass-coloured PVD on brushed stainless and test your cleaning method on both."],
+  ],
+};

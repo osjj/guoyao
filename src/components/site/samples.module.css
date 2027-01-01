@@ -1,0 +1,84 @@
+.triptych {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  grid-template-rows: minmax(0, 1fr);
+  gap: clamp(4px, .55vw, 9px);
+  aspect-ratio: 1.24;
+}
+
+figure .triptych img {
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+.matrix, .chips {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.matrix li {
+  display: grid;
+  grid-template-columns: minmax(140px, .8fr) 1.25fr .85fr 1.15fr;
+  align-items: center;
+  gap: clamp(16px, 2.5vw, 40px);
+  padding-block: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.matrix img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.6;
+  object-fit: cover;
+}
+
+.matrix p { margin: 6px 0 0; font-size: .96rem; }
+.matrix span { color: var(--gold-bright); font-size: .87rem; font-weight: 600; }
+.matrix .choice { font-size: 1.12rem; line-height: 1.35; }
+
+.choice {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--silver);
+}
+
+.choice input {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  align-self: center;
+  margin: 0;
+  accent-color: var(--gold);
+  color-scheme: dark;
+  cursor: pointer;
+}
+
+.choice:hover, .choice:has(:checked) { color: var(--gold-bright); }
+section.request h2 { margin-bottom: 12px; }
+.request p { max-width: 72ch; margin: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-block: 24px 30px; }
+.chips .choice { font-size: .94rem; min-height: 44px; padding: 10px 16px; border: 1px solid var(--line-strong); border-radius: 24px; }
+.chips .choice:is(:hover, :has(:checked)) { border-color: var(--gold); background: rgb(240 182 112 / 9%); }
+
+@media (max-width: 950px) {
+  .matrix li { grid-template-columns: .8fr 1fr 1fr; align-items: start; }
+  .matrix li > a { grid-row: span 2; align-self: center; }
+  .matrix li > div:first-of-type { grid-column: span 2; }
+  .matrix img { aspect-ratio: 1; }
+}
+
+@media (max-width: 650px) {
+  .matrix li { grid-template-columns: 1fr; gap: 12px; padding-block: 24px; }
+  .matrix li > a, .matrix li > div:first-of-type { grid-area: auto; }
+  .matrix img { aspect-ratio: 2; }
+  .matrix p { margin-top: 2px; }
+  .matrix .choice { align-items: center; min-height: 44px; }
+  .chips .choice { align-items: center; }
+}

@@ -1,0 +1,40 @@
+import type { SampleCopy } from "./types";
+
+export const es: SampleCopy = {
+  seoTitle: "Muestras de acabados metálicos para arquitectura",
+  seoDescription: "Solicite muestras de acero inoxidable cepillado o PVD en tono latón. Compare acabados estriados, martillados y satinados con la iluminación de su obra.",
+  eyebrow: "Muestras físicas para la aprobación del proyecto",
+  h1: "Muestras de acabados metálicos para arquitectura",
+  lead: "Elija los acabados que quiera comparar con la piedra, el vidrio o la carpintería de su proyecto. Arquitectos, interioristas y contratistas pueden solicitar una caja de muestras a medida o enviar un plano de detalle para una revisión gratuita.",
+  heroCaption: "Las fotos del taller muestran cómo se refleja la luz en cada superficie. Para aprobar el color, utilice una muestra física.",
+  matrixTitle: "Compare siete acabados metálicos",
+  applicationLabel: "Dónde utilizarlo",
+  checkLabel: "Qué comprobar",
+  swatches: {
+    satin: ["Acero inoxidable satinado con grano lineal fino", "Las finas líneas del cepillado en una sola dirección suavizan los reflejos en la chapa de acero inoxidable.", "Columnas de vestíbulos y jambas de ascensores", "Coloque dos piezas en vertical. Con luz rasante, compruebe la continuidad del grano a ambos lados de la junta."],
+    champagne: ["Metal estriado en tono bronce champán", "La chapa conformada tiene un acabado metálico cálido. Los nervios alternan franjas de luz y sombra.", "Intradós y remates curvos de escaleras mecánicas", "Especifique el metal base. Observe desde abajo una sección curva y compare la cresta de un nervio con el fondo de una estría."],
+    hammered: ["Latón martillado a mano", "Las marcas superpuestas del martillo fragmentan los reflejos en la superficie del latón.", "Frentes de barra y marcos de vitrinas acristaladas", "Pida una esquina a inglete para ver dónde termina la textura y si queda a la vista el canto de corte."],
+    fluted: ["Latón estriado en tono champán", "En cada cambio de dirección, los nervios verticales del revestimiento de latón reflejan una fina franja de luz.", "Mostradores curvos de recepción y de atención al público", "Compruebe que la separación entre nervios se mantiene al doblar la esquina y revise la última estría junto a la abertura."],
+    bronze: ["Bronce arquitectónico satinado", "Un tono bronce suave sobre el metal especificado para el marco. Confirme la aleación o el recubrimiento al revisar la muestra.", "Vitrinas y estructuras de estanterías tras la barra", "Observe la muestra junto al vidrio con la iluminación de la vitrina encendida y apagada."],
+    silver: ["Acero arquitectónico cepillado en tono plata", "El cepillado fino da al acero un brillo frío y difuso.", "Islas de exposición y zócalos retranqueados", "Compruebe el reflejo en la junta del zócalo tanto de pie como sentado."],
+    handrail: ["Pasamanos curvo de acero inoxidable cepillado", "El cepillado sigue el perfil de acero inoxidable conformado hasta el retorno del pasamanos.", "Escaleras singulares y barandillas curvas", "Gire en la mano un tramo curvo corto para examinar la continuidad del grano en el empalme y en la voluta del extremo."],
+  },
+  checksTitle: "De la muestra a la aprobación del lote",
+  checks: [
+    ["Reproduzca la iluminación de la obra", "Compare las muestras con luz natural y a la temperatura de color especificada. Coloque junto a ellas los materiales que irán en contacto con el metal."],
+    ["Compare una muestra plana con otra conformada", "Pida una pieza plana y otra con un pliegue, un retorno o una esquina. Marque la cara vista y la dirección del grano en ambas."],
+    ["Conserve una muestra de referencia firmada", "Anote en la etiqueta el material base, la textura, el tratamiento protector y la revisión. Guarde muestras de referencia equivalentes en obra y en el taller."],
+    ["Acuerde cómo agrupar los lotes de PVD", "Siempre que sea posible, recubra los paneles contiguos en el mismo ciclo. Conserve una probeta testigo de cada ciclo y compárela con la referencia firmada antes de aprobar el lote."],
+  ],
+  selectionTitle: "Elija los acabados para su caja",
+  selectionHint: "Seleccione tantos como necesite. Si prefiere que le asesoremos, puede dejar la selección en blanco. Podrá editar la solicitud antes de enviarla.",
+  inquiryProductName: "Acabados metálicos para arquitectura",
+  whatsappPrompt: "Hola, equipo de Guoyao Metal. ¿Podrían ayudarme a preparar una caja de muestras de acabados para mi proyecto?",
+  questions: [
+    ["¿Pueden reproducir el color del proyecto o una muestra del diseñador?", "Envíenos el código del acabado y una foto de los materiales contiguos. Si es esencial igualar el color, acordemos el envío de una referencia física y el material base y la textura que conviene ensayar."],
+    ["¿Cómo se calculan los costes de las muestras y del envío?", "Indique la ciudad de destino y el código postal. Antes de enviar la caja le confirmaremos qué piezas están disponibles, cuáles requieren conformado o recubrimiento y cuánto cuestan la preparación y el transporte por mensajería."],
+    ["¿Puedo enviar planos para que los revisen al mismo tiempo?", "Elija la revisión gratuita de fabricación (DFM) o solicítela en el mensaje de las muestras. Envíe por correo electrónico un PDF con anotaciones o un detalle en CAD con el mismo nombre de proyecto. Así podremos revisar el pliegue, la junta o el radio en función del acabado elegido."],
+    ["¿Cómo se controla el color de la producción respecto a la muestra?", "Acuerde una muestra patrón firmada y la iluminación de referencia. Compare con ese patrón las probetas de cada lote de acabado y revise juntas las piezas contiguas antes de embalarlas."],
+    ["¿Conviene pedir latón o un acabado PVD en tono latón?", "Compare las dos muestras una junto a otra. El latón sin sellar desarrolla una pátina con el uso. Si busca un tono más uniforme, pruebe un recubrimiento PVD en tono latón sobre acero inoxidable cepillado. Ensaye su método de limpieza en ambas muestras."],
+  ],
+};

@@ -79,7 +79,7 @@ test("top-15 editorial pages provide tailored DFM and sample-box CTA hooks", () 
     "en",
   );
   assert.match(escalatorCta.heading, /escalator cladding/i);
-  assert.equal(escalatorCta.capabilityHref, "/capabilities/curved-architectural-cladding");
+  assert.equal(escalatorCta.capabilityHref, "/capabilities/escalator-cladding-soffit-fabrication");
   assert.match(escalatorCta.whatsappHref, /^https:\/\/wa\.me\/8618825913441\?text=/);
   assert.match(inquiryMessage({ name: escalatorCta.inquirySubject, brief: "dfm-review" }), /Free DFM & Drawing Review/);
   assert.match(inquiryMessage({ name: escalatorCta.inquirySubject, brief: "finish-samples" }), /Finish Sample Box Request/);

@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CapabilityDetail } from "@/components/site/capability-detail";
+import { faqSchema } from "@/components/site/buyer-faq";
 import { loadEditorialContent } from "@/components/site/metal-editorial";
-import { CAPABILITIES, CAPABILITIES_PATH, capabilityPath, getCapabilityBySlug } from "@/data/capabilities";
+import { CAPABILITIES_PATH, capabilityPath } from "@/data/capabilities";
+import { ALL_CAPABILITIES, localizedCapabilityPage } from "@/data/specialized-capabilities";
 import { getPublishedCaseStudySummaries } from "@/lib/public-case-studies";
 import { getPublishedBlogPostSummaries } from "@/lib/public-blog";
 import { createPageMetadata } from "@/lib/seo";
 import { getSiteUrl } from "@/lib/site-url";
-import { localizedCapability } from "@/i18n/capabilities";
 import { localizedPath, resolveLocale } from "@/i18n/routing";
 import { commonText } from "@/i18n/common";
 import { localizeEditorial } from "@/i18n/editorial-content";
@@ -18,15 +19,15 @@ export const dynamicParams = false;
 type Props = { params: Promise<{ locale?: string; slug: string }> };
 
 export function generateStaticParams() {
-  return CAPABILITIES.map(({ slug }) => ({ slug }));
+  return ALL_CAPABILITIES.map(({ slug }) => ({ slug }));
 }
 
 async function resolveCapability(params: Props["params"]) {
   const { slug, locale: language } = await params;
   const locale = resolveLocale(language);
-  const capability = getCapabilityBySlug(slug);
+  const capability = ALL_CAPABILITIES.find((page) => page.slug === slug);
   if (!capability) notFound();
-  return { locale, capability: localizedCapability(locale, capability) };
+  return { locale, capability: localizedCapabilityPage(locale, capability) };
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -76,15 +77,7 @@ export default async function CapabilityPage({ params }: Props) {
           { "@type": "ListItem", position: 3, name: capability.navTitle, item: path },
         ],
       },
-      {
-        "@type": "FAQPage",
-        inLanguage: locale,
-        mainEntity: capability.buyerFaqs.map(({ question, answer }) => ({
-          "@type": "Question",
-          name: question,
-          acceptedAnswer: { "@type": "Answer", text: answer },
-        })),
-      },
+      faqSchema(locale, capability.buyerFaqs),
     ],
   };
 

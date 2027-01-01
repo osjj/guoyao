@@ -30,7 +30,7 @@ export function unlocalizedPath(path: string) {
 export function localizedPath(locale: Locale, href: string) {
   if (!href.startsWith("/") || href.startsWith("//")) return href;
   const path = unlocalizedPath(href);
-  if (!/^\/(?:(?:about|capabilities|case-studies|blog)(?:\/[^?#]*)?)?(?:[?#]|$)/.test(path)) return href;
+  if (!/^\/(?:(?:about|capabilities|case-studies|blog|samples)(?:\/[^?#]*)?)?(?:[?#]|$)/.test(path)) return href;
   if (locale === "en") return path;
   return `/${locale}${path.replace(/^\/(?=[?#]|$)/, "")}`;
 }

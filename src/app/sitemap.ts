@@ -1,5 +1,8 @@
 import type { MetadataRoute } from "next";
-import { CAPABILITIES, CAPABILITIES_OVERVIEW, CAPABILITIES_PATH } from "@/data/capabilities";
+import { CAPABILITIES, CAPABILITIES_OVERVIEW, CAPABILITIES_PATH, capabilityPath } from "@/data/capabilities";
+import { SPECIALIZED_CAPABILITIES } from "@/data/specialized-capabilities";
+import { SAMPLES_PATH } from "@/data/commercial-paths";
+import { samplesPage } from "@/data/samples";
 import { getPublishedBlogSitemapEntries } from "@/lib/public-blog";
 import { languageAlternates, locales, localizedPath } from "@/i18n/routing";
 import { getSiteUrl } from "@/lib/site-url";
@@ -41,20 +44,25 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   const pages = [
-    { path: "/", image: "/images/home-projects/extra/cartier-night.webp" },
-    { path: "/about", image: "https://media.guoyaometal.com/about/hero-factory.webp" },
-    { path: CAPABILITIES_PATH, image: CAPABILITIES_OVERVIEW.heroImage.src },
+    { path: "/", images: ["/images/home-projects/extra/cartier-night.webp"] },
+    { path: "/about", images: ["https://media.guoyaometal.com/about/hero-factory.webp"] },
+    { path: CAPABILITIES_PATH, images: [CAPABILITIES_OVERVIEW.heroImage.src] },
     ...CAPABILITIES.map(({ slug, heroImage }) => ({
-      path: `${CAPABILITIES_PATH}/${slug}`, image: heroImage.src,
+      path: capabilityPath(slug), images: [heroImage.src],
     })),
-    { path: "/blog", image: null },
-    { path: "/case-studies", image: null },
+    ...SPECIALIZED_CAPABILITIES.map(({ slug, heroImage, workshopProofGallery }) => ({
+      path: capabilityPath(slug),
+      images: [heroImage.src, ...workshopProofGallery.flatMap(({ photos }) => photos.map(({ src }) => src))],
+    })),
+    { path: SAMPLES_PATH, images: samplesPage("en").swatches.map(({ photo }) => photo.src) },
+    { path: "/blog", images: [] },
+    { path: "/case-studies", images: [] },
   ];
   return [
-    ...pages.flatMap(({ path, image }) => locales.map((locale) => ({
+    ...pages.flatMap(({ path, images }) => locales.map((locale) => ({
       url: baseUrl + localizedPath(locale, path),
       alternates: { languages: languageAlternates(path, baseUrl) },
-      images: sitemapImages(image, baseUrl),
+      images: images.map((image) => new URL(image, baseUrl).href),
     }))),
     ...editorialEntries("case-studies", caseStudies),
     ...editorialEntries("blog", articles),

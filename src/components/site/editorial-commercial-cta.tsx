@@ -3,6 +3,8 @@ import { WhatsappLogo } from "@phosphor-icons/react/dist/ssr";
 import { SiteLink as Link } from "@/components/site/locale-provider";
 import { InquiryButton } from "@/components/site/inquiry-contact";
 import { getEditorialCommercialCta } from "@/data/editorial-commercial-cta";
+import { SAMPLES_PATH } from "@/data/commercial-paths";
+import { commonText } from "@/i18n/common";
 import type { EditorialKind } from "@/lib/editorial-seo";
 import type { Locale } from "@/i18n/routing";
 import styles from "./metal-editorial.module.css";
@@ -93,6 +95,9 @@ export function EditorialCommercialCta({
               {cta.capabilityLabel} <ArrowUpRight size={15} aria-hidden="true" />
             </Link>
           )}
+          <Link href={SAMPLES_PATH} className={styles.textLink}>
+            {commonText(locale, "Finish samples")} <ArrowUpRight size={15} aria-hidden="true" />
+          </Link>
           {secondaryHref && secondaryLabel && (
             <Link href={secondaryHref} className={styles.outlineBtn}>
               {secondaryLabel} <ArrowUpRight size={16} aria-hidden="true" />

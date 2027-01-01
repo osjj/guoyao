@@ -7,6 +7,13 @@ const common: Record<string, Translations> = {
   "Skip to content": ["Aller au contenu", "Saltar al contenido", "تخطَّ إلى المحتوى", "Ir para o conteúdo"],
   "Home": ["Accueil", "Inicio", "الرئيسية", "Início"],
   "Capabilities": ["Savoir-faire", "Capacidades", "قدراتنا", "Capacidades"],
+  "Finish samples": ["Échantillons de finitions", "Muestras de acabados", "عينات التشطيبات", "Amostras de acabamentos"],
+  "Focused Fabrication Packages & Finish Samples": [
+    "Ouvrages sur mesure et échantillons de finitions",
+    "Fabricación especializada y muestras de acabados",
+    "أعمال معدنية متخصصة وعينات التشطيبات",
+    "Fabricação especializada e amostras de acabamentos",
+  ],
   "Projects": ["Projets", "Proyectos", "المشاريع", "Projetos"],
   "Blog": ["Blog", "Blog", "المدونة", "Blog"],
   "About": ["À propos", "Nosotros", "من نحن", "Sobre nós"],

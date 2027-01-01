@@ -3,11 +3,15 @@ import { SiteLink as Link } from "@/components/site/locale-provider";
 import type { Locale } from "@/i18n/routing";
 import { capabilityLabels } from "@/i18n/capabilities";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
-import { CAPABILITIES_PATH, type CapabilityPageData } from "@/data/capabilities";
+import { CAPABILITIES_PATH } from "@/data/capabilities";
+import { SAMPLES_PATH } from "@/data/commercial-paths";
+import { commercialLabels } from "@/data/editorial-commercial-cta";
+import type { AnyCapability } from "@/data/specialized-capabilities";
 import type { PublicCaseStudySummary } from "@/lib/public-case-studies";
 import type { PublicBlogPostSummary } from "@/lib/public-blog";
 import { canOptimizeImage } from "@/lib/image-optimization";
 import { InquiryButton } from "./inquiry-contact";
+import { BuyerFaq } from "./buyer-faq";
 import alloy from "./alloy-subpages.module.css";
 import styles from "./capabilities.module.css";
 
@@ -18,25 +22,35 @@ export function CapabilityDetail({
   articles,
 }: {
   locale: Locale;
-  capability: CapabilityPageData;
+  capability: AnyCapability;
   caseStudies: readonly PublicCaseStudySummary[];
   articles: readonly PublicBlogPostSummary[];
 }) {
   const ui = capabilityLabels(locale);
   const { heroImage } = capability;
   const inquiry = { name: capability.inquiryProductName };
+  const specialized = "specialized" in capability;
+  const { dfmLabel, sampleLabel } = commercialLabels[locale];
+  const actions = specialized && (
+    <div className={styles.actions}>
+      <InquiryButton className={styles.action} product={{ ...inquiry, brief: "dfm-review" }}>
+        {dfmLabel} <ArrowUpRight size={17} aria-hidden="true" />
+      </InquiryButton>
+      <Link href={SAMPLES_PATH} className={styles.outline}>{sampleLabel}</Link>
+    </div>
+  );
 
   return (
     <div className={`${alloy.page} ${styles.page}`}>
-      <header className={`${styles.wrap} ${styles.hero}`}>
+      <header className={`${styles.wrap} ${styles.hero}`} data-specialized={specialized || undefined}>
         <div className={styles.heroCopy}>
           <Link className={styles.back} href={CAPABILITIES_PATH}><ArrowLeft size={15} aria-hidden="true" /> {ui.back}</Link>
           <p className={styles.label}>{capability.eyebrow}</p>
           <h1>{capability.h1}</h1>
           <p className={styles.lead}>{capability.lead}</p>
-          <InquiryButton className={styles.action} product={inquiry}>
+          {actions || <InquiryButton className={styles.action} product={inquiry}>
             {ui.discuss} <ArrowUpRight size={17} aria-hidden="true" />
-          </InquiryButton>
+          </InquiryButton>}
         </div>
         <figure className={styles.heroFigure}>
           <Image
@@ -87,11 +101,13 @@ export function CapabilityDetail({
         {capability.workshopProofGallery.map(({ title, description, photos, inquiry: galleryInquiry }) => (
           <div className={styles.proofGroup} key={title}>
             <div className={styles.groupHead}><h3>{title}</h3><p>{description}</p></div>
-            <div className={styles.gallery}>
+            <div className={styles.gallery} data-pairs={specialized && photos.length === 4 ? true : undefined}>
               {photos.map(({ src, alt, caption, width, height }) => (
                 <figure key={src}>
                   <Link href={src} target="_blank" rel="noopener noreferrer" aria-label={`${ui.fullImage} — ${alt}`}>
-                    <Image src={src} alt={alt} width={width} height={height} sizes="(max-width: 650px) 92vw, (max-width: 950px) 45vw, 30vw" />
+                    <Image src={src} alt={alt} width={width} height={height} sizes={specialized && photos.length === 4
+                      ? "(max-width: 650px) 92vw, 45vw"
+                      : "(max-width: 650px) 92vw, (max-width: 950px) 45vw, 30vw"} />
                   </Link>
                   <figcaption>{caption}</figcaption>
                 </figure>
@@ -116,7 +132,7 @@ export function CapabilityDetail({
           <div className={styles.relatedProjects}>
             {caseStudies.map((study) => (
               <Link key={study.slug} className={styles.projectCard} href={`/case-studies/${study.slug}`}>
-                {study.coverImage && (
+                {!specialized && study.coverImage && (
                   <div className={styles.projectImage}>
                     <Image
                       src={study.coverImage}
@@ -137,14 +153,7 @@ export function CapabilityDetail({
         </section>
       )}
 
-      <section className={`${styles.wrap} ${styles.section} ${styles.engineering}`} aria-labelledby="buyer-faq">
-        <h2 id="buyer-faq">{ui.faq}</h2>
-        <dl className={styles.faq}>
-          {capability.buyerFaqs.map(({ question, answer }) => (
-            <div key={question}><dt>{question}</dt><dd>{answer}</dd></div>
-          ))}
-        </dl>
-      </section>
+      <BuyerFaq locale={locale} questions={capability.buyerFaqs} />
 
       {articles.length > 0 && (
         <section className={`${styles.wrap} ${styles.section}`} aria-labelledby="related-reading">
@@ -159,9 +168,9 @@ export function CapabilityDetail({
 
       <section className={`${styles.wrap} ${styles.section} ${styles.closing}`} aria-labelledby="capability-inquiry">
         <div><h2 id="capability-inquiry">{ui.share}</h2><p>{ui.review}</p></div>
-        <InquiryButton className={styles.action} product={inquiry}>
+        {actions || <InquiryButton className={styles.action} product={inquiry}>
           {ui.enquiry} <ArrowUpRight size={17} aria-hidden="true" />
-        </InquiryButton>
+        </InquiryButton>}
       </section>
     </div>
   );

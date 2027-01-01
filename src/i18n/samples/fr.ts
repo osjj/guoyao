@@ -1,0 +1,40 @@
+import type { SampleCopy } from "./types";
+
+export const fr: SampleCopy = {
+  seoTitle: "Échantillons de finitions métalliques | Inox, laiton et PVD",
+  seoDescription: "Demandez un coffret d’échantillons d’inox brossé ou de PVD ton laiton. Comparez les finitions cannelées, martelées et satinées sous l’éclairage du projet.",
+  eyebrow: "Échantillons à valider sur site",
+  h1: "Échantillons de finitions métalliques pour l’architecture",
+  lead: "Choisissez les finitions à comparer avec la pierre, le verre ou les menuiseries de votre projet. Architectes, architectes d’intérieur et entreprises de travaux peuvent demander un coffret sur mesure ou nous envoyer un plan de détail pour une étude gratuite.",
+  heroCaption: "Les photos d’atelier montrent comment les surfaces accrochent la lumière. Validez la teinte sur un échantillon physique.",
+  matrixTitle: "Comparez sept finitions métalliques",
+  applicationLabel: "Applications",
+  checkLabel: "Points à vérifier",
+  swatches: {
+    satin: ["Inox satiné directionnel ou brossé à grain long", "Le grain fin et linéaire adoucit les reflets sur la tôle inox.", "Colonnes de hall et jambages d’ascenseur", "Placez deux pièces à la verticale. En lumière rasante, suivez le grain de part et d’autre du joint."],
+    champagne: ["Métal cannelé ton bronze champagne", "Sur la tôle mise en forme aux reflets chauds, les nervures alternent entre ombre et lumière.", "Sous-faces et nez arrondis d’escaliers mécaniques", "Précisez le métal de base. Observez une section cintrée par-dessous pour comparer la crête et le creux d’une cannelure."],
+    hammered: ["Laiton martelé à la main", "Les empreintes qui se chevauchent fragmentent les reflets sur le laiton.", "Façades de bar et cadres de vitrines", "Demandez un angle en onglet pour voir où s’arrête le martelage et si le chant coupé reste visible."],
+    fluted: ["Laiton cannelé ton champagne", "Les nervures verticales du parement en laiton dessinent de fins traits de lumière le long de la courbe.", "Banques d’accueil cintrées et comptoirs de service", "Vérifiez la régularité du pas des nervures sur le retour et la dernière cannelure au bord de l’ouverture."],
+    bronze: ["Finition bronze architectural satiné", "Une teinte bronze discrète habille le métal prévu pour le cadre. Faites préciser l’alliage ou le revêtement de l’échantillon.", "Vitrines et cadres d’arrière-bar", "Placez l’échantillon contre le verre et observez-le avec l’éclairage de la vitrine allumé puis éteint."],
+    silver: ["Acier architectural brossé ton argent", "Un brossage fin donne à l’acier un éclat froid et diffus.", "Îlots de présentation et socles en retrait", "Observez le reflet au niveau du joint de socle, debout puis en position assise."],
+    handrail: ["Main courante cintrée en inox brossé", "Les traits de brossage suivent le profil de l’inox jusque dans le retour de la main courante.", "Escaliers monumentaux et garde-corps courbes", "Faites tourner un court tronçon cintré dans votre main pour examiner le grain au raccord et sur la volute d’extrémité."],
+  },
+  checksTitle: "De l’échantillon à la validation du lot",
+  checks: [
+    ["Reproduisez l’éclairage du site", "Comparez les échantillons à la lumière du jour puis sous un éclairage à la température de couleur prévue. Placez à côté les matériaux qui les entoureront sur site."],
+    ["Associez un témoin plat à une pièce formée", "Demandez un échantillon plat et une pièce avec un pli, un retour ou un angle. Repérez sur les deux la face visible et le sens du grain."],
+    ["Conservez une référence signée", "Indiquez sur l’étiquette de l’échantillon validé le métal de base, la texture, le traitement de protection et l’indice de révision. Conservez deux témoins identiques, l’un sur le chantier et l’autre en atelier."],
+    ["Planifiez les lots de traitement PVD", "Dans la mesure du possible, regroupez les panneaux voisins dans une même charge. Conservez un témoin de chaque cycle et comparez-le à la référence signée avant de valider le lot."],
+  ],
+  selectionTitle: "Composez votre coffret de finitions",
+  selectionHint: "Choisissez autant de finitions que nécessaire ou laissez la sélection vide si vous souhaitez un conseil. Vous pourrez modifier votre demande avant l’envoi.",
+  inquiryProductName: "Finitions métalliques pour l’architecture",
+  whatsappPrompt: "Bonjour Guoyao Metal, pourriez-vous m’aider à composer un coffret d’échantillons de finitions pour mon projet ?",
+  questions: [
+    ["Pouvez-vous reproduire la teinte du projet ou celle d’un échantillon de l’architecte d’intérieur ?", "Envoyez la référence de finition et une photo des matériaux voisins. Si la correspondance est déterminante, prévoyons l’envoi d’un témoin physique et convenons du métal de base et de la texture à essayer."],
+    ["Comment sont calculés les frais d’échantillonnage et de livraison ?", "Indiquez la ville de destination et le code postal. Avant l’expédition, nous vous confirmerons les pièces disponibles, celles à former ou à revêtir, ainsi que les frais de préparation et de transport express."],
+    ["Puis-je aussi soumettre mes plans pour étude ?", "Sélectionnez la revue DFM gratuite ou demandez-la dans votre message. Envoyez par e-mail un PDF annoté ou un détail CAO sous le même nom de projet pour que l’équipe vérifie la compatibilité du pli, du joint ou du rayon avec la finition choisie."],
+    ["Comment contrôler la teinte entre échantillons et production ?", "Convenez d’un témoin de référence signé et d’un éclairage de comparaison. Comparez les témoins de chaque lot à la référence, puis examinez ensemble les pièces qui seront voisines avant de les emballer."],
+    ["Faut-il demander du laiton ou une finition PVD ton laiton ?", "Comparez les deux côte à côte. Le laiton sans protection se patine au contact des mains. Pour une teinte plus régulière, essayez un PVD ton laiton sur inox brossé. Testez votre méthode de nettoyage sur les deux finitions."],
+  ],
+};

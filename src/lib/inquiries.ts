@@ -23,6 +23,7 @@ export type InquiryContext = {
   name: string;
   sku?: string | null;
   slug?: string;
+  finishes?: readonly string[];
   brief?: "shot-glass" | "mason-jar" | "glass-cups" | "dfm-review" | "finish-samples";
 };
 export type InquiryFormState = { error?: string; success?: boolean };
@@ -38,7 +39,8 @@ export function inquiryMessage(product?: InquiryContext) {
   ].join("\n");
   if (product.brief === "finish-samples") return [
     `Architectural Metal Finish Sample Box Request — ${product.name}`,
-    "Finishes requested (brushed / mirror / hammered brass / fluted / PVD champagne / antique bronze):",
+    product.finishes?.length ? `Finishes requested: ${product.finishes.join(", ")}`
+      : "Finishes requested (brushed / mirror / hammered brass / fluted / PVD champagne / antique bronze):",
     "Application (facade / escalator / columns / elevator portal / vitrines):",
     "Project location & estimated specification schedule:",
     "Company & shipping address:",

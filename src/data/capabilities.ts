@@ -1,3 +1,5 @@
+import type { SpecializedSlug } from "./commercial-paths";
+
 export const CAPABILITIES_PATH = "/capabilities";
 
 export const CAPABILITY_LINKS = [
@@ -18,8 +20,8 @@ export type CapabilityPhoto = {
   height: number;
 };
 
-export type CapabilityPageData = {
-  slug: CapabilitySlug;
+export type CapabilityPageData<Slug extends CapabilitySlug | SpecializedSlug = CapabilitySlug> = {
+  slug: Slug;
   index: number;
   categoryMatch: CapabilityCategory;
   navTitle: string;
@@ -736,7 +738,7 @@ export const CAPABILITIES_OVERVIEW = {
   },
 } as const;
 
-export function capabilityPath(slug: CapabilitySlug) {
+export function capabilityPath(slug: CapabilitySlug | SpecializedSlug) {
   return `${CAPABILITIES_PATH}/${slug}`;
 }
 

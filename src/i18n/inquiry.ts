@@ -121,28 +121,32 @@ export function localizedInquiryMessage(locale: Locale, product?: InquiryContext
     return {
       fr: [
         `Demande de coffret d’échantillons de finitions métalliques — ${product.name}`,
-        "Finitions souhaitées (brossé / miroir / laiton martelé / cannelé / PVD champagne) :",
+        product.finishes?.length ? `Finitions souhaitées : ${product.finishes.join(", ")}`
+          : "Finitions souhaitées (brossé / miroir / laiton martelé / cannelé / PVD champagne) :",
         "Application (façade / escalator / colonnes / encadrement d’ascenseur / vitrines) :",
         "Lieu du projet et calendrier estimé :",
         "Entreprise et adresse d’expédition :",
       ].join("\n"),
       es: [
         `Solicitud de caja de muestras de acabados metálicos — ${product.name}`,
-        "Acabados solicitados (cepillado / espejo / latón martillado / acanalado / PVD champán):",
+        product.finishes?.length ? `Acabados solicitados: ${product.finishes.join(", ")}`
+          : "Acabados solicitados (cepillado / espejo / latón martillado / acanalado / PVD champán):",
         "Aplicación (fachada / escalera mecánica / columnas / portal de ascensor / vitrinas):",
         "Ubicación del proyecto y calendario estimado:",
         "Empresa y dirección de envío:",
       ].join("\n"),
       ar: [
         `طلب صندوق عينات التشطيبات المعدنية المعمارية — ${product.name}`,
-        "التشطيبات المطلوبة (مصقول بالفرشاة / مرآة / نحاس مطروق / مخدد / PVD شامبانيا):",
+        product.finishes?.length ? `التشطيبات المطلوبة: ${product.finishes.join("، ")}`
+          : "التشطيبات المطلوبة (مصقول بالفرشاة / مرآة / نحاس مطروق / مخدد / PVD شامبانيا):",
         "الاستخدام (واجهة / سلم متحرك / أعمدة / إطار مصعد / خزائن عرض):",
         "موقع المشروع والجدول الزمني المتوقع:",
         "اسم الشركة وعنوان الشحن:",
       ].join("\n"),
       pt: [
         `Solicitação de caixa de amostras de acabamentos metálicos — ${product.name}`,
-        "Acabamentos desejados (escovado / espelhado / latão martelado / canelado / PVD champanhe):",
+        product.finishes?.length ? `Acabamentos desejados: ${product.finishes.join(", ")}`
+          : "Acabamentos desejados (escovado / espelhado / latão martelado / canelado / PVD champanhe):",
         "Aplicação (fachada / escada rolante / colunas / pórtico de elevador / vitrines):",
         "Local do projeto e cronograma estimado:",
         "Empresa e endereço de envio:",
