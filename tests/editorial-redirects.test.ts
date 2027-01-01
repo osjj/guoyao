@@ -33,3 +33,20 @@ test("only exact legacy suffixes redirect and no published slug is shadowed", as
     assert.ok(!sources.has(destination), destination);
   }
 });
+
+test("legacy archived case study URLs found in Search Console 301 redirect cleanly in all locales", async () => {
+  const redirects = await config.redirects!();
+  const legacyCases = [
+    ["/case-studies/sephora-luxury-retail-fit-out", "/case-studies"],
+    ["/case-studies/cartier-backlit-gold-facade", "/case-studies/backlit-fluted-metal-boutique-facade"],
+    ["/case-studies/four-seasons-hotel-lobby-metalwork", "/case-studies/luxury-hotel-lobby-brass-vitrines-ffe"],
+    ["/case-studies/piaget-boutique-entrance-portal", "/case-studies/elliptical-curved-metal-entrance-pavilion"],
+  ];
+  for (const [source, destination] of legacyCases) {
+    for (const prefix of ["", "/:locale(fr|es|ar|pt)"]) {
+      const rule = redirects.find((entry) => entry.source === prefix + source);
+      assert.equal(rule?.destination, (prefix ? "/:locale" : "") + destination);
+      assert.equal(rule?.permanent, true);
+    }
+  }
+});

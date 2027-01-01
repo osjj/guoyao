@@ -128,7 +128,7 @@ export function HeroCarousel({ photos, className, photoClassName }: {
             onTransitionEnd={event => { if (event.target === event.currentTarget && event.propertyName === "transform") finishMove(); }}>
             {slides.map((item, index) => {
               const clone = index === 0 || index === count + 1;
-              return <div className={styles.slide} key={`${item.src}-${index}`} role="group" aria-roledescription="slide"
+              return <div className={styles.slide} key={`hero-slide-${index}`} role="group" aria-roledescription="slide"
                 aria-label={clone ? undefined : `${index} of ${count}`} aria-hidden={clone || index !== active + 1}>
                 <Image src={item.src} alt={clone ? "" : item.alt} fill preload={index === 1}
                   sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 850px) calc(100vw - 64px), (max-width: 1496px) 62vw, 918px"

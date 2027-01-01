@@ -54,7 +54,7 @@ export function ProductDetailGallery({ images }: { images: GalleryImage[] }) {
         <div className="mt-4 hidden grid-cols-6 gap-2.5 sm:grid">
           {images.slice(0, 12).map((image, index) => (
             <button
-              key={`${image.url}-${index}`}
+              key={`product-gallery-thumb-${index}`}
               type="button"
               onClick={() => setActiveIndex(index)}
               aria-label={`View product image ${index + 1}`}

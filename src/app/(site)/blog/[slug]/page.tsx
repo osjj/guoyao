@@ -8,11 +8,11 @@ import Image from "next/image";
 import { SiteLink as Link } from "@/components/site/locale-provider";
 import { commonText } from "@/i18n/common";
 import { editorial, editorialCategory, editorialDate } from "@/i18n/editorial";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { notFound } from "next/navigation";
 import { cache } from "react";
 import { ArticleContentRenderer, articleHeadingIds } from "@/components/site/article-content-renderer";
-import { InquiryButton } from "@/components/site/inquiry-contact";
+import { EditorialCommercialCta } from "@/components/site/editorial-commercial-cta";
 import { createEditorialDetailLoader } from "@/lib/editorial-request";
 import { getPublishedBlogPostBySlug } from "@/lib/public-blog";
 import { plainTextFromEditorHtml, readStoredArticleContent } from "@/lib/article-content-server";
@@ -209,6 +209,13 @@ export default async function BlogPostPage({ params }: Props) {
                 Guoyao Metal
               </p>
             )}
+            <EditorialCommercialCta
+              kind="blog"
+              slug={source.slug}
+              title={article.title}
+              locale={locale}
+              variant="sidebar"
+            />
           </div>
         </aside>
 
@@ -222,25 +229,15 @@ export default async function BlogPostPage({ params }: Props) {
         </div>
       </div>
 
-      <footer className={styles.readingEnd} id="article-inquiry">
-        <div className={`${styles.container} ${styles.readingEndInner}`}>
-          <div>
-            <p className={styles.eyebrow}>{t("journal")}</p>
-            <span>{t("perspectives")}</span>
-          </div>
-          <div className={styles.readingEndActions}>
-            <InquiryButton
-              className={styles.moltenCta}
-              product={{ name: `${t("materialInquiry")} ${article.title}` }}
-            >
-              {t("discussMaterial")} <ArrowUpRight size={16} aria-hidden="true" />
-            </InquiryButton>
-            <Link href="/blog" className={styles.outlineBtn}>
-              {t("exploreJournal")} <ArrowUpRight size={16} aria-hidden="true" />
-            </Link>
-          </div>
-        </div>
-      </footer>
+      <EditorialCommercialCta
+        kind="blog"
+        slug={source.slug}
+        title={article.title}
+        locale={locale}
+        variant="band"
+        secondaryHref="/blog"
+        secondaryLabel={t("exploreJournal")}
+      />
     </article>
   );
 }

@@ -15,10 +15,11 @@ const curatedEditorialSeo: Record<string, CuratedEditorialSeo> = {
     "description": "Plan site measurements, panel splits and reveal joints for stainless steel column covers. See a full-height workshop trial and copy the RFQ checklist."
   },
   "case-studies/curved-fluted-escalator-atrium-cladding": {
+    "absoluteTitle": true,
     "sourceTitle": "Double-Curved Fluted Metal Escalator Cladding for a Multi-Level Atrium",
     "sourceExcerpt": "Champagne-bronze fluted metal cladding wraps the escalator undersides and rounded end pods of a multi-level retail atrium. Workshop and site photographs show the bare panels, the full-scale fit-up and the installed casings.",
-    "title": "Double-Curved Fluted Metal Escalator Cladding",
-    "description": "Explore double-curved fluted champagne-bronze escalator cladding fabricated and 1:1 trial-assembled in our workshop before multi-level atrium installation."
+    "title": "Fluted Metal Escalator Cladding | 1:1 Trial-Fit Case",
+    "description": "Custom double-curved champagne-bronze fluted escalator cladding fabricated & 1:1 trial-assembled before atrium installation. Request DFM or finish samples."
   },
   "case-studies/helical-metal-feature-staircase": {
     "sourceTitle": "Sculptural Helical Metal Staircase & Curved Balustrade Fabrication",
@@ -33,16 +34,18 @@ const curatedEditorialSeo: Record<string, CuratedEditorialSeo> = {
     "description": "Hammered brass display vitrines, marble-top consoles and lacquered back-bar joinery, documented through workshop dry-fit and lighting checks."
   },
   "case-studies/murray-road-column-cladding": {
+    "absoluteTitle": true,
     "sourceTitle": "Double-Curved Satin Stainless Steel Column Cladding — Workshop 1:1 Trial Assembly",
     "sourceExcerpt": "A full-height workshop trial for double-curved satin stainless steel column cladding in Central Hong Kong, showing formed skins, steel ring frames, inspection lighting and narrow seams.",
-    "title": "Double-Curved Stainless Steel Column Cladding",
-    "description": "See the 1:1 factory trial for double-curved satin stainless steel column cladding in Central Hong Kong, from steel ring frames to hairline seams."
+    "title": "Curved Stainless Steel Column Cladding | 1:1 Mock-Up",
+    "description": "1:1 workshop trial for double-curved satin 304/316L stainless steel column cladding in Hong Kong, from ring frames to hairline seams. Request DFM review."
   },
   "case-studies/backlit-fluted-metal-boutique-facade": {
+    "absoluteTitle": true,
     "sourceTitle": "Backlit Fluted Metal Storefront Facade & Integrated Lighting System",
     "sourceExcerpt": "Folded silver metal, a steel subframe, prismatic facing and integrated lighting form an illuminated retail facade documented through workshop trials and installed views.",
-    "title": "Backlit Fluted Metal Boutique Storefront Facade",
-    "description": "Explore a backlit fluted retail facade, from steel subframes and LED lighting trials to the installed prismatic facing and illuminated window surrounds."
+    "title": "Backlit Fluted Metal Facade | No-Hotspot LED Case Study",
+    "description": "Custom backlit fluted retail storefront with steel subframe, hotspot-free LED bay trials & illuminated prismatic corner panels. Request DFM or samples."
   },
   "case-studies/elliptical-curved-metal-entrance-pavilion": {
     "sourceTitle": "Elliptical Curved Metal Entrance Pavilion — 1:1 Factory Pre-Assembly",
@@ -96,8 +99,15 @@ const curatedEditorialSeo: Record<string, CuratedEditorialSeo> = {
     "absoluteTitle": true,
     "sourceTitle": "Escalator Cladding and Soffit Metal Panels: Curved Geometry, Subframes and Site Access",
     "sourceExcerpt": "Set out the joints of an escalator soffit, coordinate truss clearances and access panels, and specify a full-size trial of the incline and curved end pod before crating.",
-    "title": "Escalator Cladding & Soffit Metal Panels Guide",
-    "description": "Specify curved metal escalator cladding and soffit panels: panelization, subframe clearance, maintenance access, fluted finishes and 1:1 workshop trials."
+    "title": "Escalator Cladding & Soffit Panels | 1:1 Trial-Fit Guide",
+    "description": "Custom curved metal escalator cladding & soffit panels: panelization, truss clearance, fluted finishes & 1:1 trial-fit. Free DFM drawing review."
+  },
+  "blog/backlit-metal-storefront-facades-diffuser-depth-led-uniformity-access": {
+    "absoluteTitle": true,
+    "sourceTitle": "Backlit Metal Facades: Diffuser Depth & LED Uniformity Spec",
+    "sourceExcerpt": "Backlit metal storefronts pass on three numbers: 1:1–1.5:1 diffuser setback, 5% LED uniformity and a driver reachable in 10 minutes. Seven approval gates.",
+    "title": "Backlit Metal Facades: No-Hotspot LED & Diffuser Spec",
+    "description": "Specify hotspot-free backlit metal storefronts: diffuser setback ratios, 5% LED uniformity, 10-min driver access & 1:1 lit bay trials. Free DFM review."
   },
   "blog/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors": {
     "absoluteTitle": true,
@@ -110,8 +120,8 @@ const curatedEditorialSeo: Record<string, CuratedEditorialSeo> = {
     "absoluteTitle": true,
     "sourceTitle": "V-Grooving and Sharp-Edge Bending for Stainless Steel Storefront, Elevator and Column Panels",
     "sourceExcerpt": "Specify a crisp stainless steel corner from survey to sample approval. Compare fold profiles, check residual thickness and bend allowance, and inspect seams under grazing light.",
-    "title": "V-Grooving & Bending Stainless Steel Panels",
-    "description": "V-grooving produces crisp corners on stainless steel storefront, elevator and hotel column panels, with bend allowance, distortion and inspection checks."
+    "title": "Stainless Steel V-Grooving & Sharp Bending | Spec Guide",
+    "description": "Crisp 90° V-grooved stainless steel panels for storefronts, elevator portals & hotel columns: bend allowance, tolerances & samples. Free DFM review."
   },
   "blog/architectural-metal-finishes-brushed-mirror-hammered-pvd-guide": {
     "sourceTitle": "How to Specify Brushed, Mirror, Hammered and PVD Architectural Metal Finishes",

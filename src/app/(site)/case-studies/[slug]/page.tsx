@@ -31,7 +31,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { study, body } = await getStudy(slug, locale);
   const seo = getEditorialSeo("case-studies", study);
   return {
-    title: seo.title, description: seo.description,
+    title: seo.absoluteTitle ? { absolute: seo.title } : seo.title,
+    description: seo.description,
     ...body.metadata,
     authors: [{ name: SITE_NAME, url: `${getSiteUrl()}/` }],
     openGraph: {

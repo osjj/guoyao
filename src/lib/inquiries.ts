@@ -19,11 +19,30 @@ export const inquirySchema = z.object({
   website: z.string().max(0, "Unable to submit this request."),
 }).refine((value) => !value.phone || !!value.countryCode, { path: ["countryCode"], message: "Choose a country code for your mobile number." });
 
-export type InquiryContext = { name: string; sku?: string | null; slug?: string; brief?: "shot-glass" | "mason-jar" | "glass-cups" };
+export type InquiryContext = {
+  name: string;
+  sku?: string | null;
+  slug?: string;
+  brief?: "shot-glass" | "mason-jar" | "glass-cups" | "dfm-review" | "finish-samples";
+};
 export type InquiryFormState = { error?: string; success?: boolean };
 
 export function inquiryMessage(product?: InquiryContext) {
   if (!product) return "";
+  if (product.brief === "dfm-review") return [
+    `Free DFM & Drawing Review Request — ${product.name}`,
+    "Project scope (escalator cladding / backlit facade / column covers / stairs / vitrines):",
+    "Base alloy & target finish (304 / 316L / brass / bronze / PVD):",
+    "Drawing stage (concept / tender / shop drawings / site survey):",
+    "Project location & target delivery window:",
+  ].join("\n");
+  if (product.brief === "finish-samples") return [
+    `Architectural Metal Finish Sample Box Request — ${product.name}`,
+    "Finishes requested (brushed / mirror / hammered brass / fluted / PVD champagne / antique bronze):",
+    "Application (facade / escalator / columns / elevator portal / vitrines):",
+    "Project location & estimated specification schedule:",
+    "Company & shipping address:",
+  ].join("\n");
   if (product.brief === "shot-glass") return [
     product.slug ? `Product: ${product.sku || product.name}` : "Shot glass sourcing inquiry",
     "Quantity:", "Destination country:", "Target capacity:", "Logo / decoration:", "Packaging:",

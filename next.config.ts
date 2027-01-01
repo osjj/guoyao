@@ -45,6 +45,26 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/case-studies/sephora-luxury-retail-fit-out",
+        destination: "/case-studies",
+        permanent: true,
+      },
+      {
+        source: "/case-studies/cartier-backlit-gold-facade",
+        destination: "/case-studies/backlit-fluted-metal-boutique-facade",
+        permanent: true,
+      },
+      {
+        source: "/case-studies/four-seasons-hotel-lobby-metalwork",
+        destination: "/case-studies/luxury-hotel-lobby-brass-vitrines-ffe",
+        permanent: true,
+      },
+      {
+        source: "/case-studies/piaget-boutique-entrance-portal",
+        destination: "/case-studies/elliptical-curved-metal-entrance-pavilion",
+        permanent: true,
+      },
+      {
         source: "/blog/metalwork-surface-finishing-process-and-quality-control",
         destination: "/blog/architectural-metal-finishes-brushed-mirror-hammered-pvd-guide",
         permanent: true,

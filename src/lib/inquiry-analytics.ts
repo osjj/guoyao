@@ -1,12 +1,13 @@
 import { unlocalizedPath } from "../i18n/routing";
 import { CAPABILITIES_PATH, CAPABILITY_LINKS } from "@/data/capabilities";
+import { isTrackableAnalyticsLocation } from "./analytics-guard";
 import { DEFAULT_SITE_URL, SALES_EMAIL, SALES_WHATSAPP_CONTACTS } from "./site-identity";
 
 export type InquiryAnalyticsEvent = "generate_lead" | "contact_email" | "contact_whatsapp";
 export type InquiryAnalyticsParameters = Record<string, string>;
 type AnalyticsSender = (name: InquiryAnalyticsEvent, parameters: InquiryAnalyticsParameters) => boolean;
 
-const contactLocations = new Set(["floating_rail", "inquiry_form", "footer", "page_content"]);
+const contactLocations = new Set(["floating_rail", "header_bar", "editorial_cta", "inquiry_form", "footer", "page_content"]);
 const whatsappDestinations = new Set(SALES_WHATSAPP_CONTACTS.map(({ href }) => href));
 
 function pageType(path: string): string {
@@ -84,6 +85,7 @@ type AnalyticsWindow = Window & { dataLayer?: unknown[]; gtag?: (...args: unknow
 
 export const inquiryAnalytics = createInquiryAnalytics((name, parameters) => {
   if (process.env.NODE_ENV !== "production" || typeof window === "undefined") return false;
+  if (!isTrackableAnalyticsLocation(window.location)) return false;
   const analyticsWindow = window as AnalyticsWindow;
   // Queue early interactions using the same dataLayer as the existing tag.
   // The Google script may still be loading when a visitor contacts sales.

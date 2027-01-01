@@ -84,7 +84,72 @@ export function inquiryError(locale: Locale, message: string) {
 }
 
 export function localizedInquiryMessage(locale: Locale, product?: InquiryContext) {
-  if (locale === "en" || !product || product.brief) return inquiryMessage(product);
+  if (locale === "en" || !product) return inquiryMessage(product);
+  if (product.brief === "dfm-review") {
+    return {
+      fr: [
+        `Demande de revue DFM et plans gratuite — ${product.name}`,
+        "Périmètre (habillage escalator / façade rétroéclairée / colonnes / escalier / vitrines) :",
+        "Alliage et finition visée (inox 304 / 316L / laiton / PVD) :",
+        "Avancement des plans (esquisse / appel d’offres / plans d’exécution) :",
+        "Lieu du projet et délai souhaité :",
+      ].join("\n"),
+      es: [
+        `Solicitud de revisión DFM y planos gratuita — ${product.name}`,
+        "Alcance (revestimiento de escalera mecánica / fachada retroiluminada / columnas / vitrinas):",
+        "Aleación y acabado (acero inox 304 / 316L / latón / PVD):",
+        "Estado de los planos (concepto / licitación / planos de taller):",
+        "Ubicación del proyecto y plazo objetivo:",
+      ].join("\n"),
+      ar: [
+        `طلب مراجعة مجانية للرسومات وقابلية التصنيع (DFM) — ${product.name}`,
+        "نطاق المشروع (كسوة سلالم متحركة / واجهة مضاءة / أعمدة / خزائن عرض):",
+        "المعدن والتشطيب المطلوب (ستانلس 304 / 316L / نحاس / PVD):",
+        "مرحلة الرسومات (تصميم مبدئي / مناقصة / رسومات تنفيذية):",
+        "موقع المشروع وموعد التسليم المستهدف:",
+      ].join("\n"),
+      pt: [
+        `Solicitação de revisão DFM e desenhos gratuita — ${product.name}`,
+        "Escopo (escada rolante / fachada retroiluminada / colunas / vitrines):",
+        "Liga e acabamento (inox 304 / 316L / latão / PVD):",
+        "Estágio dos desenhos (conceito / orçamento / projeto executivo):",
+        "Local do projeto e prazo previsto:",
+      ].join("\n"),
+    }[locale];
+  }
+  if (product.brief === "finish-samples") {
+    return {
+      fr: [
+        `Demande de coffret d’échantillons de finitions métalliques — ${product.name}`,
+        "Finitions souhaitées (brossé / miroir / laiton martelé / cannelé / PVD champagne) :",
+        "Application (façade / escalator / colonnes / encadrement d’ascenseur / vitrines) :",
+        "Lieu du projet et calendrier estimé :",
+        "Entreprise et adresse d’expédition :",
+      ].join("\n"),
+      es: [
+        `Solicitud de caja de muestras de acabados metálicos — ${product.name}`,
+        "Acabados solicitados (cepillado / espejo / latón martillado / acanalado / PVD champán):",
+        "Aplicación (fachada / escalera mecánica / columnas / portal de ascensor / vitrinas):",
+        "Ubicación del proyecto y calendario estimado:",
+        "Empresa y dirección de envío:",
+      ].join("\n"),
+      ar: [
+        `طلب صندوق عينات التشطيبات المعدنية المعمارية — ${product.name}`,
+        "التشطيبات المطلوبة (مصقول بالفرشاة / مرآة / نحاس مطروق / مخدد / PVD شامبانيا):",
+        "الاستخدام (واجهة / سلم متحرك / أعمدة / إطار مصعد / خزائن عرض):",
+        "موقع المشروع والجدول الزمني المتوقع:",
+        "اسم الشركة وعنوان الشحن:",
+      ].join("\n"),
+      pt: [
+        `Solicitação de caixa de amostras de acabamentos metálicos — ${product.name}`,
+        "Acabamentos desejados (escovado / espelhado / latão martelado / canelado / PVD champanhe):",
+        "Aplicação (fachada / escada rolante / colunas / pórtico de elevador / vitrines):",
+        "Local do projeto e cronograma estimado:",
+        "Empresa e endereço de envio:",
+      ].join("\n"),
+    }[locale];
+  }
+  if (product.brief) return inquiryMessage(product);
   const name = product.sku ? `${product.name} (${product.sku})` : product.name;
   return {
     fr: `Je souhaite des informations sur « ${name} ». Quantité : `,

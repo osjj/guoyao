@@ -690,15 +690,102 @@
 .readingEndInner {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
   flex-wrap: wrap;
   gap: 24px;
+}
+
+.readingEndCopy {
+  max-width: 58ch;
+}
+
+.readingEndTitle {
+  margin: 6px 0 10px;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--text);
 }
 
 .readingEndInner > div span {
   display: block;
   color: var(--muted);
   font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+.sidebarCta {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.sidebarCtaTitle {
+  margin: 6px 0 14px;
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.sidebarCtaActions {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.sidebarPrimaryBtn,
+.sidebarSecondaryBtn,
+.sidebarWhatsappLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: start;
+  cursor: pointer;
+  transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease, color 180ms ease;
+}
+
+.sidebarPrimaryBtn {
+  border: 1px solid rgba(255, 224, 178, 0.5);
+  background: linear-gradient(125deg, #f7e6cf 0%, #e7b575 48%, #c78b46 100%);
+  color: #140f08;
+}
+
+.sidebarPrimaryBtn:hover {
+  transform: translateY(-1px);
+}
+
+.sidebarSecondaryBtn {
+  border: 1px solid var(--line-strong);
+  background: rgba(16, 19, 25, 0.65);
+  color: var(--text);
+}
+
+.sidebarSecondaryBtn:hover {
+  border-color: rgba(240, 182, 112, 0.55);
+  background: rgba(240, 182, 112, 0.1);
+  color: var(--gold-bright);
+}
+
+.sidebarWhatsappLink {
+  justify-content: center;
+  border: 1px solid rgba(240, 182, 112, 0.3);
+  background: rgba(240, 182, 112, 0.06);
+  color: var(--gold-bright);
+  text-decoration: none;
+}
+
+.sidebarWhatsappLink:hover {
+  border-color: rgba(240, 182, 112, 0.65);
+  background: rgba(240, 182, 112, 0.14);
 }
 
 .readingEndActions {

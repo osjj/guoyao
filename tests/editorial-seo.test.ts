@@ -7,6 +7,8 @@ import staircase from "../content/case-drafts/helical-metal-feature-staircase.me
 import hotelLobby from "../content/case-drafts/luxury-hotel-lobby-brass-vitrines-ffe.meta.json";
 import columnCladding from "../content/case-drafts/murray-road-column-cladding.meta.json";
 import { getEditorialSeo } from "../src/lib/editorial-seo";
+import { getEditorialCommercialCta } from "../src/data/editorial-commercial-cta";
+import { inquiryMessage } from "../src/lib/inquiries";
 import soffit from "../content/drafts/escalator-cladding-soffit-metal-panels-design-fabrication-guide.meta.json";
 import finishes from "../content/drafts/brushed-brass-vs-pvd-champagne-stainless-steel-commercial-interiors.meta.json";
 import grooving from "../content/drafts/v-grooving-sharp-edge-bending-stainless-steel-architectural-panels.meta.json";
@@ -22,12 +24,12 @@ test("reviewed selection guides keep their agreed SERP titles without the layout
 });
 
 const reviewedCases = [
-  [backlitFacade, "Backlit Fluted Metal Boutique Storefront Facade"],
-  [escalator, "Double-Curved Fluted Metal Escalator Cladding"],
+  [backlitFacade, "Backlit Fluted Metal Facade | No-Hotspot LED Case Study"],
+  [escalator, "Fluted Metal Escalator Cladding | 1:1 Trial-Fit Case"],
   [entrancePavilion, "Elliptical Curved Metal Retail Entrance Pavilion"],
   [staircase, "Helical Metal Feature Staircase & Balustrade"],
   [hotelLobby, "Hotel Lobby Brass Display Vitrines & FF&E"],
-  [columnCladding, "Double-Curved Stainless Steel Column Cladding"],
+  [columnCladding, "Curved Stainless Steel Column Cladding | 1:1 Mock-Up"],
 ] as const;
 
 for (const [{ slug, title, excerpt }, expectedTitle] of reviewedCases) {
@@ -57,8 +59,30 @@ test("changing a reviewed source title disables the old editorial override", () 
 test("a later excerpt edit takes precedence over the reviewed description", () => {
   const source = { ...backlitFacade, excerpt: "A newly edited description of the project." };
   const metadata = getEditorialSeo("case-studies", source);
-  assert.equal(metadata.title, "Backlit Fluted Metal Boutique Storefront Facade");
+  assert.equal(metadata.title, "Backlit Fluted Metal Facade | No-Hotspot LED Case Study");
   assert.equal(metadata.description, source.excerpt);
+});
+
+test("top-15 editorial pages provide tailored DFM and sample-box CTA hooks", () => {
+  const backlitBlogSeo = getEditorialSeo("blog", {
+    slug: "backlit-metal-storefront-facades-diffuser-depth-led-uniformity-access",
+    title: "Backlit Metal Facades: Diffuser Depth & LED Uniformity Spec",
+    excerpt: "Backlit metal storefronts pass on three numbers: 1:1–1.5:1 diffuser setback, 5% LED uniformity and a driver reachable in 10 minutes. Seven approval gates.",
+  });
+  assert.equal(backlitBlogSeo.absoluteTitle, true);
+  assert.ok(backlitBlogSeo.title.length <= 60 && backlitBlogSeo.description.length <= 155);
+
+  const escalatorCta = getEditorialCommercialCta(
+    "blog",
+    "escalator-cladding-soffit-metal-panels-design-fabrication-guide",
+    soffit.title,
+    "en",
+  );
+  assert.match(escalatorCta.heading, /escalator cladding/i);
+  assert.equal(escalatorCta.capabilityHref, "/capabilities/curved-architectural-cladding");
+  assert.match(escalatorCta.whatsappHref, /^https:\/\/wa\.me\/8618825913441\?text=/);
+  assert.match(inquiryMessage({ name: escalatorCta.inquirySubject, brief: "dfm-review" }), /Free DFM & Drawing Review/);
+  assert.match(inquiryMessage({ name: escalatorCta.inquirySubject, brief: "finish-samples" }), /Finish Sample Box Request/);
 });
 
 test("reviewed blog metadata uses the blog namespace and keeps technical scope", () => {

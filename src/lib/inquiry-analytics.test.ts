@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { isTrackableAnalyticsLocation } from "./analytics-guard";
 import { createInquiryAnalytics, inquiryAnalytics, type InquiryAnalyticsEvent, type InquiryAnalyticsParameters } from "./inquiry-analytics";
 
 function recorder() {
@@ -115,7 +116,9 @@ test("uses a fixed classification for the capability overview and unknown capabi
 test("production transport queues Google Arguments commands before the tag initializes", () => {
   const originalEnvironment = process.env.NODE_ENV;
   const originalWindow = Object.getOwnPropertyDescriptor(globalThis, "window");
-  const browser: { dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void } = {};
+  const browser: { location: { hostname: string; pathname: string }; dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void } = {
+    location: { hostname: "www.guoyaometal.com", pathname: "/" },
+  };
   try {
     Object.assign(process.env, { NODE_ENV: "production" });
     Object.defineProperty(globalThis, "window", { value: browser, configurable: true });
@@ -127,6 +130,43 @@ test("production transport queues Google Arguments commands before the tag initi
     assert.equal(command[0], "event");
     assert.equal(command[1], "contact_email");
     assert.deepEqual(command[2], { page_type: "home", contact_location: "footer", send_to: "G-0WRGEBX2MG" });
+  } finally {
+    if (originalEnvironment === undefined) Reflect.deleteProperty(process.env, "NODE_ENV");
+    else Object.assign(process.env, { NODE_ENV: originalEnvironment });
+    if (originalWindow) Object.defineProperty(globalThis, "window", originalWindow);
+    else Reflect.deleteProperty(globalThis, "window");
+  }
+});
+
+test("analytics guard blocks localhost, 127.0.0.1, preview hosts and /admin paths even in production builds", () => {
+  assert.equal(isTrackableAnalyticsLocation({ hostname: "www.guoyaometal.com", pathname: "/blog/escalator-cladding" }), true);
+  assert.equal(isTrackableAnalyticsLocation({ hostname: "guoyaometal.com", pathname: "/" }), true);
+  for (const location of [
+    { hostname: "127.0.0.1", pathname: "/" },
+    { hostname: "localhost", pathname: "/capabilities" },
+    { hostname: "192.168.1.50", pathname: "/" },
+    { hostname: "preview.guoyaometal.com", pathname: "/" },
+    { hostname: "www.guoyaometal.com", pathname: "/admin" },
+    { hostname: "www.guoyaometal.com", pathname: "/admin/blog" },
+    { hostname: "www.guoyaometal.com", pathname: "/admin/inquiries" },
+    { hostname: "www.guoyaometal.com", pathname: "/api/inquiries" },
+  ]) {
+    assert.equal(isTrackableAnalyticsLocation(location), false, `${location.hostname}${location.pathname}`);
+  }
+
+  const originalEnvironment = process.env.NODE_ENV;
+  const originalWindow = Object.getOwnPropertyDescriptor(globalThis, "window");
+  try {
+    Object.assign(process.env, { NODE_ENV: "production" });
+    for (const location of [
+      { hostname: "127.0.0.1", pathname: "/" },
+      { hostname: "www.guoyaometal.com", pathname: "/admin/inquiries" },
+    ]) {
+      const browser: { location: { hostname: string; pathname: string }; dataLayer?: unknown[] } = { location };
+      Object.defineProperty(globalThis, "window", { value: browser, configurable: true });
+      assert.equal(inquiryAnalytics.trackContactClick({ href: "mailto:sales@guoyaometal.com", sourcePath: "/", location: "editorial_cta" }), false);
+      assert.equal(browser.dataLayer, undefined);
+    }
   } finally {
     if (originalEnvironment === undefined) Reflect.deleteProperty(process.env, "NODE_ENV");
     else Object.assign(process.env, { NODE_ENV: originalEnvironment });

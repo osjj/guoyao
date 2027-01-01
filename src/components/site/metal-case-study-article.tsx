@@ -12,7 +12,7 @@ import { getSiteUrl } from "@/lib/site-url";
 import { canOptimizeImage } from "@/lib/image-optimization";
 import { CaseStudyImageGallery } from "./case-study-image-gallery";
 import { CaseStudyVideoPlayer } from "./case-study-video";
-import { InquiryButton } from "./inquiry-contact";
+import { EditorialCommercialCta } from "./editorial-commercial-cta";
 import styles from "./metal-editorial.module.css";
 import { caseNotes } from "@/i18n/case-notes";
 
@@ -211,6 +211,16 @@ export function MetalCaseStudyArticle({
                 </ol>
               </nav>
             )}
+
+            {!preview && (
+              <EditorialCommercialCta
+                kind="case-studies"
+                slug={study.slug}
+                title={study.title}
+                locale={locale}
+                variant="sidebar"
+              />
+            )}
           </div>
         </aside>
 
@@ -293,27 +303,31 @@ export function MetalCaseStudyArticle({
         </div>
       </div>
 
-      <footer className={styles.readingEnd}>
-        <div className={`${styles.container} ${styles.readingEndInner}`}>
-          <div>
-            <p className={styles.eyebrow}>{t("continue")}</p>
-            <span>{t("discover")}</span>
+      {!preview ? (
+        <EditorialCommercialCta
+          kind="case-studies"
+          slug={study.slug}
+          title={study.title}
+          locale={locale}
+          variant="band"
+          secondaryHref="/case-studies"
+          secondaryLabel={t("exploreCases")}
+        />
+      ) : (
+        <footer className={styles.readingEnd}>
+          <div className={`${styles.container} ${styles.readingEndInner}`}>
+            <div>
+              <p className={styles.eyebrow}>{t("continue")}</p>
+              <span>{t("discover")}</span>
+            </div>
+            <div className={styles.readingEndActions}>
+              <Link href="/case-studies" className={styles.outlineBtn}>
+                {t("exploreCases")} <ArrowUpRight size={16} aria-hidden="true" />
+              </Link>
+            </div>
           </div>
-          <div className={styles.readingEndActions}>
-            {!preview && (
-              <InquiryButton
-                className={styles.moltenCta}
-                product={{ name: `${t("similarInquiry")} ${study.title}` }}
-              >
-                {t("discussSimilar")} <ArrowUpRight size={16} aria-hidden="true" />
-              </InquiryButton>
-            )}
-            <Link href="/case-studies" className={styles.outlineBtn}>
-              {t("exploreCases")} <ArrowUpRight size={16} aria-hidden="true" />
-            </Link>
-          </div>
-        </div>
-      </footer>
+        </footer>
+      )}
     </article>
   );
 }

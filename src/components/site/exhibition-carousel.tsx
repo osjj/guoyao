@@ -101,7 +101,7 @@ export function ExhibitionCarousel() {
             {slides.map((photo, index) => {
               const clone = index < copies || index >= copies + photos.length;
               return (
-                <div key={`${photo.src}-${index}`} className={styles.slide} role="group" aria-roledescription="slide" aria-label={clone ? undefined : `${index - copies + 1} of ${photos.length}: ${photo.title}`} aria-hidden={clone || undefined}>
+                <div key={`exhibition-slide-${index}`} className={styles.slide} role="group" aria-roledescription="slide" aria-label={clone ? undefined : `${index - copies + 1} of ${photos.length}: ${photo.title}`} aria-hidden={clone || undefined}>
                   <Image src={photo.src} alt={clone ? "" : `GLARIVO exhibition scene: ${photo.title.toLowerCase()}`} fill sizes="(max-width: 539px) 90vw, (max-width: 899px) 45vw, (max-width: 1466px) 30vw, 440px" draggable={false} />
                 </div>
               );
